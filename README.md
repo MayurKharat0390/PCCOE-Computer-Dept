@@ -43,6 +43,11 @@ PCCOE-Computer-Dept/
 ├── m-tech-industry.html                # M.Tech industry interaction and internships
 ├── iii-coordinator.html                # Industry–Institute Interaction Cell coordinator and activities
 ├── placements.html                     # Placement outcomes, salary packages, and testimonials
+├── top-placement.html                  # Top placement highlights for the 2026 batch
+├── internships.html                    # Internship highlights, achievements, and batch reports
+├── mou.html                            # Industry partnerships and Memoranda of Understanding
+├── industrial.html                     # Industrial visits and industry exposure
+├── alumni.html                          # Alumni profiles, interactions, and testimonials
 ├── m-tech-activitie.html               # M.Tech events, workshops, and expert sessions
 ├── m-tech-alumini.html                 # M.Tech alumni profiles and testimonials
 ├── Computer-phd.html                   # Ph.D. research centre and supervisors

@@ -4499,6 +4499,20 @@ a:hover {
 /* Shared section heading inset for consistent left alignment inside navy bars. */
 .site-section-heading {
   padding-left: 1.5rem;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+/* Industry Interaction section bars follow the Student Corner heading scale. */
+.industry-interaction-page .card-header {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.industry-interaction-page .site-section-heading {
+  padding: 12px 18px;
+  border-bottom: 3px solid var(--pccoe-gold-primary);
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
 }
 
 .student-syllabus-page > .site-section-heading {
@@ -4832,6 +4846,181 @@ a:hover {
 .student-satisfaction-page table.table p { margin-bottom: 0; }
 .placement-carousel { overflow: hidden; background: var(--pccoe-navy-darkest); border: 1px solid var(--border-light); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); }
 .placement-carousel .carousel-item img { display: block; width: 100%; height: clamp(250px, 34vw, 400px); object-fit: contain; background: #f7fafc; }
+
+/* Shared frames for Industry Interaction photo galleries, achievements, and MoU data. */
+.industry-image-carousel .carousel-item img { height: clamp(260px, 36vw, 440px); }
+#internshipHighlightsCarousel .carousel-item img {
+  height: auto;
+  max-height: none;
+  object-fit: initial;
+}
+.industry-achievement-grid,
+.industry-partner-logo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 16px;
+}
+.industry-achievement-item,
+.industry-partner-logo {
+  min-width: 0;
+  margin: 0;
+  padding: 10px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+.industry-achievement-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: initial;
+}
+.industry-partner-logo { min-height: 120px; }
+.industry-partner-logo img {
+  display: block;
+  max-width: 100%;
+  max-height: 88px;
+  object-fit: contain;
+}
+.industry-partner-details {
+  margin-top: 0.5rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--pccoe-navy);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+.industry-partner-details:hover,
+.industry-partner-details:focus-visible { color: var(--pccoe-navy-darkest); text-decoration: underline; }
+.industry-mou-table tr[id^="mou-record-"] { scroll-margin-top: 6rem; }
+#mouCompanyDetailsModal .modal-dialog {
+  max-width: 800px;
+  overflow: visible;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.company-details-modal { overflow: hidden; border: 0; border-radius: var(--radius-md); box-shadow: var(--shadow-lg); }
+.company-details-modal .modal-header { color: #ffffff; background: var(--pccoe-navy); border-bottom: 0; }
+.company-details-modal .modal-body { padding: 1.5rem; }
+.company-details-list { display: grid; gap: 0.9rem; margin: 0; color: var(--text-secondary); }
+.company-details-list > div { display: grid; grid-template-columns: minmax(155px, max-content) minmax(0, 1fr); gap: 0.45rem; }
+.company-details-list dt { color: var(--text-primary); font-weight: 700; }
+.company-details-list dt::after { content: ":"; }
+.company-details-list dd { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 575.98px) {
+  .company-details-list > div { grid-template-columns: 1fr; gap: 0.15rem; }
+}
+.industry-visit-entry + .industry-visit-entry {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-light);
+}
+.industry-visit-entry h3 {
+  margin-bottom: 0.85rem;
+  padding: 0.65rem 0.85rem;
+  color: var(--pccoe-navy-darkest);
+  background: var(--pccoe-navy-wash);
+  border-left: 4px solid var(--pccoe-gold-primary);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.alumni-profile-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1rem;
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+.alumni-profile-card > img {
+  width: 100%;
+  height: 210px;
+  margin-bottom: 0.85rem;
+  border-radius: var(--radius-sm);
+  object-fit: cover;
+  object-position: center 25%;
+}
+.alumni-profile-card h3 { margin: 0; color: var(--pccoe-navy-darkest); font-size: 1rem; font-weight: 700; }
+.alumni-profile-card p { margin: 0.45rem 0 0; color: var(--text-secondary); font-size: 0.9rem; }
+.alumni-profile-card .alumni-batch { margin-top: 0.2rem; color: var(--text-muted); font-size: 0.82rem; }
+.industry-testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 16px;
+}
+.industry-testimonial-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  min-width: 0;
+  padding: 1rem;
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+.industry-testimonial-person { display: flex; align-items: center; gap: 0.75rem; }
+.industry-testimonial-person img { width: 56px; height: 56px; flex: 0 0 56px; border-radius: 50%; object-fit: cover; object-position: center 18%; }
+.industry-testimonial-person h3 { margin: 0; color: var(--pccoe-navy-darkest); font-size: 0.95rem; font-weight: 700; }
+.industry-testimonial-person p { margin: 0.2rem 0 0; color: var(--text-muted); font-size: 0.78rem; }
+.industry-testimonial-card blockquote { margin: 0; color: var(--text-secondary); font-size: 0.9rem; line-height: 1.65; }
+.training-program-table-wrap { max-width: 100%; }
+.training-program-table { width: 100%; min-width: 0; table-layout: fixed; margin-bottom: 0; }
+.training-program-table th,
+.training-program-table td { overflow-wrap: anywhere; vertical-align: middle; }
+.training-program-table thead th:nth-child(1) { width: 8%; }
+.training-program-table thead th:nth-child(2) { width: 27%; }
+.training-program-table thead th:nth-child(3) { width: 19%; }
+.training-program-table thead th:nth-child(4) { width: 16%; }
+.training-program-table thead th:nth-child(5) { width: 20%; }
+.training-program-table thead th:nth-child(6) { width: 10%; }
+@media (max-width: 767.98px) {
+  .training-program-table thead { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  .training-program-table,
+  .training-program-table tbody,
+  .training-program-table tr,
+  .training-program-table th,
+  .training-program-table td { display: block; width: 100%; }
+  .training-program-table tbody tr { margin-bottom: 12px; padding: 8px 12px; border: 1px solid var(--border-light); border-radius: var(--radius-sm); background: #ffffff; }
+  .training-program-table tbody th[scope="row"] { display: grid; grid-template-columns: minmax(112px, 0.8fr) minmax(0, 1.6fr); gap: 10px; padding: 7px 0; border: 0; color: var(--pccoe-navy-darkest); }
+  .training-program-table tbody td { display: grid; grid-template-columns: minmax(112px, 0.8fr) minmax(0, 1.6fr); gap: 10px; padding: 7px 0; border: 0; border-top: 1px solid #edf1f5; }
+  .training-program-table tbody [data-label]::before { content: attr(data-label); color: var(--text-muted); font-weight: 700; }
+}
+.industry-mou-table-wrap { max-width: 100%; overflow: visible; }
+.industry-mou-table { width: 100%; min-width: 0; table-layout: fixed; margin-bottom: 0; }
+.industry-mou-table th,
+.industry-mou-table td { vertical-align: middle; overflow-wrap: anywhere; }
+.industry-mou-table thead th:nth-child(1) { width: 6%; }
+.industry-mou-table thead th:nth-child(2) { width: 15%; }
+.industry-mou-table thead th:nth-child(3) { width: 20%; }
+.industry-mou-table thead th:nth-child(4) { width: 16%; }
+.industry-mou-table thead th:nth-child(5) { width: 15%; }
+.industry-mou-table thead th:nth-child(6) { width: 28%; }
+@media (max-width: 767.98px) {
+  .industry-mou-table thead { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+  .industry-mou-table,
+  .industry-mou-table tbody,
+  .industry-mou-table tr,
+  .industry-mou-table th,
+  .industry-mou-table td { display: block; width: 100%; }
+  .industry-mou-table tbody tr { margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--border-light); border-radius: var(--radius-sm); background: #fff; box-shadow: var(--shadow-xs); }
+  .industry-mou-table tbody th[scope="row"] { padding: 0 0 8px; border: 0; color: var(--pccoe-navy); font-weight: 700; }
+  .industry-mou-table tbody td { display: grid; grid-template-columns: minmax(112px, 0.8fr) minmax(0, 1.6fr); gap: 10px; padding: 7px 0; border: 0; border-top: 1px solid #edf1f5; }
+  .industry-mou-table tbody td::before { content: attr(data-label); color: var(--text-muted); font-weight: 700; }
+}
 .placement-video-card .ratio { overflow: hidden; border-radius: 0 0 var(--radius-md) var(--radius-md); }
 .placement-year {
   margin-bottom: 0.8rem;
