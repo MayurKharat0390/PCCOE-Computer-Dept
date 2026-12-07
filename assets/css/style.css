@@ -4457,3 +4457,158 @@ a:hover {
       transform: translateY(-2px);
       box-shadow: 0 6px 16px rgba(3, 90, 145, 0.28);
     }
+
+/* Shared alumni profile card, built on the content-card frame. */
+.alumni-card {
+  height: 100%;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.alumni-card .image-body {
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  background: var(--pccoe-navy-wash);
+}
+
+.alumni-card .image-body img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  object-position: center;
+  padding: 0.25rem;
+}
+
+.alumni-card table {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.alumni-card table td {
+  padding: 0.65rem 0.5rem;
+  border-color: var(--border-light);
+  color: var(--text-secondary);
+}
+
+.alumni-card table td strong {
+  color: var(--pccoe-navy-darkest);
+}
+
+.alumni-card td.linkedin img {
+  width: 85px;
+  height: 30px;
+  object-fit: contain;
+}
+
+@media (max-width: 575.98px) {
+  .alumni-card .image-body img { height: 240px; }
+}
+
+.alumni-testimonial-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  height: 460px;
+}
+
+.alumni-testimonial-card > center { margin-bottom: 0.25rem; }
+
+.alumni-testimonial-card > center img {
+  width: 120px !important;
+  height: 120px !important;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: var(--shadow-sm);
+}
+
+.alumni-testimonial-copy {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 0.4rem;
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.7;
+  text-align: left;
+  scrollbar-width: thin;
+  scrollbar-color: var(--pccoe-navy-mid) var(--pccoe-navy-wash);
+}
+
+.alumni-testimonial-copy::-webkit-scrollbar {
+  width: 6px;
+}
+
+.alumni-testimonial-copy::-webkit-scrollbar-thumb {
+  background: var(--pccoe-navy-mid);
+  border-radius: var(--radius-full);
+}
+
+.alumni-testimonial-card h6 {
+  margin: auto 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-light);
+  color: var(--pccoe-navy-darkest);
+  text-align: right;
+}
+
+/* Shared Ph.D. supervisor cards and responsive scholar tables. */
+.phd-supervisor-card {
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.phd-supervisor-photo {
+  display: block;
+  width: 150px;
+  height: 180px;
+  margin: 1rem auto 0;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.phd-supervisor-card .card-title {
+  color: var(--pccoe-navy-darkest);
+  font-weight: 700;
+}
+
+.phd-supervisor-card .list-group-item {
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.phd-outcomes-body {
+  padding-inline: 1.5rem;
+}
+
+@media (max-width: 575.98px) {
+  .phd-outcomes-body { padding-inline: 1rem; }
+}
+
+.phd-scholars-page .table-responsive {
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+
+.phd-scholars-page table {
+  min-width: 760px;
+  margin-bottom: 0;
+  font-size: 0.88rem;
+  vertical-align: middle;
+}
+
+.phd-scholars-page table th {
+  background: var(--pccoe-navy-wash);
+  color: var(--pccoe-navy-darkest);
+}

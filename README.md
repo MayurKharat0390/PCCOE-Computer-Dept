@@ -42,6 +42,9 @@ PCCOE-Computer-Dept/
 ├── m-tech-research-dev.html            # M.Tech research, projects, and facilities
 ├── m-tech-industry.html                # M.Tech industry interaction and internships
 ├── m-tech-activitie.html               # M.Tech events, workshops, and expert sessions
+├── m-tech-alumini.html                 # M.Tech alumni profiles and testimonials
+├── Computer-phd.html                   # Ph.D. research centre and supervisors
+├── Phd-scholar-detail.html             # Registered and completed Ph.D. scholars
 ├── faculty.html                         # Faculty Directory with filterable grid, table view & bio modals
 ├── partials/
 │   ├── site-header.html              # Shared contact strip, brand header, and navigation

@@ -24,7 +24,10 @@
       'm-tech-academic.html': 'm-tech-about.html',
       'm-tech-research-dev.html': 'm-tech-about.html',
       'm-tech-industry.html': 'm-tech-about.html',
-      'm-tech-activitie.html': 'm-tech-about.html'
+      'm-tech-activitie.html': 'm-tech-about.html',
+      'm-tech-alumini.html': 'm-tech-about.html',
+      'computer-phd.html': 'phd-coordinators-desk.html',
+      'phd-scholar-detail.html': 'phd-coordinators-desk.html'
     };
     var activePage = aliases[currentPage] || currentPage;
     var links = Array.from(document.querySelectorAll('.site-navigation a.nav-link-btn, .site-navigation a.dropdown-item-link'));
