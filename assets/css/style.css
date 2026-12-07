@@ -4820,6 +4820,16 @@ a:hover {
   color: var(--pccoe-navy-darkest);
   background: var(--pccoe-navy-wash);
 }
+.student-satisfaction-page .table-responsive { overflow-x: visible; }
+.student-satisfaction-page table.table {
+  width: 100%;
+  min-width: 0;
+  table-layout: fixed;
+}
+.student-satisfaction-page table.table td { overflow-wrap: anywhere; }
+.student-satisfaction-page table.table td:first-child { width: 70%; }
+.student-satisfaction-page table.table td:last-child { width: 30%; white-space: nowrap; text-align: right; }
+.student-satisfaction-page table.table p { margin-bottom: 0; }
 .exam-schedule-card { overflow: hidden; }
 .exam-schedule-content .panel-list,
 .exam-course-heading {
@@ -4851,6 +4861,18 @@ a:hover {
   color: #ffffff;
   background: var(--pccoe-navy);
 }
+.student-timetable-page .timetable-year-group + .timetable-year-group { margin-top: 1.5rem; }
+.student-timetable-page .timetable-year-heading {
+  margin: 0 0 0.85rem;
+  padding: 0.65rem 0.85rem;
+  color: var(--pccoe-navy-darkest);
+  background: var(--pccoe-navy-wash);
+  border-left: 4px solid var(--pccoe-gold-primary);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+.student-timetable-page .timetable-year-group .pdf-download-grid { margin-top: 0; }
 .exam-timetable-group { margin: 1rem 0 1.5rem; }
 .exam-timetable-item {
   margin-bottom: 0.7rem;
