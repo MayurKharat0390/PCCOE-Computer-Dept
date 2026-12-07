@@ -34,7 +34,18 @@ PCCOE-Computer-Dept/
 ├── hod-desk.html                        # HOD Desk & Dr. Sonali D. Patil address
 ├── bos.html                             # Board of Studies (BOS) with search & 11 MoM PDF cards
 ├── dab.html                             # Department Advisory Board (DAB) with dynamic search
+├── co-teaching.html                     # Industry-led teaching sessions and yearly reports
+├── infrastructure.html                  # Laboratories, research spaces, and library resources
+├── m-tech-Coordinators-desk.html        # M.Tech Coordinator profile and program practices
+├── m-tech-faculty.html                 # M.Tech faculty profiles and administrative staff
+├── m-tech-academic.html                # M.Tech academics, facilities, and toppers
+├── m-tech-research-dev.html            # M.Tech research, projects, and facilities
+├── m-tech-industry.html                # M.Tech industry interaction and internships
+├── m-tech-activitie.html               # M.Tech events, workshops, and expert sessions
 ├── faculty.html                         # Faculty Directory with filterable grid, table view & bio modals
+├── partials/
+│   ├── site-header.html              # Shared contact strip, brand header, and navigation
+│   └── site-footer.html              # Shared footer, search dialog, and back-to-top
 ├── assets/
 │   ├── css/
 │   │   └── style.css                    # Modular design system, transitions & responsive tokens
@@ -51,7 +62,7 @@ PCCOE-Computer-Dept/
 
 ## 🚀 Getting Started
 
-No build step or external runtime dependencies are required. Simply serve using any standard static file server:
+The site remains build-free. Shared header and footer markup live in `partials/`, while `assets/js/site-components.js` loads them on each page and marks the current navigation item. Edit those partials to update the global shell once. Page-specific sections use the shared card, grid, and profile classes in `assets/css/style.css`. Serve the folder with any standard static file server:
 
 ### Python 3
 ```bash

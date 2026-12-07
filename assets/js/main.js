@@ -4,7 +4,9 @@
  * Author: Senior Web Developer & Frontend Architect
  */
 
-document.addEventListener('DOMContentLoaded', () => {
+function initPortalInteractions() {
+  if (window.__pccoePortalInteractionsReady || !document.querySelector('.site-navigation')) return;
+  window.__pccoePortalInteractionsReady = true;
   initStickyNav();
   initHeroSlider();
   initTestimonialSlider();
@@ -15,7 +17,10 @@ document.addEventListener('DOMContentLoaded', () => {
   initAccessibility();
   initImageFallbacks();
   initPageTransitions();
-});
+}
+
+document.addEventListener('DOMContentLoaded', initPortalInteractions);
+document.addEventListener('pccoe:site-shell-ready', initPortalInteractions);
 
 /* ==========================================================================
    1. STICKY NAV ELEVATION

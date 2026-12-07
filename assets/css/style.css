@@ -4236,3 +4236,224 @@ a:hover {
   overflow: hidden;
   border-radius: var(--radius-md);
 }
+
+/* Shared content and profile framing across department pages */
+.content-card,
+.content-block-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.content-card {
+  overflow: hidden;
+}
+
+.content-card-header {
+  margin: -24px -28px 16px;
+  padding: 14px 22px;
+  border: 0;
+  border-bottom: 1px solid var(--border-light);
+  background: linear-gradient(90deg, #ffffff 0%, var(--pccoe-navy-wash) 100%);
+}
+
+.content-card-title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--pccoe-navy);
+  letter-spacing: -0.01em;
+}
+
+.content-card-badge {
+  font-size: 0.725rem;
+  font-weight: 800;
+  color: var(--pccoe-navy-mid);
+  background: var(--pccoe-navy-subtle);
+  border: 1px solid rgba(37, 99, 235, 0.25);
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+}
+
+/* The M.Tech faculty page uses the same expandable profile frame as B.Tech. */
+.mtech-faculty-page .accordion-item {
+  margin-bottom: 12px;
+  overflow: hidden;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.mtech-faculty-page .accordion-item:hover {
+  border-color: var(--pccoe-navy-mid);
+  box-shadow: var(--shadow-md);
+}
+
+.mtech-faculty-page .accordion-button {
+  padding: 14px 18px;
+  color: var(--pccoe-navy-darkest);
+  background: #ffffff;
+  border: 0;
+  box-shadow: none;
+  font-family: var(--font-display);
+  font-size: 1.025rem;
+  font-weight: 700;
+}
+
+.mtech-faculty-page .accordion-button:not(.collapsed) {
+  color: var(--pccoe-navy-darkest);
+  background: var(--pccoe-navy-wash);
+  box-shadow: inset 0 -1px 0 var(--pccoe-navy-subtle);
+}
+
+.mtech-faculty-page .accordion-button:focus {
+  box-shadow: inset 0 0 0 2px rgba(3, 90, 145, 0.18);
+}
+
+.mtech-faculty-page .accordion-body {
+  padding: 1.5rem;
+  background: #ffffff;
+}
+
+.mtech-faculty-page .accordion-body .col-md-4 > center > .card {
+  height: 100%;
+  padding: 0.75rem;
+  background: var(--pccoe-navy-wash);
+  border: 1px solid var(--pccoe-navy-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: none;
+}
+
+.mtech-faculty-page .accordion-body .col-md-4 img {
+  width: 170px !important;
+  height: 195px !important;
+  max-width: 100%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 14px rgba(7, 56, 96, 0.15);
+}
+
+.mtech-faculty-page .accordion-body .table {
+  --bs-table-bg: transparent;
+  margin-bottom: 0;
+}
+
+.mtech-faculty-page .accordion-body .table th {
+  width: 160px;
+  padding: 10px 14px;
+  background: #f8fafc;
+  border-bottom: 1px solid var(--border-light);
+  vertical-align: top;
+  white-space: nowrap;
+}
+
+.mtech-faculty-page .accordion-body .table td {
+  padding: 10px 14px;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border-light);
+  line-height: 1.5;
+}
+
+@media (max-width: 640px) {
+  .content-card-header {
+    margin-right: -28px;
+    margin-left: -28px;
+    padding: 12px 16px;
+  }
+
+  .mtech-faculty-page .accordion-body {
+    padding: 1rem;
+  }
+}
+/* Shared section heading inset for consistent left alignment inside navy bars. */
+.site-section-heading {
+  padding-left: 1.5rem;
+}
+
+/* Shared activity card component for event and program pages. */
+    .activity-card {
+      background: #ffffff;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+      box-shadow: var(--shadow-xs);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .activity-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--pccoe-navy-mid);
+    }
+
+    .activity-card img {
+      width: 100%;
+      height: 195px;
+      object-fit: cover;
+      display: block;
+      background: var(--pccoe-navy-wash);
+    }
+
+    .activity-content {
+      padding: 1.2rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .activity-title {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--pccoe-navy-darkest);
+      line-height: 1.35;
+      margin: 0;
+    }
+
+    .activity-details {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 8px;
+      padding: 0.5rem 0.7rem;
+    }
+
+    .activity-description-preview {
+      font-size: 0.87rem;
+      line-height: 1.6;
+      color: var(--text-secondary);
+      text-align: justify;
+      margin: 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .activity-more-btn {
+      align-self: flex-start;
+      margin-top: auto;
+      border: 0;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--pccoe-navy) 0%, var(--pccoe-navy-mid) 100%);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.5rem 0.95rem;
+      cursor: pointer;
+      transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .activity-more-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(3, 90, 145, 0.28);
+    }
