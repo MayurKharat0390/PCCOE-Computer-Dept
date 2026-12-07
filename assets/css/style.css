@@ -6,56 +6,78 @@
 
 :root {
   /* PCCOE Authentic Emblem Palette - Cerulean Sky & Ocean Blue */
-  --pccoe-navy-darkest: #073860;       /* Rich Deep Ocean Blue (Outer Ring Depth) */
-  --pccoe-navy: #035a91;              /* Prestige Cerulean Navy (Outer Crest Text) */
-  --pccoe-navy-royal: #0277bd;        /* Vivid Ocean Blue */
-  --pccoe-navy-mid: #0284c7;          /* Signature PCCOE Logo Sky Cerulean (Central Disc Blue) */
-  --pccoe-navy-subtle: #e0f2fe;       /* Luminous Sky Tint (Airy & Fresh) */
-  --pccoe-navy-wash: #f0f8ff;         /* Soft Cerulean Canvas Tint */
-  
+  --pccoe-navy-darkest: #073860;
+  /* Rich Deep Ocean Blue (Outer Ring Depth) */
+  --pccoe-navy: #035a91;
+  /* Prestige Cerulean Navy (Outer Crest Text) */
+  --pccoe-navy-royal: #0277bd;
+  /* Vivid Ocean Blue */
+  --pccoe-navy-mid: #0284c7;
+  /* Signature PCCOE Logo Sky Cerulean (Central Disc Blue) */
+  --pccoe-navy-subtle: #e0f2fe;
+  /* Luminous Sky Tint (Airy & Fresh) */
+  --pccoe-navy-wash: #f0f8ff;
+  /* Soft Cerulean Canvas Tint */
+
   /* Torch Flame & Golden Sunburst Accents */
-  --pccoe-gold-primary: #f59e0b;      /* Radiant Golden Amber (Torch Flame) */
-  --pccoe-gold-bright: #fbbf24;       /* Luminous Sunburst Yellow (Inner Flame & Stars) */
-  --pccoe-gold-warm: #ea580c;         /* Flame Crimson-Orange (Torch Fire Tip) */
-  --pccoe-gold-dark: #b45309;         /* High-Contrast Accessible Amber */
-  --pccoe-gold-soft: #fef3c7;         /* Rich Warm Golden Amber Tint */
-  --pccoe-gold-wash: #fde68a;         /* Deep Golden Tone */
+  --pccoe-gold-primary: #f59e0b;
+  /* Radiant Golden Amber (Torch Flame) */
+  --pccoe-gold-bright: #fbbf24;
+  /* Luminous Sunburst Yellow (Inner Flame & Stars) */
+  --pccoe-gold-warm: #ea580c;
+  /* Flame Crimson-Orange (Torch Fire Tip) */
+  --pccoe-gold-dark: #b45309;
+  /* High-Contrast Accessible Amber */
+  --pccoe-gold-soft: #fef3c7;
+  /* Rich Warm Golden Amber Tint */
+  --pccoe-gold-wash: #fde68a;
+  /* Deep Golden Tone */
   --pccoe-gold-gradient: linear-gradient(135deg, #f59e0b 0%, #fbbf24 55%, #fde047 100%);
-  
+
   /* Fresh & Crisp Neutrals */
-  --bg-page: #f8fafc;                 /* Ultra-clean crisp canvas */
-  --bg-surface: #ffffff;              /* Pure White */
-  --bg-muted: #f1f5f9;                /* Clean Crisp Slate */
-  
-  --text-main: #0f172a;               /* Slate-900 (High clarity, ultra-crisp) */
-  --text-secondary: #334155;          /* Slate-700 (Readable modern body) */
-  --text-muted: #64748b;              /* Slate-500 (Subtle modern metadata) */
+  --bg-page: #f8fafc;
+  /* Ultra-clean crisp canvas */
+  --bg-surface: #ffffff;
+  /* Pure White */
+  --bg-muted: #f1f5f9;
+  /* Clean Crisp Slate */
+
+  --text-main: #0f172a;
+  /* Slate-900 (High clarity, ultra-crisp) */
+  --text-secondary: #334155;
+  /* Slate-700 (Readable modern body) */
+  --text-muted: #64748b;
+  /* Slate-500 (Subtle modern metadata) */
   --text-inverse: #ffffff;
-  
-  --border-light: #e2e8f0;            /* Crisp Modern Slate-200 */
-  --border-medium: #cbd5e1;           /* Slate-300 */
-  
+
+  --border-light: #e2e8f0;
+  /* Crisp Modern Slate-200 */
+  --border-medium: #cbd5e1;
+  /* Slate-300 */
+
   /* Modern Ambient Shadows */
   --shadow-xs: 0 1px 2px rgba(3, 90, 145, 0.05);
   --shadow-sm: 0 2px 6px -1px rgba(3, 90, 145, 0.08), 0 1px 3px -1px rgba(3, 90, 145, 0.04);
   --shadow-md: 0 8px 20px -3px rgba(3, 90, 145, 0.11), 0 3px 6px -2px rgba(3, 90, 145, 0.05);
   --shadow-lg: 0 20px 32px -4px rgba(3, 90, 145, 0.14), 0 8px 12px -6px rgba(3, 90, 145, 0.06);
-  
+
   /* Typography */
   --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-display: 'Outfit', 'Plus Jakarta Sans', sans-serif;
-  
+
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 16px;
   --radius-full: 9999px;
-  
+
   --transition-fast: 0.15s ease;
   --transition-normal: 0.25s ease;
 }
 
 /* Base Reset */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -416,7 +438,7 @@ button {
 }
 
 .nav-link-btn:hover,
-.nav-item:hover > .nav-link-btn {
+.nav-item:hover>.nav-link-btn {
   color: var(--pccoe-gold-bright);
   background: rgba(212, 175, 55, 0.12);
 }
@@ -460,7 +482,7 @@ button {
   z-index: 1010;
 }
 
-.nav-item:hover > .nav-dropdown {
+.nav-item:hover>.nav-dropdown {
   visibility: visible;
   opacity: 1;
   transform: translateY(0);
@@ -614,8 +636,13 @@ button {
 }
 
 @keyframes ticker-slide {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
 .ticker-item {
@@ -777,9 +804,7 @@ button {
 }
 
 .metrics-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1.25rem;
+  /* Layout handled by Bootstrap .row and .col-* */
 }
 
 .metric-card {
@@ -873,10 +898,6 @@ button {
    7. HOMEPAGE MAIN LAYOUT (2-Column Academic Grid)
    ========================================================================== */
 .main-layout-grid {
-  display: grid;
-  grid-template-columns: 290px 1fr;
-  gap: 1.75rem;
-  align-items: start;
   margin-bottom: 45px;
 }
 
@@ -1347,9 +1368,17 @@ button {
   box-shadow: var(--shadow-sm);
 }
 
-.mission-pillar-item.m2 { border-left-color: var(--pccoe-gold-primary); }
-.mission-pillar-item.m3 { border-left-color: #0284c7; }
-.mission-pillar-item.m4 { border-left-color: #7c3aed; }
+.mission-pillar-item.m2 {
+  border-left-color: var(--pccoe-gold-primary);
+}
+
+.mission-pillar-item.m3 {
+  border-left-color: #0284c7;
+}
+
+.mission-pillar-item.m4 {
+  border-left-color: #7c3aed;
+}
 
 .mission-tag {
   font-size: 0.75rem;
@@ -1361,9 +1390,20 @@ button {
   flex-shrink: 0;
 }
 
-.mission-pillar-item.m2 .mission-tag { color: var(--pccoe-gold-dark); background: var(--pccoe-gold-soft); }
-.mission-pillar-item.m3 .mission-tag { color: #0284c7; background: #e0f2fe; }
-.mission-pillar-item.m4 .mission-tag { color: #7c3aed; background: #f5f3ff; }
+.mission-pillar-item.m2 .mission-tag {
+  color: var(--pccoe-gold-dark);
+  background: var(--pccoe-gold-soft);
+}
+
+.mission-pillar-item.m3 .mission-tag {
+  color: #0284c7;
+  background: #e0f2fe;
+}
+
+.mission-pillar-item.m4 .mission-tag {
+  color: #7c3aed;
+  background: #f5f3ff;
+}
 
 .mission-text {
   font-size: 0.8125rem;
@@ -1631,9 +1671,6 @@ button {
 }
 
 .footer-columns-grid {
-  display: grid;
-  grid-template-columns: 1.4fr 0.9fr 1.3fr 1.1fr;
-  gap: 1.5rem;
   align-items: start;
 }
 
@@ -2473,14 +2510,14 @@ button {
   background: #e6f3fc;
 }
 
-.dab-table tr > td:first-child:not(:only-child) {
+.dab-table tr>td:first-child:not(:only-child) {
   width: 240px;
   font-weight: 600;
   text-align: left;
   white-space: nowrap;
 }
 
-.dab-table tr > td:last-child {
+.dab-table tr>td:last-child {
   text-align: left;
 }
 
@@ -2590,9 +2627,17 @@ button {
 }
 
 @keyframes sectionPulse {
-  0% { box-shadow: 0 0 0 0 rgba(2, 132, 199, 0.6); }
-  70% { box-shadow: 0 0 0 12px rgba(2, 132, 199, 0); }
-  100% { box-shadow: var(--shadow-md); }
+  0% {
+    box-shadow: 0 0 0 0 rgba(2, 132, 199, 0.6);
+  }
+
+  70% {
+    box-shadow: 0 0 0 12px rgba(2, 132, 199, 0);
+  }
+
+  100% {
+    box-shadow: var(--shadow-md);
+  }
 }
 
 .collapsible-card.highlight-pulse {
@@ -2658,10 +2703,6 @@ button {
   .hero-slider {
     aspect-ratio: 16 / 5;
   }
-  .footer-columns-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
-  }
 }
 
 @media (max-width: 992px) {
@@ -2669,22 +2710,27 @@ button {
     grid-template-columns: auto 1fr;
     text-align: left;
   }
+
   .brand-logo-right {
     display: none;
   }
+
   .brand-text-center {
     text-align: left;
   }
+
   .college-name {
     font-size: 1.35rem;
   }
+
   .accreditation-ribbon {
     justify-content: flex-start;
   }
-  .main-layout-grid,
+
   .internal-page-grid {
     grid-template-columns: 1fr;
   }
+
   .sidebar-wrapper,
   .internal-sidebar {
     position: static;
@@ -2694,6 +2740,7 @@ button {
   .mobile-menu-toggle {
     display: block;
   }
+
   .nav-links-wrapper {
     position: fixed;
     top: 0;
@@ -2710,35 +2757,42 @@ button {
     z-index: 1050;
     overflow-y: auto;
   }
+
   .nav-links-wrapper.open {
     right: 0;
   }
+
   .nav-list {
     flex-direction: column;
     align-items: stretch;
     height: auto;
     gap: 4px;
   }
+
   .nav-item {
     height: auto;
     flex-direction: column;
     align-items: stretch;
   }
+
   .nav-link-btn {
     color: var(--pccoe-navy);
     justify-content: space-between;
     padding: 12px 14px;
     border-radius: var(--radius-sm);
   }
+
   .nav-link-btn:hover {
     color: var(--pccoe-gold-dark);
     background: var(--pccoe-gold-soft);
   }
+
   .nav-item.active .nav-link-btn {
     background: var(--pccoe-navy);
     color: var(--pccoe-gold-bright);
     box-shadow: none;
   }
+
   .nav-dropdown {
     position: static;
     visibility: visible;
@@ -2750,24 +2804,25 @@ button {
     padding: 4px 0 4px 10px;
     display: none;
   }
-  .nav-item.open > .nav-dropdown {
+
+  .nav-item.open>.nav-dropdown {
     display: block;
   }
+
   .dropdown-item-link {
     color: var(--text-secondary);
     padding: 8px 12px;
   }
 
-  .metrics-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
   .glance-grid,
   .programs-grid {
     grid-template-columns: 1fr;
   }
+
   .overview-details-grid {
     grid-template-columns: 1fr;
   }
+
   .testimonial-slide-page {
     grid-template-columns: 1fr;
   }
@@ -2785,26 +2840,25 @@ button {
     text-align: center;
     justify-items: center;
   }
+
   .brand-text-center {
     text-align: center;
   }
+
   .accreditation-ribbon {
     justify-content: center;
   }
+
   .hero-slider {
     aspect-ratio: 16 / 5.5;
     min-height: 140px;
   }
+
   .broad-slide-img {
     object-fit: contain;
     background: #030d1a;
   }
-  .metrics-grid {
-    grid-template-columns: 1fr;
-  }
-  .footer-columns-grid {
-    grid-template-columns: 1fr;
-  }
+
   .about-pillars-row {
     grid-template-columns: 1fr;
   }
@@ -2830,6 +2884,7 @@ button {
     opacity: 1;
     transform: translateY(0);
   }
+
   to {
     opacity: 0;
     transform: translateY(-6px);
@@ -2841,6 +2896,7 @@ button {
     opacity: 0;
     transform: translateY(8px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -2865,6 +2921,7 @@ main.homepage-content-wrapper {
     opacity: 0;
     transform: translateY(8px);
   }
+
   100% {
     opacity: 1;
     transform: translateY(0);
@@ -3707,14 +3764,17 @@ main.homepage-content-wrapper {
   .faculty-cards-grid {
     grid-template-columns: 1fr;
   }
+
   .bio-modal-header {
     flex-direction: column;
     text-align: center;
     padding-top: 2rem;
   }
+
   .bio-header-meta {
     justify-content: center;
   }
+
   .filter-group-row {
     flex-direction: column;
     align-items: flex-start;
@@ -4022,6 +4082,7 @@ main.homepage-content-wrapper {
   .faculty-profile-split {
     grid-template-columns: 1fr;
   }
+
   .faculty-profile-left {
     padding: 1.25rem;
   }
@@ -4051,6 +4112,7 @@ main.homepage-content-wrapper {
 a {
   text-decoration: none;
 }
+
 a:hover {
   text-decoration: none;
 }
