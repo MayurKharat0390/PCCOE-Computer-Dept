@@ -41,6 +41,8 @@ PCCOE-Computer-Dept/
 ├── m-tech-academic.html                # M.Tech academics, facilities, and toppers
 ├── m-tech-research-dev.html            # M.Tech research, projects, and facilities
 ├── m-tech-industry.html                # M.Tech industry interaction and internships
+├── iii-coordinator.html                # Industry–Institute Interaction Cell coordinator and activities
+├── placements.html                     # Placement outcomes, salary packages, and testimonials
 ├── m-tech-activitie.html               # M.Tech events, workshops, and expert sessions
 ├── m-tech-alumini.html                 # M.Tech alumni profiles and testimonials
 ├── Computer-phd.html                   # Ph.D. research centre and supervisors

@@ -4830,6 +4830,69 @@ a:hover {
 .student-satisfaction-page table.table td:first-child { width: 70%; }
 .student-satisfaction-page table.table td:last-child { width: 30%; white-space: nowrap; text-align: right; }
 .student-satisfaction-page table.table p { margin-bottom: 0; }
+.placement-carousel { overflow: hidden; background: var(--pccoe-navy-darkest); border: 1px solid var(--border-light); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); }
+.placement-carousel .carousel-item img { display: block; width: 100%; height: clamp(250px, 34vw, 400px); object-fit: contain; background: #f7fafc; }
+.placement-video-card .ratio { overflow: hidden; border-radius: 0 0 var(--radius-md) var(--radius-md); }
+.placement-year {
+  margin-bottom: 0.8rem;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+.placement-year > summary {
+  position: relative;
+  padding: 0.9rem 3rem 0.9rem 1rem;
+  color: #ffffff;
+  background: linear-gradient(90deg,var(--pccoe-navy-darkest),var(--pccoe-navy));
+  cursor: pointer;
+  font-weight: 700;
+  list-style: none;
+}
+.placement-year > summary::-webkit-details-marker { display: none; }
+.placement-year > summary::after {
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  content: "+";
+  color: var(--pccoe-gold-primary);
+  font-size: 1.35rem;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+.placement-year[open] > summary { border-bottom: 3px solid var(--pccoe-gold-primary); }
+.placement-year[open] > summary::after { content: "−"; }
+.placement-year-content { padding: 1rem 1rem 0.25rem; }
+.placement-data-card {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+}
+.placement-data-heading { margin: 0 0 0.8rem; color: var(--pccoe-navy-darkest); font-size: 1.05rem; font-weight: 700; }
+.placement-table-wrap { max-width: 100%; overflow-x: auto; border: 1px solid var(--border-light); border-radius: var(--radius-sm); }
+.placement-table { width: 100%; min-width: 680px; margin: 0; font-size: 0.86rem; vertical-align: middle; }
+.placement-table thead th { color: #ffffff; background: var(--pccoe-navy); white-space: nowrap; }
+.placement-table th,.placement-table td { padding: 0.65rem 0.75rem; }
+.placement-testimonial-card {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  padding: 1rem;
+  background: #ffffff;
+  border: 1px solid var(--border-light);
+  border-top: 3px solid var(--pccoe-gold-primary);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+.placement-testimonial-person { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 0.85rem; }
+.placement-testimonial-photo { width: 72px; height: 72px; flex: 0 0 auto; object-fit: cover; object-position: center; border: 1px solid var(--border-light); border-radius: 50%; }
+.placement-testimonial-quote { max-height: 10rem; margin-bottom: 1rem; overflow-y: auto; color: var(--text-secondary); line-height: 1.65; }
+.placement-testimonial-quote p { margin: 0; }
+.placement-testimonial-card h3 { margin: 0 0 0.2rem; color: var(--pccoe-navy-darkest); font-size: 0.98rem; font-weight: 700; }
+.placement-testimonial-role { margin: 0; color: var(--text-muted); font-size: 0.8rem; }
 .exam-schedule-card { overflow: hidden; }
 .exam-schedule-content .panel-list,
 .exam-course-heading {
