@@ -45,6 +45,16 @@ PCCOE-Computer-Dept/
 ├── m-tech-alumini.html                 # M.Tech alumni profiles and testimonials
 ├── Computer-phd.html                   # Ph.D. research centre and supervisors
 ├── Phd-scholar-detail.html             # Registered and completed Ph.D. scholars
+├── research-area-sigs.html             # Research areas, SIGs, and coordinator
+├── publication.html                    # Research publications
+├── intellectual-property-rights.html   # Patents and intellectual property
+├── research-funding.html               # Externally funded research projects
+├── consultancy-sponsored-projects.html # Industry consultancy and sponsored work
+├── syllabus.html                       # B.Tech and M.Tech curriculum documents
+├── timetable-examinations.html         # Current and archived examination schedules
+├── timetable.html                      # Computer Engineering class timetables
+├── academic-calender.html              # B.Tech and M.Tech academic calendars
+├── stud-sat-index.html                 # Student satisfaction results
 ├── faculty.html                         # Faculty Directory with filterable grid, table view & bio modals
 ├── partials/
 │   ├── site-header.html              # Shared contact strip, brand header, and navigation

@@ -2398,6 +2398,14 @@ button {
   margin-top: 14px;
 }
 
+.pdf-download-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 14px;
+  margin-top: 14px;
+  max-width: 100%;
+}
+
 .mom-card {
   background: #ffffff;
   border: 1px solid var(--border-light);
@@ -2475,6 +2483,125 @@ button {
   background: var(--pccoe-navy);
   color: #ffffff;
 }
+
+.pdf-download-card { min-width: 0; max-width: 100%; box-sizing: border-box; }
+
+.pdf-compact-card {
+  width: 100%;
+  min-width: 0;
+  min-height: 64px;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  gap: 8px;
+  justify-content: flex-start;
+}
+
+.pdf-compact-card .mom-card-left { min-width: 0; flex: 0 1 auto; gap: 8px; }
+.pdf-compact-card .mom-info { min-width: 0; flex: 0 1 auto; }
+.pdf-compact-card .mom-icon { width: 38px; height: 38px; }
+.pdf-compact-card .mom-title { overflow-wrap: anywhere; font-size: 0.8rem; }
+.pdf-compact-card .mom-download-btn { width: 28px; height: 28px; }
+
+.pdf-download-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.25rem;
+  text-decoration: none;
+}
+
+.pdf-download-file-icon {
+  display: inline-flex;
+  width: 38px;
+  height: 38px;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  color: #dc2626;
+  background: #fee2e2;
+  border-radius: var(--radius-sm);
+  font-size: 1.1rem;
+}
+
+.pdf-download-arrow {
+  display: inline-flex;
+  width: 30px;
+  height: 30px;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  color: var(--pccoe-navy);
+  background: var(--pccoe-navy-subtle);
+  border-radius: 50%;
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+
+.pdf-download-action:hover .pdf-download-arrow {
+  color: #ffffff;
+  background: var(--pccoe-navy);
+}
+
+.syllabus-batch-table-wrap {
+  max-width: 100%;
+  margin-top: 12px;
+  overflow-x: auto;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+}
+
+.syllabus-batch-table {
+  width: 100%;
+  min-width: 740px;
+  margin: 0;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: 0.9rem;
+}
+
+.syllabus-batch-table th,
+.syllabus-batch-table td {
+  padding: 10px 12px;
+  border: 1px solid var(--border-light);
+  vertical-align: middle;
+}
+
+.syllabus-batch-table thead th {
+  background: var(--pccoe-navy);
+  color: #ffffff;
+  font-weight: 700;
+  text-align: left;
+}
+
+.syllabus-batch-table thead th:first-child,
+.syllabus-batch-table tbody th[scope="row"] {
+  width: 132px;
+}
+
+.syllabus-batch-table tbody th[scope="row"] { white-space: nowrap; }
+
+.syllabus-batch-table tbody tr:nth-child(even) { background: #f8fafc; }
+.syllabus-batch-table tbody tr:hover { background: var(--pccoe-gold-soft); }
+
+.syllabus-table-link {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  color: var(--pccoe-navy-darkest);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.syllabus-table-link:hover { color: var(--pccoe-navy); }
+.syllabus-table-actions { display: inline-flex; align-items: center; gap: 5px; flex: 0 0 auto; }
+.syllabus-table-link .syllabus-link-title { min-width: 0; flex: 1 1 auto; overflow-wrap: anywhere; }
+.syllabus-table-link .pdf-download-file-icon { width: 30px; height: 32px; font-size: 0.95rem; }
+.syllabus-table-link .pdf-download-arrow { width: 28px; height: 28px; }
+.syllabus-empty-cell { color: var(--text-muted); }
 
 /* Department Advisory Board (DAB) Table */
 .dab-table-wrap {
@@ -4374,6 +4501,17 @@ a:hover {
   padding-left: 1.5rem;
 }
 
+.student-syllabus-page > .site-section-heading {
+  margin: 28px 0 0;
+  padding: 12px 18px;
+  border-bottom: 3px solid var(--pccoe-gold-primary);
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  line-height: 1.35;
+}
+
+.student-syllabus-page > .site-section-heading:first-child { margin-top: 0; }
+.student-syllabus-page > .syllabus-batch-table-wrap { margin-top: 12px; margin-bottom: 28px; }
+
 /* Shared activity card component for event and program pages. */
     .activity-card {
       background: #ffffff;
@@ -4611,4 +4749,132 @@ a:hover {
 .phd-scholars-page table th {
   background: var(--pccoe-navy-wash);
   color: var(--pccoe-navy-darkest);
+}
+
+/* Shared research tables and coordinator profile framing. */
+.research-section-page .table-responsive {
+  margin: 0 0 1.5rem;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+.research-section-page table {
+  min-width: 720px;
+  margin-bottom: 0;
+  font-size: 0.88rem;
+  vertical-align: middle;
+}
+.research-section-page table th {
+  color: var(--pccoe-navy-darkest);
+  background: var(--pccoe-navy-wash);
+}
+.research-area-sigs-page .research-coordinator-photo {
+  display: block;
+  width: min(100%, 320px);
+  max-height: 380px;
+  margin: 0 auto 1rem;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  box-shadow: var(--shadow-sm);
+}
+
+.ipr-report-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-block: 1.25rem;
+}
+
+.ipr-report-links .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  padding: 0.7rem 1rem;
+  line-height: 1.4;
+  text-align: center;
+  white-space: normal;
+}
+
+@media (max-width: 575.98px) {
+  .research-section-page .table-responsive { border-radius: var(--radius-sm); }
+  .ipr-report-links .btn { width: 100%; }
+}
+
+/* Shared Student Corner tables and examination schedule panels. */
+.student-content-page .table-responsive {
+  margin: 0 0 1.25rem;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+.student-content-page table {
+  min-width: 680px;
+  margin-bottom: 0;
+  font-size: 0.88rem;
+  vertical-align: middle;
+}
+.student-content-page table th {
+  color: var(--pccoe-navy-darkest);
+  background: var(--pccoe-navy-wash);
+}
+.exam-schedule-card { overflow: hidden; }
+.exam-schedule-content .panel-list,
+.exam-course-heading {
+  margin: 0.75rem 0;
+  padding: 0.7rem 1rem;
+  color: #ffffff;
+  background: linear-gradient(90deg,var(--pccoe-navy-darkest),var(--pccoe-navy));
+  border-bottom: 2px solid var(--pccoe-gold-primary);
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+}
+.exam-schedule-content .nav_tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0 1rem;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--border-light);
+}
+.exam-schedule-content .nav_tabs a {
+  display: block;
+  padding: 0.6rem 0.9rem;
+  color: var(--pccoe-navy-darkest);
+  text-decoration: none;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+}
+.exam-schedule-content .nav_tabs li.active a {
+  color: #ffffff;
+  background: var(--pccoe-navy);
+}
+.exam-timetable-group { margin: 1rem 0 1.5rem; }
+.exam-timetable-item {
+  margin-bottom: 0.7rem;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-xs);
+}
+.exam-timetable-heading { padding: 0.85rem 1rem; background: var(--pccoe-navy-wash); }
+.exam-timetable-toggle { display: block; color: var(--pccoe-navy-darkest) !important; text-decoration: none; }
+.exam-timetable-body { padding: 1rem; background: #ffffff; }
+.exam-schedule-content .btn-testm {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 5rem;
+  padding: 0.45rem 0.9rem;
+  color: #ffffff !important;
+  background: var(--pccoe-navy);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+.exam-schedule-content .btn-testm:hover { background: var(--pccoe-navy-darkest); }
+@media (max-width: 575.98px) {
+  .student-content-page .table-responsive { border-radius: var(--radius-sm); }
+  .exam-timetable-body { padding: 0.75rem; }
 }
