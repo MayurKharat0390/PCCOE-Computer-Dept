@@ -10,7 +10,7 @@
     var slot = document.querySelector(selector);
     if (!slot) return;
 
-    var response = await fetch(new URL(file, siteRoot));
+    var response = await fetch(new URL(file, siteRoot), { cache: 'no-store' });
     if (!response.ok) throw new Error('Could not load ' + file + ': ' + response.status);
     slot.innerHTML = await response.text();
   }

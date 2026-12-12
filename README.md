@@ -48,6 +48,14 @@ PCCOE-Computer-Dept/
 ├── mou.html                            # Industry partnerships and Memoranda of Understanding
 ├── industrial.html                     # Industrial visits and industry exposure
 ├── alumni.html                          # Alumni profiles, interactions, and testimonials
+├── sdw-coordinators-desk.html           # Student Development & Welfare coordinator desk
+├── sdw-chapters.html                    # Student chapters, officers, activities, and awards
+├── sdw-higher-studies.html              # Graduate higher studies destinations
+├── sdw-student-activities.html         # Co-curricular activities and chapter event records
+├── sdw-extra-curricular-activities.html# Extra-curricular activities by academic year
+├── sdw-isr-nss-cell.html               # NSS and ISR coordinators and initiatives
+├── sdw-student-welfare.html            # Scholarships and student support programmes
+├── sdw-magazines.html                  # Department and student chapter magazines
 ├── m-tech-activitie.html               # M.Tech events, workshops, and expert sessions
 ├── m-tech-alumini.html                 # M.Tech alumni profiles and testimonials
 ├── Computer-phd.html                   # Ph.D. research centre and supervisors
