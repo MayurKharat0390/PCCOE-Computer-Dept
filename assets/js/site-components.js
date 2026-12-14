@@ -3,8 +3,9 @@
  * Header, navigation, footer, back-to-top and search dialog live in partials/.
  */
 (function () {
-  var scriptUrl = document.currentScript && document.currentScript.src;
-  var siteRoot = new URL('../../', scriptUrl || window.location.href);
+  var baseAttrEl = document.querySelector('[data-pccoe-base]');
+  var basePath = baseAttrEl ? baseAttrEl.getAttribute('data-pccoe-base') : '';
+  var siteRoot = new URL(basePath || './', window.location.href);
 
   async function loadPartial(selector, file) {
     var slots = Array.from(document.querySelectorAll(selector));
