@@ -5479,16 +5479,16 @@ a:hover {
 }
 
 
-/* Faculty Development and Welfare coordinator desk */
-.fdw-coordinator-layout { align-items: stretch; }
-.fdw-coordinator-card { height: 100%; padding: 1.5rem 1.25rem; }
-.fdw-coordinator-photo-wrap { width: min(100%, 220px); aspect-ratio: 1 / 1; overflow: hidden; margin: 0 auto 1rem; border: 4px solid #fff; border-radius: var(--radius-md); box-shadow: 0 0 0 2px var(--pccoe-gold-primary), var(--shadow-sm); }
-.fdw-coordinator-photo { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
-.fdw-coordinator-card .faculty-card-name { margin: 0 0 0.3rem; }
-.fdw-coordinator-card .faculty-card-desig { margin: 0; }
-.fdw-coordinator-message { height: 100%; padding: clamp(1.1rem, 2.5vw, 2rem); background: #fff; border: 1px solid var(--border-light); border-radius: var(--radius-md); box-shadow: var(--shadow-xs); }
-.fdw-coordinator-message p { margin: 0 0 1rem; color: var(--text-secondary); font-size: 1rem; line-height: 1.75; }
-.fdw-coordinator-message p:last-child { margin-bottom: 0; }
+/* Generic Coordinator Desk Card & Layout (reused across FDW, SDW, III, etc.) */
+.coordinator-layout { align-items: stretch; }
+.coordinator-card { height: 100%; padding: 1.5rem 1.25rem; }
+.coordinator-photo-wrap { width: min(100%, 220px); aspect-ratio: 1 / 1; overflow: hidden; margin: 0 auto 1rem; border: 4px solid #fff; border-radius: var(--radius-md); box-shadow: 0 0 0 2px var(--pccoe-gold-primary), var(--shadow-sm); }
+.coordinator-photo { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+.coordinator-card .faculty-card-name { margin: 0 0 0.3rem; }
+.coordinator-card .faculty-card-desig { margin: 0; }
+.coordinator-message { height: 100%; padding: clamp(1.1rem, 2.5vw, 2rem); background: #fff; border: 1px solid var(--border-light); border-radius: var(--radius-md); box-shadow: var(--shadow-xs); }
+.coordinator-message p { margin: 0 0 1rem; color: var(--text-secondary); font-size: 1rem; line-height: 1.75; }
+.coordinator-message p:last-child { margin-bottom: 0; }
 @media (max-width: 767.98px) {
-  .fdw-coordinator-card { max-width: 360px; margin: 0 auto; }
+  .coordinator-card { max-width: 360px; margin: 0 auto; }
 }
