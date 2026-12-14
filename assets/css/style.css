@@ -955,8 +955,6 @@ button {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
-  position: sticky;
-  top: 75px;
   align-self: flex-start;
 }
 
@@ -2051,10 +2049,8 @@ button {
   margin-bottom: 45px;
 }
 
-/* Sticky Page Navigation Sidebar */
+/* Page Navigation Sidebar */
 .internal-sidebar {
-  position: sticky;
-  top: 75px;
   align-self: flex-start;
   background: #ffffff;
   border-radius: var(--radius-md);
