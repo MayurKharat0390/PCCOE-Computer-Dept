@@ -1736,6 +1736,8 @@ button {
 /* Contact List */
 .footer-contact-list {
   list-style: none;
+  margin: 0;
+  padding: 0;
   display: flex;
   flex-direction: column;
   gap: 6px;
@@ -1769,6 +1771,8 @@ button {
 /* Navigation Menus */
 .footer-nav-menu {
   list-style: none;
+  margin: 0;
+  padding: 0;
   display: flex;
   flex-direction: column;
   gap: 7px;
