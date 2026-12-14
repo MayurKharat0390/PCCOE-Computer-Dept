@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 
 <html lang="en">
 <head>
@@ -26,7 +26,9 @@
 <!-- Bootstrap 5.3.3 CSS -->
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
-<link href="assets/css/style.css" rel="stylesheet"/>
+
+  <!-- Shared Design System & Component Styles (assets/css/style.css) -->
+  <link href="assets/css/style.css" rel="stylesheet"/>
 <style>
     .mtech-carousel {
       border-radius: var(--radius-md);
@@ -127,11 +129,16 @@
 <!-- ==========================================================================
        1. TOP UTILITY STRIP (Contacts, Socials, Direct Admissions & Accessibility)
        ========================================================================== -->
-<div data-pccoe-header=""></div>
+
+  <!-- Shared Site Header & Navigation (loaded from partials/site-header.html via assets/js/site-components.js) -->
+  <div data-pccoe-header=""></div>
+
 <!-- ==========================================================================
        4. PAGE HEADER BANNER (Breadcrumb & Title)
        ========================================================================== -->
-<section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
+
+  <!-- Page Header Banner: Breadcrumbs, Page Title & Subtitle (styled in assets/css/style.css) -->
+  <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="container">
 <nav aria-label="Breadcrumbs" class="breadcrumbs-nav">
 <a href="./"><i class="fa-solid fa-house"></i> Home</a>
@@ -147,7 +154,9 @@
 <!-- ==========================================================================
        5. MAIN CONTENT WITH SIDEBAR (Bootstrap 5 Grid System)
        ========================================================================== -->
-<main class="container py-4" id="main-content">
+
+  <!-- Main Page Content Container (Bootstrap 5 Grid) -->
+  <main class="container py-4" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: M.Tech Computer Engineering Navigation (col-lg-3 col-md-4) -->
 <aside aria-label="M.Tech Computer Engineering Navigation" class="col-lg-3 col-md-4">
@@ -231,10 +240,10 @@
 <div class="activity-content"><p class="activity-description-preview">Session on FLIR Camera by Mr. Sagar Joshi on 20th Jan 2024</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt="An Eminent speaker program by Dr Naveen Khabra (PhD Computer Science, CTO reliscore.com) on the difference between student programmers and Professiona" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/eminent-speaker-program-01.jpg"/>
 <div class="activity-content"><p class="activity-description-preview">An Eminent speaker program by Dr Naveen Khabra (PhD Computer Science, CTO reliscore.com) on the difference between student programmers and Professional programmers on 17th Nov 2021</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
-<img alt="An Eminent speaker program by Dr. Abhijat Vichare on “Mathematical Modelling in Computer Science” on 14th Dec 2022" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/eminent-speaker-program-04.jpg"/>
-<div class="activity-content"><p class="activity-description-preview">An Eminent speaker program by Dr. Abhijat Vichare on “Mathematical Modelling in Computer Science” on 14th Dec 2022</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
-<img alt="An Industry expert Session on “Startup and Entrepreneurship” by Dr. R. Venkateshawaran, Vice President, Persistent Systems, Pune, India on 28/08/2022" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/industry-expert-session-01.jpg"/>
-<div class="activity-content"><p class="activity-description-preview">An Industry expert Session on “Startup and Entrepreneurship” by Dr. R. Venkateshawaran, Vice President, Persistent Systems, Pune, India on 28/08/2022 </p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
+<img alt="An Eminent speaker program by Dr. Abhijat Vichare on â€œMathematical Modelling in Computer Scienceâ€ on 14th Dec 2022" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/eminent-speaker-program-04.jpg"/>
+<div class="activity-content"><p class="activity-description-preview">An Eminent speaker program by Dr. Abhijat Vichare on â€œMathematical Modelling in Computer Scienceâ€ on 14th Dec 2022</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
+<img alt="An Industry expert Session on â€œStartup and Entrepreneurshipâ€ by Dr. R. Venkateshawaran, Vice President, Persistent Systems, Pune, India on 28/08/2022" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/industry-expert-session-01.jpg"/>
+<div class="activity-content"><p class="activity-description-preview">An Industry expert Session on â€œStartup and Entrepreneurshipâ€ by Dr. R. Venkateshawaran, Vice President, Persistent Systems, Pune, India on 28/08/2022 </p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt="Session on Mathematical Modeling in Computer Science by Mr. Abhijat Vichare, Research Scientist IIT Bombay on 25th August 2015" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/mecomp-actv-1.png"/>
 <div class="activity-content"><p class="activity-description-preview">Session on Mathematical Modeling in Computer Science by Mr. Abhijat Vichare, Research Scientist IIT Bombay on 25th August 2015</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt='Workshop on "NOSQL databases and MongoDB" by Prof. S. Vispute on 18th September 2015' class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/mecomp-actv-4.png"/>
@@ -247,10 +256,10 @@
 <div class="activity-content"><p class="activity-description-preview">Guest lectures on Recent trends and opportunities in software industries by Vivek Kulkarni</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt="First Year MTech Students Induction Program on 13th September 2025" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/fy-induction-2025.jpg"/>
 <div class="activity-content"><p class="activity-description-preview">First Year MTech Students Induction Program on 13th September 2025 </p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
-<img alt='ESP session on "Agentic AI: The What’s, Why’s and How’s!" by Dr. Karthika Vijayan, Solution Consultant Sahaj Software on 24th Feb 2025' class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/dr-karthika-vijayan.JPG"/>
-<div class="activity-content"><p class="activity-description-preview">ESP session on "Agentic AI: The What’s, Why’s and How’s!" by Dr. Karthika Vijayan, Solution Consultant Sahaj Software on 24th Feb 2025 </p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
-<img alt="3-Day Workshop on “Write to Publish: A Comprehensive Guide to Research Writing” by Dr Deepali Naik from 4th to 6th March 2025." class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/dr-deepali-naik.JPG"/>
-<div class="activity-content"><p class="activity-description-preview">3-Day Workshop on “Write to Publish: A Comprehensive Guide to Research Writing” by Dr Deepali Naik from 4th to 6th March 2025.</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
+<img alt='ESP session on "Agentic AI: The Whatâ€™s, Whyâ€™s and Howâ€™s!" by Dr. Karthika Vijayan, Solution Consultant Sahaj Software on 24th Feb 2025' class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/dr-karthika-vijayan.JPG"/>
+<div class="activity-content"><p class="activity-description-preview">ESP session on "Agentic AI: The Whatâ€™s, Whyâ€™s and Howâ€™s!" by Dr. Karthika Vijayan, Solution Consultant Sahaj Software on 24th Feb 2025 </p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
+<img alt="3-Day Workshop on â€œWrite to Publish: A Comprehensive Guide to Research Writingâ€ by Dr Deepali Naik from 4th to 6th March 2025." class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/dr-deepali-naik.JPG"/>
+<div class="activity-content"><p class="activity-description-preview">3-Day Workshop on â€œWrite to Publish: A Comprehensive Guide to Research Writingâ€ by Dr Deepali Naik from 4th to 6th March 2025.</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt='"Tech Frontiers" Poster Exibition for Post Graduate Computer Engineering Students on 28th Dec 2024.' class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/tech-frontiers-poster-comp.jpg"/>
 <div class="activity-content"><p class="activity-description-preview">"Tech Frontiers" Poster Exibition for Post Graduate Computer Engineering Students on 28th Dec 2024.</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt="Mr. Anil Pawar, SY MTech Presented Research Poster in Zonal Level Aavishkar Competition 2024" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/zonal-level-aavishkar-competition-2024-01.jpg"/>
@@ -263,8 +272,8 @@
 <div class="activity-content"><p class="activity-description-preview">An Eminent speaker program by Dr Naveen Khabra (PhD Computer Science, CTO reliscore.com) on the difference between student programmers and Professional programmers on 17th Nov 2021</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt="An Eminent Speaker Program on Why should we learn algorithms? By Dr. R. Ramanujam (Ph. D Computer Science) Institute of Mathematical Sciences, Chennai" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/eminent-speaker-program-05.jpg"/>
 <div class="activity-content"><p class="activity-description-preview">An Eminent Speaker Program on Why should we learn algorithms? By Dr. R. Ramanujam (Ph. D Computer Science) Institute of Mathematical Sciences, Chennai on 13th Oct 2020</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
-<img alt="An Industry expert Session on “Startup and Entrepreneurship” by Dr. R. Venkateshawaran, Vice President, Persistent Systems, Pune, India on 28/08/2022" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/industry-expert-session-02.jpg"/>
-<div class="activity-content"><p class="activity-description-preview">An Industry expert Session on “Startup and Entrepreneurship” by Dr. R. Venkateshawaran, Vice President, Persistent Systems, Pune, India on 28/08/2022 </p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
+<img alt="An Industry expert Session on â€œStartup and Entrepreneurshipâ€ by Dr. R. Venkateshawaran, Vice President, Persistent Systems, Pune, India on 28/08/2022" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/industry-expert-session-02.jpg"/>
+<div class="activity-content"><p class="activity-description-preview">An Industry expert Session on â€œStartup and Entrepreneurshipâ€ by Dr. R. Venkateshawaran, Vice President, Persistent Systems, Pune, India on 28/08/2022 </p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt="Distinguish Speaker Program on Multi Core Programming By Dr. Shyamsundar, TIFR Mumbai on 21st July 2015" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/mecomp-actv-2.png"/>
 <div class="activity-content"><p class="activity-description-preview">Distinguish Speaker Program on Multi Core Programming By Dr. Shyamsundar, TIFR Mumbai on 21st July 2015</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt="Introduction to Hadoop&amp; Translator Tool for IR by Mr. Lokesh Katore on 17th October, 2015" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/mecomp-actv-5.png"/>
@@ -277,20 +286,20 @@
 <div class="activity-content"><p class="activity-description-preview">Project reviews by Industry persons Mr. S. Mughlikar &amp; Dr. M. Karthikeyan</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt='Expert session on "Smart Writing: Navigating AI Tools for Research Papers"  by Dr. Swati Shinde, Professor and Dean (MIS), PCCoE Pune on 3rd Sept 2025' class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/swati-shinde-smart-writing.jpg"/>
 <div class="activity-content"><p class="activity-description-preview">Expert session on "Smart Writing: Navigating AI Tools for Research Papers"  by Dr. Swati Shinde, Professor and Dean (MIS), PCCoE Pune on 3rd Sept 2025. </p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
-<img alt="A Session on “Introduction to IPR and Copyright Filing” by Dr. Khushboo Bhurat, Certified Indian Patent Agent, Co-Founder of KB IP Services on 22nd Ma" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/dr-khushboo-bhurat.jpg"/>
-<div class="activity-content"><p class="activity-description-preview">A Session on “Introduction to IPR and Copyright Filing” by Dr. Khushboo Bhurat, Certified Indian Patent Agent, Co-Founder of KB IP Services on 22nd March 2025</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
-<img alt="Expert session by Mr. Nilesh Naik &amp; Dr. Dipti Chaudhari on topic “Transforming Text with NLP: The Evolution of NLP models” on 28th &amp; 29th Nov 2024." class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/expert-session-by-mr-nilesh-naik.jpg"/>
-<div class="activity-content"><p class="activity-description-preview">Expert session by Mr. Nilesh Naik &amp; Dr. Dipti Chaudhari on topic “Transforming Text with NLP: The Evolution of NLP models” on 28th &amp; 29th Nov 2024.</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
-<img alt="Expert session by Mr. Rahul Kulkarni, Co-founder &amp; Partner, DoNew, Chief Technologist, Samagra on topic “Innovation and Opportunities in Natural Langu" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/expert-session-mr-rahul-kulkarni.jpg"/>
-<div class="activity-content"><p class="activity-description-preview">Expert session by Mr. Rahul Kulkarni, Co-founder &amp; Partner, DoNew, Chief Technologist, Samagra on topic “Innovation and Opportunities in Natural Language Processing on 11th Dec 2024</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
+<img alt="A Session on â€œIntroduction to IPR and Copyright Filingâ€ by Dr. Khushboo Bhurat, Certified Indian Patent Agent, Co-Founder of KB IP Services on 22nd Ma" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/dr-khushboo-bhurat.jpg"/>
+<div class="activity-content"><p class="activity-description-preview">A Session on â€œIntroduction to IPR and Copyright Filingâ€ by Dr. Khushboo Bhurat, Certified Indian Patent Agent, Co-Founder of KB IP Services on 22nd March 2025</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
+<img alt="Expert session by Mr. Nilesh Naik &amp; Dr. Dipti Chaudhari on topic â€œTransforming Text with NLP: The Evolution of NLP modelsâ€ on 28th &amp; 29th Nov 2024." class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/expert-session-by-mr-nilesh-naik.jpg"/>
+<div class="activity-content"><p class="activity-description-preview">Expert session by Mr. Nilesh Naik &amp; Dr. Dipti Chaudhari on topic â€œTransforming Text with NLP: The Evolution of NLP modelsâ€ on 28th &amp; 29th Nov 2024.</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
+<img alt="Expert session by Mr. Rahul Kulkarni, Co-founder &amp; Partner, DoNew, Chief Technologist, Samagra on topic â€œInnovation and Opportunities in Natural Langu" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/expert-session-mr-rahul-kulkarni.jpg"/>
+<div class="activity-content"><p class="activity-description-preview">Expert session by Mr. Rahul Kulkarni, Co-founder &amp; Partner, DoNew, Chief Technologist, Samagra on topic â€œInnovation and Opportunities in Natural Language Processing on 11th Dec 2024</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt="Mr. Moreshwar Mahale, SY MTech Presented Research Poster in Zonal Level Aavishkar Competition 2024" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/zonal-level-aavishkar-competition-2024-02.jpg"/>
 <div class="activity-content"><p class="activity-description-preview">Mr. Moreshwar Mahale, SY MTech Presented Research Poster in Zonal Level Aavishkar Competition 2024</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt="Session on The Power of GPUs for High Performance Computing by Dr. Madhura Kalbhor on 10th August 2024" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/power-of-gpus.jpg"/>
 <div class="activity-content"><p class="activity-description-preview">Session on The Power of GPUs for High Performance Computing by Dr. Madhura Kalbhor on 10th August 2024</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt="Session on CYBERKAVACH by Mr Kamaljeet Singh on 18 October 2023" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/session-on-CYBERKAVACH.jpg"/>
 <div class="activity-content"><p class="activity-description-preview">Session on CYBERKAVACH by Mr Kamaljeet Singh on 18 October 2023</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
-<img alt="An Eminent speaker program by Dr. Abhijat Vichare on “Mathematical Modelling in Computer Science” on 14th Dec 2022" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/eminent-speaker-program-03.jpg"/>
-<div class="activity-content"><p class="activity-description-preview">An Eminent speaker program by Dr. Abhijat Vichare on “Mathematical Modelling in Computer Science” on 14th Dec 2022</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
+<img alt="An Eminent speaker program by Dr. Abhijat Vichare on â€œMathematical Modelling in Computer Scienceâ€ on 14th Dec 2022" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/eminent-speaker-program-03.jpg"/>
+<div class="activity-content"><p class="activity-description-preview">An Eminent speaker program by Dr. Abhijat Vichare on â€œMathematical Modelling in Computer Scienceâ€ on 14th Dec 2022</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt="An Eminent Speaker Program on Why should we learn algorithms? By Dr. R. Ramanujam (Ph. D Computer Science) Institute of Mathematical Sciences, Chennai" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/eminent-speaker-program-06.jpg"/>
 <div class="activity-content"><p class="activity-description-preview">An Eminent Speaker Program on Why should we learn algorithms? By Dr. R. Ramanujam (Ph. D Computer Science) Institute of Mathematical Sciences, Chennai on 13th Oct 2020</p></div></div></div><div class="col-12 col-sm-6 col-xl-4 d-flex"><div class="activity-card">
 <img alt="Workshop on Big Data Hadoop, By Mr. Manish Jain, TechBharat in association with ACTIIT Kharagpur, 27th &amp; 28th June 2015" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/mecomp-actv-3.png"/>
@@ -310,8 +319,13 @@
 <!-- ==========================================================================
        6. MASTER FOOTER (Bootstrap 5 Grid)
        ========================================================================== -->
-<div data-pccoe-footer=""></div>
-<script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Shared Site Footer, Search Modal & Back-to-Top (loaded from partials/site-footer.html via assets/js/site-components.js) -->
+  <div data-pccoe-footer=""></div>
+
+
+  <!-- Shared Scripts: Bootstrap 5.3.3 Bundle, Partial Loader (assets/js/site-components.js), & Portal Interactions (assets/js/main.js) -->
+  <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 <script src="assets/js/site-components.js"></script>
 <script src="assets/js/main.js"></script>

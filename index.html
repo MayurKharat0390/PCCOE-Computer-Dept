@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -59,6 +59,8 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Custom Refined Design System -->
+  
+  <!-- Shared Design System & Component Styles (assets/css/style.css) -->
   <link rel="stylesheet" href="assets/css/style.css">
 
   <!-- Structured Data JSON-LD for Search Engines -->
@@ -93,7 +95,10 @@
   <!-- ==========================================================================
        1. TOP UTILITY STRIP (Direct Contact & Accessibility)
        ========================================================================== -->
+  
+  <!-- Shared Site Header & Navigation (loaded from partials/site-header.html via assets/js/site-components.js) -->
   <div data-pccoe-header></div>
+
 
   <!-- ==========================================================================
        4. SPOTLIGHT BREAKING UPDATES TICKER (Compact & Clean)
@@ -163,7 +168,9 @@
        ========================================================================== -->
   <section class="broad-hero-section" aria-label="Department Photo Gallery & Banners">
     <div class="broad-slider-container">
-      <div class="hero-slider">
+      
+        <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+        <div class="hero-slider">
 
         <!-- Slide 1: Faculty Team Photo Banner -->
         <div class="slide-item active">
@@ -248,7 +255,7 @@
         <div class="metric-card accent-gold h-100">
           <div class="metric-icon-box"><i class="fa-solid fa-indian-rupee-sign"></i></div>
           <div>
-            <div class="metric-number" data-target="61" data-prefix="₹" data-suffix=" LPA">₹61 LPA</div>
+            <div class="metric-number" data-target="61" data-prefix="â‚¹" data-suffix=" LPA">â‚¹61 LPA</div>
             <div class="metric-label">Highest Placement Package</div>
           </div>
         </div>
@@ -274,6 +281,8 @@
     <div class="row g-4">
 
       <!-- LEFT SIDEBAR -->
+      
+      <!-- Left Sidebar: Section Navigation & Campus Virtual Tour (col-lg-3 col-md-4) -->
       <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
 
         <!-- Quick Navigation Box -->
@@ -369,7 +378,9 @@
       </aside>
 
       <!-- RIGHT / MAIN CONTENT STREAM (col-lg-9 col-md-8) -->
-      <main class="col-lg-9 col-md-8 main-content-stream" role="main">
+      
+  <!-- Main Page Content Container (Bootstrap 5 Grid) -->
+  <main class="col-lg-9 col-md-8 main-content-stream" role="main">
 
         <!-- 1. ABOUT US OVERVIEW BLOCK -->
         <section class="content-block-card" id="about">
@@ -498,9 +509,9 @@
                     <i class="fa-solid fa-circle-check"></i>
                     <div>
                       <strong>Programs & Intake:</strong>
-                      <div>• U.G. (B.Tech): Est. 2001–02 (Intake: 240)</div>
-                      <div>• P.G. (M.Tech): Est. 2011–12 (Intake: 18)</div>
-                      <div>• Ph.D. Research Center: Est. 2017–18</div>
+                      <div>â€¢ U.G. (B.Tech): Est. 2001â€“02 (Intake: 240)</div>
+                      <div>â€¢ P.G. (M.Tech): Est. 2011â€“12 (Intake: 18)</div>
+                      <div>â€¢ Ph.D. Research Center: Est. 2017â€“18</div>
                     </div>
                   </li>
                   <li class="spec-item">
@@ -789,8 +800,13 @@
   <!-- ==========================================================================
        9. MASTER FOOTER (High-Impact Highlighted Requirement)
        ========================================================================== -->
+  
+  <!-- Shared Site Footer, Search Modal & Back-to-Top (loaded from partials/site-footer.html via assets/js/site-components.js) -->
   <div data-pccoe-footer></div>
 
+
+  
+  <!-- Shared Scripts: Bootstrap 5.3.3 Bundle, Partial Loader (assets/js/site-components.js), & Portal Interactions (assets/js/main.js) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
     crossorigin="anonymous"></script>

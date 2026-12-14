@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -42,6 +42,8 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Core Design System Stylesheet -->
+  
+  <!-- Shared Design System & Component Styles (assets/css/style.css) -->
   <link rel="stylesheet" href="assets/css/style.css">
 
   <style>
@@ -366,11 +368,16 @@
   <!-- ==========================================================================
        1. TOP UTILITY STRIP (Contacts, Socials, Direct Admissions & Accessibility)
        ========================================================================== -->
+  
+  <!-- Shared Site Header & Navigation (loaded from partials/site-header.html via assets/js/site-components.js) -->
   <div data-pccoe-header></div>
+
 
   <!-- ==========================================================================
        4. PAGE HEADER BANNER (Breadcrumb & Title)
        ========================================================================== -->
+  
+  <!-- Page Header Banner: Breadcrumbs, Page Title & Subtitle (styled in assets/css/style.css) -->
   <section class="page-header-banner" aria-label="Page Title & Hierarchy">
     <div class="container">
       <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
@@ -390,6 +397,8 @@
   <!-- ==========================================================================
        5. MAIN CONTENT WITH SIDEBAR (Bootstrap 5 Grid System)
        ========================================================================== -->
+  
+  <!-- Main Page Content Container (Bootstrap 5 Grid) -->
   <main class="container py-4" id="main-content">
     <div class="row g-4">
       <!-- Left Sidebar: Academics Navigation & PCCOE Virtual Tour Video (col-lg-3 col-md-4) -->
@@ -463,7 +472,9 @@
         </div>
       </aside>
 
-<div class="col-lg-9 col-md-8 infra-page">
+
+      <!-- Right Main Content Area (col-lg-9 col-md-8) -->
+      <div class="col-lg-9 col-md-8 infra-page">
 
             <div class="card">
                 <h6 class="card-header bg-info text-light text-uppercase">Labs</h6>
@@ -879,8 +890,13 @@
   <!-- ==========================================================================
        6. MASTER FOOTER (Bootstrap 5 Grid)
        ========================================================================== -->
+  
+  <!-- Shared Site Footer, Search Modal & Back-to-Top (loaded from partials/site-footer.html via assets/js/site-components.js) -->
   <div data-pccoe-footer></div>
 
+
+  
+  <!-- Shared Scripts: Bootstrap 5.3.3 Bundle, Partial Loader (assets/js/site-components.js), & Portal Interactions (assets/js/main.js) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 

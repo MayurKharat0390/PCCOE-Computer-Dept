@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 
 <html lang="en">
 <head>
@@ -26,7 +26,9 @@
 <!-- Bootstrap 5.3.3 CSS -->
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
-<link href="assets/css/style.css" rel="stylesheet"/>
+
+  <!-- Shared Design System & Component Styles (assets/css/style.css) -->
+  <link href="assets/css/style.css" rel="stylesheet"/>
 <style>
     .mtech-carousel {
       border-radius: var(--radius-md);
@@ -127,11 +129,16 @@
 <!-- ==========================================================================
        1. TOP UTILITY STRIP (Contacts, Socials, Direct Admissions & Accessibility)
        ========================================================================== -->
-<div data-pccoe-header=""></div>
+
+  <!-- Shared Site Header & Navigation (loaded from partials/site-header.html via assets/js/site-components.js) -->
+  <div data-pccoe-header=""></div>
+
 <!-- ==========================================================================
        4. PAGE HEADER BANNER (Breadcrumb & Title)
        ========================================================================== -->
-<section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
+
+  <!-- Page Header Banner: Breadcrumbs, Page Title & Subtitle (styled in assets/css/style.css) -->
+  <section aria-label="Page Title &amp; Hierarchy" class="page-header-banner">
 <div class="container">
 <nav aria-label="Breadcrumbs" class="breadcrumbs-nav">
 <a href="./"><i class="fa-solid fa-house"></i> Home</a>
@@ -147,7 +154,9 @@
 <!-- ==========================================================================
        5. MAIN CONTENT WITH SIDEBAR (Bootstrap 5 Grid System)
        ========================================================================== -->
-<main class="container py-4" id="main-content">
+
+  <!-- Main Page Content Container (Bootstrap 5 Grid) -->
+  <main class="container py-4" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: M.Tech Computer Engineering Navigation (col-lg-3 col-md-4) -->
 <aside aria-label="M.Tech Computer Engineering Navigation" class="col-lg-3 col-md-4">
@@ -428,7 +437,7 @@
 <div class="row">
 <div class="content-card alumni-card alumni-testimonial-card">
 <center><img alt="Dr. Madhura M. Kalbhor" class="img-circle imground img-responsive" src="https://computer.pccoepune.com/assets/images/m-tech/madhura-mam.jpg" style="width:120px; height:120px"/> </center>
-<p aria-label="Scrollable testimonial for Dr. Madhura M. Kalbhor" class="testm-para alumni-testimonial-copy" tabindex="0">As a Master of Computer Engineering student, I’ve found the research opportunities at PCCoE to be both challenging and transformative. The college fosters a vibrant research environment with state-of-the-art facilities and expert faculty who are not only leaders in their fields but also approachable mentors.
+<p aria-label="Scrollable testimonial for Dr. Madhura M. Kalbhor" class="testm-para alumni-testimonial-copy" tabindex="0">As a Master of Computer Engineering student, Iâ€™ve found the research opportunities at PCCoE to be both challenging and transformative. The college fosters a vibrant research environment with state-of-the-art facilities and expert faculty who are not only leaders in their fields but also approachable mentors.
 
 							My research in Computer Vision has been enriched by access to cutting-edge tools and collaboration with interdisciplinary teams. The college encourages innovation, providing ample funding and support for attending conferences and publishing papers in renowned journals.
 
@@ -450,7 +459,7 @@
 <div class="row">
 <div class="content-card alumni-card alumni-testimonial-card">
 <center><img alt="Bhangare Yash Tanhaji (Batch 2022-2024)" class="img-circle imground img-responsive" src="https://computer.pccoepune.com/assets/images/m-tech/Bhangare-Yash-Tanhaji.png" style="width:120px; height:120px"/> </center>
-<p aria-label="Scrollable testimonial for Bhangare Yash Tanhaji (Batch 2022-2024)" class="testm-para alumni-testimonial-copy" tabindex="0">I completed my Bachelor’s degree at PCCOE in 2020 and was inspired to pursue a Master’s degree at the same institution. PCCOE’s emphasis on academics, discipline, placements, and overall personality development motivated me to continue my education there.</p>
+<p aria-label="Scrollable testimonial for Bhangare Yash Tanhaji (Batch 2022-2024)" class="testm-para alumni-testimonial-copy" tabindex="0">I completed my Bachelorâ€™s degree at PCCOE in 2020 and was inspired to pursue a Masterâ€™s degree at the same institution. PCCOEâ€™s emphasis on academics, discipline, placements, and overall personality development motivated me to continue my education there.</p>
 <h6><strong>Bhangare Yash Tanhaji (Batch 2022-2024)</strong></h6>
 </div> <div class="clearfix"></div>
 </div>
@@ -572,8 +581,13 @@ University Merit Third Rank for 2013-14)
 <!-- ==========================================================================
        6. MASTER FOOTER (Bootstrap 5 Grid)
        ========================================================================== -->
-<div data-pccoe-footer=""></div>
-<script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Shared Site Footer, Search Modal & Back-to-Top (loaded from partials/site-footer.html via assets/js/site-components.js) -->
+  <div data-pccoe-footer=""></div>
+
+
+  <!-- Shared Scripts: Bootstrap 5.3.3 Bundle, Partial Loader (assets/js/site-components.js), & Portal Interactions (assets/js/main.js) -->
+  <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 <script src="assets/js/site-components.js"></script>
 <script src="assets/js/main.js"></script>

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -41,6 +41,8 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
   <!-- Core Design System Stylesheet -->
+  
+  <!-- Shared Design System & Component Styles (assets/css/style.css) -->
   <link rel="stylesheet" href="assets/css/style.css">
 
   <style>
@@ -195,11 +197,16 @@
 
 <body>
 
+  
+  <!-- Shared Site Header & Navigation (loaded from partials/site-header.html via assets/js/site-components.js) -->
   <div data-pccoe-header=""></div>
+
 
   <!-- ==========================================================================
        PAGE HEADER BANNER (Breadcrumb & Title)
        ========================================================================== -->
+  
+  <!-- Page Header Banner: Breadcrumbs, Page Title & Subtitle (styled in assets/css/style.css) -->
   <section class="page-header-banner" aria-label="Page Title & Hierarchy">
     <div class="container">
       <nav class="breadcrumbs-nav" aria-label="Breadcrumbs">
@@ -219,6 +226,8 @@
   <!-- ==========================================================================
        MAIN CONTENT WITH SIDEBAR (Bootstrap 5 Grid System)
        ========================================================================== -->
+  
+  <!-- Main Page Content Container (Bootstrap 5 Grid) -->
   <main class="container py-4" id="main-content">
     <div class="row g-4">
 
@@ -351,7 +360,7 @@
                     Rahul Landge, Prathmesh Marathe, Aryan Kumbhar
                   </p>
                   <p class="achievement-description">
-                    Bagged a total prize of ₹20,000 in three events at Mindspark-2025 hosted by COEP, Pune.
+                    Bagged a total prize of â‚¹20,000 in three events at Mindspark-2025 hosted by COEP, Pune.
                   </p>
                 </div>
               </div>
@@ -367,7 +376,7 @@
                     Arpit Gaikwad, Sarang Kadam
                   </p>
                   <p class="achievement-description">
-                    Secured 1st Prize in Revive-X – Manipal’s Flagship Business Case Competition held at TAMPI, Manipal.
+                    Secured 1st Prize in Revive-X â€“ Manipalâ€™s Flagship Business Case Competition held at TAMPI, Manipal.
                   </p>
                 </div>
               </div>
@@ -375,15 +384,15 @@
               <!-- 6 -->
               <div class="achievement-card">
                 <img src="https://computer.pccoepune.com/assets/images/achivements-2025/she-inspires.png"
-                  alt="SheInspires Women’s Hackathon" class="achievement-image" loading="lazy">
+                  alt="SheInspires Womenâ€™s Hackathon" class="achievement-image" loading="lazy">
                 <div class="achievement-content">
-                  <h4 class="achievement-title">SheInspires Women’s Hackathon</h4>
+                  <h4 class="achievement-title">SheInspires Womenâ€™s Hackathon</h4>
                   <p class="achievement-participants">
                     <strong>Participant:</strong><br>
                     Prastuti Motghare, Kiran Mane
                   </p>
                   <p class="achievement-description">
-                    Secured 1st Prize at SheInspires Women’s Hackathon.
+                    Secured 1st Prize at SheInspires Womenâ€™s Hackathon.
                   </p>
                 </div>
               </div>
@@ -415,7 +424,7 @@
                     Kiran Mane
                   </p>
                   <p class="achievement-description">
-                    Selected among the top 40 out of 40,000 participants in HP Dreams Unlocked – Season 1 competition and ranked in the Top 5 in the Social Impact category for the project.
+                    Selected among the top 40 out of 40,000 participants in HP Dreams Unlocked â€“ Season 1 competition and ranked in the Top 5 in the Social Impact category for the project.
                   </p>
                 </div>
               </div>
@@ -463,7 +472,7 @@
                     Kamaksha Kharul, Srushti Argade
                   </p>
                   <p class="achievement-description">
-                    Finalist at Lady Ada – a national-level coding event and flagship program of ACM-W India held at UPES, Dehradun.
+                    Finalist at Lady Ada â€“ a national-level coding event and flagship program of ACM-W India held at UPES, Dehradun.
                   </p>
                 </div>
               </div>
@@ -478,7 +487,7 @@
             <h3 class="block-header-title">
               <i class="fa-solid fa-table-list"></i> Achievements Summary
             </h3>
-            <span class="block-badge">2021–2025</span>
+            <span class="block-badge">2021â€“2025</span>
           </div>
           <div class="block-body">
 
@@ -509,7 +518,7 @@
                       <td>IEEECodeClash</td>
                       <td>25/03/25</td>
                       <td><span class="achievement-badge">International</span></td>
-                      <td>2nd Place – Team Players (PCCOE Pune, India): $300 worth of awards</td>
+                      <td>2nd Place â€“ Team Players (PCCOE Pune, India): $300 worth of awards</td>
                     </tr>
                     <tr>
                       <td>Arpit Gaikwad, Sarang Kadam</td>
@@ -776,7 +785,7 @@
                       <td>Vitusa Neauralhack Hackathon Season 5</td>
                       <td>09/09/21</td>
                       <td><span class="achievement-badge">National</span></td>
-                      <td>First Prize – 50,000 /- and pre-placement offer of 6 LPA</td>
+                      <td>First Prize â€“ 50,000 /- and pre-placement offer of 6 LPA</td>
                     </tr>
                     <tr>
                       <td>Suyash Sonawane</td>
@@ -804,9 +813,14 @@
     </div>
   </main>
 
+  
+  <!-- Shared Site Footer, Search Modal & Back-to-Top (loaded from partials/site-footer.html via assets/js/site-components.js) -->
   <div data-pccoe-footer=""></div>
 
+
   <!-- Bootstrap 5.3.3 Bundle JS -->
+  
+  <!-- Shared Scripts: Bootstrap 5.3.3 Bundle, Partial Loader (assets/js/site-components.js), & Portal Interactions (assets/js/main.js) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
   <!-- JavaScript -->

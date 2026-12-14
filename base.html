@@ -37,17 +37,24 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Core Design System Stylesheet -->
+  
+  <!-- Shared Design System & Component Styles (assets/css/style.css) -->
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
 
+  
+  <!-- Shared Site Header & Navigation (loaded from partials/site-header.html via assets/js/site-components.js) -->
   <div data-pccoe-header=""></div>
+
 
   <!-- ==========================================================================
        4. PAGE CONTENT INJECTION POINT
        Child pages replace this main container with page-specific markup
        ========================================================================== -->
+  
+  <!-- Main Page Content Container (Bootstrap 5 Grid) -->
   <main class="page-content-wrapper" id="main-content">
     <div class="container" style="padding: 60px 0; text-align: center;">
       <h2>Base Page Content Slot</h2>
@@ -57,10 +64,15 @@
     </div>
   </main>
 
+  
+  <!-- Shared Site Footer, Search Modal & Back-to-Top (loaded from partials/site-footer.html via assets/js/site-components.js) -->
   <div data-pccoe-footer=""></div>
+
   </div>
 
   <!-- Bootstrap 5.3.3 Bundle JS -->
+  
+  <!-- Shared Scripts: Bootstrap 5.3.3 Bundle, Partial Loader (assets/js/site-components.js), & Portal Interactions (assets/js/main.js) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
     crossorigin="anonymous"></script>
