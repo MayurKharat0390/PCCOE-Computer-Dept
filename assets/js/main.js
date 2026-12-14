@@ -231,7 +231,9 @@ function initCounters() {
    5. MOBILE NAVIGATION & SUBMENUS
    ========================================================================== */
 function initMobileNav() {
+  const siteNav = document.querySelector('.site-navigation');
   const toggleBtn = document.querySelector('.mobile-menu-toggle');
+  const closeBtn = document.querySelector('.mobile-drawer-close');
   const navDrawer = document.querySelector('.nav-links-wrapper');
   const navItems = document.querySelectorAll('.nav-item');
 
@@ -242,20 +244,24 @@ function initMobileNav() {
   if (!backdrop) {
     backdrop = document.createElement('div');
     backdrop.className = 'mobile-backdrop';
-    backdrop.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,0.5);z-index:1040;display:none;';
+    backdrop.style.cssText = 'position:fixed;inset:0;background:rgba(4,24,44,0.55);z-index:1040;display:none;';
     document.body.appendChild(backdrop);
   }
 
   function openDrawer() {
     navDrawer.classList.add('open');
+    if (siteNav) siteNav.classList.add('drawer-open');
     backdrop.style.display = 'block';
     document.body.style.overflow = 'hidden';
+    toggleBtn.setAttribute('aria-expanded', 'true');
   }
 
   function closeDrawer() {
     navDrawer.classList.remove('open');
+    if (siteNav) siteNav.classList.remove('drawer-open');
     backdrop.style.display = 'none';
     document.body.style.overflow = '';
+    toggleBtn.setAttribute('aria-expanded', 'false');
   }
 
   toggleBtn.addEventListener('click', (e) => {
@@ -267,21 +273,55 @@ function initMobileNav() {
     }
   });
 
+  if (closeBtn) {
+    closeBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      closeDrawer();
+    });
+  }
+
   backdrop.addEventListener('click', closeDrawer);
 
-  // Accordion for mobile submenus
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && navDrawer.classList.contains('open')) {
+      closeDrawer();
+    }
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 992 && navDrawer.classList.contains('open')) {
+      closeDrawer();
+    }
+  });
+
+  // Accordion for mobile submenus (always bound so viewport resizes work too)
   navItems.forEach(item => {
     const dropdown = item.querySelector('.nav-dropdown');
     const trigger = item.querySelector('.nav-link-btn');
 
-    if (dropdown && trigger && window.innerWidth <= 992) {
+    if (dropdown && trigger) {
       trigger.addEventListener('click', (e) => {
         if (window.innerWidth <= 992) {
           e.preventDefault();
-          item.classList.toggle('open');
+          const isOpen = item.classList.toggle('open');
+          trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+      });
+    } else if (trigger) {
+      trigger.addEventListener('click', () => {
+        if (window.innerWidth <= 992) {
+          closeDrawer();
         }
       });
     }
+  });
+
+  navDrawer.querySelectorAll('.dropdown-item-link').forEach(link => {
+    link.addEventListener('click', () => {
+      if (window.innerWidth <= 992) {
+        closeDrawer();
+      }
+    });
   });
 }
 

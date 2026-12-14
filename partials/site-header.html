@@ -170,8 +170,22 @@
 <nav class="site-navigation" role="navigation" aria-label="Main Navigation">
   <div class="container nav-container">
 
+    <!-- Mobile Brand Label (visible <= 992px) -->
+    <a href="./" class="mobile-nav-brand">
+      <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+      <span>PCCOE Computer</span>
+    </a>
+
     <!-- Navigation Links -->
-    <div class="nav-links-wrapper">
+    <div class="nav-links-wrapper" id="mobileNavDrawer">
+      <div class="mobile-drawer-header">
+        <span class="mobile-drawer-title">
+          <i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Computer Engg.
+        </span>
+        <button type="button" class="mobile-drawer-close" aria-label="Close Navigation Menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
       <ul class="nav-list">
 
         <!-- HOME -->
