@@ -7,12 +7,13 @@
   var siteRoot = new URL('../../', scriptUrl || window.location.href);
 
   async function loadPartial(selector, file) {
-    var slot = document.querySelector(selector);
-    if (!slot) return;
+    var slots = Array.from(document.querySelectorAll(selector));
+    if (!slots.length) return;
 
     var response = await fetch(new URL(file, siteRoot), { cache: 'no-store' });
     if (!response.ok) throw new Error('Could not load ' + file + ': ' + response.status);
-    slot.innerHTML = await response.text();
+    var html = await response.text();
+    slots.forEach(function (slot) { slot.innerHTML = html; });
   }
 
   function setActiveNavigation() {
@@ -53,6 +54,7 @@
 
   Promise.all([
     loadPartial('[data-pccoe-header]', 'partials/site-header.html'),
+    loadPartial('[data-pccoe-video]', 'partials/video-card.html'),
     loadPartial('[data-pccoe-footer]', 'partials/site-footer.html')
   ]).then(function () {
     setActiveNavigation();
