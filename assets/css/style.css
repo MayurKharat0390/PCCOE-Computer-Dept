@@ -5479,16 +5479,16 @@ a:hover {
 }
 
 
-/* Generic Coordinator Desk Card & Layout (reused across FDW, SDW, III, etc.) */
-.coordinator-layout { align-items: stretch; }
-.coordinator-card { height: 100%; padding: 1.5rem 1.25rem; }
-.coordinator-photo-wrap { width: min(100%, 220px); aspect-ratio: 1 / 1; overflow: hidden; margin: 0 auto 1rem; border: 4px solid #fff; border-radius: var(--radius-md); box-shadow: 0 0 0 2px var(--pccoe-gold-primary), var(--shadow-sm); }
-.coordinator-photo { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
-.coordinator-card .faculty-card-name { margin: 0 0 0.3rem; }
-.coordinator-card .faculty-card-desig { margin: 0; }
-.coordinator-message { height: 100%; padding: clamp(1.1rem, 2.5vw, 2rem); background: #fff; border: 1px solid var(--border-light); border-radius: var(--radius-md); box-shadow: var(--shadow-xs); }
-.coordinator-message p { margin: 0 0 1rem; color: var(--text-secondary); font-size: 1rem; line-height: 1.75; }
-.coordinator-message p:last-child { margin-bottom: 0; }
+/* Generic Profile Card & Layout (reused across HOD, Faculty, Coordinators, Admin Staff) */
+.profile-layout { align-items: stretch; }
+.profile-card { height: 100%; padding: 1.5rem 1.25rem; }
+.profile-photo-wrap { width: min(100%, 220px); aspect-ratio: 1 / 1; overflow: hidden; margin: 0 auto 1rem; border: 4px solid #fff; border-radius: var(--radius-md); box-shadow: 0 0 0 2px var(--pccoe-gold-primary), var(--shadow-sm); }
+.profile-photo { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
+.profile-card .faculty-card-name { margin: 0 0 0.3rem; }
+.profile-card .faculty-card-desig { margin: 0; }
+.profile-message { height: 100%; padding: clamp(1.1rem, 2.5vw, 2rem); background: #fff; border: 1px solid var(--border-light); border-radius: var(--radius-md); box-shadow: var(--shadow-xs); }
+.profile-message p { margin: 0 0 1rem; color: var(--text-secondary); font-size: 1rem; line-height: 1.75; }
+.profile-message p:last-child { margin-bottom: 0; }
 @media (max-width: 767.98px) {
-  .coordinator-card { max-width: 360px; margin: 0 auto; }
+  .profile-card { max-width: 360px; margin: 0 auto; }
 }
