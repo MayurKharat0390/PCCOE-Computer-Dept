@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PCCOE - Department of Computer Engineering
+   PCCOE - Shared Department Portal Design System
    Distinguished Academic Portal Design System
    Color Theme: Oxford Navy Blue & Imperial Metallic Gold
    ========================================================================== */
@@ -1209,7 +1209,7 @@ button {
 }
 
 /* ==========================================================================
-   COMPUTER DEPARTMENT AT A GLANCE (3 Spotlight Cards)
+   DEPARTMENT AT A GLANCE (3 Spotlight Cards)
    ========================================================================== */
 .glance-grid {
   display: grid;
