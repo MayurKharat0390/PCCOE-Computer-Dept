@@ -748,9 +748,9 @@
             <h6 class="fw-bold mb-2">Directory Search &amp; Filter Bar (used in <span class="code-tag-pill">faculty.html</span>, <span class="code-tag-pill">bos.html</span>, <span class="code-tag-pill">dab.html</span>)</h6>
             <div class="row g-2 mb-4">
               <div class="col-md-7">
-                <div class="input-group">
-                  <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
-                  <input type="search" class="form-control" placeholder="Search by name, designation, or domain...">
+                <div class="input-group shadow-sm" role="search">
+                  <span class="input-group-text bg-white border-end-0 text-muted"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></span>
+                  <input type="search" class="form-control border-start-0 ps-0" aria-label="Search directory" placeholder="Search by name, designation, or domain...">
                 </div>
               </div>
               <div class="col-md-5">
@@ -772,7 +772,7 @@
               </button>
             </div>
             <p class="small text-muted mb-0">
-              Global shell partials also provide <span class="code-tag-pill">.access-tools</span> (font resize &amp; high-contrast toggle in <code>partials/site-header.html</code>) and <span class="code-tag-pill">.back-to-top-btn</span> (in <code>partials/site-footer.html</code>).
+              Global shell partials also provide <span class="code-tag-pill">[data-pccoe-sidebar]</span> (section navigation), <span class="code-tag-pill">[data-pccoe-video]</span> (<code>partials/video-card.html</code>), <span class="code-tag-pill">.access-tools</span> (font resize &amp; high-contrast toggle in <code>partials/site-header.html</code>), and <span class="code-tag-pill">.back-to-top-btn</span> (in <code>partials/site-footer.html</code>).
             </p>
           </div>
         </section>
