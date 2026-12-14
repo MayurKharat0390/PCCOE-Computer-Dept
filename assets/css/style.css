@@ -5440,6 +5440,7 @@ a:hover {
   text-decoration: none;
   border-radius: var(--radius-sm) var(--radius-sm) 0 0;
 }
+.exam-schedule-content .nav_tabs a.active,
 .exam-schedule-content .nav_tabs li.active a {
   color: #ffffff;
   background: var(--pccoe-navy);
