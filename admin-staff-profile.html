@@ -464,11 +464,13 @@
             </button>
             <div class="faculty-accordion-body" id="collapseAdmin${staff.id}">
               <div class="faculty-profile-split">
-                <div class="faculty-profile-left">
-                  <img src="${staff.image}" alt="${staff.name}" class="faculty-full-photo" loading="lazy">
-                  <div class="faculty-left-name">${staff.name}</div>
-                  <div class="faculty-left-desig">${staff.designation}</div>
-                </div>
+                <article class="faculty-card coordinator-card">
+                  <div class="coordinator-photo-wrap">
+                    <img src="${staff.image}" alt="${staff.name}" class="coordinator-photo" loading="lazy">
+                  </div>
+                  <h3 class="faculty-card-name">${staff.name}</h3>
+                  <p class="faculty-card-desig">${staff.designation}</p>
+                </article>
                 <div class="table-responsive">
                   <table class="faculty-detail-table">
                     <tbody>
