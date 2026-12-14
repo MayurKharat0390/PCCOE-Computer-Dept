@@ -92,14 +92,14 @@
             <h3 class="fw-bold border-bottom border-primary pb-2 mb-4" style="color: var(--pccoe-navy-darkest);">
               <i class="fa-solid fa-chalkboard-user text-primary me-2"></i>Faculty
             </h3>
-            <div class="row g-3" id="compFacultyGrid"></div>
+            <div class="row g-3 align-items-start" id="compFacultyGrid"></div>
           </div>
 
           <div class="card border-0 shadow-sm p-4">
             <h3 class="fw-bold border-bottom border-primary pb-2 mb-4" style="color: var(--pccoe-navy-darkest);">
               <i class="fa-solid fa-id-badge text-primary me-2"></i>Staff
             </h3>
-            <div class="row g-3" id="compStaffGrid"></div>
+            <div class="row g-3 align-items-start" id="compStaffGrid"></div>
           </div>
         </div>
       </div>
@@ -136,7 +136,7 @@
         { name: "Mr. Rahul Landge", desig: "Lab Attendant", img: "https://mechanical.pccoepune.com/people/Staff%20Photo/Rahul%20Landge.jpg", email: "rahul.landge@pccoepune.org", phone: "7767079090", qual: "ITI", exp: "16 Years" }
       ];
 
-      document.getElementById("compFacultyGrid").innerHTML = faculty.map(function (f) {
+      document.getElementById("compFacultyGrid").innerHTML = faculty.map(function (f, i) {
         var btns = f.links.map(function (l) {
           var cls = "badge-scholar";
           var icon = '<i class="fa-brands fa-google-scholar"></i> ';
@@ -149,22 +149,28 @@
           }
           return '<a href="' + l[1] + '" target="_blank" rel="noopener noreferrer" class="' + cls + '">' + icon + l[0] + '</a>';
         }).join('');
+        var cid = 'compFacMore' + (i + 1);
         return (
-          '<div class="col-md-6">' +
-            '<article class="faculty-card profile-card h-100 p-3 border rounded-3 bg-light">' +
+          '<div class="col-lg-4 col-md-6">' +
+            '<article class="faculty-card profile-card p-3 border rounded-3 bg-light d-flex flex-column" style="min-height: 480px;">' +
               '<div class="text-center mb-2">' +
-                '<div class="profile-photo-wrap mb-2"><img src="' + f.img + '" alt="' + f.name + '" class="profile-photo rounded"></div>' +
+                '<div class="profile-photo-wrap mb-2" style="width: 180px; height: 180px;"><img src="' + f.img + '" alt="' + f.name + '" class="profile-photo rounded"></div>' +
                 '<h6 class="faculty-card-name fw-bold mb-1">' + f.name + '</h6>' +
                 '<p class="faculty-card-desig text-primary small fw-semibold mb-1">' + f.desig + '</p>' +
+                '<div class="small text-muted mb-2"><strong>Experience:</strong> ' + f.exp + '</div>' +
                 '<div class="d-flex justify-content-center gap-3 small">' +
                   '<a href="' + f.web + '" target="_blank" rel="noopener noreferrer" title="Website"><i class="fa-solid fa-globe"></i></a>' +
                   '<a href="mailto:' + f.email + '" title="Email"><i class="fa-solid fa-envelope"></i></a>' +
                   '<a href="tel:+91' + f.phone + '" title="Phone"><i class="fa-solid fa-phone"></i> ' + f.phone + '</a>' +
                 '</div>' +
               '</div>' +
-              '<div class="border-top pt-2 small">' +
+              '<div class="mt-auto pt-2 text-center">' +
+                '<button class="btn btn-outline-primary btn-sm rounded-pill w-100" type="button" data-bs-toggle="collapse" data-bs-target="#' + cid + '" aria-expanded="false" aria-controls="' + cid + '">' +
+                  'Know More <i class="fa-solid fa-chevron-down ms-1"></i>' +
+                '</button>' +
+              '</div>' +
+              '<div class="collapse mt-3 border-top pt-2 small" id="' + cid + '">' +
                 '<div class="mb-1"><strong>Qualification:</strong> ' + f.qual + '</div>' +
-                '<div class="mb-1"><strong>Experience:</strong> ' + f.exp + '</div>' +
                 '<div class="mb-2"><strong>Area of Interest:</strong> ' + f.domain + '</div>' +
                 (btns ? '<div class="d-flex flex-wrap gap-1">' + btns + '</div>' : '') +
               '</div>' +
@@ -173,18 +179,24 @@
         );
       }).join('');
 
-      document.getElementById("compStaffGrid").innerHTML = staff.map(function (s) {
+      document.getElementById("compStaffGrid").innerHTML = staff.map(function (s, i) {
+        var sid = 'compStaffMore' + (i + 1);
         return (
-          '<div class="col-md-6">' +
-            '<article class="faculty-card profile-card h-100 p-3 border rounded-3 bg-light">' +
+          '<div class="col-lg-4 col-md-6">' +
+            '<article class="faculty-card profile-card p-3 border rounded-3 bg-light d-flex flex-column" style="min-height: 480px;">' +
               '<div class="text-center mb-2">' +
-                '<div class="profile-photo-wrap mb-2"><img src="' + s.img + '" alt="' + s.name + '" class="profile-photo rounded"></div>' +
+                '<div class="profile-photo-wrap mb-2" style="width: 180px; height: 180px;"><img src="' + s.img + '" alt="' + s.name + '" class="profile-photo rounded"></div>' +
                 '<h6 class="faculty-card-name fw-bold mb-1">' + s.name + '</h6>' +
-                '<p class="faculty-card-desig text-primary small fw-semibold mb-0">' + s.desig + '</p>' +
+                '<p class="faculty-card-desig text-primary small fw-semibold mb-1">' + s.desig + '</p>' +
+                '<div class="small text-muted mb-2"><strong>Experience:</strong> ' + s.exp + '</div>' +
               '</div>' +
-              '<div class="border-top pt-2 small">' +
+              '<div class="mt-auto pt-2 text-center">' +
+                '<button class="btn btn-outline-primary btn-sm rounded-pill w-100" type="button" data-bs-toggle="collapse" data-bs-target="#' + sid + '" aria-expanded="false" aria-controls="' + sid + '">' +
+                  'Know More <i class="fa-solid fa-chevron-down ms-1"></i>' +
+                '</button>' +
+              '</div>' +
+              '<div class="collapse mt-3 border-top pt-2 small" id="' + sid + '">' +
                 '<div class="mb-1"><strong>Qualification:</strong> ' + s.qual + '</div>' +
-                '<div class="mb-1"><strong>Experience:</strong> ' + s.exp + '</div>' +
                 '<div class="text-break mb-1"><i class="fa-solid fa-envelope me-1"></i><a href="mailto:' + s.email + '">' + s.email + '</a></div>' +
                 '<div><i class="fa-solid fa-phone me-1"></i><a href="tel:+91' + s.phone + '">' + s.phone + '</a></div>' +
               '</div>' +
