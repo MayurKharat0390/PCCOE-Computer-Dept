@@ -235,38 +235,12 @@
       <aside class="col-lg-3 col-md-4" aria-label="Achievements Directory Navigation">
         <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
 
-          <!-- Achievements Navigation Card -->
-          <div class="card shadow-sm border-0 mb-4 overflow-hidden">
-            <h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2">
-              <i class="fa-solid fa-trophy"></i> <b>Achievements</b>
-            </h6>
-            <div class="list-group list-group-flush">
-              <a href="faculty-awards.html"
-                class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
-                <span><i class="fa-solid fa-award me-2"></i> Faculty Achievements</span>
-                <span class="badge bg-light text-dark border rounded-pill">17</span>
-              </a>
-              <a href="sdw-student-achievements.html"
-                class="list-group-item list-group-item-action active d-flex justify-content-between align-items-center">
-                <span><i class="fa-solid fa-user-graduate me-2 text-warning"></i> Student Achievements</span>
-                <span class="badge bg-warning text-dark rounded-pill">11</span>
-              </a>
-              <a href="sdw-awards.html"
-                class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
-                <span><i class="fa-solid fa-medal me-2"></i> SDW Awards</span>
-                <span class="badge bg-light text-dark border rounded-pill">8</span>
-              </a>
-            </div>
-          </div>
+          <!-- Shared Achievements Sidebar Navigation (rendered by assets/js/site-components.js) -->
+          <div data-pccoe-sidebar="achievements"></div>
 
           <!-- PCCOE Virtual Tour Video Card -->
-          <div class="card shadow-sm border-0 mb-4 overflow-hidden">
-            <h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2">
-              <i class="fa-brands fa-youtube text-danger"></i> <b>Video Section</b>
-            </h6>
-            <!-- Shared Campus Virtual Tour Video Card (loaded from partials/video-card.html via assets/js/site-components.js) -->
+          <!-- Shared Campus Virtual Tour Video Card (loaded from partials/video-card.html via assets/js/site-components.js) -->
           <div data-pccoe-video=""></div>
-          </div>
 
         </div>
       </aside>

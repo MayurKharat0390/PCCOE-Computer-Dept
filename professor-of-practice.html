@@ -90,43 +90,11 @@
       <aside class="col-lg-3 col-md-4" aria-label="People Directory Navigation">
         <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
 
-          <!-- People Navigation Card -->
-          <div class="card shadow-sm border-0 mb-4 overflow-hidden">
-            <h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2">
-              <i class="fa-solid fa-users"></i> <b>People</b>
-            </h6>
-            <div class="list-group list-group-flush">
-              <a href="faculty.html"
-                class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
-                <span><i class="fa-solid fa-chalkboard-user me-2"></i> Faculty Profile</span>
-                <span class="badge bg-light text-dark border rounded-pill">53</span>
-              </a>
-              <a href="professor-of-practice.html"
-                class="list-group-item list-group-item-action active d-flex justify-content-between align-items-center">
-                <span><i class="fa-solid fa-user-tie me-2 text-warning"></i> Professor of Practice</span>
-                <span class="badge bg-warning text-dark rounded-pill">3</span>
-              </a>
-              <a href="admin-staff-profile.html"
-                class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
-                <span><i class="fa-solid fa-id-badge me-2"></i> Admin Staff Profile</span>
-                <span class="badge bg-light text-dark border rounded-pill">19</span>
-              </a>
-              <a href="staff-sat-index.html"
-                class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
-                <span><i class="fa-solid fa-chart-line me-2"></i> Staff Satisfaction Index</span>
-                <span class="badge bg-light text-dark border rounded-pill">88.13</span>
-              </a>
-            </div>
-          </div>
+          <!-- Shared People Sidebar Navigation (rendered by assets/js/site-components.js) -->
+          <div data-pccoe-sidebar="people"></div>
 
-          <!-- PCCOE Virtual Tour Video Card -->
-          <div class="card shadow-sm border-0 mb-4 overflow-hidden">
-            <h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2">
-              <i class="fa-brands fa-youtube text-danger"></i> <b>Video Section</b>
-            </h6>
-            <!-- Shared Campus Virtual Tour Video Card (loaded from partials/video-card.html via assets/js/site-components.js) -->
+          <!-- Shared Campus Virtual Tour Video Card (loaded from partials/video-card.html via assets/js/site-components.js) -->
           <div data-pccoe-video=""></div>
-          </div>
 
         </div>
       </aside>
@@ -182,12 +150,14 @@
             </button>
             <div class="faculty-accordion-body" id="collapse147">
               <div class="faculty-profile-split">
-                <div class="faculty-profile-left">
-                  <img src="https://computer.pccoepune.com/assets/images/faculty2/r-venkateaswharan.jpg"
-                    alt="Dr. R. Venkateaswharan" class="faculty-full-photo">
-                  <div class="faculty-left-name">Dr.R.Venkateaswharan</div>
-                  <div class="faculty-left-desig">Professor of Practice</div>
-                </div>
+                <article class="faculty-card profile-card">
+                  <div class="profile-photo-wrap">
+                    <img src="https://computer.pccoepune.com/assets/images/faculty2/r-venkateaswharan.jpg"
+                      alt="Dr. R. Venkateaswharan" class="profile-photo">
+                  </div>
+                  <h3 class="faculty-card-name">Dr.R.Venkateaswharan</h3>
+                  <p class="faculty-card-desig">Professor of Practice</p>
+                </article>
                 <div class="table-responsive">
                   <table class="faculty-detail-table">
                     <tbody>
@@ -229,12 +199,14 @@
             </button>
             <div class="faculty-accordion-body" id="collapse1118">
               <div class="faculty-profile-split">
-                <div class="faculty-profile-left">
-                  <img src="https://computer.pccoepune.com/assets/images/faculty2/rahul-kulkarni.jpg"
-                    alt="Rahul Kulkarni" class="faculty-full-photo">
-                  <div class="faculty-left-name">Rahul Kulkarni</div>
-                  <div class="faculty-left-desig">Professor of Practice</div>
-                </div>
+                <article class="faculty-card profile-card">
+                  <div class="profile-photo-wrap">
+                    <img src="https://computer.pccoepune.com/assets/images/faculty2/rahul-kulkarni.jpg"
+                      alt="Rahul Kulkarni" class="profile-photo">
+                  </div>
+                  <h3 class="faculty-card-name">Rahul Kulkarni</h3>
+                  <p class="faculty-card-desig">Professor of Practice</p>
+                </article>
                 <div class="table-responsive">
                   <table class="faculty-detail-table">
                     <tbody>
@@ -276,12 +248,14 @@
             </button>
             <div class="faculty-accordion-body" id="collapse1114">
               <div class="faculty-profile-split">
-                <div class="faculty-profile-left">
-                  <img src="https://computer.pccoepune.com/assets/images/faculty2/hemant-selmokar.jpg"
-                    alt="Hemant Selmokar" class="faculty-full-photo">
-                  <div class="faculty-left-name">Hemant Selmokar</div>
-                  <div class="faculty-left-desig">Professor of Practice</div>
-                </div>
+                <article class="faculty-card profile-card">
+                  <div class="profile-photo-wrap">
+                    <img src="https://computer.pccoepune.com/assets/images/faculty2/hemant-selmokar.jpg"
+                      alt="Hemant Selmokar" class="profile-photo">
+                  </div>
+                  <h3 class="faculty-card-name">Hemant Selmokar</h3>
+                  <p class="faculty-card-desig">Professor of Practice</p>
+                </article>
                 <div class="table-responsive">
                   <table class="faculty-detail-table">
                     <tbody>

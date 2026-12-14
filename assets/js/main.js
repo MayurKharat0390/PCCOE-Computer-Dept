@@ -529,3 +529,65 @@ function initPageTransitions() {
     }, 180);
   });
 }
+
+/* ==========================================================================
+   11. REUSABLE DIRECTORY ACCORDION & SEARCH HELPERS (window.PCCOE_UI)
+   ========================================================================== */
+window.PCCOE_UI = {
+  bindAccordion(containerSelector, expandBtnSelector, collapseBtnSelector) {
+    const container = document.querySelector(containerSelector);
+    if (!container) return;
+
+    container.addEventListener('click', (e) => {
+      const btn = e.target.closest('.faculty-accordion-header');
+      if (!btn || btn.dataset.accordionBound) return;
+      const item = btn.closest('.faculty-accordion-item');
+      if (!item) return;
+      const isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    const expandBtn = expandBtnSelector ? document.querySelector(expandBtnSelector) : null;
+    const collapseBtn = collapseBtnSelector ? document.querySelector(collapseBtnSelector) : null;
+
+    if (expandBtn) {
+      expandBtn.addEventListener('click', () => {
+        container.querySelectorAll('.faculty-accordion-item').forEach(item => {
+          item.classList.add('open');
+          const btn = item.querySelector('.faculty-accordion-header');
+          if (btn) btn.setAttribute('aria-expanded', 'true');
+        });
+      });
+    }
+
+    if (collapseBtn) {
+      collapseBtn.addEventListener('click', () => {
+        container.querySelectorAll('.faculty-accordion-item').forEach(item => {
+          item.classList.remove('open');
+          const btn = item.querySelector('.faculty-accordion-header');
+          if (btn) btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+  },
+
+  bindSearchFilter({ inputSelector, itemSelector, emptySelector, countSelector, totalLabel = 'Items' }) {
+    const input = document.querySelector(inputSelector);
+    if (!input) return;
+    const items = Array.from(document.querySelectorAll(itemSelector));
+    const emptyEl = emptySelector ? document.querySelector(emptySelector) : null;
+    const countEl = countSelector ? document.querySelector(countSelector) : null;
+
+    input.addEventListener('input', () => {
+      const q = input.value.toLowerCase().trim();
+      let visible = 0;
+      items.forEach(el => {
+        const match = !q || el.textContent.toLowerCase().includes(q);
+        el.style.display = match ? '' : 'none';
+        if (match) visible++;
+      });
+      if (emptyEl) emptyEl.style.display = visible === 0 ? 'block' : 'none';
+      if (countEl) countEl.innerHTML = `Showing <span class="text-primary fw-bold">${visible}</span> of ${items.length} ${totalLabel}`;
+    });
+  }
+};

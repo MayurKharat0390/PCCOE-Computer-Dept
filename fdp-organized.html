@@ -45,53 +45,6 @@
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
   <link rel="stylesheet" href="assets/css/style.css">
-
-  <style>
-    .fdp-meta-box {
-      background: var(--pccoe-navy-wash);
-      border: 1px solid var(--pccoe-navy-subtle);
-      border-left: 4px solid var(--pccoe-gold-primary);
-      border-radius: var(--radius-md);
-      padding: 16px 18px;
-      margin-bottom: 16px;
-      font-size: 0.92rem;
-      line-height: 1.7;
-      color: var(--text-secondary);
-    }
-
-    .fdp-meta-box strong {
-      color: var(--pccoe-navy-darkest);
-    }
-
-    .fdp-carousel {
-      position: relative;
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      background: #f7fafc;
-      border: 1px solid var(--border-light);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .fdp-carousel .carousel-item img {
-      display: block;
-      width: 100%;
-      height: clamp(260px, 36vw, 420px);
-      object-fit: contain;
-      background: #f7fafc;
-    }
-
-    .fdp-carousel .carousel-control-prev-icon,
-    .fdp-carousel .carousel-control-next-icon {
-      background-color: rgba(7, 56, 96, 0.78);
-      border-radius: 50%;
-      padding: 16px;
-      background-size: 55% 55%;
-    }
-
-    .fdp-carousel .carousel-indicators [data-bs-target] {
-      background-color: var(--pccoe-navy);
-    }
-  </style>
 </head>
 
 <body>
@@ -159,13 +112,8 @@
           </div>
 
           <!-- PCCOE Virtual Tour Video Card -->
-          <div class="card shadow-sm border-0 mb-4 overflow-hidden">
-            <h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2">
-              <i class="fa-brands fa-youtube text-danger"></i> <b>Video Section</b>
-            </h6>
-            <!-- Shared Campus Virtual Tour Video Card (loaded from partials/video-card.html via assets/js/site-components.js) -->
+          <!-- Shared Campus Virtual Tour Video Card (loaded from partials/video-card.html via assets/js/site-components.js) -->
           <div data-pccoe-video=""></div>
-          </div>
 
         </div>
       </aside>

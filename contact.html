@@ -45,50 +45,6 @@
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
   <link rel="stylesheet" href="assets/css/style.css">
-
-  <style>
-    .contact-info-box {
-      background: #f8fafc;
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-md);
-      padding: 1.5rem 1rem;
-      height: 100%;
-    }
-
-    .contact-info-item {
-      padding: 0.75rem 0.5rem;
-    }
-
-    .contact-info-item + .contact-info-item {
-      border-top: 1px dashed var(--border-light);
-    }
-
-    .contact-info-icon {
-      color: var(--pccoe-navy);
-      transition: color var(--transition-fast), transform var(--transition-fast);
-      display: inline-block;
-    }
-
-    .contact-info-item:hover .contact-info-icon {
-      color: #dc3545;
-      transform: translateY(-2px);
-    }
-
-    .contact-info-text {
-      margin: 0.5rem 0 0;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      word-break: break-word;
-    }
-
-    .contact-form-label {
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--pccoe-navy-darkest);
-      margin-bottom: 0.35rem;
-    }
-  </style>
 </head>
 
 <body>
@@ -130,13 +86,8 @@
         <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
 
           <!-- PCCOE Virtual Tour Video Card -->
-          <div class="card shadow-sm border-0 mb-4 overflow-hidden">
-            <h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2">
-              <i class="fa-brands fa-youtube text-danger"></i> <b>Video Section</b>
-            </h6>
-            <!-- Shared Campus Virtual Tour Video Card (loaded from partials/video-card.html via assets/js/site-components.js) -->
+          <!-- Shared Campus Virtual Tour Video Card (loaded from partials/video-card.html via assets/js/site-components.js) -->
           <div data-pccoe-video=""></div>
-          </div>
 
         </div>
       </aside>
