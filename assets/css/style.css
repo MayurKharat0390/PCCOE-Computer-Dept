@@ -2432,7 +2432,7 @@ button {
 }
 
 /* Minutes of Meeting (MoM) Grid */
-.mom-grid {
+.pdf-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 14px;
@@ -2447,7 +2447,7 @@ button {
   max-width: 100%;
 }
 
-.mom-card {
+.pdf-card {
   background: #ffffff;
   border: 1px solid var(--border-light);
   border-radius: var(--radius-sm);
@@ -2461,20 +2461,20 @@ button {
   text-decoration: none;
 }
 
-.mom-card:hover {
+.pdf-card:hover {
   transform: translateY(-2px);
   border-color: var(--pccoe-navy-mid);
   box-shadow: var(--shadow-md);
   background: #f8fafc;
 }
 
-.mom-card-left {
+.pdf-card-left {
   display: flex;
   align-items: center;
   gap: 12px;
 }
 
-.mom-icon {
+.pdf-icon {
   width: 38px;
   height: 38px;
   border-radius: var(--radius-sm);
@@ -2487,25 +2487,25 @@ button {
   flex-shrink: 0;
 }
 
-.mom-info {
+.pdf-info {
   display: flex;
   flex-direction: column;
 }
 
-.mom-title {
+.pdf-title {
   font-size: 0.875rem;
   font-weight: 700;
   color: var(--pccoe-navy-darkest);
   line-height: 1.35;
 }
 
-.mom-date {
+.pdf-meta {
   font-size: 0.775rem;
   color: var(--text-muted);
   margin-top: 2px;
 }
 
-.mom-download-btn {
+.pdf-download-btn {
   font-size: 0.8rem;
   color: var(--pccoe-navy);
   padding: 6px;
@@ -2520,7 +2520,7 @@ button {
   transition: all var(--transition-fast);
 }
 
-.mom-card:hover .mom-download-btn {
+.pdf-card:hover .pdf-download-btn {
   background: var(--pccoe-navy);
   color: #ffffff;
 }
@@ -2552,11 +2552,11 @@ button {
   justify-content: flex-start;
 }
 
-.pdf-compact-card .mom-card-left { min-width: 0; flex: 0 1 auto; gap: 8px; }
-.pdf-compact-card .mom-info { min-width: 0; flex: 0 1 auto; }
-.pdf-compact-card .mom-icon { width: 38px; height: 38px; }
-.pdf-compact-card .mom-title { overflow-wrap: anywhere; font-size: 0.8rem; }
-.pdf-compact-card .mom-download-btn { width: 28px; height: 28px; }
+.pdf-compact-card .pdf-card-left { min-width: 0; flex: 0 1 auto; gap: 8px; }
+.pdf-compact-card .pdf-info { min-width: 0; flex: 0 1 auto; }
+.pdf-compact-card .pdf-icon { width: 38px; height: 38px; }
+.pdf-compact-card .pdf-title { overflow-wrap: anywhere; font-size: 0.8rem; }
+.pdf-compact-card .pdf-download-btn { width: 28px; height: 28px; }
 
 .pdf-download-action {
   display: inline-flex;
@@ -5801,7 +5801,7 @@ body.contrast-high .metric-card,
 body.contrast-high .glance-card,
 body.contrast-high .award-card-wrap,
 body.contrast-high .award-card-body,
-body.contrast-high .mom-card,
+body.contrast-high .pdf-card,
 body.contrast-high .elements-section-card,
 body.contrast-high .list-group-item,
 body.contrast-high .accordion-item,
