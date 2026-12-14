@@ -176,12 +176,36 @@
               <a href="#sliders" class="list-group-item list-group-item-action">
                 <i class="fa-solid fa-images me-2"></i> Sliders &amp; Carousels
               </a>
+              <a href="#ticker" class="list-group-item list-group-item-action">
+                <i class="fa-solid fa-bullhorn me-2"></i> Spotlight &amp; Testimonials
+              </a>
               <a href="#tables" class="list-group-item list-group-item-action">
                 <i class="fa-solid fa-table me-2"></i> Tables, Tabs &amp; Accordion
               </a>
               <a href="#forms" class="list-group-item list-group-item-action">
                 <i class="fa-solid fa-rectangle-list me-2"></i> Forms &amp; Alerts
               </a>
+              <a href="#modals" class="list-group-item list-group-item-action">
+                <i class="fa-solid fa-sliders me-2"></i> Filters, Modals &amp; Shell
+              </a>
+            </div>
+          </div>
+
+          <!-- Sidebar Video Section Card (used across internal pages) -->
+          <div class="card shadow-sm border-0 mb-4 overflow-hidden">
+            <h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2">
+              <i class="fa-brands fa-youtube text-danger"></i> <b>Video Section</b>
+            </h6>
+            <div class="card-body p-3">
+              <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm mb-2">
+                <iframe src="https://www.youtube.com/embed/FKXRu9yoPh4?si=JL3mWANu4Jf4kWym"
+                  title="PCCOE Virtual Tour"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <h6 class="fw-bold m-0 small" style="color: var(--pccoe-navy-darkest);">
+                <i class="fa-solid fa-video me-1 text-primary"></i> PCCOE Virtual Tour
+              </h6>
             </div>
           </div>
         </div>
@@ -439,6 +463,55 @@
                 </div>
               </div>
             </div>
+
+            <hr class="my-4">
+
+            <div class="row g-3">
+              <!-- Custom .content-card -->
+              <div class="col-md-6">
+                <h6 class="fw-bold mb-2">Custom Content Card (<span class="code-tag-pill">.content-card</span>)</h6>
+                <div class="content-card overflow-hidden">
+                  <div class="card-header bg-info text-white text-uppercase py-2 px-3 fw-bold">Department Panel</div>
+                  <div class="p-3 small text-muted">
+                    Used on 22 pages (`about.html`, `hod-desk.html`, `bos.html`, `placements.html`, `fdp-organized.html`).
+                  </div>
+                </div>
+              </div>
+
+              <!-- Meta Callout Box -->
+              <div class="col-md-6">
+                <h6 class="fw-bold mb-2">Callout Meta Box (<span class="code-tag-pill">.fdp-meta-box</span>)</h6>
+                <div class="p-3 rounded small" style="background: var(--pccoe-navy-wash); border: 1px solid var(--pccoe-navy-subtle); border-left: 4px solid var(--pccoe-gold-primary);">
+                  <strong>Coordinator / Event Summary:</strong> Highlighted left-gold callout box used in `fdp-organized.html` and detail sections.
+                </div>
+              </div>
+
+              <!-- Glance Card -->
+              <div class="col-md-6">
+                <h6 class="fw-bold mb-2">Glance Card (<span class="code-tag-pill">.glance-card</span>)</h6>
+                <div class="glance-card">
+                  <div class="glance-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                  <h4>B.Tech Computer Engineering</h4>
+                  <p>4-Year Autonomous Program • NBA Tier-1 Accredited • 240 Intake.</p>
+                  <a href="B-tech-comp.html" class="glance-btn">Explore Program &rarr;</a>
+                </div>
+              </div>
+
+              <!-- Award Card -->
+              <div class="col-md-6">
+                <h6 class="fw-bold mb-2">Award Card (<span class="code-tag-pill">.award-card-wrap</span>)</h6>
+                <div class="card shadow-sm border overflow-hidden h-100">
+                  <div class="position-relative bg-light d-flex align-items-center justify-content-center p-2" style="height: 150px;">
+                    <span class="badge rounded-pill bg-primary position-absolute top-0 start-0 m-2">2025</span>
+                    <span class="badge rounded-pill bg-warning text-dark position-absolute top-0 end-0 m-2">ACM</span>
+                    <img src="https://computer.pccoepune.com/assets/images/CESA/awards/award-2024.jpg" alt="Sample Award" style="max-height: 100%; max-width: 100%; object-fit: contain;">
+                  </div>
+                  <div class="p-3 text-center">
+                    <h6 class="fw-bold m-0 small">Outstanding Chapter Award</h6>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -490,6 +563,60 @@
               <button class="carousel-control-next" type="button" data-bs-target="#elementsDemoCarousel" data-bs-slide="next" aria-label="Next Slide">
                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
               </button>
+            </div>
+
+            <hr class="my-4">
+            <h6 class="fw-bold mb-2">Homepage Full-Width Hero Slider (<span class="code-tag-pill">.hero-slider</span> + <span class="code-tag-pill">initHeroSlider()</span>)</h6>
+            <p class="small text-muted mb-2">
+              Dedicated edge-to-edge hero banner on <code>index.html</code> with fade transition, arrow controls, dot indicators, and touch swipe.
+            </p>
+            <div class="broad-slider-container rounded overflow-hidden">
+              <div class="hero-slider">
+                <div class="slide-item active">
+                  <img src="https://computer.pccoepune.com/assets/images/banner/sized_banner/computer-department-faculty-photo.webp" alt="Hero Slide 1" class="broad-slide-img">
+                </div>
+                <div class="slide-item">
+                  <img src="https://computer.pccoepune.com/assets/images/banner/sized_banner/shivam-rai-placement.webp" alt="Hero Slide 2" class="broad-slide-img">
+                </div>
+              </div>
+              <button class="slider-arrow-btn prev" aria-label="Previous Slide"><i class="fa-solid fa-chevron-left"></i></button>
+              <button class="slider-arrow-btn next" aria-label="Next Slide"><i class="fa-solid fa-chevron-right"></i></button>
+              <div class="broad-slider-dots">
+                <button class="indicator-dot active" aria-label="Slide 1"></button>
+                <button class="indicator-dot" aria-label="Slide 2"></button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5B. SPOTLIGHT MARQUEE & TESTIMONIAL SLIDER -->
+        <section id="ticker" class="elements-section-card">
+          <div class="elements-section-header">
+            <h2><i class="fa-solid fa-bullhorn"></i> Spotlight Ticker &amp; Testimonials</h2>
+            <span class="badge bg-light text-dark">Homepage Components</span>
+          </div>
+          <div class="elements-section-body">
+            <h6 class="fw-bold mb-2">Spotlight Announcements Marquee (<span class="code-tag-pill">.spotlight-wrapper</span>)</h6>
+            <div class="spotlight-wrapper mb-4">
+              <div class="spotlight-badge"><i class="fa-solid fa-bullhorn"></i> Spotlight</div>
+              <div class="spotlight-ticker-viewport">
+                <div class="spotlight-marquee">
+                  <div class="ticker-item">
+                    <span class="ticker-tag">Symposium</span>
+                    <a href="index.html"><strong>Anantya 2026:</strong> National Level Technical Symposium &rarr;</a>
+                  </div>
+                  <div class="ticker-item">
+                    <span class="ticker-tag">Award</span>
+                    <a href="sdw-awards.html"><strong>ACM Student Chapter:</strong> Outstanding Chapter Website Award &rarr;</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h6 class="fw-bold mb-2">Testimonial Card (<span class="code-tag-pill">.testimonial-card</span>)</h6>
+            <div class="p-3 rounded border bg-light">
+              <p class="fst-italic small mb-2">"The Computer Engineering Department at PCCOE blends strong fundamentals with real industry projects and research."</p>
+              <div class="fw-bold small text-primary">— Alumni / Recruiter Testimonial</div>
             </div>
           </div>
         </section>
@@ -613,6 +740,63 @@
             </form>
           </div>
         </section>
+
+        <!-- 8. FILTERS, MODALS & GLOBAL SHELL -->
+        <section id="modals" class="elements-section-card">
+          <div class="elements-section-header">
+            <h2><i class="fa-solid fa-sliders"></i> 8. Search Filters, Modals &amp; Global Shell</h2>
+            <span class="badge bg-light text-dark">Interactive Controls</span>
+          </div>
+          <div class="elements-section-body">
+            <h6 class="fw-bold mb-2">Directory Search &amp; Filter Bar (used in <span class="code-tag-pill">faculty.html</span>, <span class="code-tag-pill">bos.html</span>, <span class="code-tag-pill">dab.html</span>)</h6>
+            <div class="row g-2 mb-4">
+              <div class="col-md-7">
+                <div class="input-group">
+                  <span class="input-group-text bg-white"><i class="fa-solid fa-magnifying-glass text-muted"></i></span>
+                  <input type="search" class="form-control" placeholder="Search by name, designation, or domain...">
+                </div>
+              </div>
+              <div class="col-md-5">
+                <select class="form-select">
+                  <option selected>All Categories</option>
+                  <option>Leadership &amp; Professors</option>
+                  <option>Assistant Professors</option>
+                </select>
+              </div>
+            </div>
+
+            <h6 class="fw-bold mb-2">Bootstrap Modal &amp; Global Shell Widgets</h6>
+            <div class="d-flex flex-wrap gap-2 mb-3">
+              <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#elementsSampleModal">
+                <i class="fa-solid fa-up-right-from-square me-1"></i> Open Sample Modal
+              </button>
+              <button type="button" class="btn btn-outline-secondary trigger-search-modal">
+                <i class="fa-solid fa-magnifying-glass me-1"></i> Trigger Global Search (<span class="code-tag-pill">#searchModal</span>)
+              </button>
+            </div>
+            <p class="small text-muted mb-0">
+              Global shell partials also provide <span class="code-tag-pill">.access-tools</span> (font resize &amp; high-contrast toggle in <code>partials/site-header.html</code>) and <span class="code-tag-pill">.back-to-top-btn</span> (in <code>partials/site-footer.html</code>).
+            </p>
+          </div>
+        </section>
+
+        <!-- Sample Bootstrap Modal -->
+        <div class="modal fade" id="elementsSampleModal" tabindex="-1" aria-labelledby="elementsSampleModalLabel" aria-hidden="true">
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+              <div class="modal-header bg-info text-white">
+                <h5 class="modal-title fw-bold" id="elementsSampleModalLabel">Sample Detail Modal</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body small text-muted">
+                Used for faculty bio popups, event previews, and quick search dialogs across the portal.
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
 
       </div>
     </div>
