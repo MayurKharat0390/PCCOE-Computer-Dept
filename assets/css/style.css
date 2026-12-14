@@ -5777,3 +5777,78 @@ main .content-card > .card-header.bg-info {
   color: var(--pccoe-navy-darkest);
   margin-bottom: 0.35rem;
 }
+
+/* ==========================================================================
+   ACCESSIBILITY: HIGH CONTRAST MODE & ACTIVE BUTTON STATE
+   ========================================================================== */
+.access-btn.active {
+  background: var(--pccoe-gold-primary) !important;
+  color: var(--pccoe-navy-darkest) !important;
+  border-color: var(--pccoe-gold-primary) !important;
+}
+
+body.contrast-high {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+body.contrast-high .brand-header,
+body.contrast-high .card,
+body.contrast-high .content-card,
+body.contrast-high .content-block-card,
+body.contrast-high .faculty-card,
+body.contrast-high .metric-card,
+body.contrast-high .glance-card,
+body.contrast-high .award-card-wrap,
+body.contrast-high .award-card-body,
+body.contrast-high .mom-card,
+body.contrast-high .elements-section-card,
+body.contrast-high .list-group-item,
+body.contrast-high .accordion-item,
+body.contrast-high .accordion-body,
+body.contrast-high .modal-content,
+body.contrast-high .profile-message,
+body.contrast-high .contact-info-box,
+body.contrast-high .fdp-meta-box,
+body.contrast-high main table.table,
+body.contrast-high main table.table th,
+body.contrast-high main table.table td {
+  background-color: #0b0f17 !important;
+  color: #ffffff !important;
+  border-color: #ffe066 !important;
+}
+
+body.contrast-high .college-name,
+body.contrast-high h1,
+body.contrast-high h2,
+body.contrast-high h3,
+body.contrast-high h4,
+body.contrast-high h5,
+body.contrast-high h6,
+body.contrast-high .faculty-card-name,
+body.contrast-high .metric-number {
+  color: #ffe066 !important;
+}
+
+body.contrast-high p,
+body.contrast-high li,
+body.contrast-high span:not(.badge),
+body.contrast-high .text-muted,
+body.contrast-high .faculty-card-desig {
+  color: #f1f5f9 !important;
+}
+
+body.contrast-high a:not(.btn):not(.nav-link-btn):not(.list-group-item.active) {
+  color: #7dd3fc !important;
+  text-decoration: underline;
+}
+
+body.contrast-high .list-group-item.active {
+  background-color: #ffe066 !important;
+  color: #000000 !important;
+  border-color: #ffe066 !important;
+}
+
+body.contrast-high .list-group-item.active span {
+  color: #000000 !important;
+}

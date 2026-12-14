@@ -442,27 +442,51 @@ function initAccessibility() {
   const fontReset = document.getElementById('fontReset');
   const contrastToggle = document.getElementById('contrastToggle');
 
+  const MIN_SCALE = 86;
+  const MAX_SCALE = 121;
+  const STEP = 7;
+
+  let currentScale = parseInt(localStorage.getItem('pccoeFontScale') || '100', 10);
+  if (Number.isNaN(currentScale) || currentScale < MIN_SCALE || currentScale > MAX_SCALE) {
+    currentScale = 100;
+  }
+
+  function applyScale(scale) {
+    currentScale = Math.min(MAX_SCALE, Math.max(MIN_SCALE, scale));
+    document.documentElement.style.fontSize = currentScale === 100 ? '' : `${currentScale}%`;
+    localStorage.setItem('pccoeFontScale', String(currentScale));
+  }
+
+  function applyContrast(enabled) {
+    document.body.classList.toggle('contrast-high', enabled);
+    if (contrastToggle) {
+      contrastToggle.classList.toggle('active', enabled);
+      contrastToggle.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+    }
+    localStorage.setItem('pccoeContrastHigh', enabled ? '1' : '0');
+  }
+
+  applyScale(currentScale);
+  applyContrast(localStorage.getItem('pccoeContrastHigh') === '1');
+
   if (fontInc) {
-    fontInc.addEventListener('click', () => {
-      document.body.classList.add('text-large');
-    });
+    fontInc.addEventListener('click', () => applyScale(currentScale + STEP));
   }
 
   if (fontDec) {
-    fontDec.addEventListener('click', () => {
-      document.body.classList.remove('text-large');
-    });
+    fontDec.addEventListener('click', () => applyScale(currentScale - STEP));
   }
 
   if (fontReset) {
     fontReset.addEventListener('click', () => {
-      document.body.classList.remove('text-large', 'contrast-high');
+      applyScale(100);
+      applyContrast(false);
     });
   }
 
   if (contrastToggle) {
     contrastToggle.addEventListener('click', () => {
-      document.body.classList.toggle('contrast-high');
+      applyContrast(!document.body.classList.contains('contrast-high'));
     });
   }
 }
