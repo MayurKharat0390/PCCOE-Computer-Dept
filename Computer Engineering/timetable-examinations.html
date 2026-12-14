@@ -84,8 +84,14 @@
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
 <div class="col-lg-9 col-md-8 student-content-page student-examination-page"><div class="content-card exam-schedule-card"><h6 class="card-header bg-info text-light text-uppercase site-section-heading">Examination Timetables</h6><div class="exam-schedule-content p-3"><div class="paddingright20 panel-details">
-<div class="panel-list exam-course-heading" style="margin-bottom:10px;">
-<span><i aria-hidden="true" class="fa fa-list"></i>   UG Courses</span>
+<div class="exam-quick-jump" aria-label="Course Quick Jump">
+<span class="exam-quick-jump-label"><i class="fa-solid fa-bolt text-warning me-1"></i> Quick Jump:</span>
+<a class="exam-quick-jump-btn" href="#ug-courses"><i class="fa-solid fa-graduation-cap"></i> UG Courses</a>
+<a class="exam-quick-jump-btn" href="#pg-courses"><i class="fa-solid fa-award"></i> PG Courses</a>
+<a class="exam-quick-jump-btn" href="#bvoc-courses"><i class="fa-solid fa-briefcase"></i> B.Voc Courses</a>
+</div>
+<div class="panel-list exam-course-heading" id="ug-courses">
+<span><i aria-hidden="true" class="fa-solid fa-graduation-cap me-2"></i>UG Courses</span>
 </div>
 <ul class="nav nav-pills nav_tabs">
 <li><a class="active" data-bs-toggle="tab" href="#exam-section-1-tab-1" role="tab">A.Y. 2026-27</a></li>
@@ -99,7 +105,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-1" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-1" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-1" data-bs-toggle="collapse" href="#exam-collapse-1" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-1" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-1" data-bs-toggle="collapse" href="#exam-collapse-1" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-1" class="collapse exam-timetable-collapse" id="exam-collapse-1" role="tabpanel">
@@ -118,7 +124,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-2" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-2" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-2" data-bs-toggle="collapse" href="#exam-collapse-2" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-2" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-2" data-bs-toggle="collapse" href="#exam-collapse-2" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-2" class="collapse exam-timetable-collapse" id="exam-collapse-2" role="tabpanel">
@@ -133,7 +139,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-3" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-3" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-3" data-bs-toggle="collapse" href="#exam-collapse-3" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-3" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-3" data-bs-toggle="collapse" href="#exam-collapse-3" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-3" class="collapse exam-timetable-collapse" id="exam-collapse-3" role="tabpanel">
@@ -172,7 +178,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-4" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-4" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-4" data-bs-toggle="collapse" href="#exam-collapse-4" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-4" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-4" data-bs-toggle="collapse" href="#exam-collapse-4" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-4" class="collapse exam-timetable-collapse" id="exam-collapse-4" role="tabpanel">
@@ -211,7 +217,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-5" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-5" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-5" data-bs-toggle="collapse" href="#exam-collapse-5" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech (Working Professional)</strong></a>
+<a aria-controls="exam-collapse-5" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-5" data-bs-toggle="collapse" href="#exam-collapse-5" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech (Working Professional)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-5" class="collapse exam-timetable-collapse" id="exam-collapse-5" role="tabpanel">
@@ -226,7 +232,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-6" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-6" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-6" data-bs-toggle="collapse" href="#exam-collapse-6" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech (Working Professional)</strong></a>
+<a aria-controls="exam-collapse-6" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-6" data-bs-toggle="collapse" href="#exam-collapse-6" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech (Working Professional)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-6" class="collapse exam-timetable-collapse" id="exam-collapse-6" role="tabpanel">
@@ -243,7 +249,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-7" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-7" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-7" data-bs-toggle="collapse" href="#exam-collapse-7" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-7" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-7" data-bs-toggle="collapse" href="#exam-collapse-7" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-7" class="collapse exam-timetable-collapse" id="exam-collapse-7" role="tabpanel">
@@ -254,7 +260,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-8" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-8" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-8" data-bs-toggle="collapse" href="#exam-collapse-8" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-8" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-8" data-bs-toggle="collapse" href="#exam-collapse-8" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-8" class="collapse exam-timetable-collapse" id="exam-collapse-8" role="tabpanel">
@@ -273,7 +279,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-9" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-9" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-9" data-bs-toggle="collapse" href="#exam-collapse-9" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-9" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-9" data-bs-toggle="collapse" href="#exam-collapse-9" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-9" class="collapse exam-timetable-collapse" id="exam-collapse-9" role="tabpanel">
@@ -313,7 +319,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-10" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-10" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-10" data-bs-toggle="collapse" href="#exam-collapse-10" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-10" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-10" data-bs-toggle="collapse" href="#exam-collapse-10" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-10" class="collapse exam-timetable-collapse" id="exam-collapse-10" role="tabpanel">
@@ -353,7 +359,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-11" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-11" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-11" data-bs-toggle="collapse" href="#exam-collapse-11" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech (Working Professional)</strong></a>
+<a aria-controls="exam-collapse-11" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-11" data-bs-toggle="collapse" href="#exam-collapse-11" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech (Working Professional)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-11" class="collapse exam-timetable-collapse" id="exam-collapse-11" role="tabpanel">
@@ -366,7 +372,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-12" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-12" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-12" data-bs-toggle="collapse" href="#exam-collapse-12" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-12" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-12" data-bs-toggle="collapse" href="#exam-collapse-12" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-12" class="collapse exam-timetable-collapse" id="exam-collapse-12" role="tabpanel">
@@ -377,7 +383,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-13" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-13" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-13" data-bs-toggle="collapse" href="#exam-collapse-13" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-13" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-13" data-bs-toggle="collapse" href="#exam-collapse-13" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-13" class="collapse exam-timetable-collapse" id="exam-collapse-13" role="tabpanel">
@@ -388,7 +394,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-14" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-14" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-14" data-bs-toggle="collapse" href="#exam-collapse-14" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-14" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-14" data-bs-toggle="collapse" href="#exam-collapse-14" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-14" class="collapse exam-timetable-collapse" id="exam-collapse-14" role="tabpanel">
@@ -399,7 +405,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-15" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-15" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-15" data-bs-toggle="collapse" href="#exam-collapse-15" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-15" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-15" data-bs-toggle="collapse" href="#exam-collapse-15" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-15" class="collapse exam-timetable-collapse" id="exam-collapse-15" role="tabpanel">
@@ -410,7 +416,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-16" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-16" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-16" data-bs-toggle="collapse" href="#exam-collapse-16" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech (Working Professional)</strong></a>
+<a aria-controls="exam-collapse-16" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-1" data-bs-target="#exam-collapse-16" data-bs-toggle="collapse" href="#exam-collapse-16" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech (Working Professional)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-16" class="collapse exam-timetable-collapse" id="exam-collapse-16" role="tabpanel">
@@ -436,18 +442,18 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-17" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-17" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-17" data-bs-toggle="collapse" href="#exam-collapse-17" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-17" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-17" data-bs-toggle="collapse" href="#exam-collapse-17" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-17" class="collapse exam-timetable-collapse" id="exam-collapse-17" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table SA - FY B.Tech Sem-II Regulation-2023 </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY B.Tech Sem-II Regulation-2023.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY B.Tech Sem-II Regulation-2023.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table SA - FY B.Tech Sem-II Regulation-2020 &amp; 2021 </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY B.Tech Sem-II Regulation-2020 &amp; 2021.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY B.Tech Sem-II Regulation-2020 &amp; 2021.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table SA - FY B.Tech Sem-I Regulation-2020 &amp; 2021</p></div>
@@ -463,7 +469,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-18" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-18" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-18" data-bs-toggle="collapse" href="#exam-collapse-18" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-18" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-18" data-bs-toggle="collapse" href="#exam-collapse-18" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-18" class="collapse exam-timetable-collapse" id="exam-collapse-18" role="tabpanel">
@@ -490,7 +496,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-19" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-19" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-19" data-bs-toggle="collapse" href="#exam-collapse-19" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-19" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-19" data-bs-toggle="collapse" href="#exam-collapse-19" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-19" class="collapse exam-timetable-collapse" id="exam-collapse-19" role="tabpanel">
@@ -616,7 +622,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-20" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-20" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-20" data-bs-toggle="collapse" href="#exam-collapse-20" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-20" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-20" data-bs-toggle="collapse" href="#exam-collapse-20" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-20" class="collapse exam-timetable-collapse" id="exam-collapse-20" role="tabpanel">
@@ -684,14 +690,14 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-21" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-21" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-21" data-bs-toggle="collapse" href="#exam-collapse-21" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech (Working Professional)</strong></a>
+<a aria-controls="exam-collapse-21" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-21" data-bs-toggle="collapse" href="#exam-collapse-21" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech (Working Professional)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-21" class="collapse exam-timetable-collapse" id="exam-collapse-21" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table SA - FY B.Tech Working Professionals Sem-II Regulation-2024<span></span></p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY B.Tech Working Professionals Sem-II Regulation-2024.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY B.Tech Working Professionals Sem-II Regulation-2024.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table SA - FY B.Tech Working Professionals Sem-I Regulation-2024 <span></span></p></div>
@@ -705,7 +711,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-22" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-22" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-22" data-bs-toggle="collapse" href="#exam-collapse-22" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-22" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-22" data-bs-toggle="collapse" href="#exam-collapse-22" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-22" class="collapse exam-timetable-collapse" id="exam-collapse-22" role="tabpanel">
@@ -732,7 +738,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-23" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-23" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-23" data-bs-toggle="collapse" href="#exam-collapse-23" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-23" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-23" data-bs-toggle="collapse" href="#exam-collapse-23" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-23" class="collapse exam-timetable-collapse" id="exam-collapse-23" role="tabpanel">
@@ -759,7 +765,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-24" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-24" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-24" data-bs-toggle="collapse" href="#exam-collapse-24" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-24" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-24" data-bs-toggle="collapse" href="#exam-collapse-24" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-24" class="collapse exam-timetable-collapse" id="exam-collapse-24" role="tabpanel">
@@ -882,7 +888,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-25" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-25" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-25" data-bs-toggle="collapse" href="#exam-collapse-25" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-25" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-25" data-bs-toggle="collapse" href="#exam-collapse-25" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-25" class="collapse exam-timetable-collapse" id="exam-collapse-25" role="tabpanel">
@@ -949,7 +955,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-26" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-26" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-26" data-bs-toggle="collapse" href="#exam-collapse-26" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech (Working Professional)</strong></a>
+<a aria-controls="exam-collapse-26" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-26" data-bs-toggle="collapse" href="#exam-collapse-26" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech (Working Professional)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-26" class="collapse exam-timetable-collapse" id="exam-collapse-26" role="tabpanel">
@@ -970,7 +976,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-27" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-27" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-27" data-bs-toggle="collapse" href="#exam-collapse-27" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-27" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-27" data-bs-toggle="collapse" href="#exam-collapse-27" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-27" class="collapse exam-timetable-collapse" id="exam-collapse-27" role="tabpanel">
@@ -989,7 +995,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-28" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-28" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-28" data-bs-toggle="collapse" href="#exam-collapse-28" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-28" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-28" data-bs-toggle="collapse" href="#exam-collapse-28" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-28" class="collapse exam-timetable-collapse" id="exam-collapse-28" role="tabpanel">
@@ -1008,7 +1014,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-29" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-29" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-29" data-bs-toggle="collapse" href="#exam-collapse-29" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-29" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-29" data-bs-toggle="collapse" href="#exam-collapse-29" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-29" class="collapse exam-timetable-collapse" id="exam-collapse-29" role="tabpanel">
@@ -1075,7 +1081,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-30" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-30" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-30" data-bs-toggle="collapse" href="#exam-collapse-30" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-30" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-30" data-bs-toggle="collapse" href="#exam-collapse-30" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-30" class="collapse exam-timetable-collapse" id="exam-collapse-30" role="tabpanel">
@@ -1114,7 +1120,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-31" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-31" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-31" data-bs-toggle="collapse" href="#exam-collapse-31" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech (Working Professional)</strong></a>
+<a aria-controls="exam-collapse-31" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-2" data-bs-target="#exam-collapse-31" data-bs-toggle="collapse" href="#exam-collapse-31" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech (Working Professional)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-31" class="collapse exam-timetable-collapse" id="exam-collapse-31" role="tabpanel">
@@ -1134,7 +1140,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-32" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-32" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-32" data-bs-toggle="collapse" href="#exam-collapse-32" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-32" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-32" data-bs-toggle="collapse" href="#exam-collapse-32" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-32" class="collapse exam-timetable-collapse" id="exam-collapse-32" role="tabpanel">
@@ -1161,7 +1167,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-33" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-33" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-33" data-bs-toggle="collapse" href="#exam-collapse-33" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-33" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-33" data-bs-toggle="collapse" href="#exam-collapse-33" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-33" class="collapse exam-timetable-collapse" id="exam-collapse-33" role="tabpanel">
@@ -1188,7 +1194,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-34" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-34" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-34" data-bs-toggle="collapse" href="#exam-collapse-34" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T. Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-34" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-34" data-bs-toggle="collapse" href="#exam-collapse-34" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T. Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-34" class="collapse exam-timetable-collapse" id="exam-collapse-34" role="tabpanel">
@@ -1255,7 +1261,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-35" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-35" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-35" data-bs-toggle="collapse" href="#exam-collapse-35" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-35" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-35" data-bs-toggle="collapse" href="#exam-collapse-35" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-35" class="collapse exam-timetable-collapse" id="exam-collapse-35" role="tabpanel">
@@ -1324,7 +1330,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-36" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-36" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-36" data-bs-toggle="collapse" href="#exam-collapse-36" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-36" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-36" data-bs-toggle="collapse" href="#exam-collapse-36" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-36" class="collapse exam-timetable-collapse" id="exam-collapse-36" role="tabpanel">
@@ -1351,7 +1357,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-37" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-37" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-37" data-bs-toggle="collapse" href="#exam-collapse-37" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-37" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-37" data-bs-toggle="collapse" href="#exam-collapse-37" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-37" class="collapse exam-timetable-collapse" id="exam-collapse-37" role="tabpanel">
@@ -1378,7 +1384,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-38" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-38" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-38" data-bs-toggle="collapse" href="#exam-collapse-38" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-38" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-38" data-bs-toggle="collapse" href="#exam-collapse-38" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-38" class="collapse exam-timetable-collapse" id="exam-collapse-38" role="tabpanel">
@@ -1445,7 +1451,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-39" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-39" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-39" data-bs-toggle="collapse" href="#exam-collapse-39" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-39" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-39" data-bs-toggle="collapse" href="#exam-collapse-39" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-39" class="collapse exam-timetable-collapse" id="exam-collapse-39" role="tabpanel">
@@ -1514,7 +1520,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-40" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-40" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-40" data-bs-toggle="collapse" href="#exam-collapse-40" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-40" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-40" data-bs-toggle="collapse" href="#exam-collapse-40" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-40" class="collapse exam-timetable-collapse" id="exam-collapse-40" role="tabpanel">
@@ -1533,7 +1539,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-41" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-41" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-41" data-bs-toggle="collapse" href="#exam-collapse-41" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-41" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-41" data-bs-toggle="collapse" href="#exam-collapse-41" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-41" class="collapse exam-timetable-collapse" id="exam-collapse-41" role="tabpanel">
@@ -1552,7 +1558,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-42" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-42" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-42" data-bs-toggle="collapse" href="#exam-collapse-42" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-42" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-42" data-bs-toggle="collapse" href="#exam-collapse-42" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-42" class="collapse exam-timetable-collapse" id="exam-collapse-42" role="tabpanel">
@@ -1591,7 +1597,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-43" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-43" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-43" data-bs-toggle="collapse" href="#exam-collapse-43" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-43" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-3" data-bs-target="#exam-collapse-43" data-bs-toggle="collapse" href="#exam-collapse-43" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-43" class="collapse exam-timetable-collapse" id="exam-collapse-43" role="tabpanel">
@@ -1635,7 +1641,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-44" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-44" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-44" data-bs-toggle="collapse" href="#exam-collapse-44" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-44" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-44" data-bs-toggle="collapse" href="#exam-collapse-44" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-44" class="collapse exam-timetable-collapse" id="exam-collapse-44" role="tabpanel">
@@ -1670,7 +1676,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-45" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-45" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-45" data-bs-toggle="collapse" href="#exam-collapse-45" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-45" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-45" data-bs-toggle="collapse" href="#exam-collapse-45" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-45" class="collapse exam-timetable-collapse" id="exam-collapse-45" role="tabpanel">
@@ -1693,7 +1699,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-46" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-46" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-46" data-bs-toggle="collapse" href="#exam-collapse-46" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T. Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-46" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-46" data-bs-toggle="collapse" href="#exam-collapse-46" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T. Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-46" class="collapse exam-timetable-collapse" id="exam-collapse-46" role="tabpanel">
@@ -1776,7 +1782,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-47" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-47" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-47" data-bs-toggle="collapse" href="#exam-collapse-47" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-47" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-47" data-bs-toggle="collapse" href="#exam-collapse-47" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-47" class="collapse exam-timetable-collapse" id="exam-collapse-47" role="tabpanel">
@@ -1829,7 +1835,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-48" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-48" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-48" data-bs-toggle="collapse" href="#exam-collapse-48" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-48" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-48" data-bs-toggle="collapse" href="#exam-collapse-48" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-48" class="collapse exam-timetable-collapse" id="exam-collapse-48" role="tabpanel">
@@ -1840,7 +1846,7 @@
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE FY B.Tech Sem-II Pattern 2020-21  </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE FY B.Tech Sem-II Pattern 2020-21.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE FY B.Tech Sem-II Pattern 2020-21.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE FY B.Tech Sem-I Pattern 2023-24</p></div>
@@ -1848,7 +1854,7 @@
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE FY B.Tech Sem-II Pattern 2023-24 </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE FY B.Tech Sem-II Pattern 2023-24.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE FY B.Tech Sem-II Pattern 2023-24.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 </div>
 </div>
@@ -1856,14 +1862,14 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-49" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-49" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-49" data-bs-toggle="collapse" href="#exam-collapse-49" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-49" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-49" data-bs-toggle="collapse" href="#exam-collapse-49" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-49" class="collapse exam-timetable-collapse" id="exam-collapse-49" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE SY B.Tech Sem-IV Pattern 2020-21 </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE SY B.Tech Sem-IV Pattern 2020-21.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE SY B.Tech Sem-IV Pattern 2020-21.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE SY B.Tech Sem-III Pattern 2020-21</p></div>
@@ -1875,34 +1881,34 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-50" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-50" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-50" data-bs-toggle="collapse" href="#exam-collapse-50" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-50" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-50" data-bs-toggle="collapse" href="#exam-collapse-50" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-50" class="collapse exam-timetable-collapse" id="exam-collapse-50" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 Civil Engg  </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 Civil Engg..PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 Civil Engg..PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 COMP Engg </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 COMP Engg..PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 COMP Engg..PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 E&amp;TC Engg </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 E&amp;TC Engg..PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 E&amp;TC Engg..PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 Information Technology </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 Information Technology.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 Information Technology.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 MECH Engg </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 MECH Engg..PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE TY B.Tech Sem-VI Pattern 20-21 MECH Engg..PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE TY B.Tech Sem-VI Pattern 21-22 CSE-AI&amp;ML  </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE TY B.Tech Sem-VI Pattern 21-22 CSE-AI&amp;ML.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE TY B.Tech Sem-VI Pattern 21-22 CSE-AI&amp;ML.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div> <div class="clearfix"></div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE TY B.Tech Sem-V Pattern 20-21 Civil Engg</p></div>
@@ -1934,30 +1940,30 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-51" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-51" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-51" data-bs-toggle="collapse" href="#exam-collapse-51" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-51" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-4" data-bs-target="#exam-collapse-51" data-bs-toggle="collapse" href="#exam-collapse-51" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>Final Year B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-51" class="collapse exam-timetable-collapse" id="exam-collapse-51" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 Civil Engg. </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 Civil Engg..PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 Civil Engg..PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 COMP Engg.</p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 COMP Engg..PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 COMP Engg..PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 E&amp;TC Engg.</p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 E&amp;TC Engg..PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 E&amp;TC Engg..PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 Information Technology </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 Information Technology.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 Information Technology.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 MECH Engg. </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 MECH Engg..PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE Final Year B.Tech Sem-VIII Pattern 20-21 MECH Engg..PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE Final Year B.Tech Sem-VII Pattern 20-21 Civil Engg</p></div>
@@ -1990,7 +1996,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-52" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-52" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-5" data-bs-target="#exam-collapse-52" data-bs-toggle="collapse" href="#exam-collapse-52" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-52" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-5" data-bs-target="#exam-collapse-52" data-bs-toggle="collapse" href="#exam-collapse-52" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-52" class="collapse exam-timetable-collapse" id="exam-collapse-52" role="tabpanel">
@@ -2009,7 +2015,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-53" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-53" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-5" data-bs-target="#exam-collapse-53" data-bs-toggle="collapse" href="#exam-collapse-53" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-53" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-5" data-bs-target="#exam-collapse-53" data-bs-toggle="collapse" href="#exam-collapse-53" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-53" class="collapse exam-timetable-collapse" id="exam-collapse-53" role="tabpanel">
@@ -2029,7 +2035,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-54" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-54" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-5" data-bs-target="#exam-collapse-54" data-bs-toggle="collapse" href="#exam-collapse-54" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T. Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-54" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-5" data-bs-target="#exam-collapse-54" data-bs-toggle="collapse" href="#exam-collapse-54" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T. Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-54" class="collapse exam-timetable-collapse" id="exam-collapse-54" role="tabpanel">
@@ -2083,7 +2089,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-55" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-55" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-5" data-bs-target="#exam-collapse-55" data-bs-toggle="collapse" href="#exam-collapse-55" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-55" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-5" data-bs-target="#exam-collapse-55" data-bs-toggle="collapse" href="#exam-collapse-55" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-55" class="collapse exam-timetable-collapse" id="exam-collapse-55" role="tabpanel">
@@ -2102,7 +2108,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-56" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-56" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-5" data-bs-target="#exam-collapse-56" data-bs-toggle="collapse" href="#exam-collapse-56" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-56" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-5" data-bs-target="#exam-collapse-56" data-bs-toggle="collapse" href="#exam-collapse-56" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-56" class="collapse exam-timetable-collapse" id="exam-collapse-56" role="tabpanel">
@@ -2121,7 +2127,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-57" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-57" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-5" data-bs-target="#exam-collapse-57" data-bs-toggle="collapse" href="#exam-collapse-57" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T. Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-57" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-5" data-bs-target="#exam-collapse-57" data-bs-toggle="collapse" href="#exam-collapse-57" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T. Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-57" class="collapse exam-timetable-collapse" id="exam-collapse-57" role="tabpanel">
@@ -2175,7 +2181,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-58" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-58" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-5" data-bs-target="#exam-collapse-58" data-bs-toggle="collapse" href="#exam-collapse-58" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T. Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-58" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-5" data-bs-target="#exam-collapse-58" data-bs-toggle="collapse" href="#exam-collapse-58" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T. Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-58" class="collapse exam-timetable-collapse" id="exam-collapse-58" role="tabpanel">
@@ -2211,7 +2217,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-59" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-59" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-6" data-bs-target="#exam-collapse-59" data-bs-toggle="collapse" href="#exam-collapse-59" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-59" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-6" data-bs-target="#exam-collapse-59" data-bs-toggle="collapse" href="#exam-collapse-59" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-59" class="collapse exam-timetable-collapse" id="exam-collapse-59" role="tabpanel">
@@ -2242,7 +2248,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-60" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-60" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-6" data-bs-target="#exam-collapse-60" data-bs-toggle="collapse" href="#exam-collapse-60" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-60" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-6" data-bs-target="#exam-collapse-60" data-bs-toggle="collapse" href="#exam-collapse-60" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-60" class="collapse exam-timetable-collapse" id="exam-collapse-60" role="tabpanel">
@@ -2261,7 +2267,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-61" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-61" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-6" data-bs-target="#exam-collapse-61" data-bs-toggle="collapse" href="#exam-collapse-61" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T. Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-61" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-6" data-bs-target="#exam-collapse-61" data-bs-toggle="collapse" href="#exam-collapse-61" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T. Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-61" class="collapse exam-timetable-collapse" id="exam-collapse-61" role="tabpanel">
@@ -2274,7 +2280,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-62" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-62" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-6" data-bs-target="#exam-collapse-62" data-bs-toggle="collapse" href="#exam-collapse-62" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-62" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-6" data-bs-target="#exam-collapse-62" data-bs-toggle="collapse" href="#exam-collapse-62" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-62" class="collapse exam-timetable-collapse" id="exam-collapse-62" role="tabpanel">
@@ -2285,7 +2291,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-63" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-63" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-6" data-bs-target="#exam-collapse-63" data-bs-toggle="collapse" href="#exam-collapse-63" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-63" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-6" data-bs-target="#exam-collapse-63" data-bs-toggle="collapse" href="#exam-collapse-63" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-63" class="collapse exam-timetable-collapse" id="exam-collapse-63" role="tabpanel">
@@ -2304,7 +2310,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-64" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-64" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-6" data-bs-target="#exam-collapse-64" data-bs-toggle="collapse" href="#exam-collapse-64" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T. Y. B.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-64" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-6" data-bs-target="#exam-collapse-64" data-bs-toggle="collapse" href="#exam-collapse-64" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T. Y. B.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-64" class="collapse exam-timetable-collapse" id="exam-collapse-64" role="tabpanel">
@@ -2317,7 +2323,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-65" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-65" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-6" data-bs-target="#exam-collapse-65" data-bs-toggle="collapse" href="#exam-collapse-65" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech</strong></a>
+<a aria-controls="exam-collapse-65" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-6" data-bs-target="#exam-collapse-65" data-bs-toggle="collapse" href="#exam-collapse-65" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Tech</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-65" class="collapse exam-timetable-collapse" id="exam-collapse-65" role="tabpanel">
@@ -2334,8 +2340,8 @@
 </div>
 </div>
 </div>
-<div class="panel-list exam-course-heading" style="margin-bottom:10px;">
-<span><i aria-hidden="true" class="fa fa-list"></i>   PG Courses</span>
+<div class="panel-list exam-course-heading" id="pg-courses">
+<span><i aria-hidden="true" class="fa-solid fa-award me-2"></i>PG Courses</span>
 </div>
 <ul class="nav nav-pills nav_tabs">
 <li><a class="active" data-bs-toggle="tab" href="#exam-section-2-tab-1" role="tab">A.Y. 2026-27</a></li>
@@ -2348,7 +2354,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-66" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-66" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-7" data-bs-target="#exam-collapse-66" data-bs-toggle="collapse" href="#exam-collapse-66" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. M.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-66" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-7" data-bs-target="#exam-collapse-66" data-bs-toggle="collapse" href="#exam-collapse-66" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. M.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-66" class="collapse exam-timetable-collapse" id="exam-collapse-66" role="tabpanel">
@@ -2367,7 +2373,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-67" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-67" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-7" data-bs-target="#exam-collapse-67" data-bs-toggle="collapse" href="#exam-collapse-67" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. MCA Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-67" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-7" data-bs-target="#exam-collapse-67" data-bs-toggle="collapse" href="#exam-collapse-67" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. MCA Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-67" class="collapse exam-timetable-collapse" id="exam-collapse-67" role="tabpanel">
@@ -2382,7 +2388,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-68" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-68" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-7" data-bs-target="#exam-collapse-68" data-bs-toggle="collapse" href="#exam-collapse-68" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. MCA Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-68" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-7" data-bs-target="#exam-collapse-68" data-bs-toggle="collapse" href="#exam-collapse-68" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. MCA Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-68" class="collapse exam-timetable-collapse" id="exam-collapse-68" role="tabpanel">
@@ -2399,7 +2405,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-69" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-69" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-7" data-bs-target="#exam-collapse-69" data-bs-toggle="collapse" href="#exam-collapse-69" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. M.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-69" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-7" data-bs-target="#exam-collapse-69" data-bs-toggle="collapse" href="#exam-collapse-69" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. M.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-69" class="collapse exam-timetable-collapse" id="exam-collapse-69" role="tabpanel">
@@ -2410,7 +2416,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-70" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-70" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-7" data-bs-target="#exam-collapse-70" data-bs-toggle="collapse" href="#exam-collapse-70" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. MCA Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-70" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-7" data-bs-target="#exam-collapse-70" data-bs-toggle="collapse" href="#exam-collapse-70" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. MCA Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-70" class="collapse exam-timetable-collapse" id="exam-collapse-70" role="tabpanel">
@@ -2421,7 +2427,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-71" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-71" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-7" data-bs-target="#exam-collapse-71" data-bs-toggle="collapse" href="#exam-collapse-71" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. MCA Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-71" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-7" data-bs-target="#exam-collapse-71" data-bs-toggle="collapse" href="#exam-collapse-71" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. MCA Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-71" class="collapse exam-timetable-collapse" id="exam-collapse-71" role="tabpanel">
@@ -2450,18 +2456,18 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-72" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-72" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-8" data-bs-target="#exam-collapse-72" data-bs-toggle="collapse" href="#exam-collapse-72" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. M.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-72" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-8" data-bs-target="#exam-collapse-72" data-bs-toggle="collapse" href="#exam-collapse-72" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. M.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-72" class="collapse exam-timetable-collapse" id="exam-collapse-72" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table SA - FY M.Tech Sem-II Regulation-2020, 2022</p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY M.Tech Sem-II Regulation-2020, 2022.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY M.Tech Sem-II Regulation-2020, 2022.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table SA - FY M.Tech Sem-II Regulation-2024 </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY M.Tech Sem-II Regulation-2024.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY M.Tech Sem-II Regulation-2024.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table SA - FY M.Tech Sem-I Regulation-2020, 2022, 2023</p></div>
@@ -2477,18 +2483,18 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-73" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-73" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-8" data-bs-target="#exam-collapse-73" data-bs-toggle="collapse" href="#exam-collapse-73" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. MCA Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-73" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-8" data-bs-target="#exam-collapse-73" data-bs-toggle="collapse" href="#exam-collapse-73" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. MCA Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-73" class="collapse exam-timetable-collapse" id="exam-collapse-73" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table SA - FY MCA Sem-II Regulation-2024 </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY MCA Sem-II Regulation-2024.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY MCA Sem-II Regulation-2024.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table SA - FY MCA Sem-II Regulation-2023 </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY MCA Sem-II Regulation-2023.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY MCA Sem-II Regulation-2023.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table SA - FY MCA Sem-I Regulation-2023</p></div>
@@ -2504,7 +2510,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-74" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-74" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-8" data-bs-target="#exam-collapse-74" data-bs-toggle="collapse" href="#exam-collapse-74" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. MCA Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-74" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-8" data-bs-target="#exam-collapse-74" data-bs-toggle="collapse" href="#exam-collapse-74" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. MCA Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-74" class="collapse exam-timetable-collapse" id="exam-collapse-74" role="tabpanel">
@@ -2529,7 +2535,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-75" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-75" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-8" data-bs-target="#exam-collapse-75" data-bs-toggle="collapse" href="#exam-collapse-75" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. M.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-75" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-8" data-bs-target="#exam-collapse-75" data-bs-toggle="collapse" href="#exam-collapse-75" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. M.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-75" class="collapse exam-timetable-collapse" id="exam-collapse-75" role="tabpanel">
@@ -2556,7 +2562,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-76" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-76" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-8" data-bs-target="#exam-collapse-76" data-bs-toggle="collapse" href="#exam-collapse-76" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. MCA Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-76" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-8" data-bs-target="#exam-collapse-76" data-bs-toggle="collapse" href="#exam-collapse-76" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. MCA Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-76" class="collapse exam-timetable-collapse" id="exam-collapse-76" role="tabpanel">
@@ -2583,7 +2589,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-77" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-77" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-8" data-bs-target="#exam-collapse-77" data-bs-toggle="collapse" href="#exam-collapse-77" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. MCA Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-77" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-8" data-bs-target="#exam-collapse-77" data-bs-toggle="collapse" href="#exam-collapse-77" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. MCA Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-77" class="collapse exam-timetable-collapse" id="exam-collapse-77" role="tabpanel">
@@ -2611,7 +2617,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-78" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-78" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-9" data-bs-target="#exam-collapse-78" data-bs-toggle="collapse" href="#exam-collapse-78" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-78" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-9" data-bs-target="#exam-collapse-78" data-bs-toggle="collapse" href="#exam-collapse-78" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-78" class="collapse exam-timetable-collapse" id="exam-collapse-78" role="tabpanel">
@@ -2638,7 +2644,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-79" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-79" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-9" data-bs-target="#exam-collapse-79" data-bs-toggle="collapse" href="#exam-collapse-79" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-79" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-9" data-bs-target="#exam-collapse-79" data-bs-toggle="collapse" href="#exam-collapse-79" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-79" class="collapse exam-timetable-collapse" id="exam-collapse-79" role="tabpanel">
@@ -2665,7 +2671,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-80" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-80" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-9" data-bs-target="#exam-collapse-80" data-bs-toggle="collapse" href="#exam-collapse-80" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-80" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-9" data-bs-target="#exam-collapse-80" data-bs-toggle="collapse" href="#exam-collapse-80" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-80" class="collapse exam-timetable-collapse" id="exam-collapse-80" role="tabpanel">
@@ -2690,7 +2696,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-81" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-81" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-9" data-bs-target="#exam-collapse-81" data-bs-toggle="collapse" href="#exam-collapse-81" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-81" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-9" data-bs-target="#exam-collapse-81" data-bs-toggle="collapse" href="#exam-collapse-81" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-81" class="collapse exam-timetable-collapse" id="exam-collapse-81" role="tabpanel">
@@ -2717,7 +2723,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-82" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-82" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-9" data-bs-target="#exam-collapse-82" data-bs-toggle="collapse" href="#exam-collapse-82" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-82" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-9" data-bs-target="#exam-collapse-82" data-bs-toggle="collapse" href="#exam-collapse-82" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-82" class="collapse exam-timetable-collapse" id="exam-collapse-82" role="tabpanel">
@@ -2744,7 +2750,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-83" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-83" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-9" data-bs-target="#exam-collapse-83" data-bs-toggle="collapse" href="#exam-collapse-83" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-83" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-9" data-bs-target="#exam-collapse-83" data-bs-toggle="collapse" href="#exam-collapse-83" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-83" class="collapse exam-timetable-collapse" id="exam-collapse-83" role="tabpanel">
@@ -2772,7 +2778,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-84" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-84" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-10" data-bs-target="#exam-collapse-84" data-bs-toggle="collapse" href="#exam-collapse-84" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-84" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-10" data-bs-target="#exam-collapse-84" data-bs-toggle="collapse" href="#exam-collapse-84" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-84" class="collapse exam-timetable-collapse" id="exam-collapse-84" role="tabpanel">
@@ -2791,7 +2797,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-85" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-85" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-10" data-bs-target="#exam-collapse-85" data-bs-toggle="collapse" href="#exam-collapse-85" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table</strong></a>
+<a aria-controls="exam-collapse-85" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-10" data-bs-target="#exam-collapse-85" data-bs-toggle="collapse" href="#exam-collapse-85" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-85" class="collapse exam-timetable-collapse" id="exam-collapse-85" role="tabpanel">
@@ -2818,7 +2824,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-86" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-86" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-10" data-bs-target="#exam-collapse-86" data-bs-toggle="collapse" href="#exam-collapse-86" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table</strong></a>
+<a aria-controls="exam-collapse-86" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-10" data-bs-target="#exam-collapse-86" data-bs-toggle="collapse" href="#exam-collapse-86" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-86" class="collapse exam-timetable-collapse" id="exam-collapse-86" role="tabpanel">
@@ -2839,7 +2845,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-87" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-87" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-10" data-bs-target="#exam-collapse-87" data-bs-toggle="collapse" href="#exam-collapse-87" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-87" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-10" data-bs-target="#exam-collapse-87" data-bs-toggle="collapse" href="#exam-collapse-87" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-87" class="collapse exam-timetable-collapse" id="exam-collapse-87" role="tabpanel">
@@ -2850,7 +2856,7 @@
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE FY M.Tech Sem-II Course 20-21, 22-23, 23-24 </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE FY M.Tech Sem-II Course 20-21, 22-23, 23-24.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE FY M.Tech Sem-II Course 20-21, 22-23, 23-24.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 </div>
 </div>
@@ -2858,7 +2864,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-88" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-88" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-10" data-bs-target="#exam-collapse-88" data-bs-toggle="collapse" href="#exam-collapse-88" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table</strong></a>
+<a aria-controls="exam-collapse-88" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-10" data-bs-target="#exam-collapse-88" data-bs-toggle="collapse" href="#exam-collapse-88" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-88" class="collapse exam-timetable-collapse" id="exam-collapse-88" role="tabpanel">
@@ -2869,7 +2875,7 @@
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE FY MCA Sem-II Pattern 2020-21 </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE FY MCA Sem-II Pattern 2020-21.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE FY MCA Sem-II Pattern 2020-21.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE FY MCA Sem-I Pattern 2023-24</p></div>
@@ -2877,7 +2883,7 @@
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE FY MCA Sem-II Pattern 2023-24 </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE FY MCA Sem-II Pattern 2023-24.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE FY MCA Sem-II Pattern 2023-24.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="clearfix"></div>
 </div>
@@ -2886,7 +2892,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-89" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-89" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-10" data-bs-target="#exam-collapse-89" data-bs-toggle="collapse" href="#exam-collapse-89" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table</strong></a>
+<a aria-controls="exam-collapse-89" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-10" data-bs-target="#exam-collapse-89" data-bs-toggle="collapse" href="#exam-collapse-89" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-89" class="collapse exam-timetable-collapse" id="exam-collapse-89" role="tabpanel">
@@ -2897,7 +2903,7 @@
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE SY MCA Sem-IV Pattern 2020-21 </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE SY MCA Sem-IV Pattern 2020-21.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE SY MCA Sem-IV Pattern 2020-21.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 </div>
 </div>
@@ -2910,7 +2916,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-90" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-90" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-11" data-bs-target="#exam-collapse-90" data-bs-toggle="collapse" href="#exam-collapse-90" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-90" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-11" data-bs-target="#exam-collapse-90" data-bs-toggle="collapse" href="#exam-collapse-90" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-90" class="collapse exam-timetable-collapse" id="exam-collapse-90" role="tabpanel">
@@ -2929,7 +2935,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-91" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-91" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-11" data-bs-target="#exam-collapse-91" data-bs-toggle="collapse" href="#exam-collapse-91" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table</strong></a>
+<a aria-controls="exam-collapse-91" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-11" data-bs-target="#exam-collapse-91" data-bs-toggle="collapse" href="#exam-collapse-91" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-91" class="collapse exam-timetable-collapse" id="exam-collapse-91" role="tabpanel">
@@ -2948,7 +2954,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-92" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-92" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-11" data-bs-target="#exam-collapse-92" data-bs-toggle="collapse" href="#exam-collapse-92" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table</strong></a>
+<a aria-controls="exam-collapse-92" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-11" data-bs-target="#exam-collapse-92" data-bs-toggle="collapse" href="#exam-collapse-92" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-92" class="collapse exam-timetable-collapse" id="exam-collapse-92" role="tabpanel">
@@ -2969,7 +2975,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-93" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-93" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-11" data-bs-target="#exam-collapse-93" data-bs-toggle="collapse" href="#exam-collapse-93" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-93" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-11" data-bs-target="#exam-collapse-93" data-bs-toggle="collapse" href="#exam-collapse-93" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-93" class="collapse exam-timetable-collapse" id="exam-collapse-93" role="tabpanel">
@@ -2988,7 +2994,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-94" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-94" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-11" data-bs-target="#exam-collapse-94" data-bs-toggle="collapse" href="#exam-collapse-94" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table</strong></a>
+<a aria-controls="exam-collapse-94" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-11" data-bs-target="#exam-collapse-94" data-bs-toggle="collapse" href="#exam-collapse-94" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-94" class="collapse exam-timetable-collapse" id="exam-collapse-94" role="tabpanel">
@@ -3007,7 +3013,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-95" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-95" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-11" data-bs-target="#exam-collapse-95" data-bs-toggle="collapse" href="#exam-collapse-95" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table</strong></a>
+<a aria-controls="exam-collapse-95" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-11" data-bs-target="#exam-collapse-95" data-bs-toggle="collapse" href="#exam-collapse-95" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-95" class="collapse exam-timetable-collapse" id="exam-collapse-95" role="tabpanel">
@@ -3031,7 +3037,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-96" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-96" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-12" data-bs-target="#exam-collapse-96" data-bs-toggle="collapse" href="#exam-collapse-96" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-96" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-12" data-bs-target="#exam-collapse-96" data-bs-toggle="collapse" href="#exam-collapse-96" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-96" class="collapse exam-timetable-collapse" id="exam-collapse-96" role="tabpanel">
@@ -3054,7 +3060,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-97" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-97" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-12" data-bs-target="#exam-collapse-97" data-bs-toggle="collapse" href="#exam-collapse-97" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table</strong></a>
+<a aria-controls="exam-collapse-97" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-12" data-bs-target="#exam-collapse-97" data-bs-toggle="collapse" href="#exam-collapse-97" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-97" class="collapse exam-timetable-collapse" id="exam-collapse-97" role="tabpanel">
@@ -3077,7 +3083,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-98" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-98" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-12" data-bs-target="#exam-collapse-98" data-bs-toggle="collapse" href="#exam-collapse-98" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table</strong></a>
+<a aria-controls="exam-collapse-98" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-12" data-bs-target="#exam-collapse-98" data-bs-toggle="collapse" href="#exam-collapse-98" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-98" class="collapse exam-timetable-collapse" id="exam-collapse-98" role="tabpanel">
@@ -3094,7 +3100,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-99" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-99" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-12" data-bs-target="#exam-collapse-99" data-bs-toggle="collapse" href="#exam-collapse-99" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-99" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-12" data-bs-target="#exam-collapse-99" data-bs-toggle="collapse" href="#exam-collapse-99" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. M.Tech Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-99" class="collapse exam-timetable-collapse" id="exam-collapse-99" role="tabpanel">
@@ -3113,7 +3119,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-100" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-100" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-12" data-bs-target="#exam-collapse-100" data-bs-toggle="collapse" href="#exam-collapse-100" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table</strong></a>
+<a aria-controls="exam-collapse-100" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-12" data-bs-target="#exam-collapse-100" data-bs-toggle="collapse" href="#exam-collapse-100" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F. Y. MCA Time Table</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-100" class="collapse exam-timetable-collapse" id="exam-collapse-100" role="tabpanel">
@@ -3132,7 +3138,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-101" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-101" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-12" data-bs-target="#exam-collapse-101" data-bs-toggle="collapse" href="#exam-collapse-101" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table</strong></a>
+<a aria-controls="exam-collapse-101" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-12" data-bs-target="#exam-collapse-101" data-bs-toggle="collapse" href="#exam-collapse-101" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S. Y. MCA Time Table</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-101" class="collapse exam-timetable-collapse" id="exam-collapse-101" role="tabpanel">
@@ -3149,8 +3155,8 @@
 </div>
 </div>
 </div>
-<div class="panel-list exam-course-heading" style="margin-bottom:10px;">
-<span><i aria-hidden="true" class="fa fa-list"></i>   B.Voc Courses</span>
+<div class="panel-list exam-course-heading" id="bvoc-courses">
+<span><i aria-hidden="true" class="fa-solid fa-briefcase me-2"></i>B.Voc Courses</span>
 </div>
 <ul class="nav nav-pills nav_tabs">
 <li><a class="active" data-bs-toggle="tab" href="#exam-section-3-tab-1" role="tab">A.Y. 2026-27</a></li>
@@ -3163,7 +3169,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-102" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-102" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-102" data-bs-toggle="collapse" href="#exam-collapse-102" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-102" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-102" data-bs-toggle="collapse" href="#exam-collapse-102" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-102" class="collapse exam-timetable-collapse" id="exam-collapse-102" role="tabpanel">
@@ -3178,7 +3184,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-103" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-103" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-103" data-bs-toggle="collapse" href="#exam-collapse-103" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-103" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-103" data-bs-toggle="collapse" href="#exam-collapse-103" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-103" class="collapse exam-timetable-collapse" id="exam-collapse-103" role="tabpanel">
@@ -3193,7 +3199,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-104" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-104" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-104" data-bs-toggle="collapse" href="#exam-collapse-104" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-104" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-104" data-bs-toggle="collapse" href="#exam-collapse-104" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-104" class="collapse exam-timetable-collapse" id="exam-collapse-104" role="tabpanel">
@@ -3210,7 +3216,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-105" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-105" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-105" data-bs-toggle="collapse" href="#exam-collapse-105" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-105" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-105" data-bs-toggle="collapse" href="#exam-collapse-105" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-105" class="collapse exam-timetable-collapse" id="exam-collapse-105" role="tabpanel">
@@ -3221,7 +3227,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-106" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-106" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-106" data-bs-toggle="collapse" href="#exam-collapse-106" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-106" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-106" data-bs-toggle="collapse" href="#exam-collapse-106" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-106" class="collapse exam-timetable-collapse" id="exam-collapse-106" role="tabpanel">
@@ -3236,7 +3242,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-107" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-107" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-107" data-bs-toggle="collapse" href="#exam-collapse-107" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-107" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-107" data-bs-toggle="collapse" href="#exam-collapse-107" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-107" class="collapse exam-timetable-collapse" id="exam-collapse-107" role="tabpanel">
@@ -3253,7 +3259,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-108" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-108" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-108" data-bs-toggle="collapse" href="#exam-collapse-108" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-108" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-108" data-bs-toggle="collapse" href="#exam-collapse-108" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-108" class="collapse exam-timetable-collapse" id="exam-collapse-108" role="tabpanel">
@@ -3264,7 +3270,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-109" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-109" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-109" data-bs-toggle="collapse" href="#exam-collapse-109" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-109" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-109" data-bs-toggle="collapse" href="#exam-collapse-109" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-109" class="collapse exam-timetable-collapse" id="exam-collapse-109" role="tabpanel">
@@ -3275,7 +3281,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-110" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-110" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-110" data-bs-toggle="collapse" href="#exam-collapse-110" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-110" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-13" data-bs-target="#exam-collapse-110" data-bs-toggle="collapse" href="#exam-collapse-110" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-110" class="collapse exam-timetable-collapse" id="exam-collapse-110" role="tabpanel">
@@ -3300,18 +3306,18 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-111" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-111" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-111" data-bs-toggle="collapse" href="#exam-collapse-111" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-111" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-111" data-bs-toggle="collapse" href="#exam-collapse-111" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-111" class="collapse exam-timetable-collapse" id="exam-collapse-111" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table SA - FY B.Voc Sem-II Regulation-2021</p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY B.Voc Sem-II Regulation-2021.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY B.Voc Sem-II Regulation-2021.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table SA - FY B.Voc Sem-II Regulation-2023 </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY B.Voc Sem-II Regulation-2023.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2025-26/Time Table SA - FY B.Voc Sem-II Regulation-2023.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table SA - FY B.Voc Sem-I Regulation-2021</p></div>
@@ -3327,7 +3333,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-112" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-112" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-112" data-bs-toggle="collapse" href="#exam-collapse-112" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-112" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-112" data-bs-toggle="collapse" href="#exam-collapse-112" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-112" class="collapse exam-timetable-collapse" id="exam-collapse-112" role="tabpanel">
@@ -3354,7 +3360,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-113" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-113" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-113" data-bs-toggle="collapse" href="#exam-collapse-113" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-113" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-113" data-bs-toggle="collapse" href="#exam-collapse-113" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-113" class="collapse exam-timetable-collapse" id="exam-collapse-113" role="tabpanel">
@@ -3383,7 +3389,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-114" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-114" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-114" data-bs-toggle="collapse" href="#exam-collapse-114" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-114" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-114" data-bs-toggle="collapse" href="#exam-collapse-114" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-114" class="collapse exam-timetable-collapse" id="exam-collapse-114" role="tabpanel">
@@ -3410,7 +3416,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-115" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-115" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-115" data-bs-toggle="collapse" href="#exam-collapse-115" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-115" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-115" data-bs-toggle="collapse" href="#exam-collapse-115" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-115" class="collapse exam-timetable-collapse" id="exam-collapse-115" role="tabpanel">
@@ -3437,7 +3443,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-116" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-116" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-116" data-bs-toggle="collapse" href="#exam-collapse-116" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-116" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-116" data-bs-toggle="collapse" href="#exam-collapse-116" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-116" class="collapse exam-timetable-collapse" id="exam-collapse-116" role="tabpanel">
@@ -3466,7 +3472,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-117" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-117" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-117" data-bs-toggle="collapse" href="#exam-collapse-117" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-117" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-117" data-bs-toggle="collapse" href="#exam-collapse-117" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-117" class="collapse exam-timetable-collapse" id="exam-collapse-117" role="tabpanel">
@@ -3485,7 +3491,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-118" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-118" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-118" data-bs-toggle="collapse" href="#exam-collapse-118" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-118" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-118" data-bs-toggle="collapse" href="#exam-collapse-118" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-118" class="collapse exam-timetable-collapse" id="exam-collapse-118" role="tabpanel">
@@ -3504,7 +3510,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-119" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-119" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-119" data-bs-toggle="collapse" href="#exam-collapse-119" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-119" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-14" data-bs-target="#exam-collapse-119" data-bs-toggle="collapse" href="#exam-collapse-119" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-119" class="collapse exam-timetable-collapse" id="exam-collapse-119" role="tabpanel">
@@ -3528,7 +3534,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-120" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-120" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-120" data-bs-toggle="collapse" href="#exam-collapse-120" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-120" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-120" data-bs-toggle="collapse" href="#exam-collapse-120" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-120" class="collapse exam-timetable-collapse" id="exam-collapse-120" role="tabpanel">
@@ -3555,7 +3561,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-121" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-121" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-121" data-bs-toggle="collapse" href="#exam-collapse-121" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-121" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-121" data-bs-toggle="collapse" href="#exam-collapse-121" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-121" class="collapse exam-timetable-collapse" id="exam-collapse-121" role="tabpanel">
@@ -3582,7 +3588,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-122" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-122" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-122" data-bs-toggle="collapse" href="#exam-collapse-122" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-122" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-122" data-bs-toggle="collapse" href="#exam-collapse-122" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-122" class="collapse exam-timetable-collapse" id="exam-collapse-122" role="tabpanel">
@@ -3603,7 +3609,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-123" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-123" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-123" data-bs-toggle="collapse" href="#exam-collapse-123" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-123" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-123" data-bs-toggle="collapse" href="#exam-collapse-123" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-123" class="collapse exam-timetable-collapse" id="exam-collapse-123" role="tabpanel">
@@ -3630,7 +3636,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-124" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-124" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-124" data-bs-toggle="collapse" href="#exam-collapse-124" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-124" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-124" data-bs-toggle="collapse" href="#exam-collapse-124" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-124" class="collapse exam-timetable-collapse" id="exam-collapse-124" role="tabpanel">
@@ -3657,7 +3663,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-125" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-125" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-125" data-bs-toggle="collapse" href="#exam-collapse-125" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-125" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-125" data-bs-toggle="collapse" href="#exam-collapse-125" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-125" class="collapse exam-timetable-collapse" id="exam-collapse-125" role="tabpanel">
@@ -3678,7 +3684,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-126" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-126" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-126" data-bs-toggle="collapse" href="#exam-collapse-126" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-126" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-126" data-bs-toggle="collapse" href="#exam-collapse-126" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-126" class="collapse exam-timetable-collapse" id="exam-collapse-126" role="tabpanel">
@@ -3697,7 +3703,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-127" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-127" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-127" data-bs-toggle="collapse" href="#exam-collapse-127" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-127" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-127" data-bs-toggle="collapse" href="#exam-collapse-127" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-127" class="collapse exam-timetable-collapse" id="exam-collapse-127" role="tabpanel">
@@ -3716,7 +3722,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-128" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-128" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-128" data-bs-toggle="collapse" href="#exam-collapse-128" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-128" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-15" data-bs-target="#exam-collapse-128" data-bs-toggle="collapse" href="#exam-collapse-128" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-128" class="collapse exam-timetable-collapse" id="exam-collapse-128" role="tabpanel">
@@ -3736,7 +3742,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-129" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-129" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-16" data-bs-target="#exam-collapse-129" data-bs-toggle="collapse" href="#exam-collapse-129" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-129" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-16" data-bs-target="#exam-collapse-129" data-bs-toggle="collapse" href="#exam-collapse-129" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-129" class="collapse exam-timetable-collapse" id="exam-collapse-129" role="tabpanel">
@@ -3771,7 +3777,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-130" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-130" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-16" data-bs-target="#exam-collapse-130" data-bs-toggle="collapse" href="#exam-collapse-130" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-130" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-16" data-bs-target="#exam-collapse-130" data-bs-toggle="collapse" href="#exam-collapse-130" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-130" class="collapse exam-timetable-collapse" id="exam-collapse-130" role="tabpanel">
@@ -3794,7 +3800,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-131" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-131" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-16" data-bs-target="#exam-collapse-131" data-bs-toggle="collapse" href="#exam-collapse-131" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-131" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-16" data-bs-target="#exam-collapse-131" data-bs-toggle="collapse" href="#exam-collapse-131" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-131" class="collapse exam-timetable-collapse" id="exam-collapse-131" role="tabpanel">
@@ -3819,7 +3825,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-132" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-132" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-16" data-bs-target="#exam-collapse-132" data-bs-toggle="collapse" href="#exam-collapse-132" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-132" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-16" data-bs-target="#exam-collapse-132" data-bs-toggle="collapse" href="#exam-collapse-132" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-132" class="collapse exam-timetable-collapse" id="exam-collapse-132" role="tabpanel">
@@ -3830,7 +3836,7 @@
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE FY B.Voc Sem-II Pattern 2021  </p> </div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE FY B.Voc Sem-II Pattern 2021.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE FY B.Voc Sem-II Pattern 2021.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE FY B.Voc Sem-I Pattern 2023</p></div>
@@ -3838,7 +3844,7 @@
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE FY B.Voc Sem-II Pattern 2023 </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE FY B.Voc Sem-II Pattern 2023.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE FY B.Voc Sem-II Pattern 2023.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 </div>
 </div>
@@ -3846,7 +3852,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-133" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-133" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-16" data-bs-target="#exam-collapse-133" data-bs-toggle="collapse" href="#exam-collapse-133" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-133" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-16" data-bs-target="#exam-collapse-133" data-bs-toggle="collapse" href="#exam-collapse-133" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-133" class="collapse exam-timetable-collapse" id="exam-collapse-133" role="tabpanel">
@@ -3857,7 +3863,7 @@
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE SY B.Voc Sem-IV Pattern 2021  </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE SY B.Voc Sem-IV Pattern 2021.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE SY B.Voc Sem-IV Pattern 2021.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 </div>
 </div>
@@ -3865,7 +3871,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-134" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-134" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-16" data-bs-target="#exam-collapse-134" data-bs-toggle="collapse" href="#exam-collapse-134" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-134" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-16" data-bs-target="#exam-collapse-134" data-bs-toggle="collapse" href="#exam-collapse-134" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>T.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-134" class="collapse exam-timetable-collapse" id="exam-collapse-134" role="tabpanel">
@@ -3876,7 +3882,7 @@
 </div>
 <div class="col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
 <div class="col-sm-10 col-md-10 px-5"><p class="para1">Time Table RE-ETE TY B.Voc Sem-VI Pattern 2021 </p></div>
-<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE TY B.Voc Sem-VI Pattern 2021.PDF" style="color:#2a6496;" target="_blank">View</a></div> <div class="clearfix"></div>
+<div class="col-sm-2 col-md-2 px-5"><a class="btn-testm" href="https://www.pccoepune.com/pdf/timetable/2023-24/Time Table RE-ETE TY B.Voc Sem-VI Pattern 2021.PDF" target="_blank">View</a></div> <div class="clearfix"></div>
 </div>
 </div>
 </div>
@@ -3889,7 +3895,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-135" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-135" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-17" data-bs-target="#exam-collapse-135" data-bs-toggle="collapse" href="#exam-collapse-135" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-135" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-17" data-bs-target="#exam-collapse-135" data-bs-toggle="collapse" href="#exam-collapse-135" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-135" class="collapse exam-timetable-collapse" id="exam-collapse-135" role="tabpanel">
@@ -3908,7 +3914,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-136" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-136" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-17" data-bs-target="#exam-collapse-136" data-bs-toggle="collapse" href="#exam-collapse-136" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-136" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-17" data-bs-target="#exam-collapse-136" data-bs-toggle="collapse" href="#exam-collapse-136" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-136" class="collapse exam-timetable-collapse" id="exam-collapse-136" role="tabpanel">
@@ -3929,7 +3935,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-137" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-137" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-17" data-bs-target="#exam-collapse-137" data-bs-toggle="collapse" href="#exam-collapse-137" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-137" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-17" data-bs-target="#exam-collapse-137" data-bs-toggle="collapse" href="#exam-collapse-137" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-137" class="collapse exam-timetable-collapse" id="exam-collapse-137" role="tabpanel">
@@ -3948,7 +3954,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-138" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-138" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-17" data-bs-target="#exam-collapse-138" data-bs-toggle="collapse" href="#exam-collapse-138" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-138" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-17" data-bs-target="#exam-collapse-138" data-bs-toggle="collapse" href="#exam-collapse-138" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-138" class="collapse exam-timetable-collapse" id="exam-collapse-138" role="tabpanel">
@@ -3972,7 +3978,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-139" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-139" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-18" data-bs-target="#exam-collapse-139" data-bs-toggle="collapse" href="#exam-collapse-139" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-139" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-18" data-bs-target="#exam-collapse-139" data-bs-toggle="collapse" href="#exam-collapse-139" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-139" class="collapse exam-timetable-collapse" id="exam-collapse-139" role="tabpanel">
@@ -3987,7 +3993,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-140" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-140" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-18" data-bs-target="#exam-collapse-140" data-bs-toggle="collapse" href="#exam-collapse-140" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-140" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-18" data-bs-target="#exam-collapse-140" data-bs-toggle="collapse" href="#exam-collapse-140" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-140" class="collapse exam-timetable-collapse" id="exam-collapse-140" role="tabpanel">
@@ -4000,7 +4006,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-141" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-141" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-18" data-bs-target="#exam-collapse-141" data-bs-toggle="collapse" href="#exam-collapse-141" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-141" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-18" data-bs-target="#exam-collapse-141" data-bs-toggle="collapse" href="#exam-collapse-141" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>F.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-141" class="collapse exam-timetable-collapse" id="exam-collapse-141" role="tabpanel">
@@ -4019,7 +4025,7 @@
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-142" role="tab">
 <h4 class="panel-title">
-<a aria-controls="exam-collapse-142" aria-expanded="true" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-18" data-bs-target="#exam-collapse-142" data-bs-toggle="collapse" href="#exam-collapse-142" role="button" style="color:#333; font-size:18px;"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
+<a aria-controls="exam-collapse-142" aria-expanded="false" class="exam-timetable-toggle" data-bs-parent="#exam-accordion-18" data-bs-target="#exam-collapse-142" data-bs-toggle="collapse" href="#exam-collapse-142" role="button"><i aria-hidden="true" class="fa fa-chevron-right pull-right"></i> <strong>S.Y. B.Voc Time Table (All Branches)</strong></a>
 </h4>
 </div>
 <div aria-labelledby="exam-heading-142" class="collapse exam-timetable-collapse" id="exam-collapse-142" role="tabpanel">
