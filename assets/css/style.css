@@ -5416,6 +5416,18 @@ a:hover {
 .placement-testimonial-card h3 { margin: 0 0 0.2rem; color: var(--pccoe-navy-darkest); font-size: 0.98rem; font-weight: 700; }
 .placement-testimonial-role { margin: 0; color: var(--text-muted); font-size: 0.8rem; }
 .exam-schedule-card { overflow: hidden; }
+.about-intro-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 1.8rem;
+  align-items: center;
+}
+@media (max-width: 767.98px) {
+  .about-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+}
 .exam-quick-jump {
   display: flex;
   flex-wrap: wrap;
