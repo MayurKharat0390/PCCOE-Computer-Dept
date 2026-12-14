@@ -71,9 +71,11 @@ PCCOE-Computer-Dept/
 ├── academic-calender.html              # B.Tech and M.Tech academic calendars
 ├── stud-sat-index.html                 # Student satisfaction results
 ├── faculty.html                         # Faculty Directory with filterable grid, table view & bio modals
+├── elements.html                        # Live UI Elements & Design System Showcase
 ├── partials/
 │   ├── site-header.html              # Shared contact strip, brand header, and navigation
-│   └── site-footer.html              # Shared footer, search dialog, and back-to-top
+│   ├── site-footer.html              # Shared footer, search dialog, and back-to-top
+│   └── video-card.html               # Shared PCCOE Virtual Tour sidebar video card
 ├── assets/
 │   ├── css/
 │   │   └── style.css                    # Modular design system, transitions & responsive tokens
@@ -90,7 +92,15 @@ PCCOE-Computer-Dept/
 
 ## 🚀 Getting Started
 
-The site remains build-free. Shared header and footer markup live in `partials/`, while `assets/js/site-components.js` loads them on each page and marks the current navigation item. Edit those partials to update the global shell once. Page-specific sections use the shared card, grid, and profile classes in `assets/css/style.css`. Serve the folder with any standard static file server:
+The site remains build-free. Shared header, footer, and video card markup live in `partials/`, while `assets/js/site-components.js` loads `[data-pccoe-header]`, `[data-pccoe-footer]`, `[data-pccoe-video]`, and section navigation `[data-pccoe-sidebar]` on each page and marks the active link automatically. Edit those partials or `assets/css/style.css` to update the global shell once.
+
+### Reusable UI Conventions (see `elements.html`)
+- **Portrait Profile Card**: `.faculty-card.profile-card` (`.profile-photo-wrap`, `.profile-photo`, `.faculty-card-name`, `.faculty-card-desig`)
+- **PDF Download Card**: `.pdf-card` (`.pdf-card-left`, `.pdf-icon`, `.pdf-info`, `.pdf-title`, `.pdf-meta`, `.pdf-download-btn`)
+- **Image Sliders**: Bootstrap 5 `.carousel.slide` (`data-bs-ride="carousel"`) across internal pages; `.hero-slider` on `index.html`
+- **Directory JS Helpers**: `window.PCCOE_UI.bindAccordion(...)` and `window.PCCOE_UI.bindSearchFilter(...)` in `assets/js/main.js`
+
+Serve the folder with any standard static file server:
 
 ### Python 3
 ```bash

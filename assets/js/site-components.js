@@ -82,6 +82,81 @@
         { href: 'fdp-attended.html', label: 'FDP Attended', icon: 'fa-certificate' }
       ]
     },
+    academics: {
+      title: 'Academics',
+      icon: 'fa-graduation-cap',
+      items: [
+        { href: 'academic-coordinators-desk.html', label: 'Academic Coordinator Desk', icon: 'fa-user-tie' },
+        { href: 'B-tech-comp.html', label: 'B.Tech Computer Engineering', icon: 'fa-laptop-code' },
+        { href: 'm-tech-about.html', label: 'M.Tech Computer Engineering', icon: 'fa-microchip' },
+        { href: 'phd-Coordinators-desk.html', label: 'PhD', icon: 'fa-user-graduate' },
+        { href: 'co-teaching.html', label: 'Co-Teaching', icon: 'fa-chalkboard-user' },
+        { href: 'infrastructure.html', label: 'Infrastructure', icon: 'fa-building' }
+      ]
+    },
+    mtech: {
+      title: 'M.Tech Computer Engineering',
+      icon: 'fa-microchip',
+      items: [
+        { href: 'm-tech-Coordinators-desk.html', label: "Coordinator's Desk", icon: 'fa-user-tie' },
+        { href: 'm-tech-about.html', label: 'About M.Tech. Computer', icon: 'fa-circle-info', badge: 'PG' },
+        { href: 'm-tech-faculty.html', label: 'Faculty & Staff', icon: 'fa-users' },
+        { href: 'm-tech-academic.html', label: 'Academics', icon: 'fa-book-open' },
+        { href: 'm-tech-research-dev.html', label: 'Research And Development', icon: 'fa-flask' },
+        { href: 'm-tech-industry.html', label: 'Industry Institute Interaction', icon: 'fa-handshake' },
+        { href: 'm-tech-activitie.html', label: 'Activities', icon: 'fa-calendar-days' },
+        { href: 'm-tech-alumini.html', label: 'Alumni', icon: 'fa-user-graduate' }
+      ]
+    },
+    research: {
+      title: 'Research',
+      icon: 'fa-flask',
+      items: [
+        { href: 'research-area-sigs.html', label: 'Research Coordinator Desk', icon: 'fa-user-tie' },
+        { href: 'publication.html', label: 'Publication', icon: 'fa-book' },
+        { href: 'intellectual-property-rights.html', label: 'Intellectual Property Rights', icon: 'fa-lightbulb' },
+        { href: 'research-funding.html', label: 'Research Funding', icon: 'fa-coins' },
+        { href: 'consultancy-sponsored-projects.html', label: 'Consultancy / Sponsored Projects', icon: 'fa-briefcase' }
+      ]
+    },
+    student: {
+      title: 'Student Corner',
+      icon: 'fa-user-graduate',
+      items: [
+        { href: 'syllabus.html', label: 'Syllabus', icon: 'fa-book-open' },
+        { href: 'timetable-examinations.html', label: 'Examination', icon: 'fa-file-lines' },
+        { href: 'timetable.html', label: 'Timetable', icon: 'fa-calendar-week' },
+        { href: 'academic-calender.html', label: 'Academic Calendar', icon: 'fa-calendar-days' },
+        { href: 'stud-sat-index.html', label: 'Student Satisfaction Index', icon: 'fa-chart-line' }
+      ]
+    },
+    industry: {
+      title: 'Industry Interaction',
+      icon: 'fa-handshake',
+      items: [
+        { href: 'iii-coordinator.html', label: 'III Coordinator', icon: 'fa-user-tie' },
+        { href: 'placements.html', label: 'Placements', icon: 'fa-briefcase' },
+        { href: 'top-placement.html', label: 'Top Placements 2026', icon: 'fa-award' },
+        { href: 'internships.html', label: 'Internships', icon: 'fa-laptop-code' },
+        { href: 'mou.html', label: 'Industry Association', icon: 'fa-building' },
+        { href: 'industrial.html', label: 'Industrial Visits', icon: 'fa-industry' },
+        { href: 'alumni.html', label: 'Alumni', icon: 'fa-user-graduate' }
+      ]
+    },
+    sdw: {
+      title: 'SDW',
+      icon: 'fa-people-group',
+      items: [
+        { href: 'sdw-coordinators-desk.html', label: 'SDW Coordinator\u2019s Desk', icon: 'fa-user-tie' },
+        { href: 'sdw-chapters.html', label: 'Professional Student Chapters', icon: 'fa-users' },
+        { href: 'sdw-higher-studies.html', label: 'Higher Studies', icon: 'fa-graduation-cap' },
+        { href: 'sdw-student-activities.html', label: 'Co-Curricular Activities', icon: 'fa-trophy' },
+        { href: 'sdw-extra-curricular-activities.html', label: 'Extra Curricular Activities', icon: 'fa-masks-theater' },
+        { href: 'sdw-isr-nss-cell.html', label: 'NSS-ISR Cell', icon: 'fa-hand-holding-heart' },
+        { href: 'sdw-student-welfare.html', label: 'Student Welfare', icon: 'fa-heart' },
+        { href: 'sdw-magazines.html', label: 'Magazines', icon: 'fa-newspaper' }
+      ]
+    },
     achievements: {
       title: 'Achievements',
       icon: 'fa-trophy',
