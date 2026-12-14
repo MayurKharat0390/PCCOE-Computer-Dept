@@ -102,8 +102,14 @@
 
         <div style="padding: 1rem 0 0 0;">
           <!-- Live Search Bar for DAB Members -->
-          <input type="text" id="dabMemberSearch" class="bos-search-box"
-            placeholder="Search DAB member by name, role, designation, or organization (e.g. Infosys, COEP, Sonali Patil, Capgemini)...">
+          <div class="input-group mb-3 shadow-sm" role="search">
+            <span class="input-group-text bg-white border-end-0 text-muted">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </span>
+            <input type="search" id="dabMemberSearch" class="form-control border-start-0 ps-0"
+              aria-label="Search DAB member by name, role, designation, or organization"
+              placeholder="Search DAB member by name, role, designation, or organization (e.g. Infosys, COEP, Sonali Patil, Capgemini)...">
+          </div>
 
           <div class="dab-table-wrap">
             <table class="dab-table" id="dabCommitteeTable" cellpadding="0" cellspacing="0">

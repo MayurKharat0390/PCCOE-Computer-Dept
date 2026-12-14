@@ -114,8 +114,14 @@
           </p>
 
           <!-- Live Search Box -->
-          <input type="text" id="bosMemberSearch" class="bos-search-box"
-            placeholder="Search BOS member by name, category, or role...">
+          <div class="input-group mb-3 shadow-sm" role="search">
+            <span class="input-group-text bg-white border-end-0 text-muted">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </span>
+            <input type="search" id="bosMemberSearch" class="form-control border-start-0 ps-0"
+              aria-label="Search BOS member by name, category, or role"
+              placeholder="Search BOS member by name, category, or role...">
+          </div>
 
           <div class="bos-table-wrap">
             <table class="bos-table" id="bosCommitteeTable">

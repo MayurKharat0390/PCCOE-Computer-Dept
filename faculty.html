@@ -113,13 +113,13 @@
 </h6>
 <div class="card-body p-4">
 <!-- Search Input (legacy id="myinput") -->
-<div class="input-group mb-3 shadow-sm">
+<div class="input-group mb-3 shadow-sm" role="search">
 <span class="input-group-text bg-white border-end-0 text-muted">
-<i class="fa-solid fa-magnifying-glass"></i>
+<i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
 </span>
-<input class="form-control border-start-0 ps-0" id="myinput" placeholder="Search Faculty by Name, Area of Interest, or Role..." type="text"/>
-<button class="btn btn-outline-secondary border-start-0" id="clearFacultySearch" style="display: none;" type="button">
-<i class="fa-solid fa-xmark"></i>
+<input aria-label="Search Faculty by Name, Area of Interest, or Role" class="form-control border-start-0 ps-0" id="myinput" placeholder="Search Faculty by Name, Area of Interest, or Role..." type="search"/>
+<button aria-label="Clear search" class="btn btn-outline-secondary border-start-0" id="clearFacultySearch" style="display: none;" type="button">
+<i class="fa-solid fa-xmark" aria-hidden="true"></i>
 </button>
 </div>
 <!-- Category Filter Pills & View Switcher Bar -->
