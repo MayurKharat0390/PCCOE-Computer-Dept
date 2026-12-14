@@ -13,7 +13,6 @@ function initPortalInteractions() {
   initCounters();
   initMobileNav();
   initBackToTop();
-  initSearchModal();
   initAccessibility();
   initImageFallbacks();
   initPageTransitions();
@@ -346,95 +345,7 @@ function initBackToTop() {
 }
 
 /* ==========================================================================
-   7. QUICK SEARCH MODAL
-   ========================================================================== */
-function initSearchModal() {
-  const searchTriggers = document.querySelectorAll('.trigger-search-modal');
-  const modal = document.getElementById('searchModal');
-  const closeBtn = document.querySelector('#searchModal .modal-close-btn');
-  const searchInput = document.getElementById('siteSearchInput');
-  const resultsContainer = document.getElementById('searchResults');
-
-  if (!modal) return;
-
-  const searchableData = [
-    { title: 'Faculty Directory & Academic Mentors', cat: 'People', url: 'faculty.html', desc: 'Distinguished doctorates, professors & researchers in Computer Engineering at PCCOE.' },
-    { title: "HOD's Desk - Dr. Sonali Patil", cat: 'About Us', url: 'hod-desk.html', desc: 'Message from Head of the Department on academic excellence & research vision.' },
-    { title: 'About Department of Computer Engineering', cat: 'About Us', url: 'about.html', desc: 'Department overview, Vision, Mission, PEOs, POs, and PSOs.' },
-    { title: 'Board of Studies (BOS)', cat: 'About Us', url: 'bos.html', desc: 'Curriculum governance committee and Minutes of Meeting (MoM) records.' },
-    { title: 'Department Advisory Board (DAB)', cat: 'About Us', url: 'dab.html', desc: '16-member advisory council shaping strategic direction and industry alignment.' },
-    { title: 'B.Tech in Computer Engineering', cat: 'Academics', url: 'B-tech-comp.html', desc: '4-Year Undergraduate Program with intake of 240 students, NBA Tier-1 accredited.' },
-    { title: 'M.Tech in Computer Engineering', cat: 'Academics', url: 'm-tech-about.html', desc: '2-Year PG Program with intake of 18, specializing in AI, Data Science & Advanced Computing.' },
-    { title: 'Ph.D. Research Center', cat: 'Research', url: 'phd-Coordinators-desk.html', desc: 'Recognized Research Center under Savitribai Phule Pune University.' },
-    { title: 'Placements & Highest Package', cat: 'Industry', url: 'placements.html', desc: 'Over 90% placement rate, ₹61 LPA top package, Tier-1 MNC recruiters.' },
-    { title: 'ACM & ACM-W Student Chapters', cat: 'Student Corner', url: 'sdw-chapters.html', desc: 'Best Outstanding Website & Community Service award-winning chapters.' },
-    { title: 'Syllabus & Course Structure', cat: 'Student Corner', url: 'syllabus.html', desc: 'Updated Autonomous SPPU Curriculum for FY, SY, TY, Final Year B.Tech.' },
-    { title: 'Admission Enquiry 2026-27', cat: 'Admissions', url: 'https://forms.zohopublic.in/dmteampcco1/form/PCETForm/formperma/tYvqjs2MVyQV3phz1vyaomCABN2zsmOV12BKDcKD3ck', desc: 'Apply online for B.Tech, M.Tech and International admissions.' },
-    { title: 'Virtual Campus Tour', cat: 'Campus', url: 'https://youtu.be/FKXRu9yoPh4?si=AE0EdyGJeF9-SLi-', desc: 'Take a virtual 360 walk through PCCOE campus, labs, library & computing facilities.' }
-  ];
-
-  function openSearch() {
-    modal.classList.add('active');
-    setTimeout(() => searchInput && searchInput.focus(), 100);
-    renderResults(searchableData.slice(0, 5));
-  }
-
-  function closeSearch() {
-    modal.classList.remove('active');
-  }
-
-  searchTriggers.forEach(btn => btn.addEventListener('click', openSearch));
-  if (closeBtn) closeBtn.addEventListener('click', closeSearch);
-
-  modal.addEventListener('click', (e) => {
-    if (e.target === modal) closeSearch();
-  });
-
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && modal.classList.contains('active')) closeSearch();
-    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
-      e.preventDefault();
-      openSearch();
-    }
-  });
-
-  if (searchInput) {
-    searchInput.addEventListener('input', (e) => {
-      const q = e.target.value.toLowerCase().trim();
-      if (!q) {
-        renderResults(searchableData.slice(0, 5));
-        return;
-      }
-      const filtered = searchableData.filter(item => 
-        item.title.toLowerCase().includes(q) || 
-        item.cat.toLowerCase().includes(q) || 
-        item.desc.toLowerCase().includes(q)
-      );
-      renderResults(filtered);
-    });
-  }
-
-  function renderResults(list) {
-    if (!resultsContainer) return;
-    if (!list.length) {
-      resultsContainer.innerHTML = '<p style="text-align:center;color:#64748b;padding:20px;">No matching results found. Try another query.</p>';
-      return;
-    }
-    resultsContainer.innerHTML = list.map(item => `
-      <div style="padding:12px;border-bottom:1px solid #f1f5f9;display:flex;justify-content:space-between;align-items:center;transition:background 0.2s;" onmouseover="this.style.background='#fdfaf0'" onmouseout="this.style.background='transparent'">
-        <div>
-          <span style="font-size:0.7rem;font-weight:800;color:#071c33;background:#fef7e7;border:1px solid #d4af37;padding:2px 8px;border-radius:4px;text-transform:uppercase;">${item.cat}</span>
-          <h5 style="margin:4px 0 2px;font-size:0.95rem;font-weight:700;"><a href="${item.url}" target="_blank" style="color:#071c33;">${item.title}</a></h5>
-          <p style="font-size:0.785rem;color:#64748b;margin:0;">${item.desc}</p>
-        </div>
-        <a href="${item.url}" target="_blank" style="font-size:0.8rem;color:#071c33;font-weight:700;white-space:nowrap;padding:4px 12px;background:#fef7e7;border:1px solid #d4af37;border-radius:4px;">Visit &rarr;</a>
-      </div>
-    `).join('');
-  }
-}
-
-/* ==========================================================================
-   8. ACCESSIBILITY CONTROLS
+   7. ACCESSIBILITY CONTROLS
    ========================================================================== */
 function initAccessibility() {
   const fontInc = document.getElementById('fontIncrease');
