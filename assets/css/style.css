@@ -5492,3 +5492,79 @@ a:hover {
 @media (max-width: 767.98px) {
   .profile-card { max-width: 360px; margin: 0 auto; }
 }
+
+/* ==========================================================================
+   UNIFIED PORTAL TABLE DESIGN SYSTEM (Consistent across all pages)
+   ========================================================================== */
+main table.table,
+main .bos-table,
+main .dab-table,
+main .infra-table,
+main .placement-table,
+main .ssi-table,
+main .syllabus-batch-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  background: #ffffff;
+  border: 1px solid #d6e2f0;
+  margin-bottom: 0;
+}
+
+main table.table thead th,
+main .bos-table thead th,
+main .dab-table thead th,
+main .infra-table thead th,
+main .placement-table thead th,
+main .ssi-table thead th,
+main .syllabus-batch-table thead th {
+  background: var(--pccoe-navy) !important;
+  color: #ffffff !important;
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 0.72rem 0.9rem;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+  vertical-align: middle;
+}
+
+main table.table th,
+main table.table td,
+main .bos-table th,
+main .bos-table td,
+main .dab-table th,
+main .dab-table td,
+main .infra-table th,
+main .infra-table td,
+main .placement-table th,
+main .placement-table td,
+main .ssi-table th,
+main .ssi-table td,
+main .syllabus-batch-table th,
+main .syllabus-batch-table td {
+  padding: 0.65rem 0.9rem;
+  border-color: #d6e2f0;
+  vertical-align: middle;
+  line-height: 1.45;
+}
+
+main table.table tbody tr:nth-child(even),
+main .bos-table tbody tr:nth-child(even),
+main .dab-table tbody tr:nth-child(even),
+main .infra-table tbody tr:nth-child(even),
+main .placement-table tbody tr:nth-child(even),
+main .ssi-table tbody tr:nth-child(even),
+main .syllabus-batch-table tbody tr:nth-child(even) {
+  background-color: #f8fbff;
+}
+
+main table.table tbody tr:hover,
+main .bos-table tbody tr:hover,
+main .dab-table tbody tr:hover,
+main .infra-table tbody tr:hover,
+main .placement-table tbody tr:hover,
+main .ssi-table tbody tr:hover,
+main .syllabus-batch-table tbody tr:hover {
+  background-color: #eef6fd;
+}
