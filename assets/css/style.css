@@ -95,7 +95,11 @@ body {
   background-color: var(--bg-page);
   color: var(--text-main);
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+[data-pccoe-header] {
+  display: contents;
 }
 
 img {
@@ -950,7 +954,8 @@ button {
   flex-direction: column;
   gap: 1.5rem;
   position: sticky;
-  top: 70px;
+  top: 75px;
+  align-self: flex-start;
 }
 
 .sidebar-card {
@@ -2048,6 +2053,7 @@ button {
 .internal-sidebar {
   position: sticky;
   top: 75px;
+  align-self: flex-start;
   background: #ffffff;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-light);
