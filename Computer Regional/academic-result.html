@@ -87,7 +87,7 @@
               <span class="content-card-badge">Semester-wise</span>
             </div>
             <div class="p-4">
-              <ul class="nav nav-pills mb-4" id="results-year-tab" role="tablist"></ul>
+              <ul class="nav nav-pills gap-2 mb-4" id="results-year-tab" role="tablist"></ul>
               <div class="tab-content" id="results-year-tab-content">
                 <div class="text-muted small py-3">Loading academic results...</div>
               </div>
@@ -290,7 +290,7 @@
             tabItem.setAttribute('role', 'presentation');
 
             const tabButton = document.createElement('button');
-            tabButton.className = `nav-link${yearIndex === 0 ? ' active' : ''}`;
+            tabButton.className = `nav-link border${yearIndex === 0 ? ' active' : ''}`;
             tabButton.id = `pills-${safeYearId}-tab`;
             tabButton.setAttribute('data-bs-toggle', 'pill');
             tabButton.setAttribute('data-bs-target', `#pills-${safeYearId}`);
