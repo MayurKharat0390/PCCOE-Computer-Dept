@@ -14,7 +14,7 @@
   <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+  <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
@@ -54,7 +54,7 @@
 
           <div class="ticker-item">
             <span class="ticker-tag">Workshop</span>
-            <a href="https://compregional.pccoepune.com/pdf/One-Day-State-Level-Workshop-under-SPPU-Quality-Improvement-Programme.pdf"
+            <a href="assets/pdf/One-Day-State-Level-Workshop-under-SPPU-Quality-Improvement-Programme.pdf"
               target="_blank" rel="noopener noreferrer">
               <strong>One-Day State-Level Workshop under SPPU Quality Improvement Programme (QIP)</strong> &rarr;
             </a>
@@ -62,7 +62,7 @@
 
           <div class="ticker-item">
             <span class="ticker-tag">Celebration</span>
-            <a href="https://compregional.pccoepune.com/pdf/Marathi-Bhasha-Gourav-Diwas-Granth-Dindi.pdf"
+            <a href="assets/pdf/Marathi-Bhasha-Gourav-Diwas-Granth-Dindi.pdf"
               target="_blank" rel="noopener noreferrer">
               <strong>Marathi Bhasha Gourav Diwas &ndash; 27 Feb 2026 Celebration: Granth Dindi.</strong> &rarr;
             </a>
@@ -70,7 +70,7 @@
 
           <div class="ticker-item">
             <span class="ticker-tag">FDP</span>
-            <a href="https://compregional.pccoepune.com/pdf/FDP-on-Pedagogies-for-Engaged-Minds-AI-Driven-Active-Learning-Tool-for-Dynamic-Student-Engagement-in-Higher-Education.pdf"
+            <a href="assets/pdf/FDP-on-Pedagogies-for-Engaged-Minds-AI-Driven-Active-Learning-Tool-for-Dynamic-Student-Engagement-in-Higher-Education.pdf"
               target="_blank" rel="noopener noreferrer">
               <strong>FDP on Pedagogies for Engaged Minds: AI-Driven Active Learning Tool for Dynamic Student Engagement in Higher Education</strong> &rarr;
             </a>
@@ -89,17 +89,17 @@
       <div class="hero-slider">
 
         <div class="slide-item active">
-          <img src="https://compregional.pccoepune.com/images/slider/granthdindi-slider.jpeg"
+          <img src="assets/images/slider/granthdindi-slider.webp"
             alt="Marathi Bhasha Gourav Diwas Granth Dindi" class="broad-slide-img">
         </div>
 
         <div class="slide-item">
-          <img src="https://compregional.pccoepune.com/images/slider/slider-latest-01.jpeg"
+          <img src="assets/images/slider/slider-latest-01-converted.webp"
             alt="Computer Engineering (Regional Language) Department" class="broad-slide-img">
         </div>
 
         <div class="slide-item">
-          <img src="https://compregional.pccoepune.com/images/slider/1st-maha-rl-slider.jpg"
+          <img src="assets/images/slider/1st-maha-rl-slider.webp"
             alt="1st in Maharashtra Regional Language Computer Engineering" class="broad-slide-img">
         </div>
 
@@ -174,7 +174,7 @@
             <div class="p-4 text-center d-flex flex-column align-items-center justify-content-between">
               <div class="mb-3">
                 <div class="profile-photo-wrap mx-auto mb-3">
-                  <img src="https://compregional.pccoepune.com/images/g-b-sambare.jpg" alt="Dr. G. B. Sambare"
+                  <img src="assets/images/faculty/g-b-sambare.webp" alt="Dr. G. B. Sambare"
                     class="profile-photo">
                 </div>
                 <h5 class="fw-bold mb-1" style="color: var(--pccoe-navy-darkest);">Dr. G. B. Sambare</h5>
@@ -209,7 +209,7 @@
                   <a href="about-department.php" class="btn btn-outline-primary btn-sm">Explore</a>
                 </li>
                 <li class="list-group-item px-0 py-3">
-                  <a href="https://compregional.pccoepune.com/pdf/One-Day-State-Level-Workshop-under-SPPU-Quality-Improvement-Programme.pdf"
+                  <a href="assets/pdf/One-Day-State-Level-Workshop-under-SPPU-Quality-Improvement-Programme.pdf"
                     target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -222,7 +222,7 @@
                   </a>
                 </li>
                 <li class="list-group-item px-0 py-3">
-                  <a href="https://compregional.pccoepune.com/pdf/Marathi-Bhasha-Gourav-Diwas-Granth-Dindi.pdf"
+                  <a href="assets/pdf/Marathi-Bhasha-Gourav-Diwas-Granth-Dindi.pdf"
                     target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -250,8 +250,9 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
     crossorigin="anonymous"></script>
-  <script src="../assets/js/site-components.js"></script>
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 
 </html>
+

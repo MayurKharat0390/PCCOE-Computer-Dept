@@ -8,13 +8,13 @@
     <meta name="description" content="Meet Dr. Rachana Patil, Research Coordinator at PCCOE Computer Engineering. Explore research opportunities, publications, patents & innovative projects. NBA & NAAC accredited.">
     <meta name="keywords" content="research coordinator, computer engineering research, Dr. Rachana Patil, research opportunities, faculty research, NBA accredited, NAAC accredited">
     <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
-    <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
     <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -55,7 +55,7 @@
                                 <div class="col-md-4 col-lg-3">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/faculty/dr-rachana-patil.jpg"
+                                            <img src="assets/images/faculty/dr-rachana-patil.webp"
                                                 alt="Dr. Rachana Patil" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Dr. Rachana Patil</h3>
@@ -80,7 +80,8 @@
 
     <?php require __DIR__ . '/partials/site-footer.php'; ?>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
-    <script src="../assets/js/site-components.js"></script>
-    <script src="../assets/js/main.js"></script>
+    <script src="assets/js/site-components.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
+

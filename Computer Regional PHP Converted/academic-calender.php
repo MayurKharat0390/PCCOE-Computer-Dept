@@ -14,7 +14,7 @@
   <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+  <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
@@ -85,7 +85,7 @@
             <div class="p-4">
               <div class="row g-3">
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/academic-calender/Academic-Calendar-2026-27-SEM-I.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/academic-calender/Academic-Calendar-2026-27-SEM-I.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -97,7 +97,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/academic-calender/Academic%20Calendar%20for%20SY,TY,Final%20Year%20B.Tech.,SY%20M.Tech.,SY%20MCA%20and%20SY,TY%20B.Voc%20(Academic%20Year%202025-26)Semester%20-II%20(1).pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/academic-calender/Academic%20Calendar%20for%20SY,TY,Final%20Year%20B.Tech.,SY%20M.Tech.,SY%20MCA%20and%20SY,TY%20B.Voc%20(Academic%20Year%202025-26)Semester%20-II%20(1).pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -109,7 +109,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/academic-calender/Academic-Calendar-2025-26-SEM-I.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/academic-calender/Academic-Calendar-2025-26-SEM-I.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -121,7 +121,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/academic-calender/Academic%20Calendar%20for%20SY,TY,Final%20Year%20B.tech,and%20SY,TY,B.Voc%20Programs%20(Academic%20Year%202024-25)%20Semester%20-I.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/academic-calender/Academic%20Calendar%20for%20SY,TY,Final%20Year%20B.tech,and%20SY,TY,B.Voc%20Programs%20(Academic%20Year%202024-25)%20Semester%20-I.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -133,7 +133,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/academic-calender/Academic%20Calendar%20for%20FY%20B.Tech.,FY%20M.Tech.,FY%20MCA%20and%20FY%20b.Voc%209Academic%20Year%202024-250%20Semester%20-II.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/academic-calender/Academic%20Calendar%20for%20FY%20B.Tech.,FY%20M.Tech.,FY%20MCA%20and%20FY%20b.Voc%209Academic%20Year%202024-250%20Semester%20-II.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -159,7 +159,7 @@
             <div class="p-4">
               <div class="row g-3">
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/academic-calender/Event-Calendar-for-Department-2026-27-SEM-I.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/academic-calender/Event-Calendar-for-Department-2026-27-SEM-I.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -171,7 +171,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/academic-calender/ACAD-06%20Event%20Calendar_0001.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/academic-calender/ACAD-06%20Event%20Calendar_0001.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -183,7 +183,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/academic-calender/Event-Calendar-for-Department-2025-26-SEM-I.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/academic-calender/Event-Calendar-for-Department-2025-26-SEM-I.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -195,7 +195,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/academic-calender/Event%20calender%20of%20the%20Department%20(SY,TY%20and%20B.Tech).pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/academic-calender/Event%20calender%20of%20the%20Department%20(SY,TY%20and%20B.Tech).pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -207,7 +207,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/academic-calender/Event%20Calendar%20Sem%20II%20updated_2025-25.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/academic-calender/Event%20Calendar%20Sem%20II%20updated_2025-25.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -234,8 +234,9 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
     crossorigin="anonymous"></script>
-  <script src="../assets/js/site-components.js"></script>
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 
 </html>
+

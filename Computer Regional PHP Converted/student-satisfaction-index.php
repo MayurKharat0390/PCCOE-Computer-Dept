@@ -8,13 +8,13 @@
     <meta name="description" content="View student feedback and satisfaction metrics for Computer Engineering (Regional) at PCCOE. NAAC 'A' Grade accredited program with high student ratings.">
     <meta name="keywords" content="student satisfaction index, student feedback, NAAC accreditation, NBA accreditation, academic quality, PCCOE computer engineering, student testimonials">
     <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
-    <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
     <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -62,10 +62,10 @@
                             <div class="tab-pane fade show active" id="pills-2025-26" role="tabpanel" aria-labelledby="pills-2025-26-tab">
                                 <div class="d-flex flex-column gap-4">
                                     <div class="text-center">
-                                        <img src="https://compregional.pccoepune.com/images/student-satisfaction-index-2025-26-sem-II.png" alt="Student Satisfaction 2025-26 Sem II" class="img-fluid rounded border shadow-sm">
+                                        <img src="assets/images/student-satisfaction-index/2025-26/semester-2/student-satisfaction-index-2025-26-sem-II.webp" alt="Student Satisfaction 2025-26 Sem II" class="img-fluid rounded border shadow-sm">
                                     </div>
                                     <div class="text-center">
-                                        <img src="https://compregional.pccoepune.com/images/student-satisfaction-index-2025-26-sem-I.png" alt="Student Satisfaction 2025-26 Sem I" class="img-fluid rounded border shadow-sm">
+                                        <img src="assets/images/student-satisfaction-index/2025-26/semester-1/student-satisfaction-index-2025-26-sem-I.webp" alt="Student Satisfaction 2025-26 Sem I" class="img-fluid rounded border shadow-sm">
                                     </div>
                                 </div>
                             </div>
@@ -73,10 +73,10 @@
                             <div class="tab-pane fade" id="pills-2024-25" role="tabpanel" aria-labelledby="pills-2024-25-tab">
                                 <div class="d-flex flex-column gap-4">
                                     <div class="text-center">
-                                        <img src="https://compregional.pccoepune.com/images/student-satisfaction-index-2024-25-sem-2.jpg" alt="Student Satisfaction 2024-25 Sem II" class="img-fluid rounded border shadow-sm">
+                                        <img src="assets/images/student-satisfaction-index/2024-25/semester-2/student-satisfaction-index-2024-25-sem-2.webp" alt="Student Satisfaction 2024-25 Sem II" class="img-fluid rounded border shadow-sm">
                                     </div>
                                     <div class="text-center">
-                                        <img src="https://compregional.pccoepune.com/images/student-satisfaction-index-2024-25-sem-I.jpg" alt="Student Satisfaction 2024-25 Sem I" class="img-fluid rounded border shadow-sm">
+                                        <img src="assets/images/student-satisfaction-index/2024-25/semester-1/student-satisfaction-index-2024-25-sem-I.webp" alt="Student Satisfaction 2024-25 Sem I" class="img-fluid rounded border shadow-sm">
                                     </div>
                                 </div>
                             </div>
@@ -84,10 +84,10 @@
                             <div class="tab-pane fade" id="pills-2023-24" role="tabpanel" aria-labelledby="pills-2023-24-tab">
                                 <div class="d-flex flex-column gap-4">
                                     <div class="text-center">
-                                        <img src="https://compregional.pccoepune.com/images/student-satisfaction-graph-sem-1.JPG" alt="Student Satisfaction 2023-24 Sem I" class="img-fluid rounded border shadow-sm">
+                                        <img src="assets/images/student-satisfaction-index/2023-24/semester-1/student-satisfaction-graph-sem-1.webp" alt="Student Satisfaction 2023-24 Sem I" class="img-fluid rounded border shadow-sm">
                                     </div>
                                     <div class="text-center">
-                                        <img src="https://compregional.pccoepune.com/images/student-satisfaction-graph-sem-2.JPG" alt="Student Satisfaction 2023-24 Sem II" class="img-fluid rounded border shadow-sm">
+                                        <img src="assets/images/student-satisfaction-index/2023-24/semester-2/student-satisfaction-graph-sem-2.webp" alt="Student Satisfaction 2023-24 Sem II" class="img-fluid rounded border shadow-sm">
                                     </div>
                                 </div>
                             </div>
@@ -100,7 +100,8 @@
 
     <?php require __DIR__ . '/partials/site-footer.php'; ?>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
-    <script src="../assets/js/site-components.js"></script>
-    <script src="../assets/js/main.js"></script>
+    <script src="assets/js/site-components.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
+

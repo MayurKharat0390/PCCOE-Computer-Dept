@@ -8,13 +8,13 @@
     <meta name="description" content="Review staff satisfaction initiatives, faculty feedback mechanisms, and quality improvement measures adopted by the Computer Engineering Department.">
     <meta name="keywords" content="staff satisfaction index, faculty feedback, quality improvement, staff welfare, PCCOE Pune">
     <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
-    <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
     <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -60,18 +60,18 @@
                                 <div class="d-flex flex-column gap-4">
                                     <div class="text-center">
                                         <h5 class="fw-bold text-primary mb-3">Staff Satisfaction Index 2025-26 SEM - II</h5>
-                                        <img src="https://compregional.pccoepune.com/images/staff-satisfaction-index-2025-26-sem-2.png" alt="Staff Satisfaction 2025-26 Sem II" class="img-fluid rounded border shadow-sm">
+                                        <img src="assets/images/staff-satisfaction-index/2025-26/semester-2/staff-satisfaction-index-2025-26-sem-2.webp" alt="Staff Satisfaction 2025-26 Sem II" class="img-fluid rounded border shadow-sm">
                                     </div>
                                     <div class="text-center">
                                         <h5 class="fw-bold text-primary mb-3">Staff Satisfaction Index 2025-26 SEM - I</h5>
-                                        <img src="https://compregional.pccoepune.com/images/staff-satisfaction-index-2025-26-sem-1.png" alt="Staff Satisfaction 2025-26 Sem I" class="img-fluid rounded border shadow-sm">
+                                        <img src="assets/images/staff-satisfaction-index/2025-26/semester-1/staff-satisfaction-index-2025-26-sem-1.webp" alt="Staff Satisfaction 2025-26 Sem I" class="img-fluid rounded border shadow-sm">
                                     </div>
                                 </div>
                             </div>
 
                             <div class="tab-pane fade" id="pills-2024-25" role="tabpanel" aria-labelledby="pills-2024-25-tab">
                                 <div class="text-center">
-                                    <img src="https://compregional.pccoepune.com/images/staff-satisfaction-index-2024-25-sem-2.png" alt="Staff Satisfaction 2024-25 Sem II" class="img-fluid rounded border shadow-sm">
+                                    <img src="assets/images/staff-satisfaction-index/2024-25/semester-2/staff-satisfaction-index-2024-25-sem-2.webp" alt="Staff Satisfaction 2024-25 Sem II" class="img-fluid rounded border shadow-sm">
                                 </div>
                             </div>
                         </div>
@@ -83,7 +83,8 @@
 
     <?php require __DIR__ . '/partials/site-footer.php'; ?>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
-    <script src="../assets/js/site-components.js"></script>
-    <script src="../assets/js/main.js"></script>
+    <script src="assets/js/site-components.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
+

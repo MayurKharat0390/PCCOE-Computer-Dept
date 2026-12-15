@@ -14,7 +14,7 @@
   <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+  <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 
   <!-- Chart.js Library -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
@@ -103,7 +103,7 @@
             </div>
             <div class="p-4 text-center">
               <div class="bg-light border rounded-3 p-2 d-inline-block">
-                <img src="https://compregional.pccoepune.com/images/topper-list-2024-25.jpg"
+                <img src="assets/images/academic-results/2024-25/topper-list-2024-25.webp"
                   alt="Topper list 2024-25" class="img-fluid rounded" style="max-width: 800px; object-fit: contain;">
               </div>
             </div>
@@ -120,19 +120,19 @@
               <div class="row g-3">
                 <div class="col-md-4">
                   <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center">
-                    <img src="https://compregional.pccoepune.com/images/syb-tech-toppers-2025-26.webp"
+                    <img src="assets/images/academic-results/2025-26/syb-tech-toppers-2025-26.webp"
                       alt="S.Y. B.Tech Toppers 2025-26" class="img-fluid rounded" style="object-fit: contain;" loading="lazy">
                   </div>
                 </div>
                 <div class="col-md-4">
                   <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center">
-                    <img src="https://compregional.pccoepune.com/images/tyb-tech-toppers-2025-26.webp"
+                    <img src="assets/images/academic-results/2025-26/tyb-tech-toppers-2025-26.webp"
                       alt="T.Y. B.Tech Toppers 2025-26" class="img-fluid rounded" style="object-fit: contain;" loading="lazy">
                   </div>
                 </div>
                 <div class="col-md-4">
                   <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center">
-                    <img src="https://compregional.pccoepune.com/images/btech-toppers-2025-26.webp"
+                    <img src="assets/images/academic-results/2025-26/btech-toppers-2025-26.webp"
                       alt="B.Tech Toppers 2025-26" class="img-fluid rounded" style="object-fit: contain;" loading="lazy">
                   </div>
                 </div>
@@ -152,8 +152,8 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
     crossorigin="anonymous"></script>
-  <script src="../assets/js/site-components.js"></script>
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
   <script>
     document.addEventListener("DOMContentLoaded", function () {
       function updateTopperSectionVisibility(yearLabel) {
@@ -376,3 +376,4 @@
 </body>
 
 </html>
+

@@ -14,7 +14,7 @@
   <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+  <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
@@ -99,19 +99,19 @@
                       <td>
                         <div class="d-flex align-items-center justify-content-between gap-2">
                           <span>Syllabus 2022-23</span>
-                          <a href="https://compregional.pccoepune.com/pdf/syllabus/Syllabus%202022-23.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
+                          <a href="assets/pdf/syllabus/Syllabus%202022-23.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
                         </div>
                       </td>
                       <td>
                         <div class="d-flex align-items-center justify-content-between gap-2">
                           <span>Syllabus 2023-24</span>
-                          <a href="https://compregional.pccoepune.com/pdf/syllabus/Syllabus%202023-24.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
+                          <a href="assets/pdf/syllabus/Syllabus%202023-24.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
                         </div>
                       </td>
                       <td>
                         <div class="d-flex align-items-center justify-content-between gap-2">
                           <span>Syllabus 2024-25 (Regulations 2021)</span>
-                          <a href="https://compregional.pccoepune.com/pdf/syllabus/Syllabus%202024-25%20(Regulations%202021)-01.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
+                          <a href="assets/pdf/syllabus/Syllabus%202024-25%20(Regulations%202021)-01.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
                         </div>
                       </td>
                     </tr>
@@ -120,19 +120,19 @@
                       <td>
                         <div class="d-flex align-items-center justify-content-between gap-2">
                           <span>Syllabus 2023-24 (Minor Updates)</span>
-                          <a href="https://compregional.pccoepune.com/pdf/syllabus/Syllabus%202023-24%20(Minor%20Updates).pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
+                          <a href="assets/pdf/syllabus/Syllabus%202023-24%20(Minor%20Updates).pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
                         </div>
                       </td>
                       <td>
                         <div class="d-flex align-items-center justify-content-between gap-2">
                           <span>Syllabus 2024-25 (Regulations 2021)</span>
-                          <a href="https://compregional.pccoepune.com/pdf/syllabus/Syllabus%202024-25%20(Regulations%202021).pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
+                          <a href="assets/pdf/syllabus/Syllabus%202024-25%20(Regulations%202021).pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
                         </div>
                       </td>
                       <td>
                         <div class="d-flex align-items-center justify-content-between gap-2">
                           <span>Syllabus 2025-26 (Regulations 2021)</span>
-                          <a href="https://compregional.pccoepune.com/pdf/syllabus/Comp(RL)-Final%20Year-BTech-Syllabus-2025-26.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
+                          <a href="assets/pdf/syllabus/Comp(RL)-Final%20Year-BTech-Syllabus-2025-26.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
                         </div>
                       </td>
                     </tr>
@@ -141,19 +141,19 @@
                       <td>
                         <div class="d-flex align-items-center justify-content-between gap-2">
                           <span>Syllabus 2024-25 (Regulations 2023)</span>
-                          <a href="https://compregional.pccoepune.com/pdf/syllabus/Syllabus%202024-25%20(Regulations%202023).pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
+                          <a href="assets/pdf/syllabus/Syllabus%202024-25%20(Regulations%202023).pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
                         </div>
                       </td>
                       <td>
                         <div class="d-flex align-items-center justify-content-between gap-2">
                           <span>Syllabus 2025-26 (Regulations 2023)</span>
-                          <a href="https://compregional.pccoepune.com/pdf/syllabus/Comp(RL)-TY-BTech-Syllabus-2025-26.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
+                          <a href="assets/pdf/syllabus/Comp(RL)-TY-BTech-Syllabus-2025-26.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
                         </div>
                       </td>
                       <td>
                         <div class="d-flex align-items-center justify-content-between gap-2">
                           <span>Syllabus 2026-27 (Regulations 2023)</span>
-                          <a href="https://compregional.pccoepune.com/pdf/syllabus/Comp(RL)-BTech-Syllabus-2026-27.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
+                          <a href="assets/pdf/syllabus/Comp(RL)-BTech-Syllabus-2026-27.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
                         </div>
                       </td>
                     </tr>
@@ -162,13 +162,13 @@
                       <td>
                         <div class="d-flex align-items-center justify-content-between gap-2">
                           <span>Syllabus 2025-26 (Regulations 2023)</span>
-                          <a href="https://compregional.pccoepune.com/pdf/syllabus/Comp(RL)-SY-BTech-Syllabus-2025-26.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
+                          <a href="assets/pdf/syllabus/Comp(RL)-SY-BTech-Syllabus-2025-26.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
                         </div>
                       </td>
                       <td>
                         <div class="d-flex align-items-center justify-content-between gap-2">
                           <span>Syllabus 2026-27 (Regulations 2023)</span>
-                          <a href="https://compregional.pccoepune.com/pdf/syllabus/Comp(RL)-TY-BTech-Syllabus-2026-27.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
+                          <a href="assets/pdf/syllabus/Comp(RL)-TY-BTech-Syllabus-2026-27.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
                         </div>
                       </td>
                       <td class="text-center text-muted">-</td>
@@ -178,7 +178,7 @@
                       <td>
                         <div class="d-flex align-items-center justify-content-between gap-2">
                           <span>Syllabus 2026-27 (Regulations 2023)</span>
-                          <a href="https://compregional.pccoepune.com/pdf/syllabus/RL_SYBTech_syllabus.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
+                          <a href="assets/pdf/syllabus/RL_SYBTech_syllabus.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm" title="Download PDF"><i class="fa-solid fa-download"></i></a>
                         </div>
                       </td>
                       <td class="text-center text-muted">-</td>
@@ -201,7 +201,7 @@
             <div class="p-4">
               <div class="row g-3">
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/syllabus/Internship-Guidelines.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/syllabus/Internship-Guidelines.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -213,7 +213,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/syllabus/UG-Exit-Policy-25-26.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/syllabus/UG-Exit-Policy-25-26.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -240,8 +240,9 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
     crossorigin="anonymous"></script>
-  <script src="../assets/js/site-components.js"></script>
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 
 </html>
+

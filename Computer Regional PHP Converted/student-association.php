@@ -8,13 +8,13 @@
     <meta name="description" content="Explore the Student Association activities, leadership initiatives, technical events, and student engagement programs in Computer Engineering at PCCOE Pune.">
     <meta name="keywords" content="student association, CRESA, student activities, leadership programs, technical events, PCCOE Pune">
     <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
-    <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
     <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -86,7 +86,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/president-venu-more.png" alt="Venu More" class="profile-photo">
+                                            <img src="assets/images/cresa/president-venu-more.webp" alt="Venu More" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Venu More</h3>
                                         <p class="faculty-card-desig mb-0">President</p>
@@ -95,7 +95,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/vice-president-shagun-chaudhari.png" alt="Shagun Chaudhari" class="profile-photo">
+                                            <img src="assets/images/cresa/vice-president-shagun-chaudhari.webp" alt="Shagun Chaudhari" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Shagun Chaudhari</h3>
                                         <p class="faculty-card-desig mb-0">Vice-President</p>
@@ -104,7 +104,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/vice-president-pankaj-bhagat.png" alt="Pankaj Bhagat" class="profile-photo">
+                                            <img src="assets/images/cresa/vice-president-pankaj-bhagat.webp" alt="Pankaj Bhagat" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Pankaj Bhagat</h3>
                                         <p class="faculty-card-desig mb-0">Vice-President</p>
@@ -113,7 +113,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/secretary-isha-bhamare.png" alt="Isha Bhamare" class="profile-photo">
+                                            <img src="assets/images/cresa/secretary-isha-bhamare.webp" alt="Isha Bhamare" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Isha Bhamare</h3>
                                         <p class="faculty-card-desig mb-0">Secretary</p>
@@ -122,7 +122,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/treasurer-sanskruti-soitkar.png" alt="Sanskruti Soitkar" class="profile-photo">
+                                            <img src="assets/images/cresa/treasurer-sanskruti-soitkar.webp" alt="Sanskruti Soitkar" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Sanskruti Soitkar</h3>
                                         <p class="faculty-card-desig mb-0">Treasurer</p>
@@ -131,7 +131,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/co-treasurer-trushal-katke.png" alt="Trushal Katke" class="profile-photo">
+                                            <img src="assets/images/cresa/co-treasurer-trushal-katke.webp" alt="Trushal Katke" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Trushal Katke</h3>
                                         <p class="faculty-card-desig mb-0">CO-Treasurer</p>
@@ -140,7 +140,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/management-executive-ayush-patil.png" alt="Ayush Patil" class="profile-photo">
+                                            <img src="assets/images/cresa/management-executive-ayush-patil.webp" alt="Ayush Patil" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Ayush Patil</h3>
                                         <p class="faculty-card-desig mb-0">Management Executive</p>
@@ -149,7 +149,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/technical-head-bhumi-mutha.png" alt="Bhumi Mutha" class="profile-photo">
+                                            <img src="assets/images/cresa/technical-head-bhumi-mutha.webp" alt="Bhumi Mutha" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Bhumi Mutha</h3>
                                         <p class="faculty-card-desig mb-0">Technical Head</p>
@@ -158,7 +158,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/web-master-om-deole.png" alt="Om Deole" class="profile-photo">
+                                            <img src="assets/images/cresa/web-master-om-deole.webp" alt="Om Deole" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Om Deole</h3>
                                         <p class="faculty-card-desig mb-0">Web Master</p>
@@ -167,7 +167,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/cp-lead-soham-shahapure.png" alt="Soham Shahapure" class="profile-photo">
+                                            <img src="assets/images/cresa/cp-lead-soham-shahapure.webp" alt="Soham Shahapure" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Soham Shahapure</h3>
                                         <p class="faculty-card-desig mb-0">CP Lead</p>
@@ -176,7 +176,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/design-head-dhanshree-moreshiya.png" alt="Dhanshree Moreshiya" class="profile-photo">
+                                            <img src="assets/images/cresa/design-head-dhanshree-moreshiya.webp" alt="Dhanshree Moreshiya" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Dhanshree Moreshiya</h3>
                                         <p class="faculty-card-desig mb-0">Design Head</p>
@@ -185,7 +185,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/pr-and-social-media-head-sanskar-kharad.png" alt="Sanskar Kharad" class="profile-photo">
+                                            <img src="assets/images/cresa/pr-and-social-media-head-sanskar-kharad.webp" alt="Sanskar Kharad" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Sanskar Kharad</h3>
                                         <p class="faculty-card-desig mb-0">PR &amp; Social Media Head</p>
@@ -194,7 +194,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/marketing-head-kartik-digraskar.png" alt="Kartik Digraskar" class="profile-photo">
+                                            <img src="assets/images/cresa/marketing-head-kartik-digraskar.webp" alt="Kartik Digraskar" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Kartik Digraskar</h3>
                                         <p class="faculty-card-desig mb-0">Marketing Head</p>
@@ -203,7 +203,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/cultural-head-prajkta-mogal.png" alt="Prajkta Mogal" class="profile-photo">
+                                            <img src="assets/images/cresa/cultural-head-prajkta-mogal.webp" alt="Prajkta Mogal" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Prajkta Mogal</h3>
                                         <p class="faculty-card-desig mb-0">Cultural Head</p>
@@ -212,7 +212,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/sports-head-vinay-gaikwad.png" alt="Vinay Gaikwad" class="profile-photo">
+                                            <img src="assets/images/cresa/sports-head-vinay-gaikwad.webp" alt="Vinay Gaikwad" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Vinay Gaikwad</h3>
                                         <p class="faculty-card-desig mb-0">Sports Head</p>
@@ -221,7 +221,7 @@
                                 <div class="col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
-                                            <img src="https://compregional.pccoepune.com/images/cresa/nss-head-arvind-done.png" alt="Arvind Done" class="profile-photo">
+                                            <img src="assets/images/cresa/nss-head-arvind-done.webp" alt="Arvind Done" class="profile-photo">
                                         </div>
                                         <h3 class="faculty-card-name">Arvind Done</h3>
                                         <p class="faculty-card-desig mb-0">NSS Head</p>
@@ -237,7 +237,8 @@
 
     <?php require __DIR__ . '/partials/site-footer.php'; ?>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
-    <script src="../assets/js/site-components.js"></script>
-    <script src="../assets/js/main.js"></script>
+    <script src="assets/js/site-components.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
+

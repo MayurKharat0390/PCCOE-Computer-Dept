@@ -14,7 +14,7 @@
   <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+  <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
@@ -85,7 +85,7 @@
                 <div class="col-md-4 col-lg-3">
                   <article class="faculty-card profile-card">
                     <div class="profile-photo-wrap">
-                      <img src="https://compregional.pccoepune.com/images/faculty/dr-sujata-kolhe.jpg"
+                      <img src="assets/images/faculty/dr-sujata-kolhe.webp"
                         alt="Dr. Sujata Kolhe" class="profile-photo">
                     </div>
                     <h3 class="faculty-card-name">Dr. Sujata Kolhe</h3>
@@ -126,8 +126,9 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
     crossorigin="anonymous"></script>
-  <script src="../assets/js/site-components.js"></script>
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 
 </html>
+

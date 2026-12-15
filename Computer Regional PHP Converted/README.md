@@ -1,11 +1,11 @@
-# PHP Conversion Draft
+# Computer Regional PHP Converted
 
-This is an isolated PHP draft converted from the neighboring department HTML pages. The source folder is unchanged.
+PHP version of the redesigned Computer Regional department pages. The page files stay at the web root, with PHP components in `partials/`, result data in `results/`, and all site resources in this folder's own `assets/` directory (`css/`, `images/`, `js/`, and `pdf/`).
 
-- Root HTML pages were copied as `.php` pages.
-- Shared header and footer placeholders use PHP includes from `partials/site-header.php` and `partials/site-footer.php`.
-- Department data files and sidebar/video partials are copied for their existing scripts.
-- Other local support files are copied with their relative directory structure.
-- Shared design assets and `site-components.js` / `main.js` are referenced from the workspace-level `../assets` folder.
+The site resources were copied into this directory so this draft does not depend on the adjacent workspace assets directory or the live Computer Regional host for its CSS, scripts, images, or PDFs. Navigation links to the main PCCOE website and third-party services remain external by design.
 
-Run this folder under a PHP-enabled web server. Direct `file://` opening will not execute PHP. Before production use, verify routes and asset paths, update canonical/Open Graph URLs, and connect any forms to a server-side handler.
+Run from a PHP-enabled web server. PHP files will not execute when opened with `file://`. Check the site on a local/staging server before uploading.
+
+Raster image references use WebP files in `assets/images/`. Original JPG, JPEG, PNG, and GIF files are retained alongside them as source copies. Any unreadable image remains linked in its original format for now. The ICO favicon is unchanged.
+
+Images are grouped by site section under `assets/images/`. Satisfaction index files are nested by academic year and semester; activity images are grouped by academic year; faculty, academic results, research, branding, and UI images each have their own section folders. Original files and WebP versions stay together.

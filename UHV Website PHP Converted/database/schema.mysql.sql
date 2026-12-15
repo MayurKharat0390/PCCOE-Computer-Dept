@@ -1,0 +1,194 @@
+-- UHV PHP draft schema. Import data with tools/import_django_sqlite.php after setup.
+CREATE TABLE IF NOT EXISTS users_customuser (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ password VARCHAR(255) NOT NULL,
+ last_login DATETIME NULL,
+ is_superuser TINYINT(1) NOT NULL DEFAULT 0,
+ username VARCHAR(150) NOT NULL UNIQUE,
+ first_name VARCHAR(150) NOT NULL DEFAULT '',
+ last_name VARCHAR(150) NOT NULL DEFAULT '',
+ email VARCHAR(254) NOT NULL DEFAULT '',
+ is_staff TINYINT(1) NOT NULL DEFAULT 0,
+ is_active TINYINT(1) NOT NULL DEFAULT 1,
+ date_joined DATETIME NOT NULL,
+ is_student TINYINT(1) NOT NULL DEFAULT 1,
+ is_faculty TINYINT(1) NOT NULL DEFAULT 0,
+ INDEX idx_user_email (email)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS core_corevalue (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ name VARCHAR(100) NOT NULL,
+ description TEXT NOT NULL,
+ icon VARCHAR(10) NOT NULL DEFAULT '🤝',
+ `order` INT NOT NULL DEFAULT 0,
+ INDEX idx_corevalue_order (`order`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS core_valueexample (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ level VARCHAR(50) NOT NULL,
+ text TEXT NOT NULL,
+ core_value_id BIGINT UNSIGNED NOT NULL,
+ INDEX idx_valueexample_parent (core_value_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS core_newsupdate (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ text VARCHAR(255) NOT NULL,
+ icon_type VARCHAR(20) NOT NULL DEFAULT 'update',
+ link VARCHAR(255) NOT NULL DEFAULT '',
+ is_active TINYINT(1) NOT NULL DEFAULT 1,
+ `order` INT NOT NULL DEFAULT 0,
+ created_at DATETIME NOT NULL,
+ INDEX idx_news_active_order (is_active, `order`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS core_contactmessage (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ name VARCHAR(100) NOT NULL,
+ email VARCHAR(254) NOT NULL,
+ subject VARCHAR(200) NOT NULL,
+ message TEXT NOT NULL,
+ created_at DATETIME NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS core_sitevisitor (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ ip_address VARCHAR(39) NOT NULL UNIQUE,
+ last_visit DATETIME NOT NULL,
+ visit_count INT UNSIGNED NOT NULL DEFAULT 1
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS faculty_facultyprofile (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ name VARCHAR(100) NOT NULL,
+ role VARCHAR(100) NOT NULL,
+ philosophy VARCHAR(200) NOT NULL,
+ image VARCHAR(100) NOT NULL DEFAULT ''
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS innovations_innovation (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ title VARCHAR(200) NOT NULL,
+ slug VARCHAR(50) NOT NULL UNIQUE,
+ description TEXT NOT NULL,
+ short_description VARCHAR(250) NOT NULL,
+ thumbnail VARCHAR(100) NOT NULL,
+ innovation_type VARCHAR(20) NOT NULL DEFAULT 'website',
+ developed_by VARCHAR(300) NOT NULL,
+ link VARCHAR(200) NOT NULL,
+ is_featured TINYINT(1) NOT NULL DEFAULT 0,
+ created_at DATETIME NOT NULL,
+ updated_at DATETIME NOT NULL,
+ INDEX idx_innovation_featured (is_featured, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS journals_journalentry (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ content LONGTEXT NOT NULL,
+ created_at DATETIME NOT NULL,
+ user_id BIGINT UNSIGNED NOT NULL,
+ mood VARCHAR(20) NULL,
+ tags VARCHAR(200) NOT NULL DEFAULT '',
+ updated_at DATETIME NOT NULL,
+ INDEX idx_journal_user_date (user_id, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS progress_userprogress (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ total_reflections INT NOT NULL DEFAULT 0,
+ current_streak INT NOT NULL DEFAULT 0,
+ longest_streak INT NOT NULL DEFAULT 0,
+ last_reflection_date DATE NULL,
+ total_journal_entries INT NOT NULL DEFAULT 0,
+ created_at DATETIME NOT NULL,
+ updated_at DATETIME NOT NULL,
+ user_id BIGINT UNSIGNED NOT NULL UNIQUE,
+ last_login_date DATE NULL,
+ total_logins INT NOT NULL DEFAULT 0
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS progress_loginstreak (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ date DATE NOT NULL,
+ login_count INT NOT NULL DEFAULT 1,
+ user_id BIGINT UNSIGNED NOT NULL,
+ UNIQUE KEY uq_login_streak (user_id, date)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS progress_reflectionstreak (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ date DATE NOT NULL,
+ reflection_completed TINYINT(1) NOT NULL DEFAULT 0,
+ user_id BIGINT UNSIGNED NOT NULL,
+ UNIQUE KEY uq_reflection_streak (user_id, date)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS quotes_quote (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ text TEXT NOT NULL,
+ author VARCHAR(200) NOT NULL,
+ category VARCHAR(100) NOT NULL DEFAULT 'general',
+ is_active TINYINT(1) NOT NULL DEFAULT 1,
+ created_at DATETIME NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS reflections_reflectionscenario (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ title VARCHAR(200) NOT NULL,
+ scenario_text TEXT NOT NULL,
+ explanation TEXT NOT NULL,
+ related_value VARCHAR(100) NOT NULL DEFAULT 'Responsibility',
+ active_date DATE NOT NULL UNIQUE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS reflections_reflectionoption (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ option_text VARCHAR(300) NOT NULL,
+ scenario_id BIGINT UNSIGNED NOT NULL,
+ INDEX idx_reflection_option (scenario_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS reflections_userresponse (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ created_at DATETIME NOT NULL,
+ scenario_id BIGINT UNSIGNED NOT NULL,
+ selected_option_id BIGINT UNSIGNED NOT NULL,
+ user_id BIGINT UNSIGNED NULL,
+ INDEX idx_response_user_date (user_id, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS resources_resource (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ title VARCHAR(300) NOT NULL,
+ description LONGTEXT NOT NULL,
+ resource_type VARCHAR(20) NOT NULL,
+ url VARCHAR(200) NULL,
+ file VARCHAR(100) NOT NULL DEFAULT '',
+ category VARCHAR(100) NOT NULL DEFAULT 'general',
+ thumbnail VARCHAR(100) NOT NULL DEFAULT '',
+ is_featured TINYINT(1) NOT NULL DEFAULT 0,
+ views_count INT NOT NULL DEFAULT 0,
+ created_at DATETIME NOT NULL,
+ updated_at DATETIME NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS activities_activity (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ title VARCHAR(200) NOT NULL,
+ date DATE NOT NULL,
+ value_practiced VARCHAR(100) NOT NULL,
+ student_count INT UNSIGNED NOT NULL,
+ description LONGTEXT NOT NULL,
+ image VARCHAR(100) NOT NULL DEFAULT ''
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS activities_activityimage (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ image VARCHAR(100) NOT NULL,
+ caption VARCHAR(200) NOT NULL DEFAULT '',
+ activity_id BIGINT UNSIGNED NOT NULL,
+ INDEX idx_activity_image_parent (activity_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS voices_studentvoice (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ name_display VARCHAR(100) NOT NULL,
+ content LONGTEXT NOT NULL,
+ is_approved TINYINT(1) NOT NULL DEFAULT 0,
+ created_at DATETIME NOT NULL,
+ user_id BIGINT UNSIGNED NULL,
+ `order` INT UNSIGNED NOT NULL DEFAULT 100,
+ INDEX idx_voice_approval (is_approved, `order`, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+CREATE TABLE IF NOT EXISTS voices_storymedia (
+ id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+ file VARCHAR(100) NOT NULL,
+ uploaded_at DATETIME NOT NULL,
+ story_id BIGINT UNSIGNED NOT NULL,
+ INDEX idx_story_media_parent (story_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

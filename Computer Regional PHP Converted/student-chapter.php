@@ -8,13 +8,13 @@
     <meta name="description" content="Discover professional student chapters that promote technical learning, networking, leadership, innovation, and industry engagement at PCCOE Pune.">
     <meta name="keywords" content="student chapter, professional societies, ACM SIGAI, technical learning, industry engagement, student leadership, PCCOE Pune">
     <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
-    <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
     <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -71,13 +71,13 @@
                                             </p>
                                             <div class="row g-3 mt-2">
                                                 <div class="col-12">
-                                                    <img src="https://compregional.pccoepune.com/images/chapter/2025-26/acm-sigai-induction-01.jpg" class="img-fluid rounded border shadow-sm w-100" alt="ACM SIGAI Induction Ceremony 1">
+                                                    <img src="assets/images/chapter/2025-26/acm-sigai-induction-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="ACM SIGAI Induction Ceremony 1">
                                                 </div>
                                                 <div class="col-md-6">
-                                                    <img src="https://compregional.pccoepune.com/images/chapter/2025-26/acm-sigai-induction-02.JPG" class="img-fluid rounded border shadow-sm w-100" alt="ACM SIGAI Induction Ceremony 2">
+                                                    <img src="assets/images/chapter/2025-26/acm-sigai-induction-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="ACM SIGAI Induction Ceremony 2">
                                                 </div>
                                                 <div class="col-md-6">
-                                                    <img src="https://compregional.pccoepune.com/images/chapter/2025-26/acm-sigai-induction-03.JPG" class="img-fluid rounded border shadow-sm w-100" alt="ACM SIGAI Induction Ceremony 3">
+                                                    <img src="assets/images/chapter/2025-26/acm-sigai-induction-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="ACM SIGAI Induction Ceremony 3">
                                                 </div>
                                             </div>
                                         </div>
@@ -93,7 +93,8 @@
 
     <?php require __DIR__ . '/partials/site-footer.php'; ?>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
-    <script src="../assets/js/site-components.js"></script>
-    <script src="../assets/js/main.js"></script>
+    <script src="assets/js/site-components.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
+

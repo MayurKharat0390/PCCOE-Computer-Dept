@@ -14,7 +14,7 @@
   <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+  <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
@@ -87,7 +87,7 @@
                   <article class="faculty-card profile-card h-100 d-flex flex-column justify-content-between">
                     <div>
                       <div class="profile-photo-wrap">
-                        <img class="profile-photo" src="https://compregional.pccoepune.com/images/g-b-sambare.jpg" alt="Dr. G. B. Sambare">
+                        <img class="profile-photo" src="assets/images/faculty/g-b-sambare.webp" alt="Dr. G. B. Sambare">
                       </div>
                       <h3 class="faculty-card-name">Dr. G. B. Sambare</h3>
                       <p class="faculty-card-desig">Associate Professor (Head of Department)</p>
@@ -100,7 +100,7 @@
                   <article class="faculty-card profile-card h-100 d-flex flex-column justify-content-between">
                     <div>
                       <div class="profile-photo-wrap">
-                        <img class="profile-photo" src="https://compregional.pccoepune.com/images/faculty/rachanapatilnew.jpg" alt="Dr. Rachana Patil">
+                        <img class="profile-photo" src="assets/images/faculty/rachanapatilnew.webp" alt="Dr. Rachana Patil">
                       </div>
                       <h3 class="faculty-card-name">Dr. Rachana Patil</h3>
                       <p class="faculty-card-desig">Associate Professor</p>
@@ -113,7 +113,7 @@
                   <article class="faculty-card profile-card h-100 d-flex flex-column justify-content-between">
                     <div>
                       <div class="profile-photo-wrap">
-                        <img class="profile-photo" src="https://compregional.pccoepune.com/images/faculty/Profile%20Pic_Sujata.webp" alt="Dr. Sujata Kolhe">
+                        <img class="profile-photo" src="assets/images/faculty/Profile%20Pic_Sujata.webp" alt="Dr. Sujata Kolhe">
                       </div>
                       <h3 class="faculty-card-name">Dr. Sujata Kolhe</h3>
                       <p class="faculty-card-desig">Associate Dean Academics - III &amp; Associate Professor</p>
@@ -126,7 +126,7 @@
                   <article class="faculty-card profile-card h-100 d-flex flex-column justify-content-between">
                     <div>
                       <div class="profile-photo-wrap">
-                        <img class="profile-photo" src="https://compregional.pccoepune.com/images/faculty/Mina_Shahakar.jpg" alt="Dr. Minal Shahakar">
+                        <img class="profile-photo" src="assets/images/faculty/Mina_Shahakar.webp" alt="Dr. Minal Shahakar">
                       </div>
                       <h3 class="faculty-card-name">Dr. Minal Shahakar</h3>
                       <p class="faculty-card-desig">Assistant Professor</p>
@@ -139,7 +139,7 @@
                   <article class="faculty-card profile-card h-100 d-flex flex-column justify-content-between">
                     <div>
                       <div class="profile-photo-wrap">
-                        <img class="profile-photo" src="https://compregional.pccoepune.com/images/faculty/vinayak-malavade.jpg" alt="Dr. Vinayak Malavade">
+                        <img class="profile-photo" src="assets/images/faculty/vinayak-malavade.webp" alt="Dr. Vinayak Malavade">
                       </div>
                       <h3 class="faculty-card-name">Dr. Vinayak Malavade</h3>
                       <p class="faculty-card-desig">Assistant Professor</p>
@@ -152,7 +152,7 @@
                   <article class="faculty-card profile-card h-100 d-flex flex-column justify-content-between">
                     <div>
                       <div class="profile-photo-wrap">
-                        <img class="profile-photo" src="https://compregional.pccoepune.com/images/faculty/anandcrop.jpg" alt="Mr. Anandkumar Birajdar">
+                        <img class="profile-photo" src="assets/images/faculty/anandcrop.webp" alt="Mr. Anandkumar Birajdar">
                       </div>
                       <h3 class="faculty-card-name">Mr. Anandkumar Birajdar</h3>
                       <p class="faculty-card-desig">Assistant Professor</p>
@@ -165,7 +165,7 @@
                   <article class="faculty-card profile-card h-100 d-flex flex-column justify-content-between">
                     <div>
                       <div class="profile-photo-wrap">
-                        <img class="profile-photo" src="https://compregional.pccoepune.com/images/faculty/ganesh%20Deshmukh.jpg" alt="Mr. Ganesh Deshmukh">
+                        <img class="profile-photo" src="assets/images/faculty/ganesh%20Deshmukh.webp" alt="Mr. Ganesh Deshmukh">
                       </div>
                       <h3 class="faculty-card-name">Mr. Ganesh Deshmukh</h3>
                       <p class="faculty-card-desig">Assistant Professor</p>
@@ -178,7 +178,7 @@
                   <article class="faculty-card profile-card h-100 d-flex flex-column justify-content-between">
                     <div>
                       <div class="profile-photo-wrap">
-                        <img class="profile-photo" src="https://compregional.pccoepune.com/images/faculty/Rucha-Shinde.webp" alt="Ms. Rucha A. Shinde">
+                        <img class="profile-photo" src="assets/images/faculty/Rucha-Shinde.webp" alt="Ms. Rucha A. Shinde">
                       </div>
                       <h3 class="faculty-card-name">Ms. Rucha A. Shinde</h3>
                       <p class="faculty-card-desig">Assistant Professor</p>
@@ -191,7 +191,7 @@
                   <article class="faculty-card profile-card h-100 d-flex flex-column justify-content-between">
                     <div>
                       <div class="profile-photo-wrap">
-                        <img class="profile-photo" src="https://compregional.pccoepune.com/images/faculty/shalu-mahajan.jpg" alt="Shalu Mahajan">
+                        <img class="profile-photo" src="assets/images/faculty/shalu-mahajan.webp" alt="Shalu Mahajan">
                       </div>
                       <h3 class="faculty-card-name">Shalu Mahajan</h3>
                       <p class="faculty-card-desig">Assistant Professor</p>
@@ -204,7 +204,7 @@
                   <article class="faculty-card profile-card h-100 d-flex flex-column justify-content-between">
                     <div>
                       <div class="profile-photo-wrap">
-                        <img class="profile-photo" src="https://compregional.pccoepune.com/images/faculty/varsha-pandagre.jpg" alt="Ms. Varsha Pandagre">
+                        <img class="profile-photo" src="assets/images/faculty/varsha-pandagre.webp" alt="Ms. Varsha Pandagre">
                       </div>
                       <h3 class="faculty-card-name">Ms. Varsha Pandagre</h3>
                       <p class="faculty-card-desig">Assistant Professor</p>
@@ -217,7 +217,7 @@
                   <article class="faculty-card profile-card h-100 d-flex flex-column justify-content-between">
                     <div>
                       <div class="profile-photo-wrap">
-                        <img class="profile-photo" src="https://compregional.pccoepune.com/images/faculty/supriya-vaishnav.jpg" alt="Mrs. Supriya A Vaishnav">
+                        <img class="profile-photo" src="assets/images/faculty/supriya-vaishnav.webp" alt="Mrs. Supriya A Vaishnav">
                       </div>
                       <h3 class="faculty-card-name">Mrs. Supriya A Vaishnav</h3>
                       <p class="faculty-card-desig">Assistant Professor</p>
@@ -230,7 +230,7 @@
                   <article class="faculty-card profile-card h-100 d-flex flex-column justify-content-between">
                     <div>
                       <div class="profile-photo-wrap">
-                        <img class="profile-photo" src="https://compregional.pccoepune.com/images/faculty/geetanjali-bansod.webp" alt="Mrs. Geetanjali D. Bansod">
+                        <img class="profile-photo" src="assets/images/faculty/geetanjali-bansod.webp" alt="Mrs. Geetanjali D. Bansod">
                       </div>
                       <h3 class="faculty-card-name">Mrs. Geetanjali D. Bansod</h3>
                       <p class="faculty-card-desig">Assistant Professor</p>
@@ -255,8 +255,9 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
     crossorigin="anonymous"></script>
-  <script src="../assets/js/site-components.js"></script>
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 
 </html>
+

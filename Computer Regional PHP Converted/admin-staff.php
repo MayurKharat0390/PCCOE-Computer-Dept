@@ -14,7 +14,7 @@
   <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+  <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
@@ -86,7 +86,7 @@
                 <div class="col-sm-6 col-lg-4">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap">
-                      <img class="profile-photo" src="https://compregional.pccoepune.com/images/faculty/mrs-prajakta-ghogare.jpg" alt="Mrs. Prajakta R. Ghogare">
+                      <img class="profile-photo" src="assets/images/faculty/mrs-prajakta-ghogare.webp" alt="Mrs. Prajakta R. Ghogare">
                     </div>
                     <h3 class="faculty-card-name">Mrs. Prajakta R. Ghogare</h3>
                     <p class="faculty-card-desig mb-0">Jr. Clerk</p>
@@ -96,7 +96,7 @@
                 <div class="col-sm-6 col-lg-4">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap">
-                      <img class="profile-photo" src="https://compregional.pccoepune.com/images/faculty/Preeti-Jadhav.jpg" alt="Mrs. Priti Jadhav">
+                      <img class="profile-photo" src="assets/images/faculty/Preeti-Jadhav.webp" alt="Mrs. Priti Jadhav">
                     </div>
                     <h3 class="faculty-card-name">Mrs. Priti Jadhav</h3>
                     <p class="faculty-card-desig mb-0">Lab Assistant</p>
@@ -106,7 +106,7 @@
                 <div class="col-sm-6 col-lg-4">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap">
-                      <img class="profile-photo" src="https://compregional.pccoepune.com/images/faculty/Balasaheb-Gopale.jpg" alt="Mr. Balasaheb Gopale">
+                      <img class="profile-photo" src="assets/images/faculty/Balasaheb-Gopale.webp" alt="Mr. Balasaheb Gopale">
                     </div>
                     <h3 class="faculty-card-name">Mr. Balasaheb Gopale</h3>
                     <p class="faculty-card-desig mb-0">Peon</p>
@@ -129,8 +129,9 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
     crossorigin="anonymous"></script>
-  <script src="../assets/js/site-components.js"></script>
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 
 </html>
+

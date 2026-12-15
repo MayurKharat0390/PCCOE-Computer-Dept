@@ -8,13 +8,13 @@
     <meta name="description" content="Explore research activities, publications, innovation initiatives, funded projects, and emerging technology research in Computer Engineering at PCCOE Pune.">
     <meta name="keywords" content="research activities, computer engineering research, innovation, publications, funded projects, PCCOE Pune">
     <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
-    <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
     <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -76,7 +76,7 @@
                                             <div id="collapse11" class="accordion-collapse collapse show" aria-labelledby="heading11" data-bs-parent="#accordion2">
                                                 <div class="accordion-body">
                                                     <div class="text-center mb-3">
-                                                        <img src="https://compregional.pccoepune.com/images/research-activities/2026-27/ai-tools-for-research.webp" class="img-fluid rounded border shadow-sm" alt="AI Tools for Research">
+                                                        <img src="assets/images/research-activities/2026-27/ai-tools-for-research.webp" class="img-fluid rounded border shadow-sm" alt="AI Tools for Research">
                                                     </div>
                                                     <p style="text-align: justify;">The Department of Computer Engineering (Regional Language), Pimpri Chinchwad College of Engineering (PCCOE), Pune, successfully organized an expert session on &ldquo;AI Tools for Research&rdquo; for Third Year B.Tech students as part of the Technical Seminar course.</p>
                                                     <p><strong>Resource Person:</strong> Dr. Rachana Patil, Associate Professor, PCCOE, Pune<br>
@@ -97,7 +97,7 @@
                                             <div id="collapse10" class="accordion-collapse collapse" aria-labelledby="heading10" data-bs-parent="#accordion2">
                                                 <div class="accordion-body">
                                                     <div class="text-center mb-3">
-                                                        <img src="https://compregional.pccoepune.com/images/research-activities/2026-27/from-literature-review-to-problem-formulation-01.webp" class="img-fluid rounded border shadow-sm" alt="From Literature Review to Problem Formulation">
+                                                        <img src="assets/images/research-activities/2026-27/from-literature-review-to-problem-formulation-01.webp" class="img-fluid rounded border shadow-sm" alt="From Literature Review to Problem Formulation">
                                                     </div>
                                                     <p style="text-align: justify;">The Department of Computer Engineering (Regional Language), Pimpri Chinchwad College of Engineering (PCCOE), Pune, successfully organized an expert session on &ldquo;Research Excellence: From Literature Review to Problem Formulation&rdquo; for Third Year B.Tech students as part of the Technical Seminar course.</p>
                                                     <p><strong>Resource Person:</strong> Dr. Deepak Mane, Professor &amp; Deputy Director, IQAC, Vishwakarma University, Pune<br>
@@ -122,9 +122,9 @@
                                             <div id="collapse9" class="accordion-collapse collapse show" aria-labelledby="heading9" data-bs-parent="#accordion1">
                                                 <div class="accordion-body">
                                                     <div class="row g-3 mb-3">
-                                                        <div class="col-md-4"><img src="https://compregional.pccoepune.com/images/research-activities/2025-26/young-researchers-conference-01.jpg" class="img-fluid rounded border shadow-sm w-100" alt="Young Researchers Conference 1"></div>
-                                                        <div class="col-md-4"><img src="https://compregional.pccoepune.com/images/research-activities/2025-26/young-researchers-conference-02.jpg" class="img-fluid rounded border shadow-sm w-100" alt="Young Researchers Conference 2"></div>
-                                                        <div class="col-md-4"><img src="https://compregional.pccoepune.com/images/research-activities/2025-26/young-researchers-conference-03.jpg" class="img-fluid rounded border shadow-sm w-100" alt="Young Researchers Conference 3"></div>
+                                                        <div class="col-md-4"><img src="assets/images/research-activities/2025-26/young-researchers-conference-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Young Researchers Conference 1"></div>
+                                                        <div class="col-md-4"><img src="assets/images/research-activities/2025-26/young-researchers-conference-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Young Researchers Conference 2"></div>
+                                                        <div class="col-md-4"><img src="assets/images/research-activities/2025-26/young-researchers-conference-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="Young Researchers Conference 3"></div>
                                                     </div>
                                                     <p style="text-align: justify;">The Young Researchers Conference 2.0 &ndash; INNOVATE 2025 aimed to foster Intelligence, Networking, and New Opportunities in Vision, Analytics, and Technology Exploration. The conference provided a collaborative platform for students to exchange innovative ideas, explore cutting-edge technologies, and strengthen the research culture. The event focused on three key thematic tracks: Visual Dynamics, Insight Intelligence, Open Innovation. Following dignitaries graced this event with their valuable guidance.</p>
                                                     <p class="mb-0"><strong>Chief Guest:</strong> Ms. Shalaka Charkha, Vice President &ndash; Product Management, JP Morgan Chase<br>
@@ -143,7 +143,7 @@
                                             <div id="collapse8" class="accordion-collapse collapse" aria-labelledby="heading8" data-bs-parent="#accordion1">
                                                 <div class="accordion-body">
                                                     <div class="text-center mb-3">
-                                                        <img src="https://compregional.pccoepune.com/images/research-activities/2025-26/crafting-your-research-article.jpg" class="img-fluid rounded border shadow-sm" alt="Crafting your Research Article">
+                                                        <img src="assets/images/research-activities/2025-26/crafting-your-research-article.webp" class="img-fluid rounded border shadow-sm" alt="Crafting your Research Article">
                                                     </div>
                                                     <p class="mb-0" style="text-align: justify;">The Department of Computer Engineering (Regional Language) at Pimpri Chinchwad College of Engineering (PCCoE) organized a session titled &ldquo;Crafting Your Research Article: A Practical Guide&rdquo; for T.Y. students on 26th September 2025 from 9:00 AM to 11:00 AM in online mode, with 53 participants. The session aimed to provide a comprehensive understanding of the structure of a research paper, covering key sections such as Title, Abstract, Introduction, Literature Review, Methodology, Results, Discussion, Conclusion, and References, while also introducing modern tools that enhance research quality and presentation. The resource persons, Dr. Rachana Patil and Mrs. Rucha Shinde, guided students on the effective use of AI-based tools like ChatGPT and Gemini for idea generation and drafting, Undermind for brainstorming, reference management tools such as Mendeley and Zotero for proper citation, plagiarism detection tools like Turnitin and Grammarly to ensure academic integrity.</p>
                                                 </div>
@@ -160,7 +160,7 @@
                                                 <div class="accordion-body">
                                                     <p class="fw-bold">AICTE-VAANI 2 Day Bilingual National Conference On &ldquo;Demystifying AI and Data Science: Concepts, Trends, and Applications&rdquo; at Bharati Vidyapeeth (Deemed to be University) College of Engineering, Pune</p>
                                                     <div class="text-center mb-3">
-                                                        <img src="https://compregional.pccoepune.com/images/research-activities/2025-26/demystifying-ai-and-data-science.jpg" class="img-fluid rounded border shadow-sm" alt="Demystifying AI and Data Science">
+                                                        <img src="assets/images/research-activities/2025-26/demystifying-ai-and-data-science.webp" class="img-fluid rounded border shadow-sm" alt="Demystifying AI and Data Science">
                                                     </div>
                                                     <p class="mb-0" style="text-align: justify;">All faculty members along with students of the Department of Computer Engineering (Regional Language), Pimpri Chinchwad College of Engineering, actively participated and presented their research papers at the AICTE&ndash;VAANI 2-Day Bilingual National Conference on &ldquo;Demystifying AI and Data Science: Concepts, Trends, and Applications&rdquo; organized at Bharati Vidyapeeth (Deemed to be University) College of Engineering on 16th &amp; 17th Sept. 2025. The conference provided a prestigious platform to showcase innovative research in the domains of Artificial Intelligence and Data Science. Emphasizing the spirit of the bilingual initiative under AICTE&ndash;VAANI, the faculty members authored and presented their research papers in both Marathi and English, thereby promoting technical knowledge dissemination in regional language along with global academic communication. Their active involvement reflects the department&rsquo;s commitment to research excellence, inclusivity in technical education, and strengthening the vision of bilingual academic contributions at the national level.</p>
                                                 </div>
@@ -176,8 +176,8 @@
                                             <div id="collapse6" class="accordion-collapse collapse" aria-labelledby="heading6" data-bs-parent="#accordion1">
                                                 <div class="accordion-body">
                                                     <div class="row g-3 mb-3">
-                                                        <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/research-activities/2025-26/techno-insights-symposium-2.0-01.jpg" class="img-fluid rounded border shadow-sm w-100" alt="Techno-Insights Symposium 2.0 - 1"></div>
-                                                        <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/research-activities/2025-26/techno-insights-symposium-2.0-02.jpg" class="img-fluid rounded border shadow-sm w-100" alt="Techno-Insights Symposium 2.0 - 2"></div>
+                                                        <div class="col-md-6"><img src="assets/images/research-activities/2025-26/techno-insights-symposium-2.0-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Techno-Insights Symposium 2.0 - 1"></div>
+                                                        <div class="col-md-6"><img src="assets/images/research-activities/2025-26/techno-insights-symposium-2.0-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Techno-Insights Symposium 2.0 - 2"></div>
                                                     </div>
                                                     <p style="text-align: justify;">We have successfully organized a one day &ldquo;Techno-Insights Symposium 2.0&rdquo; for TY and BTech Computer Engineering (Regional Language), under the BTP Mela and Seminar guidance session, on 7th July, 2025. Total 98 students from TY and B.Tech have participated.<br>Following experts were invited for the symposium:</p>
                                                     <div class="table-responsive mb-3">
@@ -221,7 +221,7 @@
                                                     <strong>Resource Person:</strong> Mr. Raj Kapoor, Founder of the India Blockchain Alliance; Mr. Avnish Gupta, EC Member of i4C and CEO of Enemtech Capital<br>
                                                     <strong>No. of students benefited:</strong> 95-100</p>
                                                     <div class="text-center mb-3">
-                                                        <img src="https://compregional.pccoepune.com/images/research-activities/2024-25/inauguration-of-center-of-excellence-01.jpeg" class="img-fluid rounded border shadow-sm" alt="Inauguration of Center of Excellence">
+                                                        <img src="assets/images/research-activities/2024-25/inauguration-of-center-of-excellence-01.webp" class="img-fluid rounded border shadow-sm" alt="Inauguration of Center of Excellence">
                                                     </div>
                                                     <p class="mb-0" style="text-align: justify;">The event marked the successful inauguration of the Center of Excellence &ldquo;Innovation in Blockchain,&rdquo; a landmark achievement for the department and institution. It laid the groundwork for future collaborations, empowering students and researchers to embrace blockchain technology. The launch created a platform for learning, innovation, and industry engagement, inspiring participants to explore the transformative potential of blockchain. The insights shared during the event provided actionable directions for leveraging technology to address societal challenges and advance sustainable development.</p>
                                                 </div>
@@ -241,7 +241,7 @@
                                                     <strong>Resource Person:</strong> Mr. Chaitanya Nagmal, Junior Research Scientist of India<br>
                                                     <strong>No. of students benefited:</strong> 25-30</p>
                                                     <div class="text-center mb-3">
-                                                        <img src="https://compregional.pccoepune.com/images/research-activities/2024-25/ipr-essentials-for-students-01.jpg" class="img-fluid rounded border shadow-sm" alt="IPR Essentials for Students">
+                                                        <img src="assets/images/research-activities/2024-25/ipr-essentials-for-students-01.webp" class="img-fluid rounded border shadow-sm" alt="IPR Essentials for Students">
                                                     </div>
                                                     <ul class="mb-0">
                                                         <li>Students gained awareness about Intellectual Property Rights and their significance in technological and research domains.</li>
@@ -266,8 +266,8 @@
                                                     <strong>Resource Person:</strong> Mr. Aman Bandvi, Co-Founder IBA<br>
                                                     <strong>No. of students benefited:</strong> 85</p>
                                                     <div class="row g-3 mb-3">
-                                                        <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/research-activities/2024-25/nation-block-by-block-01.jpg" class="img-fluid rounded border shadow-sm w-100" alt="Building the nation Block by Block 1"></div>
-                                                        <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/research-activities/2024-25/nation-block-by-block-02.jpg" class="img-fluid rounded border shadow-sm w-100" alt="Building the nation Block by Block 2"></div>
+                                                        <div class="col-md-6"><img src="assets/images/research-activities/2024-25/nation-block-by-block-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Building the nation Block by Block 1"></div>
+                                                        <div class="col-md-6"><img src="assets/images/research-activities/2024-25/nation-block-by-block-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Building the nation Block by Block 2"></div>
                                                     </div>
                                                     <p class="mb-0" style="text-align: justify;">The webinar &ldquo;Building the Nation Block by Block&rdquo; was conducted to emphasize the growing importance of blockchain technology in shaping the future of various sectors such as finance, supply chain, healthcare, and governance. Mr. Aman Bandvi, an expert in blockchain innovation, shared valuable insights into the fundamentals of blockchain, its architecture, smart contracts, and how the technology is being leveraged to drive transparency and efficiency in public and private sectors. The session included case studies and an interactive Q&amp;A segment, encouraging participants to explore blockchain-related opportunities.</p>
                                                 </div>
@@ -287,8 +287,8 @@
                                                     <strong>Resource Person:</strong> Mr. Dipesh Walte, Founder Brainchain<br>
                                                     <strong>No. of students benefited:</strong> 62</p>
                                                     <div class="row g-3 mb-3">
-                                                        <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/research-activities/2024-25/ideate-innovate-01.jpg" class="img-fluid rounded border shadow-sm w-100" alt="Ideate & Innovate 1"></div>
-                                                        <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/research-activities/2024-25/ideate-innovate-02.jpg" class="img-fluid rounded border shadow-sm w-100" alt="Ideate & Innovate 2"></div>
+                                                        <div class="col-md-6"><img src="assets/images/research-activities/2024-25/ideate-innovate-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Ideate & Innovate 1"></div>
+                                                        <div class="col-md-6"><img src="assets/images/research-activities/2024-25/ideate-innovate-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Ideate & Innovate 2"></div>
                                                     </div>
                                                     <p class="mb-0" style="text-align: justify;">The session was conducted by Mr. Dipesh Walte, Founder Brainchain | Building Strategic network of 1 Million P.R.I.M.E. People - Government Network State (GNS). The session covered various aspects of idea generation, innovation, and the steps involved in filing a patent. The participants gained knowledge about the significance of patents in research and innovation, the legalities involved, and how to safeguard their intellectual property. The session also featured student idea presentations, with guest Mr. Dipesh providing guidance on the patentability of their topics.</p>
                                                 </div>
@@ -308,7 +308,7 @@
                                                     <strong>Resource Person:</strong> Dr. Preeti Muley<br>
                                                     <strong>No. of beneficiaries:</strong> 8</p>
                                                     <div class="text-center mb-3">
-                                                        <img src="https://compregional.pccoepune.com/images/research-activities/2024-25/bibliometric-analysis-01.jpg" class="img-fluid rounded border shadow-sm" alt="Bibliometric Analysis">
+                                                        <img src="assets/images/research-activities/2024-25/bibliometric-analysis-01.webp" class="img-fluid rounded border shadow-sm" alt="Bibliometric Analysis">
                                                     </div>
                                                     <p class="mb-0" style="text-align: justify;">A session on &ldquo;Bibliometric Analysis&rdquo; was conducted by Dr. Preeti Muley for the faculty members, focusing on the importance of bibliometric techniques in evaluating research performance and academic impact. Dr. Muley provided valuable insights into various bibliometric indicators such as citation count, h-index, impact factor, and SCOPUS metrics, explaining how these tools can be effectively used to assess the quality and visibility of research publications. The session also highlighted practical applications of bibliometric tools like Scopus, Web of Science, and Google Scholar for tracking research trends and collaborations. Faculty members actively participated and appreciated the informative and interactive nature of the session, which enhanced their understanding of research analytics and publication strategies.</p>
                                                 </div>
@@ -326,7 +326,8 @@
 
     <?php require __DIR__ . '/partials/site-footer.php'; ?>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
-    <script src="../assets/js/site-components.js"></script>
-    <script src="../assets/js/main.js"></script>
+    <script src="assets/js/site-components.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
+

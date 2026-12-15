@@ -14,7 +14,7 @@
   <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+  <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
@@ -130,9 +130,9 @@
                             The co-teaching sessions conducted by Dr. Mukul Joshi (Program Director, IITB Trust Lab) provided valuable academic and industry-oriented insights into supervised machine learning classification techniques. Overall, the sessions significantly enriched the learning experience by bridging theoretical knowledge with real-world applications of machine learning. As part of the formative assessment (FA2), students applied the concepts learned in the sessions to a real-world Inside Airbnb dataset. Students implemented and compared machine learning models evaluating them using standard performance metrics. This hands-on project helped students translate theoretical understanding into practical predictive modeling and data analysis skills.
                           </p>
                           <div class="row g-3">
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/co-teaching-2025-p02-01.png" alt="Machine Learning co-teaching session 1" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/co-teaching-2025-p02-02.png" alt="Machine Learning co-teaching session 2" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/co-teaching-2025-p02-03.png" alt="Machine Learning co-teaching session 3" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/co-teaching-2025-p02-01.webp" alt="Machine Learning co-teaching session 1" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/co-teaching-2025-p02-02.webp" alt="Machine Learning co-teaching session 2" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/co-teaching-2025-p02-03.webp" alt="Machine Learning co-teaching session 3" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
                           </div>
                         </div>
                       </div>
@@ -176,8 +176,8 @@
                             <li>One project group successfully hosted their game on the Epic Games platform.</li>
                           </ul>
                           <div class="row g-3">
-                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/co-teaching-2025-p04-01.png" alt="Computer Graphics and Gaming co-teaching session 1" class="img-fluid rounded" style="max-height: 240px; object-fit: contain;"></div></div>
-                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/co-teaching-2025-p04-02.png" alt="Computer Graphics and Gaming co-teaching session 2" class="img-fluid rounded" style="max-height: 240px; object-fit: contain;"></div></div>
+                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/co-teaching-2025-p04-01.webp" alt="Computer Graphics and Gaming co-teaching session 1" class="img-fluid rounded" style="max-height: 240px; object-fit: contain;"></div></div>
+                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/co-teaching-2025-p04-02.webp" alt="Computer Graphics and Gaming co-teaching session 2" class="img-fluid rounded" style="max-height: 240px; object-fit: contain;"></div></div>
                           </div>
                         </div>
                       </div>
@@ -215,9 +215,9 @@
                             The co-teaching sessions conducted by Mr. Yogesh Parulekar provided students with valuable insights into the concepts and practical significance of data warehousing in modern data-driven organizations. The sessions helped students understand the architecture and design of data warehouses, the role of ETL in data integration, and the importance of multidimensional modeling for analytical processing. Through discussions and examples, students gained clarity on schema design and OLAP operations used for data analysis and business intelligence. Overall, the sessions enhanced students' conceptual understanding of data warehousing and its integration with data mining and analytics for effective decision-making.
                           </p>
                           <div class="row g-3">
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/co-teaching-2025-p06-01.png" alt="Data Mining and Warehousing co-teaching session 1" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/co-teaching-2025-p06-02.png" alt="Data Mining and Warehousing co-teaching session 2" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/co-teaching-2025-p06-03.png" alt="Data Mining and Warehousing co-teaching session 3" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/co-teaching-2025-p06-01.webp" alt="Data Mining and Warehousing co-teaching session 1" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/co-teaching-2025-p06-02.webp" alt="Data Mining and Warehousing co-teaching session 2" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/co-teaching-2025-p06-03.webp" alt="Data Mining and Warehousing co-teaching session 3" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
                           </div>
                         </div>
                       </div>
@@ -284,11 +284,11 @@
                             5. Students received guidance for mini-project implementation and clarification of conceptual and technical doubts.
                           </p>
                           <div class="row g-3">
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/deep-learning-2025-26-01.webp" alt="Deep Learning 1" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/deep-learning-2025-26-02.webp" alt="Deep Learning 2" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/deep-learning-2025-26-03.webp" alt="Deep Learning 3" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
-                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/deep-learning-2025-26-04.webp" alt="Deep Learning 4" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
-                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/deep-learning-2025-26-05.webp" alt="Deep Learning 5" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/deep-learning-2025-26-01.webp" alt="Deep Learning 1" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/deep-learning-2025-26-02.webp" alt="Deep Learning 2" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/deep-learning-2025-26-03.webp" alt="Deep Learning 3" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/deep-learning-2025-26-04.webp" alt="Deep Learning 4" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/deep-learning-2025-26-05.webp" alt="Deep Learning 5" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
                           </div>
                         </div>
                       </div>
@@ -344,8 +344,8 @@
                             <li>Enhanced student engagement.</li>
                           </ul>
                           <div class="row g-3">
-                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/cloud-computing-2025-26-01.webp" alt="Cloud Computing 1" class="img-fluid rounded" style="max-height: 240px; object-fit: contain;"></div></div>
-                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/cloud-computing-2025-26-02.webp" alt="Cloud Computing 2" class="img-fluid rounded" style="max-height: 240px; object-fit: contain;"></div></div>
+                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/cloud-computing-2025-26-01.webp" alt="Cloud Computing 1" class="img-fluid rounded" style="max-height: 240px; object-fit: contain;"></div></div>
+                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/cloud-computing-2025-26-02.webp" alt="Cloud Computing 2" class="img-fluid rounded" style="max-height: 240px; object-fit: contain;"></div></div>
                           </div>
                         </div>
                       </div>
@@ -392,9 +392,9 @@
                             <li>Demonstrate industry-relevant UI/UX design practices and workflows</li>
                           </ul>
                           <div class="row g-3">
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/ui-ux-2025-26-01.webp" alt="UI/UX 1" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/ui-ux-2025-26-01.webp" alt="UI/UX 2" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2025-26/co-teaching/ui-ux-2025-26-03.webp" alt="UI/UX 3" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/ui-ux-2025-26-01.webp" alt="UI/UX 1" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/ui-ux-2025-26-01.webp" alt="UI/UX 2" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2025-26/co-teaching/ui-ux-2025-26-03.webp" alt="UI/UX 3" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
                           </div>
                         </div>
                       </div>
@@ -411,7 +411,7 @@
                   </h5>
                   <div class="row g-3 mb-4">
                     <div class="col-md-6">
-                      <a href="https://compregional.pccoepune.com/pdf/co-teaching/Co-Teaching-Report-ML.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                      <a href="assets/pdf/co-teaching/Co-Teaching-Report-ML.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                         <div class="pdf-card-left">
                           <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                           <div class="pdf-info">
@@ -423,7 +423,7 @@
                       </a>
                     </div>
                     <div class="col-md-6">
-                      <a href="https://compregional.pccoepune.com/pdf/co-teaching/Co-Teaching-Report-FoB.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                      <a href="assets/pdf/co-teaching/Co-Teaching-Report-FoB.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                         <div class="pdf-card-left">
                           <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                           <div class="pdf-info">
@@ -435,7 +435,7 @@
                       </a>
                     </div>
                     <div class="col-md-6">
-                      <a href="https://compregional.pccoepune.com/pdf/co-teaching/Co-Teaching-Report-OS.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                      <a href="assets/pdf/co-teaching/Co-Teaching-Report-OS.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                         <div class="pdf-card-left">
                           <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                           <div class="pdf-info">
@@ -447,7 +447,7 @@
                       </a>
                     </div>
                     <div class="col-md-6">
-                      <a href="https://compregional.pccoepune.com/pdf/co-teaching/Co-Teaching-Report-ADS.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                      <a href="assets/pdf/co-teaching/Co-Teaching-Report-ADS.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                         <div class="pdf-card-left">
                           <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                           <div class="pdf-info">
@@ -459,7 +459,7 @@
                       </a>
                     </div>
                     <div class="col-md-6">
-                      <a href="https://compregional.pccoepune.com/pdf/co-teaching/Co-Teaching-Report-ADBMS.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                      <a href="assets/pdf/co-teaching/Co-Teaching-Report-ADBMS.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                         <div class="pdf-card-left">
                           <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                           <div class="pdf-info">
@@ -503,8 +503,8 @@
                             5. Phases of Game Development
                           </p>
                           <div class="row g-3">
-                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2024-25/computer-graphics-teaching-program-01.jpg" alt="computer graphics teaching program 1" class="img-fluid rounded" style="max-height: 260px; object-fit: contain;"></div></div>
-                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2024-25/computer-graphics-teaching-program-02.jpg" alt="computer graphics teaching program 2" class="img-fluid rounded" style="max-height: 260px; object-fit: contain;"></div></div>
+                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2024-25/computer-graphics-teaching-program-01.webp" alt="computer graphics teaching program 1" class="img-fluid rounded" style="max-height: 260px; object-fit: contain;"></div></div>
+                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2024-25/computer-graphics-teaching-program-02.webp" alt="computer graphics teaching program 2" class="img-fluid rounded" style="max-height: 260px; object-fit: contain;"></div></div>
                           </div>
                         </div>
                       </div>
@@ -529,9 +529,9 @@
                             3. Microsoft Power BI - Reporting and Data Visualization
                           </p>
                           <div class="row g-3">
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2024-25/building-data-warehouse-lecture-01.jpg" alt="Building a Data Warehouse 1" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2024-25/building-data-warehouse-lecture-03.jpg" alt="Building a Data Warehouse 2" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
-                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="https://compregional.pccoepune.com/images/activities/2024-25/building-data-warehouse-lecture-02.jpg" alt="Building a Data Warehouse 3" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2024-25/building-data-warehouse-lecture-01.webp" alt="Building a Data Warehouse 1" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2024-25/building-data-warehouse-lecture-03.webp" alt="Building a Data Warehouse 2" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
+                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img src="assets/images/activities/2024-25/building-data-warehouse-lecture-02.webp" alt="Building a Data Warehouse 3" class="img-fluid rounded" style="max-height: 220px; object-fit: contain;"></div></div>
                           </div>
                         </div>
                       </div>
@@ -557,8 +557,9 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
     crossorigin="anonymous"></script>
-  <script src="../assets/js/site-components.js"></script>
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 
 </html>
+

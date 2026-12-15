@@ -14,7 +14,7 @@
   <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+  <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
@@ -126,7 +126,7 @@
             <div class="p-4">
               <div class="row g-3">
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/mom/MoM_4th%20BOS_14_06_2022.PDF" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/mom/MoM_4th%20BOS_14_06_2022.PDF" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -138,7 +138,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/mom/MoM_5th%20BOS_27_01_2023.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/mom/MoM_5th%20BOS_27_01_2023.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -150,7 +150,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/mom/MoM_6th%20BOS_22_5_2023.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/mom/MoM_6th%20BOS_22_5_2023.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -162,7 +162,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/mom/MoM_7th%20BOS_25_07_2023.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/mom/MoM_7th%20BOS_25_07_2023.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -174,7 +174,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/mom/MOM_8th%20BOS_07_05_2024.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/mom/MOM_8th%20BOS_07_05_2024.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -186,7 +186,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/mom/MOM_9th%20BOS_29_11_2024.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/mom/MOM_9th%20BOS_29_11_2024.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -198,7 +198,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/mom/MOM_10th%20BOS_22_05_2025.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/mom/MOM_10th%20BOS_22_05_2025.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -210,7 +210,7 @@
                   </a>
                 </div>
                 <div class="col-md-6">
-                  <a href="https://compregional.pccoepune.com/pdf/mom/MOM_11th%20BOS_22_11_2025.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
+                  <a href="assets/pdf/mom/MOM_11th%20BOS_22_11_2025.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
                       <div class="pdf-info">
@@ -237,8 +237,9 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
     crossorigin="anonymous"></script>
-  <script src="../assets/js/site-components.js"></script>
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/site-components.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 
 </html>
+

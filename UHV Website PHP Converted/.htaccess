@@ -1,0 +1,12 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(?:includes|database|tools|templates)/ - [F,L]
+RewriteRule ^\.env(?:\.|$) - [F,L]
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+RewriteRule ^ index.php [QSA,L]
+
+<FilesMatch "^(\.env|schema\.mysql\.sql)$">
+  Require all denied
+</FilesMatch>

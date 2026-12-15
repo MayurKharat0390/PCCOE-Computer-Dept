@@ -8,13 +8,13 @@
     <meta name="description" content="Explore Faculty Development Programs organized by the Computer Engineering Department at PCCOE Pune to enhance teaching, research, and professional skills.">
     <meta name="keywords" content="faculty development program, FDP organised, computer engineering, faculty training, professional development, PCCOE Pune">
     <meta name="author" content="PCCOE Computer Engineering (Regional Language) Dept">
-    <link rel="icon" type="image/x-icon" href="https://compregional.pccoepune.com/images/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="assets/images/branding/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
     <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -67,13 +67,13 @@
                                                 <strong>Duration:</strong> 1st December 2025 &ndash; 6th December 2025
                                             </p>
                                             <div class="row g-3">
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/applied-ai-building-foundation-01.jpeg" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 1"></div>
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/applied-ai-building-foundation-02.jpeg" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 2"></div>
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/applied-ai-building-foundation-03.jpeg" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 3"></div>
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/applied-ai-building-foundation-04.jpeg" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 4"></div>
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/applied-ai-building-foundation-05.jpeg" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 5"></div>
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/applied-ai-building-foundation-06.jpeg" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 6"></div>
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/applied-ai-building-foundation-07.jpeg" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 7"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 1"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 2"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 3"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-04.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 4"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-05.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 5"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-06.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 6"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-07.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 7"></div>
                                             </div>
                                         </div>
                                     </div>
@@ -94,10 +94,10 @@
                                                 <strong>Duration:</strong> 13th Oct 2025 &ndash; 18th Oct 2025
                                             </p>
                                             <div class="row g-3">
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-01.jpeg" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 1"></div>
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-02.jpeg" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 2"></div>
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-03.png" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 3"></div>
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-04.png" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 4"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 1"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 2"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 3"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-04.webp" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 4"></div>
                                             </div>
                                         </div>
                                     </div>
@@ -118,9 +118,9 @@
                                                 <strong>Duration:</strong> 30-09-25 [1 Day]
                                             </p>
                                             <div class="row g-3">
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/ai-tools-for-transformative-teaching-01.jpg" class="img-fluid rounded border shadow-sm w-100" alt="AI Tools for Transformative Teaching 1"></div>
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/ai-tools-for-transformative-teaching-02.jpg" class="img-fluid rounded border shadow-sm w-100" alt="AI Tools for Transformative Teaching 2"></div>
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/ai-tools-for-transformative-teaching-03.jpg" class="img-fluid rounded border shadow-sm w-100" alt="AI Tools for Transformative Teaching 3"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/ai-tools-for-transformative-teaching-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="AI Tools for Transformative Teaching 1"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/ai-tools-for-transformative-teaching-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="AI Tools for Transformative Teaching 2"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/ai-tools-for-transformative-teaching-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="AI Tools for Transformative Teaching 3"></div>
                                             </div>
                                         </div>
                                     </div>
@@ -141,9 +141,9 @@
                                                 <strong>Duration:</strong> 23rd June 2025 &ndash; 28th June 2025
                                             </p>
                                             <div class="row g-3">
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/empowering-educators-01.jpeg" class="img-fluid rounded border shadow-sm w-100" alt="Empowering Educators 1"></div>
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/empowering-educators-02.png" class="img-fluid rounded border shadow-sm w-100" alt="Empowering Educators 2"></div>
-                                                <div class="col-md-6"><img src="https://compregional.pccoepune.com/images/fdw/empowering-educators-03.jpeg" class="img-fluid rounded border shadow-sm w-100" alt="Empowering Educators 3"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/empowering-educators-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Empowering Educators 1"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/empowering-educators-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Empowering Educators 2"></div>
+                                                <div class="col-md-6"><img src="assets/images/fdw/empowering-educators-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="Empowering Educators 3"></div>
                                             </div>
                                         </div>
                                     </div>
@@ -158,7 +158,8 @@
 
     <?php require __DIR__ . '/partials/site-footer.php'; ?>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
-    <script src="../assets/js/site-components.js"></script>
-    <script src="../assets/js/main.js"></script>
+    <script src="assets/js/site-components.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
+
