@@ -75,7 +75,9 @@
     var aliases = {
       about: 'about us',
       student: 'student corner',
-      industry: 'industry interaction'
+      industry: 'industry interaction',
+      'placement and internships': 'placement & internships',
+      placement: 'placement & internships'
     };
 
     var navItems = Array.from(document.querySelectorAll('.site-navigation .nav-item'));
