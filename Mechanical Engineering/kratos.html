@@ -25,45 +25,6 @@
 
     <!-- Shared Department Stylesheet -->
     <link rel="stylesheet" href="../assets/css/style.css" />
-
-    <style>
-        .club-photo-box {
-            background: #f8f9fa;
-            border: 1px solid #e9ecef;
-            border-radius: 0.65rem;
-            padding: 0.45rem;
-            height: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .club-photo-box img {
-            max-height: 260px;
-            width: 100%;
-            height: auto;
-            object-fit: contain;
-            border-radius: 0.4rem;
-        }
-        .social-pill {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 38px;
-            height: 38px;
-            border-radius: 50%;
-            background: #f8f9fa;
-            border: 1px solid #dee2e6;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-        .social-pill:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-        }
-        .social-pill img {
-            width: 24px;
-            height: 24px;
-        }
-    </style>
 </head>
 
 <body class="bg-light">
@@ -71,19 +32,19 @@
     <div data-pccoe-header></div>
 
     <!-- Page Hero -->
-    <section class="page-banner bg-primary text-white py-5 position-relative overflow-hidden">
-        <div class="container position-relative z-1 py-2">
-            <nav aria-label="breadcrumb" class="mb-2">
-                <ol class="breadcrumb mb-0 small">
-                    <li class="breadcrumb-item"><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
-                    <li class="breadcrumb-item"><a href="ambush.html" class="text-white-50 text-decoration-none">Clubs</a></li>
-                    <li class="breadcrumb-item active text-white" aria-current="page">Team Kratos Racing</li>
-                </ol>
-            </nav>
-            <h1 class="display-6 fw-bold mb-1">Team Kratos Racing</h1>
-            <p class="mb-0 text-white-75">Official Formula Student &amp; Electric Formula Racing Team of PCCoE Pune.</p>
-        </div>
-    </section>
+    <section class="page-header-banner">
+    <div class="container">
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumb">
+        <a href="index.html"><i class="fa-solid fa-house-chimney"></i> Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <a href="ambush.html">Clubs</a>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-current">Team Kratos Racing</span>
+      </nav>
+      <h1 class="page-title">Team Kratos Racing</h1>
+      <p class="page-subtitle">Official Formula Student &amp; Electric Formula Racing Team of PCCoE Pune.</p>
+    </div>
+  </section>
 
     <!-- Main Content -->
     <main class="py-5">
@@ -115,24 +76,24 @@
                     <!-- About Us -->
                     <div class="content-card mb-4">
                         <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 border-bottom pb-3 mb-4">
-                            <h2 class="section-heading border-0 pb-0 mb-0">
+                            <h2 class="h5 fw-bold border-0 pb-0 mb-0" style="color: var(--pccoe-navy-darkest);">
                                 <i class="fas fa-car-side me-2"></i>About Team Kratos Racing
                             </h2>
                             <div class="d-flex align-items-center gap-2">
-                                <a href="https://www.kratos-racing.com" target="_blank" class="social-pill" title="Website">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-chrome-48.png" alt="Website" />
+                                <a href="https://www.kratos-racing.com" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="Website">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-chrome-48.png" alt="Website"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
-                                <a href="https://www.instagram.com/team_kratos/" target="_blank" class="social-pill" title="Instagram">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-instagram-48.png" alt="Instagram" />
+                                <a href="https://www.instagram.com/team_kratos/" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="Instagram">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-instagram-48.png" alt="Instagram"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
-                                <a href="https://www.linkedin.com/company/team-kratos-racing-electric" target="_blank" class="social-pill" title="LinkedIn">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-linkedin-48.png" alt="LinkedIn" />
+                                <a href="https://www.linkedin.com/company/team-kratos-racing-electric" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="LinkedIn">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-linkedin-48.png" alt="LinkedIn"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
-                                <a href="https://www.facebook.com/kratosracing/" target="_blank" class="social-pill" title="Facebook">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-facebook-48.png" alt="Facebook" />
+                                <a href="https://www.facebook.com/kratosracing/" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="Facebook">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-facebook-48.png" alt="Facebook"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
-                                <a href="https://twitter.com/kratos_team" target="_blank" class="social-pill" title="Twitter">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-twitter-squared-48.png" alt="Twitter" />
+                                <a href="https://twitter.com/kratos_team" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="Twitter">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-twitter-squared-48.png" alt="Twitter"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
                             </div>
                         </div>
@@ -171,8 +132,8 @@
                                         <img src="https://mechanical.pccoepune.com/faculty%20photo/SRWankhede.jpg"
                                             alt="Dr. S. R. Wankhede" class="profile-photo" />
                                     </div>
-                                    <h5 class="faculty-name">Dr. S. R. Wankhede</h5>
-                                    <p class="faculty-role mb-0">Faculty Advisor</p>
+                                    <h5 class="faculty-card-name">Dr. S. R. Wankhede</h5>
+                                    <p class="faculty-card-desig mb-0">Faculty Advisor</p>
                                 </div>
                             </div>
                         </div>
@@ -180,7 +141,7 @@
 
                     <!-- Seasons & Achievements Accordion -->
                     <div class="content-card">
-                        <h2 class="section-heading">
+                        <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fas fa-trophy me-2"></i>Seasons &amp; Achievements
                         </h2>
 
@@ -207,7 +168,7 @@
                                             <li>Business Plan Presentation P3</li>
                                         </ul>
                                         <div class="row justify-content-center">
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2026-01.jpg" alt="Team Kratos Racing 2026" /></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2026-01.jpg" alt="Team Kratos Racing 2026"  style="max-height: 260px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -258,10 +219,10 @@
                                             </div>
                                         </div>
                                         <div class="row g-3">
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2025-1.jpg" alt="Kratos 2025 1" /></div></div>
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2025-2.jpg" alt="Kratos 2025 2" /></div></div>
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2025-3.jpg" alt="Kratos 2025 3" /></div></div>
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2025-4.jpg" alt="Kratos 2025 4" /></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2025-1.jpg" alt="Kratos 2025 1"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2025-2.jpg" alt="Kratos 2025 2"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2025-3.jpg" alt="Kratos 2025 3"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2025-4.jpg" alt="Kratos 2025 4"  style="max-height: 260px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -293,10 +254,10 @@
                                             <li>Most Hospitable Team</li>
                                         </ul>
                                         <div class="row g-3">
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2024-1.jpg" alt="Kratos 2024 1" /></div></div>
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2024-2.jpg" alt="Kratos 2024 2" /></div></div>
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2024-3.jpg" alt="Kratos 2024 3" /></div></div>
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2024-4.jpg" alt="Kratos 2024 4" /></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2024-1.jpg" alt="Kratos 2024 1"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2024-2.jpg" alt="Kratos 2024 2"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2024-3.jpg" alt="Kratos 2024 3"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2024-4.jpg" alt="Kratos 2024 4"  style="max-height: 260px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -329,9 +290,9 @@
                                             <li>Cost &amp; Manufacturing P1</li>
                                         </ul>
                                         <div class="row g-3">
-                                            <div class="col-md-4"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2023-1.jpg" alt="Kratos 2023 1" /></div></div>
-                                            <div class="col-md-4"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2023-2.jpg" alt="Kratos 2023 2" /></div></div>
-                                            <div class="col-md-4"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2023-3.jpg" alt="Kratos 2023 3" /></div></div>
+                                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2023-1.jpg" alt="Kratos 2023 1"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2023-2.jpg" alt="Kratos 2023 2"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2023-3.jpg" alt="Kratos 2023 3"  style="max-height: 260px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -355,10 +316,10 @@
                                             In the <strong>2023 international season</strong>, Team Kratos Racing made a significant mark on the global Formula Student stage. We proudly secured an overall <strong>7th rank in the world</strong>, emerging as the <strong>only Indian team in the Top 10</strong>—a testament to our engineering excellence and relentless dedication. Our journey, however, was not without challenges. At <strong>Formula Student East</strong>, despite strong preparation and team effort, we were unable to complete <strong>technical inspection</strong>, which prevented us from competing in the dynamic events. At <strong>Formula Student Germany</strong>, one of the most competitive platforms in the world, we delivered a commendable performance but fell just <strong>four laps short of completing the endurance event</strong>. These experiences have only strengthened our resolve, providing invaluable lessons and fueling our drive to come back stronger in the upcoming season.
                                         </p>
                                         <div class="row g-3">
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-germany-1.jpg" alt="Kratos Germany 1" /></div></div>
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-germany-2.jpg" alt="Kratos Germany 2" /></div></div>
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-germany-3.jpg" alt="Kratos Germany 3" /></div></div>
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-germany-4.jpg" alt="Kratos Germany 4" /></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-germany-1.jpg" alt="Kratos Germany 1"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-germany-2.jpg" alt="Kratos Germany 2"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-germany-3.jpg" alt="Kratos Germany 3"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-germany-4.jpg" alt="Kratos Germany 4"  style="max-height: 260px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -392,10 +353,10 @@
                                             <li>Efficiency P1</li>
                                         </ul>
                                         <div class="row g-3">
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2022-1.jpg" alt="Kratos 2022 1" /></div></div>
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2022-2.jpg" alt="Kratos 2022 2" /></div></div>
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2022-3.jpg" alt="Kratos 2022 3" /></div></div>
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2022-4.jpg" alt="Kratos 2022 4" /></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2022-1.jpg" alt="Kratos 2022 1"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2022-2.jpg" alt="Kratos 2022 2"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2022-3.jpg" alt="Kratos 2022 3"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2022-4.jpg" alt="Kratos 2022 4"  style="max-height: 260px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -422,7 +383,7 @@
                                             Despite the global challenges posed by the COVID-19 pandemic, the <strong>2021 season</strong> was a defining chapter for Team Kratos Racing. With competitions held <strong>entirely online</strong>, our team adapted swiftly, showcasing resilience and technical prowess in the virtual format. At <strong>Formula Bharat 2021</strong>, we emerged as <strong>Champions</strong>, securing the <strong>1st overall rank</strong>. Our commitment to innovation and precision engineering was recognized with <strong>1st place in Engineering Design</strong>, and we were also awarded for having the <strong>Best Battery Pack</strong>. These achievements highlighted our ability to excel not only on the racetrack but also in a remote, design-focused environment — proving that our strength lies in both adaptability and excellence.
                                         </p>
                                         <div class="row justify-content-center">
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2021-1.jpg" alt="Kratos 2021" /></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2021-1.jpg" alt="Kratos 2021"  style="max-height: 260px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -453,8 +414,8 @@
                                             <li>Best Powertrain</li>
                                         </ul>
                                         <div class="row g-3">
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2020-1.jpg" alt="Kratos 2020 1" /></div></div>
-                                            <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2020-2.jpg" alt="Kratos 2020 2" /></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2020-1.jpg" alt="Kratos 2020 1"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2020-2.jpg" alt="Kratos 2020 2"  style="max-height: 260px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -488,9 +449,9 @@
                                             <li>Cost &amp; Manufacturing P3</li>
                                         </ul>
                                         <div class="row g-3">
-                                            <div class="col-md-4"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2019-1.jpg" alt="Kratos 2019 1" /></div></div>
-                                            <div class="col-md-4"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2019-2.jpg" alt="Kratos 2019 2" /></div></div>
-                                            <div class="col-md-4"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2019-3.jpg" alt="Kratos 2019 3" /></div></div>
+                                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2019-1.jpg" alt="Kratos 2019 1"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2019-2.jpg" alt="Kratos 2019 2"  style="max-height: 260px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2019-3.jpg" alt="Kratos 2019 3"  style="max-height: 260px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -528,7 +489,7 @@
                                                     <li>Best CAE</li>
                                                 </ul>
                                             </div>
-                                            <div class="col-md-5"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2018-1.jpg" alt="Kratos 2018" /></div></div>
+                                            <div class="col-md-5"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2018-1.jpg" alt="Kratos 2018"  style="max-height: 260px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -561,7 +522,7 @@
                                                     <li>Business Plan P2</li>
                                                 </ul>
                                             </div>
-                                            <div class="col-md-5"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2017-1.jpg" alt="Kratos 2017" /></div></div>
+                                            <div class="col-md-5"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2017-1.jpg" alt="Kratos 2017"  style="max-height: 260px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -595,7 +556,7 @@
                                                     <li>Dronacharya Award</li>
                                                 </ul>
                                             </div>
-                                            <div class="col-md-5"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2016-1.jpg" alt="Kratos 2016" /></div></div>
+                                            <div class="col-md-5"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2016-1.jpg" alt="Kratos 2016"  style="max-height: 260px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -625,7 +586,7 @@
                                                     <li>Overall Rank 32</li>
                                                 </ul>
                                             </div>
-                                            <div class="col-md-5"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2015-1.jpg" alt="Kratos 2015" /></div></div>
+                                            <div class="col-md-5"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2015-1.jpg" alt="Kratos 2015"  style="max-height: 260px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -647,7 +608,7 @@
                                                     The journey of Team Kratos Racing began in <strong>2014</strong>, when a group of <strong>8 passionate engineering students</strong> came together with a shared vision of building a Formula Student team from scratch. Without a vehicle or prior experience, they set out to <strong>SAE SUPRA</strong> that year — not as participants, but as keen observers. Attending the event allowed them to gain crucial insights into the competition, vehicle design, team dynamics, and the level of engineering excellence required to compete. This humble yet determined beginning laid the groundwork for what would go on to become one of India’s most competitive and successful Formula Student teams.
                                                 </p>
                                             </div>
-                                            <div class="col-md-5"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2014-1.jpg" alt="Kratos 2014" /></div></div>
+                                            <div class="col-md-5"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/kratosracing/kratos-2014-1.jpg" alt="Kratos 2014"  style="max-height: 260px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>

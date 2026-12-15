@@ -25,45 +25,6 @@
 
     <!-- Shared Department Stylesheet -->
     <link rel="stylesheet" href="../assets/css/style.css" />
-
-    <style>
-        .club-photo-box {
-            background: #f8f9fa;
-            border: 1px solid #e9ecef;
-            border-radius: 0.65rem;
-            padding: 0.45rem;
-            height: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .club-photo-box img {
-            max-height: 250px;
-            width: 100%;
-            height: auto;
-            object-fit: contain;
-            border-radius: 0.4rem;
-        }
-        .social-pill {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 38px;
-            height: 38px;
-            border-radius: 50%;
-            background: #f8f9fa;
-            border: 1px solid #dee2e6;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-        .social-pill:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-        }
-        .social-pill img {
-            width: 24px;
-            height: 24px;
-        }
-    </style>
 </head>
 
 <body class="bg-light">
@@ -71,19 +32,19 @@
     <div data-pccoe-header></div>
 
     <!-- Page Hero -->
-    <section class="page-banner bg-primary text-white py-5 position-relative overflow-hidden">
-        <div class="container position-relative z-1 py-2">
-            <nav aria-label="breadcrumb" class="mb-2">
-                <ol class="breadcrumb mb-0 small">
-                    <li class="breadcrumb-item"><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
-                    <li class="breadcrumb-item"><a href="ambush.html" class="text-white-50 text-decoration-none">Clubs</a></li>
-                    <li class="breadcrumb-item active text-white" aria-current="page">Team Solarium</li>
-                </ol>
-            </nav>
-            <h1 class="display-6 fw-bold mb-1">Team Solarium</h1>
-            <p class="mb-0 text-white-75">Official Solar Electric Vehicle Team &bull; Working Towards a Greener Tomorrow.</p>
-        </div>
-    </section>
+    <section class="page-header-banner">
+    <div class="container">
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumb">
+        <a href="index.html"><i class="fa-solid fa-house-chimney"></i> Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <a href="ambush.html">Clubs</a>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-current">Team Solarium</span>
+      </nav>
+      <h1 class="page-title">Team Solarium</h1>
+      <p class="page-subtitle">Official Solar Electric Vehicle Team &bull; Working Towards a Greener Tomorrow.</p>
+    </div>
+  </section>
 
     <!-- Main Content -->
     <main class="py-5">
@@ -115,24 +76,24 @@
                     <!-- About Us -->
                     <div class="content-card mb-4">
                         <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 border-bottom pb-3 mb-4">
-                            <h2 class="section-heading border-0 pb-0 mb-0">
+                            <h2 class="h5 fw-bold border-0 pb-0 mb-0" style="color: var(--pccoe-navy-darkest);">
                                 <i class="fas fa-solar-panel me-2"></i>About Team Solarium
                             </h2>
                             <div class="d-flex align-items-center gap-2">
-                                <a href="https://www.teamsolariumindia.com/" target="_blank" class="social-pill" title="Website">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-chrome-48.png" alt="Website" />
+                                <a href="https://www.teamsolariumindia.com/" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="Website">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-chrome-48.png" alt="Website"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
-                                <a href="https://www.instagram.com/teamsolarium_india/?hl=en" target="_blank" class="social-pill" title="Instagram">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-instagram-48.png" alt="Instagram" />
+                                <a href="https://www.instagram.com/teamsolarium_india/?hl=en" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="Instagram">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-instagram-48.png" alt="Instagram"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
-                                <a href="https://www.linkedin.com/company/team-solarium/" target="_blank" class="social-pill" title="LinkedIn">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-linkedin-48.png" alt="LinkedIn" />
+                                <a href="https://www.linkedin.com/company/team-solarium/" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="LinkedIn">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-linkedin-48.png" alt="LinkedIn"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
-                                <a href="https://www.facebook.com/teamsolariumindia/" target="_blank" class="social-pill" title="Facebook">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-facebook-48.png" alt="Facebook" />
+                                <a href="https://www.facebook.com/teamsolariumindia/" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="Facebook">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-facebook-48.png" alt="Facebook"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
-                                <a href="https://twitter.com/solarium_team" target="_blank" class="social-pill" title="Twitter">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-twitter-squared-48.png" alt="Twitter" />
+                                <a href="https://twitter.com/solarium_team" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="Twitter">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-twitter-squared-48.png" alt="Twitter"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
                             </div>
                         </div>
@@ -165,8 +126,8 @@
                                         <img src="https://mechanical.pccoepune.com/faculty%20photo/jaya%20goyal.jpg"
                                             alt="Dr. Jaya Goyal" class="profile-photo" />
                                     </div>
-                                    <h5 class="faculty-name">Dr. Jaya Goyal</h5>
-                                    <p class="faculty-role mb-0">Faculty Coordinator</p>
+                                    <h5 class="faculty-card-name">Dr. Jaya Goyal</h5>
+                                    <p class="faculty-card-desig mb-0">Faculty Coordinator</p>
                                 </div>
                             </div>
                         </div>
@@ -183,7 +144,7 @@
                                     </p>
                                 </div>
                                 <div class="col-lg-5">
-                                    <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/sasol-solar-challenge.jpg" alt="SASOL Solar Challenge" /></div>
+                                    <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/sasol-solar-challenge.jpg" alt="SASOL Solar Challenge"  style="max-height: 250px; object-fit: contain;"/></div>
                                 </div>
                             </div>
                         </div>
@@ -191,7 +152,7 @@
 
                     <!-- Seasons & Achievements Accordion (All Expanded) -->
                     <div class="content-card">
-                        <h2 class="section-heading">
+                        <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fas fa-trophy me-2"></i>Vehicles, Seasons &amp; Achievements
                         </h2>
 
@@ -214,12 +175,12 @@
                                                 <p class="small mb-0">Our efforts were rewarded with exceptional results. For the <strong>second consecutive year, Team Solarium</strong> was crowned <strong>Overall Champion</strong>, affirming our consistent excellence and leadership in the solar vehicle domain.</p>
                                             </div>
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/invictus-6.0-2024-25-01.JPG" alt="Invictus 6.0 1" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/invictus-6.0-2024-25-01.JPG" alt="Invictus 6.0 1"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                         </div>
                                         <div class="row g-4 align-items-center">
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/invictus-6.0-2024-25-02.JPG" alt="Invictus 6.0 2" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/invictus-6.0-2024-25-02.JPG" alt="Invictus 6.0 2"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                             <div class="col-lg-7">
                                                 <h6 class="fw-bold text-primary mb-2">Achievements:</h6>
@@ -254,12 +215,12 @@
                                                 <p class="small mb-0">Rising to the occasion with determination and technical finesse, Team Solarium delivered a stellar performance across every segment of the event. The combination of strategic driving, smart energy management, and robust design culminated in the team securing the highest honor of the competition.</p>
                                             </div>
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/invictus-5.0-2023-24-01.JPG" alt="Invictus 5.0 1" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/invictus-5.0-2023-24-01.JPG" alt="Invictus 5.0 1"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                         </div>
                                         <div class="row g-4 align-items-center">
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/invictus-5.0-2023-24-02.JPG" alt="Invictus 5.0 2" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/invictus-5.0-2023-24-02.JPG" alt="Invictus 5.0 2"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                             <div class="col-lg-7">
                                                 <h6 class="fw-bold text-primary mb-2">Achievements:</h6>
@@ -294,12 +255,12 @@
                                                 <p class="small mb-0">Our performance was a result of months of rigorous development, creative problem-solving, and cohesive teamwork. <strong>Team Solarium</strong> stood out by securing top positions across a range of critical categories.</p>
                                             </div>
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/invictus-4.0-2022-23-01.JPG" alt="Invictus 4.0 1" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/invictus-4.0-2022-23-01.JPG" alt="Invictus 4.0 1"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                         </div>
                                         <div class="row g-4 align-items-center">
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/invictus-4.0-2022-23-02.JPG" alt="Invictus 4.0 2" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/invictus-4.0-2022-23-02.JPG" alt="Invictus 4.0 2"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                             <div class="col-lg-7">
                                                 <h6 class="fw-bold text-primary mb-2">Achievements:</h6>
@@ -336,7 +297,7 @@
                                                 <p class="small mb-0">Invictus 3.2 outperformed all the rival teams in the virtual event by showcasing the innovative design and amazing display of the features Invictus 3.2 holds. We grabbed various awards in the event:</p>
                                             </div>
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img22.jpg" alt="Invictus 3.2" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img22.jpg" alt="Invictus 3.2"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                         </div>
                                         <div class="border rounded-3 p-3 bg-light">
@@ -390,12 +351,12 @@
                                                 <p class="small mb-0">Our latest creation, the Invictus 3.1 is the upgraded version of Invictus 3.0 and the most efficient and best performing out of all vehicles to date. We have incorporated all the previous features and also, newly introduced innovations like self-designed and manufactured carbon fibre battery box, IoT and Cloud Computing, and automatic gear shifting. We also managed to make our vehicle autonomous till stage 3 of vehicle autonomy.</p>
                                             </div>
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img9.jpg" alt="Invictus 3.1" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img9.jpg" alt="Invictus 3.1"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                         </div>
                                         <div class="row g-4 align-items-center">
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img8.png" alt="Invictus 3.1 Awards" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img8.png" alt="Invictus 3.1 Awards"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                             <div class="col-lg-7">
                                                 <p class="small">Unfortunately, due to the Corona Virus outbreak and the lockdown following soon in India, the ESVC 2020 was held virtually. Despite this set-back, we grabbed the following awards and stood 2nd in the entire country:</p>
@@ -430,12 +391,12 @@
                                                 <p class="small mb-0">In Invictus 3.0 we added IOT for vehicle monitoring in real-time, lightweight brake caliper that is 3 times lesser in weight than industry standards. We also implemented automatic gear shifting which has no manual transmission. Cloud computing was implemented for data analysis of vehicle for making it more efficient and validating our design.</p>
                                             </div>
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img10.jpg" alt="Invictus 3.0 1" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img10.jpg" alt="Invictus 3.0 1"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                         </div>
                                         <div class="row g-4 align-items-center">
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img11.jpg" alt="Invictus 3.0 2" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img11.jpg" alt="Invictus 3.0 2"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                             <div class="col-lg-7">
                                                 <p class="small">The Invictus 3.0 was built to compete in ESVC for the second time. The vehicle held a plethora of innovative features and components that helped win many awards in the competition:</p>
@@ -469,12 +430,12 @@
                                                 <p class="small mb-0">Along with the Invictus 3.0, we also designed and manufactured an ergonomically sound passenger vehicle with real-time data telemetry. <strong>Dassault Systemes</strong> had sponsored the entire project as they realized our potential and commitment towards spreading awareness about clean energy and conservation of the environment.</p>
                                             </div>
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img12.jpg" alt="Passenger Vehicle 1" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img12.jpg" alt="Passenger Vehicle 1"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                         </div>
                                         <div class="row g-4 align-items-center">
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img13.png" alt="Passenger Vehicle 2" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img13.png" alt="Passenger Vehicle 2"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                             <div class="col-lg-7">
                                                 <p class="small">The passenger vehicle could be used as an in-campus utility for our college. It comprised of several features that Dassault Systemes appreciated:</p>
@@ -507,11 +468,11 @@
                                             <div class="col-md-8">
                                                 <p class="small mb-0"><strong>Engineering Expo</strong> is a platform where we actively take part in. It allows us to gain further contacts from the industry and learn about technical innovations in the industry. It is the leading trade fair for automotive engineers focusing on the car body processing chain.</p>
                                             </div>
-                                            <div class="col-md-4"><div class="club-photo-box bg-white"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img14.jpg" alt="Engineering Expo" /></div></div>
+                                            <div class="col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img14.jpg" alt="Engineering Expo"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
 
                                         <div class="row g-3 align-items-center mb-3 border rounded-3 p-3 bg-light">
-                                            <div class="col-md-4"><div class="club-photo-box bg-white"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img15.jpg" alt="Tree Plantation Drive" /></div></div>
+                                            <div class="col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img15.jpg" alt="Tree Plantation Drive"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             <div class="col-md-8">
                                                 <p class="small mb-0">We also have a social responsibility towards the nature. Hence, we conduct a tree plantation drive to plant trees around Pune. These extracurricular activities provide a setting to become involved and to interact with team members, thus leading to increased learning and enhanced development.</p>
                                             </div>
@@ -521,11 +482,11 @@
                                             <div class="col-md-8">
                                                 <p class="small mb-0">We have been invited to events like <strong>ICERP (International conference &amp; exhibition on reinforced plastics)</strong> in order to showcase our vehicle. It focuses on the up-gradation of composites technology in India to reach a global level in terms of product quality.</p>
                                             </div>
-                                            <div class="col-md-4"><div class="club-photo-box bg-white"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img16.jpg" alt="ICERP" /></div></div>
+                                            <div class="col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img16.jpg" alt="ICERP"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
 
                                         <div class="row g-3 align-items-center border rounded-3 p-3 bg-light">
-                                            <div class="col-md-4"><div class="club-photo-box bg-white"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img17.jpg" alt="KPIT Sparkle" /></div></div>
+                                            <div class="col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img17.jpg" alt="KPIT Sparkle"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             <div class="col-md-8">
                                                 <p class="small mb-0"><strong>KPIT Sparkle</strong> has been a huge stage where our team members interact with industrial experts and gain more knowledge through conversations with them. They provide us valuable feedback and help us develop our design and personal conversational skills.</p>
                                             </div>
@@ -551,12 +512,12 @@
                                                 <p class="small mb-0">The second vehicle, Invictus v2.0, designed to do the same things, but in a much more efficient and reliable way. It is being designed to compete in the Electric Solar Vehicle Challenge 2017-18. It was a completely new challenge with new obstacles and innovation was at its peak during the season.</p>
                                             </div>
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img18.png" alt="Invictus 2.0 1" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img18.png" alt="Invictus 2.0 1"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                         </div>
                                         <div class="row g-4 align-items-center">
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img19.jpg" alt="Invictus 2.0 2" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img19.jpg" alt="Invictus 2.0 2"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                             <div class="col-lg-7">
                                                 <p class="small">The Invictus 2.0 was our first vehicle that was a part of ESVC (Electric Solar Vehicle Championship). It was a unique carbon fibre monocoque chassis, making Team Solarium the second team in India to do so along with several other features. These features helped us bag the following awards:</p>
@@ -589,12 +550,12 @@
                                                 <p class="small mb-0">Invictus 1.0 was designed and manufactured for a national level event named National Solar Vehicle Challenge (NSVC). It outperformed all the other vehicles. It was a competition, race-ready vehicle capable of carrying the driver that runs on the power from the sun or the charge stored in its batteries. It is capable of a top speed of 45 kmph by using just a 1.25kW motor. It was designed and built to compete in the National Solar Vehicle Challenge (NSVC) 2016-17.</p>
                                             </div>
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img20.jpg" alt="Invictus 1.0 1" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img20.jpg" alt="Invictus 1.0 1"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                         </div>
                                         <div class="row g-4 align-items-center">
                                             <div class="col-lg-5">
-                                                <div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img21.jpg" alt="Invictus 1.0 2" /></div>
+                                                <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamsolarium/ts_img21.jpg" alt="Invictus 1.0 2"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                             <div class="col-lg-7">
                                                 <p class="small">In NSVC (National Solar Vehicle Championship) in the year 2017. Our founding members built an optimum vehicle under 4 months and within the last budget that helped us bag the following awards. We stood 3rd in the entire country in the first season itself.</p>

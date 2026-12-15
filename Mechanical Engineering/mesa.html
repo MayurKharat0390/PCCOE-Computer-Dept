@@ -32,19 +32,19 @@
     <div data-pccoe-header></div>
 
     <!-- Page Hero -->
-    <section class="page-banner bg-primary text-white py-5 position-relative overflow-hidden">
-        <div class="container position-relative z-1 py-2">
-            <nav aria-label="breadcrumb" class="mb-2">
-                <ol class="breadcrumb mb-0 small">
-                    <li class="breadcrumb-item"><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
-                    <li class="breadcrumb-item"><a href="sdw-team.html" class="text-white-50 text-decoration-none">Student Development &amp; Welfare</a></li>
-                    <li class="breadcrumb-item active text-white" aria-current="page">MESA</li>
-                </ol>
-            </nav>
-            <h1 class="display-6 fw-bold mb-1">Mechanical Engineering Student Association (MESA)</h1>
-            <p class="mb-0 text-white-75">Holistic student development through technical fests, workshops, leadership, and sports.</p>
-        </div>
-    </section>
+    <section class="page-header-banner">
+    <div class="container">
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumb">
+        <a href="index.html"><i class="fa-solid fa-house-chimney"></i> Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <a href="sdw-team.html">Student Development &amp; Welfare</a>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-current">MESA</span>
+      </nav>
+      <h1 class="page-title">Mechanical Engineering Student Association (MESA)</h1>
+      <p class="page-subtitle">Holistic student development through technical fests, workshops, leadership, and sports.</p>
+    </div>
+  </section>
 
     <!-- Main Content -->
     <main class="py-5">
@@ -77,7 +77,7 @@
                 <div class="col-lg-9 col-md-8">
                     <!-- About, Objectives & Coordinator -->
                     <div class="content-card mb-4">
-                        <h2 class="section-heading">
+                        <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fas fa-cogs me-2"></i>About MESA
                         </h2>
                         <div class="row g-4 align-items-center mb-4">
@@ -108,12 +108,12 @@
                             </div>
                             <div class="col-lg-4">
                                 <div class="faculty-card profile-card" style="min-height: 360px;">
-                                    <div class="profile-photo-wrap" style="width: 180px; height: 180px;">
+                                    <div class="profile-photo-wrap">
                                         <img src="https://mechanical.pccoepune.com/faculty%20photo/shinde_sir.webp"
                                             alt="Dr. S.S. Shinde" class="profile-photo" />
                                     </div>
-                                    <h5 class="faculty-name">Dr. S.S. Shinde</h5>
-                                    <p class="faculty-role">MESA Faculty Coordinator</p>
+                                    <h5 class="faculty-card-name">Dr. S.S. Shinde</h5>
+                                    <p class="faculty-card-desig">MESA Faculty Coordinator</p>
                                     <p class="small text-muted mb-1">
                                         <i class="fas fa-phone-alt me-1 text-primary"></i>8806797308
                                     </p>
@@ -129,41 +129,47 @@
                         <h5 class="fw-bold text-primary mb-3"><i class="fas fa-book-open me-2"></i>Department Magazines</h5>
                         <div class="row g-3">
                             <div class="col-md-4">
-                                <a href="https://mechanical.pccoepune.com/vender/files/magzine/Magazine-2024-25.pdf"
-                                    target="_blank" class="pdf-card">
-                                    <span class="d-flex align-items-center gap-2">
-                                        <i class="fas fa-file-pdf text-danger fs-4"></i>
-                                        <span>Magazine 2024-25</span>
-                                    </span>
-                                    <i class="fas fa-download text-primary"></i>
-                                </a>
+                                <a href="https://mechanical.pccoepune.com/vender/files/magzine/Magazine-2024-25.pdf" target="_blank" rel="noopener" class="pdf-card pdf-download-card">
+                  <div class="pdf-card-left">
+                    <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="pdf-info">
+                      <span class="pdf-title">Magazine 2024-25</span>
+                      <span class="pdf-meta">PDF document</span>
+                    </div>
+                  </div>
+                  <span class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></span>
+                </a>
                             </div>
                             <div class="col-md-4">
-                                <a href="https://mechanical.pccoepune.com/vender/files/magzine/Magazine-2023-24.pdf"
-                                    target="_blank" class="pdf-card">
-                                    <span class="d-flex align-items-center gap-2">
-                                        <i class="fas fa-file-pdf text-danger fs-4"></i>
-                                        <span>Magazine 2023-24</span>
-                                    </span>
-                                    <i class="fas fa-download text-primary"></i>
-                                </a>
+                                <a href="https://mechanical.pccoepune.com/vender/files/magzine/Magazine-2023-24.pdf" target="_blank" rel="noopener" class="pdf-card pdf-download-card">
+                  <div class="pdf-card-left">
+                    <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="pdf-info">
+                      <span class="pdf-title">Magazine 2023-24</span>
+                      <span class="pdf-meta">PDF document</span>
+                    </div>
+                  </div>
+                  <span class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></span>
+                </a>
                             </div>
                             <div class="col-md-4">
-                                <a href="https://mechanical.pccoepune.com/vender/files/magzine/Magazine-2022-23.pdf"
-                                    target="_blank" class="pdf-card">
-                                    <span class="d-flex align-items-center gap-2">
-                                        <i class="fas fa-file-pdf text-danger fs-4"></i>
-                                        <span>Magazine 2022-23</span>
-                                    </span>
-                                    <i class="fas fa-download text-primary"></i>
-                                </a>
+                                <a href="https://mechanical.pccoepune.com/vender/files/magzine/Magazine-2022-23.pdf" target="_blank" rel="noopener" class="pdf-card pdf-download-card">
+                  <div class="pdf-card-left">
+                    <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                    <div class="pdf-info">
+                      <span class="pdf-title">Magazine 2022-23</span>
+                      <span class="pdf-meta">PDF document</span>
+                    </div>
+                  </div>
+                  <span class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></span>
+                </a>
                             </div>
                         </div>
                     </div>
 
                     <!-- Team MESA 2025-2026 -->
                     <div class="content-card mb-4">
-                        <h2 class="section-heading">
+                        <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fas fa-users me-2"></i>Team MESA (2025–2026)
                         </h2>
                         <div class="mb-4 text-center">
@@ -234,7 +240,7 @@
 
                     <!-- MESA Events Archive -->
                     <div class="content-card mb-4">
-                        <h2 class="section-heading">
+                        <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fas fa-calendar-alt me-2"></i>MESA Events Archive
                         </h2>
                         <div class="accordion" id="mesaEventsAccordion">

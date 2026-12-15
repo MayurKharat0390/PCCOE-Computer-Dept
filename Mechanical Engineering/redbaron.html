@@ -25,48 +25,6 @@
 
     <!-- Shared Department Stylesheet -->
     <link rel="stylesheet" href="../assets/css/style.css" />
-
-    <style>
-        .club-photo-box {
-            background: #f8f9fa;
-            border: 1px solid #e9ecef;
-            border-radius: 0.65rem;
-            padding: 0.45rem;
-            height: 100%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .club-photo-box img {
-            max-height: 250px;
-            width: 100%;
-            height: auto;
-            object-fit: contain;
-            border-radius: 0.4rem;
-        }
-        .social-pill {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 38px;
-            height: 38px;
-            border-radius: 50%;
-            background: #f8f9fa;
-            border: 1px solid #dee2e6;
-            transition: transform 0.2s ease, box-shadow 0.2s ease;
-        }
-        .social-pill:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-        }
-        .social-pill img {
-            width: 24px;
-            height: 24px;
-        }
-        .hidden-gallery-item {
-            display: none;
-        }
-    </style>
 </head>
 
 <body class="bg-light">
@@ -74,19 +32,19 @@
     <div data-pccoe-header></div>
 
     <!-- Page Hero -->
-    <section class="page-banner bg-primary text-white py-5 position-relative overflow-hidden">
-        <div class="container position-relative z-1 py-2">
-            <nav aria-label="breadcrumb" class="mb-2">
-                <ol class="breadcrumb mb-0 small">
-                    <li class="breadcrumb-item"><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
-                    <li class="breadcrumb-item"><a href="ambush.html" class="text-white-50 text-decoration-none">Clubs</a></li>
-                    <li class="breadcrumb-item active text-white" aria-current="page">Team Red Baron</li>
-                </ol>
-            </nav>
-            <h1 class="display-6 fw-bold mb-1">Team Red Baron</h1>
-            <p class="mb-0 text-white-75">Official BAJA SAE &amp; e-BAJA All-Terrain Vehicle Racing Team of PCCoE Pune.</p>
-        </div>
-    </section>
+    <section class="page-header-banner">
+    <div class="container">
+      <nav class="breadcrumbs-nav" aria-label="Breadcrumb">
+        <a href="index.html"><i class="fa-solid fa-house-chimney"></i> Home</a>
+        <span class="breadcrumb-sep">/</span>
+        <a href="ambush.html">Clubs</a>
+        <span class="breadcrumb-sep">/</span>
+        <span class="breadcrumb-current">Team Red Baron</span>
+      </nav>
+      <h1 class="page-title">Team Red Baron</h1>
+      <p class="page-subtitle">Official BAJA SAE &amp; e-BAJA All-Terrain Vehicle Racing Team of PCCoE Pune.</p>
+    </div>
+  </section>
 
     <!-- Main Content -->
     <main class="py-5">
@@ -118,24 +76,24 @@
                     <!-- About Us -->
                     <div class="content-card mb-4">
                         <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 border-bottom pb-3 mb-4">
-                            <h2 class="section-heading border-0 pb-0 mb-0">
+                            <h2 class="h5 fw-bold border-0 pb-0 mb-0" style="color: var(--pccoe-navy-darkest);">
                                 <i class="fas fa-flag-checkered me-2"></i>About Team Red Baron
                             </h2>
                             <div class="d-flex align-items-center gap-2">
-                                <a href="https://teamredbaron.com/" target="_blank" class="social-pill" title="Website">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-chrome-48.png" alt="Website" />
+                                <a href="https://teamredbaron.com/" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="Website">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-chrome-48.png" alt="Website"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
-                                <a href="https://www.instagram.com/team_red_baron/" target="_blank" class="social-pill" title="Instagram">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-instagram-48.png" alt="Instagram" />
+                                <a href="https://www.instagram.com/team_red_baron/" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="Instagram">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-instagram-48.png" alt="Instagram"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
-                                <a href="https://www.linkedin.com/company/team-red-baron/?originalSubdomain=in" target="_blank" class="social-pill" title="LinkedIn">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-linkedin-48.png" alt="LinkedIn" />
+                                <a href="https://www.linkedin.com/company/team-red-baron/?originalSubdomain=in" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="LinkedIn">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-linkedin-48.png" alt="LinkedIn"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
-                                <a href="https://www.facebook.com/goteamredbaron" target="_blank" class="social-pill" title="Facebook">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-facebook-48.png" alt="Facebook" />
+                                <a href="https://www.facebook.com/goteamredbaron" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="Facebook">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-facebook-48.png" alt="Facebook"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
-                                <a href="https://www.youtube.com/channel/UCwCAGiHOH-2NHAflGEp0k6A" target="_blank" class="social-pill" title="YouTube">
-                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-youtube-48.png" alt="YouTube" />
+                                <a href="https://www.youtube.com/channel/UCwCAGiHOH-2NHAflGEp0k6A" target="_blank" class="btn btn-outline-primary btn-sm rounded-circle d-inline-flex align-items-center justify-content-center p-0" style="width: 38px; height: 38px;" title="YouTube">
+                                    <img src="https://mechanical.pccoepune.com/clubs/img/logo/simple/icons8-youtube-48.png" alt="YouTube"  style="width: 20px; height: 20px; object-fit: contain;"/>
                                 </a>
                             </div>
                         </div>
@@ -171,8 +129,8 @@
                                         <img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/ummid-shaikh.jpg"
                                             alt="Prof. Ummid I. Shaikh" class="profile-photo" />
                                     </div>
-                                    <h5 class="faculty-name">Prof. Ummid I. Shaikh</h5>
-                                    <p class="faculty-role mb-0">Faculty Coordinator</p>
+                                    <h5 class="faculty-card-name">Prof. Ummid I. Shaikh</h5>
+                                    <p class="faculty-card-desig mb-0">Faculty Coordinator</p>
                                 </div>
                             </div>
                         </div>
@@ -180,7 +138,7 @@
 
                     <!-- Season Video -->
                     <div class="content-card mb-4">
-                        <h2 class="section-heading">
+                        <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fab fa-youtube me-2 text-danger"></i>Team Red Baron Season Video
                         </h2>
                         <div class="ratio ratio-16x9 rounded-3 overflow-hidden shadow-sm">
@@ -191,7 +149,7 @@
 
                     <!-- Seasons & Events Accordion -->
                     <div class="content-card">
-                        <h2 class="section-heading">
+                        <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fas fa-trophy me-2"></i>Seasons &amp; Achievements
                         </h2>
 
@@ -247,12 +205,12 @@
                                         </div>
                                         <h6 class="fw-bold text-primary text-center mb-3">Photo Gallery (e-Baja SAEINDIA 2026)</h6>
                                         <div class="row g-3">
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2026/e-baja-seaindia-2026-1.JPG" alt="e-Baja SAEINDIA 2026 1" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2026/e-baja-seaindia-2026-2.JPG" alt="e-Baja SAEINDIA 2026 2" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2026/e-baja-seaindia-2026-3.JPG" alt="e-Baja SAEINDIA 2026 3" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2026/e-baja-seaindia-2026-4.jpg" alt="e-Baja SAEINDIA 2026 4" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2026/e-baja-seaindia-2026-5.JPG" alt="e-Baja SAEINDIA 2026 5" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2026/e-baja-seaindia-2026-6.JPG" alt="e-Baja SAEINDIA 2026 6" /></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2026/e-baja-seaindia-2026-1.JPG" alt="e-Baja SAEINDIA 2026 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2026/e-baja-seaindia-2026-2.JPG" alt="e-Baja SAEINDIA 2026 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2026/e-baja-seaindia-2026-3.JPG" alt="e-Baja SAEINDIA 2026 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2026/e-baja-seaindia-2026-4.jpg" alt="e-Baja SAEINDIA 2026 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2026/e-baja-seaindia-2026-5.JPG" alt="e-Baja SAEINDIA 2026 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2026/e-baja-seaindia-2026-6.JPG" alt="e-Baja SAEINDIA 2026 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -284,12 +242,12 @@
                                             <li>Overall 2nd Runner up (AIR 3) (₹ 50000.00)</li>
                                         </ul>
                                         <div class="row g-3">
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2025/red-baron-season-2024-25-01.jpg" alt="e-Baja 2025 1" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2025/red-baron-season-2024-25-02.jpg" alt="e-Baja 2025 2" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2025/red-baron-season-2024-25-03.jpg" alt="e-Baja 2025 3" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2025/red-baron-season-2024-25-05.jpg" alt="e-Baja 2025 5" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2025/red-baron-season-2024-25-06.jpg" alt="e-Baja 2025 6" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2025/red-baron-season-2024-25-04.jpg" alt="e-Baja 2025 4" /></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2025/red-baron-season-2024-25-01.jpg" alt="e-Baja 2025 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2025/red-baron-season-2024-25-02.jpg" alt="e-Baja 2025 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2025/red-baron-season-2024-25-03.jpg" alt="e-Baja 2025 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2025/red-baron-season-2024-25-05.jpg" alt="e-Baja 2025 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2025/red-baron-season-2024-25-06.jpg" alt="e-Baja 2025 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2025/red-baron-season-2024-25-04.jpg" alt="e-Baja 2025 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -323,18 +281,18 @@
                                             <li>Overall Runner up</li>
                                         </ul>
                                         <div class="row g-3" id="gallery2024">
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image1.jpg" alt="e-BAJA 2024 1" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image3.jpg" alt="e-BAJA 2024 3" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image5.jpg" alt="e-BAJA 2024 5" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image2.jpg" alt="e-BAJA 2024 2" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image4.jpg" alt="e-BAJA 2024 4" /></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image6.jpg" alt="e-BAJA 2024 6" /></div></div>
-                                            <div class="col-md-4 col-sm-6 hidden-gallery-item"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image7.jpg" alt="e-BAJA 2024 7" /></div></div>
-                                            <div class="col-md-4 col-sm-6 hidden-gallery-item"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image8.jpg" alt="e-BAJA 2024 8" /></div></div>
-                                            <div class="col-md-4 col-sm-6 hidden-gallery-item"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image9.jpg" alt="e-BAJA 2024 9" /></div></div>
-                                            <div class="col-md-4 col-sm-6 hidden-gallery-item"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image10.jpg" alt="e-BAJA 2024 10" /></div></div>
-                                            <div class="col-md-4 col-sm-6 hidden-gallery-item"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image11.jpg" alt="e-BAJA 2024 11" /></div></div>
-                                            <div class="col-md-4 col-sm-6 hidden-gallery-item"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image12.jpg" alt="e-BAJA 2024 12" /></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image1.jpg" alt="e-BAJA 2024 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image3.jpg" alt="e-BAJA 2024 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image5.jpg" alt="e-BAJA 2024 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image2.jpg" alt="e-BAJA 2024 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image4.jpg" alt="e-BAJA 2024 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image6.jpg" alt="e-BAJA 2024 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6 d-none gallery-extra-item"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image7.jpg" alt="e-BAJA 2024 7"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6 d-none gallery-extra-item"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image8.jpg" alt="e-BAJA 2024 8"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6 d-none gallery-extra-item"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image9.jpg" alt="e-BAJA 2024 9"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6 d-none gallery-extra-item"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image10.jpg" alt="e-BAJA 2024 10"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6 d-none gallery-extra-item"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image11.jpg" alt="e-BAJA 2024 11"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-md-4 col-sm-6 d-none gallery-extra-item"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/bajaj_sae_2024/image12.jpg" alt="e-BAJA 2024 12"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                         <div class="mt-3">
                                             <button type="button" class="btn btn-primary btn-sm px-3" id="showMoreBtn2024">Show More</button>
@@ -377,9 +335,9 @@
                                                 <li><strong>First prize in “Engineering Design Category”</strong>.</li>
                                             </ul>
                                             <div class="row g-3">
-                                                <div class="col-md-4"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img13.jpg" alt="BAJA SAE India 2021 1" /></div></div>
-                                                <div class="col-md-4"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img14.jpg" alt="BAJA SAE India 2021 2" /></div></div>
-                                                <div class="col-md-4"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img12.jpg" alt="BAJA SAE India 2021 3" /></div></div>
+                                                <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img13.jpg" alt="BAJA SAE India 2021 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img14.jpg" alt="BAJA SAE India 2021 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img12.jpg" alt="BAJA SAE India 2021 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                         </div>
                                     </div>
@@ -409,8 +367,8 @@
                                                     <li>Overall : 13th rank</li>
                                                 </ul>
                                             </div>
-                                            <div class="col-lg-4 col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img6.jpg" alt="BAJA SAE India 2020 1" /></div></div>
-                                            <div class="col-lg-4 col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img7.jpg" alt="BAJA SAE India 2020 2" /></div></div>
+                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img6.jpg" alt="BAJA SAE India 2020 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img7.jpg" alt="BAJA SAE India 2020 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                         <hr />
                                         <div class="row g-4 align-items-start">
@@ -429,9 +387,9 @@
                                             </div>
                                             <div class="col-lg-8">
                                                 <div class="row g-3">
-                                                    <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img8.jpg" alt="ESI 2020 1" /></div></div>
-                                                    <div class="col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img9.jpg" alt="ESI 2020 2" /></div></div>
-                                                    <div class="col-12"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img10.jpg" alt="ESI 2020 3" /></div></div>
+                                                    <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img8.jpg" alt="ESI 2020 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img9.jpg" alt="ESI 2020 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img10.jpg" alt="ESI 2020 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -461,7 +419,7 @@
                                                     <li>Sales Presentation: 14th Rank</li>
                                                 </ul>
                                             </div>
-                                            <div class="col-lg-5"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img5.jpg" alt="BAJA SAE International Rochester 2019" /></div></div>
+                                            <div class="col-lg-5"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img5.jpg" alt="BAJA SAE International Rochester 2019"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                         <hr />
                                         <div class="row g-4 align-items-center mb-4">
@@ -492,7 +450,7 @@
                                                     </table>
                                                 </div>
                                             </div>
-                                            <div class="col-lg-5"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img2.jpg" alt="BAJA SAE INDIA 2019" /></div></div>
+                                            <div class="col-lg-5"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img2.jpg" alt="BAJA SAE INDIA 2019"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                         <hr />
                                         <div class="row g-4 align-items-center">
@@ -506,8 +464,8 @@
                                                     <li>Overall : 4th rank</li>
                                                 </ul>
                                             </div>
-                                            <div class="col-lg-4 col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img4.jpg" alt="ESI 2019 1" /></div></div>
-                                            <div class="col-lg-4 col-md-6"><div class="club-photo-box"><img src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img3.jpg" alt="ESI 2019 2" /></div></div>
+                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img4.jpg" alt="ESI 2019 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamredbaron/trb_img3.jpg" alt="ESI 2019 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -529,13 +487,13 @@
     <script>
         (function () {
             const btn = document.getElementById('showMoreBtn2024');
-            const items = document.querySelectorAll('#gallery2024 .hidden-gallery-item');
+            const items = document.querySelectorAll('#gallery2024 .gallery-extra-item');
             if (!btn) return;
             let expanded = false;
             btn.addEventListener('click', () => {
                 expanded = !expanded;
                 items.forEach((el) => {
-                    el.style.display = expanded ? 'block' : 'none';
+                    el.classList.toggle('d-none', !expanded);
                 });
                 btn.textContent = expanded ? 'Show Less' : 'Show More';
             });

@@ -54,11 +54,13 @@
   }
 
   function markActiveSidebarLinks(container, currentPage) {
-    container.querySelectorAll('a.list-group-item').forEach(function (a) {
+    container.querySelectorAll('a.list-group-item, .sidebar-nav-item a').forEach(function (a) {
       var href = (a.getAttribute('href') || '').split('#')[0].split('/').pop().toLowerCase();
-      if (href === currentPage) {
+      if (href && href === currentPage) {
         a.classList.add('active');
         a.setAttribute('aria-current', 'page');
+        var item = a.closest('.sidebar-nav-item');
+        if (item) item.classList.add('active');
       }
     });
   }
@@ -129,6 +131,11 @@
     loadPartial('[data-pccoe-footer]', 'partials/site-footer.html')
   ]).then(function () {
     setActiveNavigation();
+    var pathname = window.location.pathname;
+    var currentPage = decodeURIComponent(pathname.split('/').filter(Boolean).pop() || 'index.html').toLowerCase();
+    document.querySelectorAll('.sidebar-wrapper, aside').forEach(function (sb) {
+      markActiveSidebarLinks(sb, currentPage);
+    });
     return loadSidebars();
   }).then(function () {
     document.dispatchEvent(new CustomEvent('pccoe:site-shell-ready'));
