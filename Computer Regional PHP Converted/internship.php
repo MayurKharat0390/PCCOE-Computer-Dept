@@ -56,7 +56,7 @@
                                     <img src="assets/images/internship/achievements/internship-achievement.webp" alt="Internship Achievements" class="img-fluid w-100 rounded border shadow-sm" style="max-height: 400px; object-fit: cover;">
                                 </div>
                                 <div class="col-12">
-                                    <img src="assets/images/slider/slider-03.webp" alt="Internship Highlights" class="img-fluid w-100 rounded border shadow-sm" style="max-height: 400px; object-fit: cover;">
+                                    <img src="assets/images/slider/student-internship-placement-highlights.webp" alt="Internship Highlights" class="img-fluid w-100 rounded border shadow-sm" style="max-height: 400px; object-fit: cover;">
                                 </div>
                             </div>
 

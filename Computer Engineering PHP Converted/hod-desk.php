@@ -12,7 +12,7 @@
     content="HOD's message computer engineering, Dr. Sonali Patil PCCOE, Head of Department message, PCCOE Pune computer HOD, engineering college leadership, faculty message to students, Pimpri Chinchwad College of Engineering, computer HOD profile, vision for engineering students">
 
   <!-- Favicon -->
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
   <!-- Core Custom Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -108,7 +108,7 @@
           <article class="faculty-card profile-card">
             <div class="profile-photo-wrap">
               <img class="profile-photo"
-                src="https://computer.pccoepune.com/assets/images/faculty/mrs-sonali-patil.JPG"
+                src="assets/images/faculty/mrs-sonali-patil.JPG"
                 alt="Dr. Sonali D. Patil - Head of Department">
             </div>
             <h3 class="faculty-card-name">Dr. Sonali D. Patil</h3>
@@ -187,7 +187,7 @@
 
   <!-- JavaScript -->
   
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 
 </html>

@@ -94,12 +94,12 @@
         </div>
 
         <div class="slide-item">
-          <img src="assets/images/slider/slider-latest-01-converted.webp"
+          <img src="assets/images/slider/ashwamedh-2025-graduation-ceremony.webp"
             alt="Computer Engineering (Regional Language) Department" class="broad-slide-img">
         </div>
 
         <div class="slide-item">
-          <img src="assets/images/slider/1st-maha-rl-slider.webp"
+          <img src="assets/images/slider/marathi-engineering-first-in-maharashtra.webp"
             alt="1st in Maharashtra Regional Language Computer Engineering" class="broad-slide-img">
         </div>
 

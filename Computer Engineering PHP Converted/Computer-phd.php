@@ -14,9 +14,9 @@
 <meta content="Explore PCCOE’s Ph.D. Research Centre in Computer Engineering, recognized supervisors, research facilities, outcomes, and doctoral activities." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/Computer-phd" property="og:url"/>
-<meta content="https://computer.pccoepune.com/assets/images/faculty/mrs-meghana-lokhande.jpg" property="og:image"/>
+<meta content="assets/images/faculty/mrs-meghana-lokhande.jpg" property="og:image"/>
 <!-- Favicon -->
-<link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -28,7 +28,7 @@
 <!-- Core Design System Stylesheet -->
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+  <link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 </link></head>
 <body>
 <!-- ==========================================================================
@@ -122,7 +122,7 @@
 <div class="row">
 <div class="col-12 col-md-4 mb-3">
 <div class="card phd-supervisor-card" style="">
-<center><img alt="Dr. S. D. Thepade" class="phd-supervisor-photo" src="https://computer.pccoepune.com/assets/images/faculty2/sudeeep-web_orig.jpg"/>
+<center><img alt="Dr. S. D. Thepade" class="phd-supervisor-photo" src="assets/images/faculty2/sudeeep-web_orig.jpg"/>
 </center>
 <div class="card-body">
 <center>
@@ -141,18 +141,18 @@
 </center>
 </center></ul>
 <div class="card-body">
-<center><a href="https://www.scopus.com/authid/detail.uri?authorId=24829931300" target="_blank"><img alt="Research profile link" src="https://computer.pccoepune.com/assets/images/Scopus-logo.png" style="width:80px; height:25px;"/></a>
+<center><a href="https://www.scopus.com/authid/detail.uri?authorId=24829931300" target="_blank"><img alt="Research profile link" src="assets/images/Scopus-logo.png" style="width:80px; height:25px;"/></a>
 
 
 
-									<a href="https://scholar.google.co.in/citations?user=IrfavGQAAAAJ&amp;hl=en" target="_blank"><img alt="Research profile link" src="https://computer.pccoepune.com/assets/images/Google-scholar-icon.jpg" style="width:80px; height:25px;"/></a>
+									<a href="https://scholar.google.co.in/citations?user=IrfavGQAAAAJ&amp;hl=en" target="_blank"><img alt="Research profile link" src="assets/images/Google-scholar-icon.jpg" style="width:80px; height:25px;"/></a>
 </center>
 </div>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-3">
 <div class="card phd-supervisor-card" style="">
-<center><img alt="Dr. S. V. Shinde" class="phd-supervisor-photo" src="https://computer.pccoepune.com/assets/images/faculty/dr-swati-shinde.jpeg"/>
+<center><img alt="Dr. S. V. Shinde" class="phd-supervisor-photo" src="assets/images/faculty/dr-swati-shinde.jpeg"/>
 </center>
 <div class="card-body">
 <center>
@@ -171,18 +171,18 @@
 </center>
 </center></ul>
 <div class="card-body">
-<center><a href="https://www.scopus.com/authid/detail.uri?authorId=56046141200" target="_blank"><img alt="Research profile link" src="https://computer.pccoepune.com/assets/images/Scopus-logo.png" style="width:80px; height:25px;"/></a>
+<center><a href="https://www.scopus.com/authid/detail.uri?authorId=56046141200" target="_blank"><img alt="Research profile link" src="assets/images/Scopus-logo.png" style="width:80px; height:25px;"/></a>
 
 
 
-									<a href="https://scholar.google.co.in/citations?user=zPcUFrQAAAAJ&amp;hl=en" target="_blank"><img alt="Research profile link" src="https://computer.pccoepune.com/assets/images/Google-scholar-icon.jpg" style="width:80px; height:25px;"/></a>
+									<a href="https://scholar.google.co.in/citations?user=zPcUFrQAAAAJ&amp;hl=en" target="_blank"><img alt="Research profile link" src="assets/images/Google-scholar-icon.jpg" style="width:80px; height:25px;"/></a>
 </center>
 </div>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-3">
 <div class="card phd-supervisor-card" style="">
-<center><img alt="Dr. K. Rajeswari" class="phd-supervisor-photo" src="https://computer.pccoepune.com/assets/images/faculty/Prof. Dr. K. Rajeswari.webp"/> </center>
+<center><img alt="Dr. K. Rajeswari" class="phd-supervisor-photo" src="assets/images/faculty/Prof. Dr. K. Rajeswari.webp"/> </center>
 <div class="card-body">
 <center>
 <h5 class="card-title">Dr. K. Rajeswari</h5>
@@ -200,11 +200,11 @@
 </center>
 </center></ul>
 <div class="card-body">
-<center><a href="https://www.google.com/url?q=https%3A%2F%2Fwww.scopus.com%2Fauthid%2Fdetail.uri%3FauthorId%3D6601981341&amp;sa=D&amp;sntz=1&amp;usg=AOvVaw29wbeE5utbwCyjazZbVMDW" target="_blank"><img alt="Research profile link" src="https://computer.pccoepune.com/assets/images/Scopus-logo.png" style="width:80px; height:25px;"/></a>
+<center><a href="https://www.google.com/url?q=https%3A%2F%2Fwww.scopus.com%2Fauthid%2Fdetail.uri%3FauthorId%3D6601981341&amp;sa=D&amp;sntz=1&amp;usg=AOvVaw29wbeE5utbwCyjazZbVMDW" target="_blank"><img alt="Research profile link" src="assets/images/Scopus-logo.png" style="width:80px; height:25px;"/></a>
 
 
 
-									<a href="https://scholar.google.com/citations?hl=en&amp;user=AMPGI50AAAAJ" target="_blank"><img alt="Research profile link" src="https://computer.pccoepune.com/assets/images/Google-scholar-icon.jpg" style="width:80px; height:25px;"/></a>
+									<a href="https://scholar.google.com/citations?hl=en&amp;user=AMPGI50AAAAJ" target="_blank"><img alt="Research profile link" src="assets/images/Google-scholar-icon.jpg" style="width:80px; height:25px;"/></a>
 </center>
 </div>
 </div>
@@ -214,7 +214,7 @@
 <div class="row">
 <div class="col-12 col-md-4 mb-3">
 <div class="card phd-supervisor-card" style="">
-<center><img alt="Dr. A. D. Thakare" class="phd-supervisor-photo" src="https://computer.pccoepune.com/assets/images/faculty2/Anu1.jpg"/> </center>
+<center><img alt="Dr. A. D. Thakare" class="phd-supervisor-photo" src="assets/images/faculty2/Anu1.jpg"/> </center>
 <div class="card-body">
 <center>
 <h5 class="card-title">Dr. A. D. Thakare</h5>
@@ -232,18 +232,18 @@
 </center>
 </center></ul>
 <div class="card-body">
-<center><a href="https://www.scopus.com/authid/detail.uri?authorId=55995624200" target="_blank"><img alt="Research profile link" src="https://computer.pccoepune.com/assets/images/Scopus-logo.png" style="width:80px; height:25px;"/></a>
+<center><a href="https://www.scopus.com/authid/detail.uri?authorId=55995624200" target="_blank"><img alt="Research profile link" src="assets/images/Scopus-logo.png" style="width:80px; height:25px;"/></a>
 
 
 
-									<a href="https://scholar.google.com/citations?user=sjE0ZZAAAAAJ&amp;hl=en" target="_blank"><img alt="Research profile link" src="https://computer.pccoepune.com/assets/images/Google-scholar-icon.jpg" style="width:80px; height:25px;"/></a>
+									<a href="https://scholar.google.com/citations?user=sjE0ZZAAAAAJ&amp;hl=en" target="_blank"><img alt="Research profile link" src="assets/images/Google-scholar-icon.jpg" style="width:80px; height:25px;"/></a>
 </center>
 </div>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-3">
 <div class="card phd-supervisor-card" style="">
-<center><img alt="Dr. Sonali D. Patil" class="phd-supervisor-photo" src="https://computer.pccoepune.com/assets/images/faculty/mrs-sonali-patil.JPG"/>
+<center><img alt="Dr. Sonali D. Patil" class="phd-supervisor-photo" src="assets/images/faculty/mrs-sonali-patil.JPG"/>
 </center>
 <div class="card-body">
 <center>
@@ -261,18 +261,18 @@
 </center>
 </ul>
 <div class="card-body">
-<center><a href="https://www.scopus.com/authid/detail.uri?authorId=55107032900" target="_blank"><img alt="Research profile link" src="https://computer.pccoepune.com/assets/images/Scopus-logo.png" style="width:80px; height:25px;"/></a>
+<center><a href="https://www.scopus.com/authid/detail.uri?authorId=55107032900" target="_blank"><img alt="Research profile link" src="assets/images/Scopus-logo.png" style="width:80px; height:25px;"/></a>
 
 
 
-									<a href="https://scholar.google.com/citations?user=2iRdcxAAAAAJ" target="_blank"><img alt="Research profile link" src="https://computer.pccoepune.com/assets/images/Google-scholar-icon.jpg" style="width:80px; height:25px;"/></a>
+									<a href="https://scholar.google.com/citations?user=2iRdcxAAAAAJ" target="_blank"><img alt="Research profile link" src="assets/images/Google-scholar-icon.jpg" style="width:80px; height:25px;"/></a>
 </center>
 </div>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-3">
 <div class="card phd-supervisor-card" style="">
-<center><img alt="Dr. Jaya Dewan" class="phd-supervisor-photo" src="https://computer.pccoepune.com/assets/images/faculty2/Dr-Jaya-Dewan.jpg"/>
+<center><img alt="Dr. Jaya Dewan" class="phd-supervisor-photo" src="assets/images/faculty2/Dr-Jaya-Dewan.jpg"/>
 </center>
 <div class="card-body">
 <center>
@@ -292,11 +292,11 @@
 </center>
 </ul>
 <div class="card-body">
-<center><a href="https://www.scopus.com/authid/detail.uri?authorId=55811814600" target="_blank"><img alt="Research profile link" src="https://computer.pccoepune.com/assets/images/Scopus-logo.png" style="width:80px; height:25px;"/></a>
+<center><a href="https://www.scopus.com/authid/detail.uri?authorId=55811814600" target="_blank"><img alt="Research profile link" src="assets/images/Scopus-logo.png" style="width:80px; height:25px;"/></a>
 
 
 
-									<a href="https://scholar.google.com/cit" target="_blank"><img alt="Research profile link" src="https://computer.pccoepune.com/assets/images/Google-scholar-icon.jpg" style="width:80px; height:25px;"/></a>
+									<a href="https://scholar.google.com/cit" target="_blank"><img alt="Research profile link" src="assets/images/Google-scholar-icon.jpg" style="width:80px; height:25px;"/></a>
 </center>
 </div>
 </div>
@@ -312,7 +312,7 @@
 <div class="row">
 <div class="col-12 col-md-12 phd-outcomes-body">
 <p>
-<img align="right" alt="       Conclave at IIT Kanpur " class="img-responsive" src="https://computer.pccoepune.com/assets/images/first-conclave-at-iit-kanpur.png" style="margin:10px 0px 10px 20px; width:350px; height:250px"/>
+<img align="right" alt="       Conclave at IIT Kanpur " class="img-responsive" src="assets/images/first-conclave-at-iit-kanpur.png" style="margin:10px 0px 10px 20px; width:350px; height:250px"/>
 <b>DST Sponsored Research DST-BDTD Sanctioned Research Project : Rs. 35,70576
 								Lakhs</b><br/><br/>
 <b>Title:</b> “CerviTester: A Smart and Portable Screening Device for AI-Assisted Automated
@@ -335,13 +335,13 @@
 <div class="row">
 <h5>Hardware:</h5>
 <div class="col-12 col-md-12">
-<center><img alt=" Ph.D. Research Centre Facilities Contd " class="img-responsive" src="https://computer.pccoepune.com/assets/images/phd-research-centre-facilities.png"/></center>
+<center><img alt=" Ph.D. Research Centre Facilities Contd " class="img-responsive" src="assets/images/phd-research-centre-facilities.png"/></center>
 </div>
 </div>
 <div class="row">
 <h5>Software:</h5>
 <div class="col-12 col-md-12">
-<center><img alt=" Ph.D. Research Centre Facilities Contd " class="img-responsive" height="450" src="https://computer.pccoepune.com/assets/images/phd-research-centre-facilities-software.png" width="1000"/></center>
+<center><img alt=" Ph.D. Research Centre Facilities Contd " class="img-responsive" height="450" src="assets/images/phd-research-centre-facilities-software.png" width="1000"/></center>
 </div>
 <!--<div class="col-12 col-md-3">
 							<ul>
@@ -398,6 +398,6 @@
   <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

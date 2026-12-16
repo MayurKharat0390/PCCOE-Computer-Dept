@@ -14,9 +14,9 @@
 <meta content="Discover the M.Tech in Computer Engineering at PCCOE Pune. Our AICTE-approved, SPPU-affiliated program offers advanced research and industry-aligned skills for 2025." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/m-tech-about.html" property="og:url"/>
-<meta content="https://computer.pccoepune.com/assets/images/m-tech/slider-1.png" property="og:image"/>
+<meta content="assets/images/m-tech/slider-1.png" property="og:image"/>
 <!-- Favicon -->
-<link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet">
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
 </link></head>
 <body>
@@ -103,19 +103,19 @@
 <div class="carousel-inner">
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item active">
-<img alt="M.Tech Computer Engineering" class="d-block w-100" src="https://computer.pccoepune.com/assets/images/m-tech/slider-1.png"/>
+<img alt="M.Tech Computer Engineering" class="d-block w-100" src="assets/images/m-tech/slider-1.png"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="M.Tech Activities" class="d-block w-100" src="https://computer.pccoepune.com/assets/images/m-tech/activity-slider.jpg"/>
+<img alt="M.Tech Activities" class="d-block w-100" src="assets/images/m-tech/activity-slider.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="M.Tech Internship" class="d-block w-100" src="https://computer.pccoepune.com/assets/images/internships/mtech-internship-Slider-06.jpg"/>
+<img alt="M.Tech Internship" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-06.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="M.Tech Placement &amp; Internship" class="d-block w-100" src="https://computer.pccoepune.com/assets/images/internships/mtech-internship-Slider-01.jpg"/>
+<img alt="M.Tech Placement &amp; Internship" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-01.jpg"/>
 </div>
 </div>
 <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#mtechCarousel" type="button">
@@ -159,27 +159,27 @@
 <div class="block-body p-0">
 <ul class="mtech-news-list">
 <li class="mtech-news-item">
-<a href="https://computer.pccoepune.com/assets/pdf/mtech-admissions-2026-27-brochure.pdf" rel="noopener noreferrer" target="_blank">
+<a href="assets/pdf/mtech-admissions-2026-27-brochure.pdf" rel="noopener noreferrer" target="_blank">
 <i class="fa-solid fa-file-pdf text-danger mt-1"></i>
 <span>MTech Admissions are open. Last Date of Registration on the Mahacet portal is 25 July
                         2026</span>
 </a>
 </li>
 <li class="mtech-news-item">
-<a href="https://computer.pccoepune.com/assets/images/m-tech/fy-induction-2025.jpg" rel="noopener noreferrer" target="_blank">
+<a href="assets/images/m-tech/fy-induction-2025.jpg" rel="noopener noreferrer" target="_blank">
 <i class="fa-solid fa-image text-primary mt-1"></i>
 <span>First Year MTech Students Induction Program on 13th September 2025</span>
 </a>
 </li>
 <li class="mtech-news-item">
-<a href="https://computer.pccoepune.com/assets/images/m-tech/esp-by-priyanka-nai-2025.jpeg" rel="noopener noreferrer" target="_blank">
+<a href="assets/images/m-tech/esp-by-priyanka-nai-2025.jpeg" rel="noopener noreferrer" target="_blank">
 <i class="fa-solid fa-microphone-lines text-primary mt-1"></i>
 <span>Eminent Speaker Program by Ms. Priyanka Naik (Research Scientist at IBM Research Lab) on
                         13th September 2025</span>
 </a>
 </li>
 <li class="mtech-news-item">
-<a href="https://computer.pccoepune.com/assets/images/m-tech/swati-shinde-smart-writing.jpg" rel="noopener noreferrer" target="_blank">
+<a href="assets/images/m-tech/swati-shinde-smart-writing.jpg" rel="noopener noreferrer" target="_blank">
 <i class="fa-solid fa-chalkboard-user text-primary mt-1"></i>
 <span>Expert session on "Smart Writing: Navigating AI Tools for Research Papers" by Dr. Swati
                         Shinde, Professor and Dean (MIS), PCCoE Pune on 3rd Sept 2025.</span>
@@ -274,7 +274,7 @@
                 </h3>
 </div>
 <div class="block-body p-3">
-<img alt="Major Strengths of PG Program" class="img-fluid rounded w-100" src="https://computer.pccoepune.com/assets/images/m-tech/major-strengths-of-pg-program.png"/>
+<img alt="Major Strengths of PG Program" class="img-fluid rounded w-100" src="assets/images/m-tech/major-strengths-of-pg-program.png"/>
 </div>
 </div>
 </div>
@@ -286,7 +286,7 @@
                 </h3>
 </div>
 <div class="block-body p-3">
-<img alt="Benefits For The Students" class="img-fluid rounded w-100" src="https://computer.pccoepune.com/assets/images/m-tech/benefits-For-the-students.png"/>
+<img alt="Benefits For The Students" class="img-fluid rounded w-100" src="assets/images/m-tech/benefits-For-the-students.png"/>
 </div>
 </div>
 </div>
@@ -299,6 +299,6 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

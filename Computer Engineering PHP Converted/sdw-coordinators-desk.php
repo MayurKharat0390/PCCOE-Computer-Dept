@@ -18,9 +18,9 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -73,7 +73,7 @@
 <div class="col-12 col-md-4 text-center">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
-<img alt="Mr. Rahul Pitale, Student Development and Welfare Coordinator" class="profile-photo" src="https://computer.pccoepune.com/assets/images/faculty/Mr.%20Rahul%20Pitale.webp"/>
+<img alt="Mr. Rahul Pitale, Student Development and Welfare Coordinator" class="profile-photo" src="assets/images/faculty/Mr.%20Rahul%20Pitale.webp"/>
 </div>
 <h3 class="faculty-card-name">
            Mr. Rahul Pitale
@@ -105,7 +105,7 @@
 <div class="faculty-cards-grid">
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Mr. Rahul Pitale" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/Mr. Rahul Pitale.webp"/>
+<img alt="Mr. Rahul Pitale" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/Mr. Rahul Pitale.webp"/>
 </div>
 <h3 class="faculty-card-name">
           Mr. Rahul Pitale
@@ -116,7 +116,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Dr. Aparna Joshi" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/aparna-joshi.jpeg"/>
+<img alt="Dr. Aparna Joshi" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/aparna-joshi.jpeg"/>
 </div>
 <h3 class="faculty-card-name">
           Dr. Aparna Joshi
@@ -127,7 +127,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Mr. Kapil Tajane" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/kapil-tejane.jpeg"/>
+<img alt="Mr. Kapil Tajane" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/kapil-tejane.jpeg"/>
 </div>
 <h3 class="faculty-card-name">
           Mr. Kapil Tajane
@@ -138,7 +138,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Dr. Asmita Manna" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/dr-asmita-manna.jpeg"/>
+<img alt="Dr. Asmita Manna" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/dr-asmita-manna.jpeg"/>
 </div>
 <h3 class="faculty-card-name">
           Dr. Asmita Manna
@@ -149,7 +149,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Dr. Smita Khairnar" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/dr-smita-khairnar.jpeg"/>
+<img alt="Dr. Smita Khairnar" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/dr-smita-khairnar.jpeg"/>
 </div>
 <h3 class="faculty-card-name">
           Dr. Smita Khairnar
@@ -160,7 +160,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Mrs. Nikita Kapadnis" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/nikita-kapadnis.jpg"/>
+<img alt="Mrs. Nikita Kapadnis" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/nikita-kapadnis.jpg"/>
 </div>
 <h3 class="faculty-card-name">
           Mrs. Nikita Kapadnis
@@ -171,7 +171,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Mrs. Shraddha Ovale" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/shraddha-ovhale.jpeg"/>
+<img alt="Mrs. Shraddha Ovale" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/shraddha-ovhale.jpeg"/>
 </div>
 <h3 class="faculty-card-name">
           Mrs. Shraddha Ovale
@@ -182,7 +182,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Mrs. Trupti Deshmukh" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/mrs-trupti-deshmukh.jpg"/>
+<img alt="Mrs. Trupti Deshmukh" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/mrs-trupti-deshmukh.jpg"/>
 </div>
 <h3 class="faculty-card-name">
           Mrs. Trupti Deshmukh
@@ -201,7 +201,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
 </script>
 
-<script src="../assets/js/main.js">
+<script src="assets/js/main.js">
 </script>
 </body>
 </html>

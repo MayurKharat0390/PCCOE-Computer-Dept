@@ -14,9 +14,9 @@
 <meta content="Internship records, placements, industry-supported labs, and expert sessions for M.Tech Computer Engineering at PCCOE." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/m-tech-industry" property="og:url"/>
-<meta content="https://computer.pccoepune.com/assets/images/m-tech/placement-slider-mtech-01.jpg" property="og:image"/>
+<meta content="assets/images/m-tech/placement-slider-mtech-01.jpg" property="og:image"/>
 <!-- Favicon -->
-<link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
 </head>
 <body>
@@ -110,37 +110,37 @@
 <!-- Single item -->
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item active">
-<img alt="M.Tech student internship program" class="d-block w-100" src="https://computer.pccoepune.com/assets/images/internships/mtech-internship-Slider-07.jpg"/>
+<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-07.jpg"/>
 </div>
 <!-- Single item -->
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="M.Tech student internship program" class="d-block w-100" src="https://computer.pccoepune.com/assets/images/internships/mtech-internship-Slider-06.jpg"/>
+<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-06.jpg"/>
 </div>
 <!-- Single item -->
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="M.Tech student internship program" class="d-block w-100" src="https://computer.pccoepune.com/assets/images/internships/mtech-internship-Slider-01.jpg"/>
+<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-01.jpg"/>
 </div>
 <!-- Single item -->
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="M.Tech student internship program" class="d-block w-100" src="https://computer.pccoepune.com/assets/images/internships/mtech-internship-Slider-02.jpg"/>
+<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-02.jpg"/>
 </div>
 <!-- Single item -->
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="M.Tech student internship program" class="d-block w-100" src="https://computer.pccoepune.com/assets/images/internships/mtech-internship-Slider-05.jpg"/>
+<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-05.jpg"/>
 </div>
 <!-- Single item -->
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="M.Tech student internship program" class="d-block w-100" src="https://computer.pccoepune.com/assets/images/internships/mtech-internship-Slider-04.jpg"/>
+<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-04.jpg"/>
 </div>
 <!-- Single item -->
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="M.Tech student internship program" class="d-block w-100" src="https://computer.pccoepune.com/assets/images/internships/mtech-internship-Slider-03.jpg"/>
+<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-03.jpg"/>
 </div>
 </div>
 <!-- Inner -->
@@ -886,21 +886,21 @@
 <div class="row">
 <!-- First Image -->
 <div class="col-12 col-md-4 mb-4">
-<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/Industry-session/dr-navin-kabra.png" title="Dr. Navin Kabra"/>
+<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/dr-navin-kabra.png" title="Dr. Navin Kabra"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b> Dr. Navin Kabra </b><br/>
 												CTO Reliscore </h6>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/Industry-session/mr-kiran-sabnis.png"/>
+<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/mr-kiran-sabnis.png"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b> Mr. Kiran Sabnis </b><br/>
 												Director 24 DOT</h6>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/Industry-session/mr-rahul-kulkarni.png"/>
+<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/mr-rahul-kulkarni.png"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b> Mr. Rahul Kulkarni </b> <br/>
 												Co founder of Donew technologies  </h6>
@@ -909,21 +909,21 @@
 </div>
 <div class="row">
 <div class="col-12 col-md-4 mb-4">
-<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/Industry-session/dr-sukendu-das.png"/>
+<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/dr-sukendu-das.png"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b>Dr. Sukendu Das  </b><br/>
 											Prof. IIT Madras </h6>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/Industry-session/dr-sachin-lodha.png"/>
+<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/dr-sachin-lodha.png"/>
 <div class="card-body text-center">
 <h6 class="card-title"><b>Dr. Sachin Lodha </b><br/>
 											TCS Research Head</h6>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/Industry-session/dr-prashant-nair.png"/>
+<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/dr-prashant-nair.png"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b> Dr. Prashant Nair </b><br/>Prof, Amrita Vishwa Vidyapeetham </h6>
 </div>
@@ -946,6 +946,6 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

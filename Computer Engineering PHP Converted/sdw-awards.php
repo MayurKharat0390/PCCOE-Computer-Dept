@@ -20,10 +20,10 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://computer.pccoepune.com/sdw-awards.html">
   <meta property="og:image"
-    content="https://computer.pccoepune.com/assets/images/CESA/awards/award-2024.jpg">
+    content="assets/images/CESA/awards/award-2024.jpg">
 
   <!-- Favicon -->
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,7 +43,7 @@
   <!-- Core Design System Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -151,7 +151,7 @@
                   <div class="award-img-area">
                     <span class="year-badge">2024</span>
                     <span class="award-ribbon">ACM</span>
-                    <img src="https://computer.pccoepune.com/assets/images/CESA/awards/award-2024.jpg"
+                    <img src="assets/images/CESA/awards/award-2024.jpg"
                       alt="Outstanding Chapter Award 2024">
                   </div>
                   <div class="award-card-body">
@@ -166,7 +166,7 @@
                   <div class="award-img-area">
                     <span class="year-badge">2023</span>
                     <span class="award-ribbon">ACM</span>
-                    <img src="https://computer.pccoepune.com/assets/images/CESA/awards/award-2023.jpg"
+                    <img src="assets/images/CESA/awards/award-2023.jpg"
                       alt="Outstanding Chapter Activities Award 2023">
                   </div>
                   <div class="award-card-body">
@@ -181,7 +181,7 @@
                   <div class="award-img-area">
                     <span class="year-badge">2022</span>
                     <span class="award-ribbon">ACM</span>
-                    <img src="https://computer.pccoepune.com/assets/images/CESA/awards/award-2022.jpg"
+                    <img src="assets/images/CESA/awards/award-2022.jpg"
                       alt="Outstanding Community Services Award 2022">
                   </div>
                   <div class="award-card-body">
@@ -196,7 +196,7 @@
                   <div class="award-img-area">
                     <span class="year-badge">2021</span>
                     <span class="award-ribbon">ACM</span>
-                    <img src="https://computer.pccoepune.com/assets/images/CESA/awards/award-2021.jpg"
+                    <img src="assets/images/CESA/awards/award-2021.jpg"
                       alt="Best Student Chapter Award 2021">
                   </div>
                   <div class="award-card-body">
@@ -211,7 +211,7 @@
                   <div class="award-img-area">
                     <span class="year-badge">2020</span>
                     <span class="award-ribbon">ACM</span>
-                    <img src="https://computer.pccoepune.com/assets/images/CESA/awards/award-2020.jpg"
+                    <img src="assets/images/CESA/awards/award-2020.jpg"
                       alt="Runner-up for Best Student Chapter 2020">
                   </div>
                   <div class="award-card-body">
@@ -226,7 +226,7 @@
                   <div class="award-img-area">
                     <span class="year-badge">2018</span>
                     <span class="award-ribbon">ACM</span>
-                    <img src="https://computer.pccoepune.com/assets/images/CESA/awards/award-2018.jpg"
+                    <img src="assets/images/CESA/awards/award-2018.jpg"
                       alt="Runner-Up for Best Student Chapter 2018">
                   </div>
                   <div class="award-card-body">
@@ -254,7 +254,7 @@
 
   <!-- JavaScript -->
   
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 
 </html>

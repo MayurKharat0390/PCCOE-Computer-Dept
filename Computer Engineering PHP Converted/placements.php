@@ -17,8 +17,8 @@
 <link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer" rel="stylesheet"/>
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -49,17 +49,17 @@
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-inner">
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
-<div class="carousel-item active"><img alt="Shivam Rai placement highlight" loading="eager" src="https://computer.pccoepune.com/assets/images/placement/shivam-rai-placements.webp"/></div>
+<div class="carousel-item active"><img alt="Shivam Rai placement highlight" loading="eager" src="assets/images/placement/shivam-rai-placements.webp"/></div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
-<div class="carousel-item"><img alt="PCCOE Computer Engineering placement highlight 1" loading="lazy" src="https://computer.pccoepune.com/assets/images/placement/placement-slider-1.webp"/></div>
+<div class="carousel-item"><img alt="PCCOE Computer Engineering placement highlight 1" loading="lazy" src="assets/images/placement/placement-slider-1.webp"/></div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
-<div class="carousel-item"><img alt="PCCOE Computer Engineering placement highlight 2" loading="lazy" src="https://computer.pccoepune.com/assets/images/placement/placement-slider-01.webp"/></div>
+<div class="carousel-item"><img alt="PCCOE Computer Engineering placement highlight 2" loading="lazy" src="assets/images/placement/placement-slider-01.webp"/></div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
-<div class="carousel-item"><img alt="PCCOE Computer Engineering placement highlight 3" loading="lazy" src="https://computer.pccoepune.com/assets/images/placement/placement-slider-2.jpg"/></div>
+<div class="carousel-item"><img alt="PCCOE Computer Engineering placement highlight 3" loading="lazy" src="assets/images/placement/placement-slider-2.jpg"/></div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
-<div class="carousel-item"><img alt="PCCOE Computer Engineering placement highlight 4" loading="lazy" src="https://computer.pccoepune.com/assets/images/placement/placement-slider-3.webp"/></div>
+<div class="carousel-item"><img alt="PCCOE Computer Engineering placement highlight 4" loading="lazy" src="assets/images/placement/placement-slider-3.webp"/></div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
-<div class="carousel-item"><img alt="PCCOE Computer Engineering placement highlight 5" loading="lazy" src="https://computer.pccoepune.com/assets/images/placement/placement-slider-4.webp"/></div></div><button aria-label="Previous placement image" class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#placementsImageCarousel" type="button"><span aria-hidden="true" class="carousel-control-prev-icon"></span><span class="visually-hidden">Previous</span></button><button aria-label="Next placement image" class="carousel-control-next" data-bs-slide="next" data-bs-target="#placementsImageCarousel" type="button"><span aria-hidden="true" class="carousel-control-next-icon"></span><span class="visually-hidden">Next</span></button></div></section><section aria-labelledby="placement-records-heading">
+<div class="carousel-item"><img alt="PCCOE Computer Engineering placement highlight 5" loading="lazy" src="assets/images/placement/placement-slider-4.webp"/></div></div><button aria-label="Previous placement image" class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#placementsImageCarousel" type="button"><span aria-hidden="true" class="carousel-control-prev-icon"></span><span class="visually-hidden">Previous</span></button><button aria-label="Next placement image" class="carousel-control-next" data-bs-slide="next" data-bs-target="#placementsImageCarousel" type="button"><span aria-hidden="true" class="carousel-control-next-icon"></span><span class="visually-hidden">Next</span></button></div></section><section aria-labelledby="placement-records-heading">
 <h2 class="card-header text-light bg-info text-uppercase site-section-heading mb-3" id="placement-records-heading">Batch-wise Placement Records</h2>
 <div id="placement-year-sections"><details class="placement-year" id="placement-2025-26" open=""><summary>Placement 2025-26</summary><div class="placement-year-content"><section class="placement-data-card">
 <h3 class="placement-data-heading">2026 Batch Placement Summary</h3>
@@ -2435,17 +2435,17 @@
 <div class="row g-3">
 <div class="col-12 col-md-6 col-xl-4">
 <article class="placement-testimonial-card">
-<div class="placement-testimonial-person"><img alt="Tejaswini Yesugade" class="placement-testimonial-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/placement/WhatsApp%20Image%202021-09-16%20at%205.54.58%20PM.jpeg"/><div><h3>Tejaswini Yesugade</h3><p class="placement-testimonial-role">ENO — Full Stack Developer</p></div></div><div class="placement-testimonial-quote"><p>“Department of Computer Engineering PCCOE has always provided new ways of learning and training students. I was part of a Persistent summer school camp organised by the department and Persistent Systems Ltd., which helped me understand the industry better. Training in soft skills, aptitude, and Google Cloud was helpful as I entered the industry. I am grateful to all the faculty members and the Placement Cell for effectively and sincerely helping me find a good opportunity.”</p></div>
+<div class="placement-testimonial-person"><img alt="Tejaswini Yesugade" class="placement-testimonial-photo" loading="lazy" src="assets/images/placement/WhatsApp%20Image%202021-09-16%20at%205.54.58%20PM.jpeg"/><div><h3>Tejaswini Yesugade</h3><p class="placement-testimonial-role">ENO — Full Stack Developer</p></div></div><div class="placement-testimonial-quote"><p>“Department of Computer Engineering PCCOE has always provided new ways of learning and training students. I was part of a Persistent summer school camp organised by the department and Persistent Systems Ltd., which helped me understand the industry better. Training in soft skills, aptitude, and Google Cloud was helpful as I entered the industry. I am grateful to all the faculty members and the Placement Cell for effectively and sincerely helping me find a good opportunity.”</p></div>
 </article>
 </div>
 <div class="col-12 col-md-6 col-xl-4">
 <article class="placement-testimonial-card">
-<div class="placement-testimonial-person"><img alt="Aditya Kawale" class="placement-testimonial-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/placement/aditya.JPG"/><div><h3>Aditya Kawale</h3><p class="placement-testimonial-role">Associate Business System Analyst · PTC Software</p></div></div><div class="placement-testimonial-quote"><p>“PCCOE and its TnP Cell have set the tone for my bright future. I now work at PTC Software (India) Pvt. Ltd. as an Associate Business System Analyst. I received four campus placement offers, supported by aptitude and coding sessions, mock interviews, and group discussions. The department also encouraged coding competitions, national hackathons, and technical coursework. The dedicated efforts and trust in PCCOE and its TnP Cell activities will surely help students get the best offers.”</p></div>
+<div class="placement-testimonial-person"><img alt="Aditya Kawale" class="placement-testimonial-photo" loading="lazy" src="assets/images/placement/aditya.JPG"/><div><h3>Aditya Kawale</h3><p class="placement-testimonial-role">Associate Business System Analyst · PTC Software</p></div></div><div class="placement-testimonial-quote"><p>“PCCOE and its TnP Cell have set the tone for my bright future. I now work at PTC Software (India) Pvt. Ltd. as an Associate Business System Analyst. I received four campus placement offers, supported by aptitude and coding sessions, mock interviews, and group discussions. The department also encouraged coding competitions, national hackathons, and technical coursework. The dedicated efforts and trust in PCCOE and its TnP Cell activities will surely help students get the best offers.”</p></div>
 </article>
 </div>
 <div class="col-12 col-md-6 col-xl-4">
 <article class="placement-testimonial-card">
-<div class="placement-testimonial-person"><img alt="Payal Narkhede" class="placement-testimonial-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/placement/WhatsApp%20Image%202021-09-15%20at%2010.52.26%20PM.jpeg"/><div><h3>Payal Narkhede</h3><p class="placement-testimonial-role">Software Developer · BlueConch Technologies — UST Global</p></div></div><div class="placement-testimonial-quote"><p>“It was a great learning experience at PCCOE. The support and knowledge offered by faculty and classmates helped me get a challenging internship at Credit Suisse, which later converted into a pre-placement offer.”</p></div>
+<div class="placement-testimonial-person"><img alt="Payal Narkhede" class="placement-testimonial-photo" loading="lazy" src="assets/images/placement/WhatsApp%20Image%202021-09-15%20at%2010.52.26%20PM.jpeg"/><div><h3>Payal Narkhede</h3><p class="placement-testimonial-role">Software Developer · BlueConch Technologies — UST Global</p></div></div><div class="placement-testimonial-quote"><p>“It was a great learning experience at PCCOE. The support and knowledge offered by faculty and classmates helped me get a challenging internship at Credit Suisse, which later converted into a pre-placement offer.”</p></div>
 </article>
 </div>
 </div>
@@ -2454,6 +2454,6 @@
 <?php require __DIR__ . '/partials/site-footer.php'; ?>
 <script crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

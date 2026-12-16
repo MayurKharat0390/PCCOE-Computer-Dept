@@ -18,8 +18,8 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -80,10 +80,10 @@
         </p>
 <div class="industry-achievement-grid">
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2025–2026: Haridwar, Mussoorie, Nainital and Jim Corbett photo 1" loading="lazy" src="https://computer.pccoepune.com/assets/images/industrial-visit/haridwar-massoorie-nainital-jim-1.jpg"/>
+<img alt="Industrial Visit 2025–2026: Haridwar, Mussoorie, Nainital and Jim Corbett photo 1" loading="lazy" src="assets/images/industrial-visit/haridwar-massoorie-nainital-jim-1.jpg"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2025–2026: Haridwar, Mussoorie, Nainital and Jim Corbett photo 2" loading="lazy" src="https://computer.pccoepune.com/assets/images/industrial-visit/haridwar-massoorie-nainital-jim-2.jpg"/>
+<img alt="Industrial Visit 2025–2026: Haridwar, Mussoorie, Nainital and Jim Corbett photo 2" loading="lazy" src="assets/images/industrial-visit/haridwar-massoorie-nainital-jim-2.jpg"/>
 </figure>
 </div>
 </article>
@@ -96,10 +96,10 @@
         </p>
 <div class="industry-achievement-grid">
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2024–25: Amritsar, Dalhousie and Dharamshala photo 1" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/amritsar-dharamshala-visit-01.jpg"/>
+<img alt="Industrial Visit 2024–25: Amritsar, Dalhousie and Dharamshala photo 1" loading="lazy" src="assets/images/alumini/amritsar-dharamshala-visit-01.jpg"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2024–25: Amritsar, Dalhousie and Dharamshala photo 2" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/amritsar-dharamshala-visit-02.jpg"/>
+<img alt="Industrial Visit 2024–25: Amritsar, Dalhousie and Dharamshala photo 2" loading="lazy" src="assets/images/alumini/amritsar-dharamshala-visit-02.jpg"/>
 </figure>
 </div>
 </article>
@@ -112,10 +112,10 @@
         </p>
 <div class="industry-achievement-grid">
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2023–24: Jodhpur, Jaisalmer and Bikaner photo 1" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/Industrial-Visit-jaisalmer-2023-24.jpg"/>
+<img alt="Industrial Visit 2023–24: Jodhpur, Jaisalmer and Bikaner photo 1" loading="lazy" src="assets/images/alumini/Industrial-Visit-jaisalmer-2023-24.jpg"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2023–24: Jodhpur, Jaisalmer and Bikaner photo 2" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/Industrial-Visit-jodhpur-2023-24.jpg"/>
+<img alt="Industrial Visit 2023–24: Jodhpur, Jaisalmer and Bikaner photo 2" loading="lazy" src="assets/images/alumini/Industrial-Visit-jodhpur-2023-24.jpg"/>
 </figure>
 </div>
 </article>
@@ -128,16 +128,16 @@
         </p>
 <div class="industry-achievement-grid">
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 1" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/chandigarh-seo-discovery-visit-02.jpg"/>
+<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 1" loading="lazy" src="assets/images/alumini/chandigarh-seo-discovery-visit-02.jpg"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 2" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/chandigarh-seo-discovery-visit-01.jpg"/>
+<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 2" loading="lazy" src="assets/images/alumini/chandigarh-seo-discovery-visit-01.jpg"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 3" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/chandigarh-seo-discovery-visit-04.jpg"/>
+<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 3" loading="lazy" src="assets/images/alumini/chandigarh-seo-discovery-visit-04.jpg"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 4" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/chandigarh-seo-discovery-visit-03.jpg"/>
+<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 4" loading="lazy" src="assets/images/alumini/chandigarh-seo-discovery-visit-03.jpg"/>
 </figure>
 </div>
 </article>
@@ -150,19 +150,19 @@
         </p>
 <div class="industry-achievement-grid">
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 1" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/image5.png"/>
+<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 1" loading="lazy" src="assets/images/alumini/image5.png"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 2" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/image7.png"/>
+<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 2" loading="lazy" src="assets/images/alumini/image7.png"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 3" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/image10.png"/>
+<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 3" loading="lazy" src="assets/images/alumini/image10.png"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 4" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/image9.png"/>
+<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 4" loading="lazy" src="assets/images/alumini/image9.png"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 5" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/image01.png"/>
+<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 5" loading="lazy" src="assets/images/alumini/image01.png"/>
 </figure>
 </div>
 </article>
@@ -175,10 +175,10 @@
         </p>
 <div class="industry-achievement-grid">
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit: CG TechnoSoft Pvt. Ltd., Jodhpur photo 1" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/image29.png"/>
+<img alt="Industrial Visit: CG TechnoSoft Pvt. Ltd., Jodhpur photo 1" loading="lazy" src="assets/images/alumini/image29.png"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit: CG TechnoSoft Pvt. Ltd., Jodhpur photo 2" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/image30.png"/>
+<img alt="Industrial Visit: CG TechnoSoft Pvt. Ltd., Jodhpur photo 2" loading="lazy" src="assets/images/alumini/image30.png"/>
 </figure>
 </div>
 </article>
@@ -357,7 +357,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
 </script>
 
-<script src="../assets/js/main.js">
+<script src="assets/js/main.js">
 </script>
 </body>
 </html>

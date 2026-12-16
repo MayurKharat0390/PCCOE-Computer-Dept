@@ -14,7 +14,7 @@
   <meta name="author" content="PCCOE Computer Engineering Dept">
 
   <!-- Favicon -->
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,7 +35,7 @@
   <!-- Core Design System Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -271,7 +271,7 @@
 
   <!-- JavaScript -->
   
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/main.js"></script>
 
   <!-- Live DAB Member Search Script with Dynamic Rowspan Adaptation -->
   <script>

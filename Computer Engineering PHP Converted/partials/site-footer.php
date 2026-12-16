@@ -42,7 +42,7 @@
               <li><a href="#" class="footer-menu-heading">Important Links</a></li>
               <li><a href="http://www.unipune.ac.in/" target="_blank" rel="noopener noreferrer">Savitribai Phule Pune University</a></li>
               <li><a href="https://www.aicte-india.org/" target="_blank" rel="noopener noreferrer">All India Council for Technical Education</a></li>
-              <li><a href="https://computer.pccoepune.com/nba-docs" target="_blank" rel="noopener noreferrer">NBA Documents</a></li>
+              <li><a href="nba-docs.php" target="_blank" rel="noopener noreferrer">NBA Documents</a></li>
             </ul>
           </div>
 

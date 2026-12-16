@@ -20,10 +20,10 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://computer.pccoepune.com/admin-staff-profile.html">
   <meta property="og:image"
-    content="https://computer.pccoepune.com/assets/images/PCCoE-LOGO/pccoe-logo.webp">
+    content="assets/images/PCCoE-LOGO/pccoe-logo.webp">
 
   <!-- Favicon -->
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,7 +44,7 @@
   <!-- Core Design System Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -176,7 +176,7 @@
 
   <!-- JavaScript -->
   
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/main.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const adminStaffList = [
@@ -188,7 +188,7 @@
           qualification: "BA",
           experience: "18 Years",
           email: "sampat.jadhav@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Mr.Sampat%20Jadhav.jpg"
+          image: "assets/images/admin-staff/Mr.Sampat%20Jadhav.jpg"
         },
         {
           id: 2,
@@ -198,7 +198,7 @@
           qualification: "Diploma in Industrial Electronics",
           experience: "25 Years",
           email: "mangal.nawale@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Mangal%20Nawale.jpg"
+          image: "assets/images/admin-staff/Mangal%20Nawale.jpg"
         },
         {
           id: 3,
@@ -208,7 +208,7 @@
           qualification: "Diploma in Computer Technology",
           experience: "18 Years",
           email: "swapnali.wagh@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/swapnali.jpg"
+          image: "assets/images/admin-staff/swapnali.jpg"
         },
         {
           id: 4,
@@ -218,7 +218,7 @@
           qualification: "Diploma in Computer Technology",
           experience: "16 Years",
           email: "manisha.kokane@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Mrs.%20Manisha%20Kokane.jpg"
+          image: "assets/images/admin-staff/Mrs.%20Manisha%20Kokane.jpg"
         },
         {
           id: 5,
@@ -228,7 +228,7 @@
           qualification: "B.Sc. Electronics",
           experience: "14.5 Years in PCCOE, Other - 3 Years",
           email: "rajendra.chaudhari@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Mr.%20Rajendra%20Chaudhari%20(1).png"
+          image: "assets/images/admin-staff/Mr.%20Rajendra%20Chaudhari%20(1).png"
         },
         {
           id: 6,
@@ -238,7 +238,7 @@
           qualification: "Diploma in Computer Engineering",
           experience: "PCCOE - 12 Years, Other - 4 Years",
           email: "snehal.pohokar@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Mrs.%20Snehal%20Pohokar.jpg"
+          image: "assets/images/admin-staff/Mrs.%20Snehal%20Pohokar.jpg"
         },
         {
           id: 7,
@@ -248,7 +248,7 @@
           qualification: "M.Sc Computer Science",
           experience: "PCCOE - 4 Years, Other - 3 Years",
           email: "sagar.joshi@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/SagarJ.jpg"
+          image: "assets/images/admin-staff/SagarJ.jpg"
         },
         {
           id: 8,
@@ -258,7 +258,7 @@
           qualification: "B.Voc Software Development",
           experience: "3 Years",
           email: "prathamesh.waikar@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Prathamesh%20Waikar.jpg"
+          image: "assets/images/admin-staff/Prathamesh%20Waikar.jpg"
         },
         {
           id: 9,
@@ -268,7 +268,7 @@
           qualification: "BBA(CA)",
           experience: "3 Years",
           email: "minesh.suryawanshi@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Mr.Minesh%20Suryawanshi.png"
+          image: "assets/images/admin-staff/Mr.Minesh%20Suryawanshi.png"
         },
         {
           id: 10,
@@ -278,7 +278,7 @@
           qualification: "Diploma in Computer Engineering",
           experience: "3 Years",
           email: "pooja.kute@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Ms.Pooja%20Kute.jpg"
+          image: "assets/images/admin-staff/Ms.Pooja%20Kute.jpg"
         },
         {
           id: 11,
@@ -288,7 +288,7 @@
           qualification: "BBA(CA)",
           experience: "2.5 Years",
           email: "sachin.gadade@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Sachin%20Gadade.jpg"
+          image: "assets/images/admin-staff/Sachin%20Gadade.jpg"
         },
         {
           id: 12,
@@ -298,7 +298,7 @@
           qualification: "B.E in Civil Engineering",
           experience: "2.5 Years",
           email: "rajkamal.thete@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/rajkamal_thete.jpg"
+          image: "assets/images/admin-staff/rajkamal_thete.jpg"
         },
         {
           id: 13,
@@ -308,7 +308,7 @@
           qualification: "Diploma in Mechanical Engineering, Bachelor in Arts",
           experience: "2.5 Years",
           email: "pratiksha.khengare@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Mrs.Pratiksha%20Hinge.jpg"
+          image: "assets/images/admin-staff/Mrs.Pratiksha%20Hinge.jpg"
         },
         {
           id: 14,
@@ -318,7 +318,7 @@
           qualification: "Diploma in Mechanical Engg.",
           experience: "11.5 Years",
           email: "gunwant.bendale@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Mr.Gunwant%20bendale.jpg"
+          image: "assets/images/admin-staff/Mr.Gunwant%20bendale.jpg"
         },
         {
           id: 15,
@@ -328,7 +328,7 @@
           qualification: "B.Sc Computer Science",
           experience: "3 Months",
           email: "apurva.divekar@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Ms.Apurva%20Divekar.jpg"
+          image: "assets/images/admin-staff/Ms.Apurva%20Divekar.jpg"
         },
         {
           id: 16,
@@ -338,7 +338,7 @@
           qualification: "Diploma (Computer Engineering).",
           experience: "19 Years",
           email: "sagar.tamore@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Sagar%20Tamore.jpg"
+          image: "assets/images/admin-staff/Sagar%20Tamore.jpg"
         },
         {
           id: 17,
@@ -348,7 +348,7 @@
           qualification: "HSC",
           experience: "17 Years",
           email: "devendra.kurwar@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Mr.Devendra%20Kurwar.JPG"
+          image: "assets/images/admin-staff/Mr.Devendra%20Kurwar.JPG"
         },
         {
           id: 18,
@@ -358,7 +358,7 @@
           qualification: "BA",
           experience: "13 Years",
           email: "ajit.landge@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/Mr.Ajit%20Landge.jpg"
+          image: "assets/images/admin-staff/Mr.Ajit%20Landge.jpg"
         },
         {
           id: 19,
@@ -368,7 +368,7 @@
           qualification: "B.Com",
           experience: "3 Years",
           email: "shivdatta.kalbhor@pccoepune.org",
-          image: "https://computer.pccoepune.com/assets/images/admin-staff/shivdatta-kalbhor.jpg"
+          image: "assets/images/admin-staff/shivdatta-kalbhor.jpg"
         }
       ];
 

@@ -14,9 +14,9 @@
 <meta content="Explore co-teaching initiatives at PCCOE Computer Engineering where industry experts deliver practical insights in AI, software development, research, and emerging technologies." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/co-teaching.html" property="og:url"/>
-<meta content="https://computer.pccoepune.com/assets/images/co-teaching/yogesh-parulekar.png" property="og:image"/>
+<meta content="assets/images/co-teaching/yogesh-parulekar.png" property="og:image"/>
 <!-- Favicon -->
-<link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet">
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
 </link></head>
 <body>
@@ -135,7 +135,7 @@
 <div class="block-body">
 <div class="activity-section">
 <div class="activity-card">
-<img alt="Mr. Yogesh Parulekar" src="https://computer.pccoepune.com/assets/images/co-teaching/yogesh-parulekar.png"/>
+<img alt="Mr. Yogesh Parulekar" src="assets/images/co-teaching/yogesh-parulekar.png"/>
 <div class="activity-content">
 <h4 class="activity-title">Report on Co-Teaching Sessions of PEC-5: BCE7515 - Business Intelligence</h4>
 <div class="activity-details">
@@ -150,7 +150,7 @@
 </div>
 </div>
 <div class="activity-card">
-<img alt="Mrs. Mayuri Kalgunde" src="https://computer.pccoepune.com/assets/images/co-teaching/mayuri-kalgunde.png"/>
+<img alt="Mrs. Mayuri Kalgunde" src="assets/images/co-teaching/mayuri-kalgunde.png"/>
 <div class="activity-content">
 <h4 class="activity-title">Report on Co-Teaching Sessions - Machine Translation and Applications in NLP</h4>
 <div class="activity-details">
@@ -165,7 +165,7 @@
 </div>
 </div>
 <div class="activity-card">
-<img alt="Mr. Dipesh Walte" src="https://computer.pccoepune.com/assets/images/co-teaching/dipesh-walte.png"/>
+<img alt="Mr. Dipesh Walte" src="assets/images/co-teaching/dipesh-walte.png"/>
 <div class="activity-content">
 <h4 class="activity-title">Report on Co-Teaching Session - Major Project Reviews and Expert Session</h4>
 <div class="activity-details">
@@ -180,7 +180,7 @@
 </div>
 </div>
 <div class="activity-card">
-<img alt="Mr. Ravindra Patil" src="https://computer.pccoepune.com/assets/images/co-teaching/ravindra-patil.png"/>
+<img alt="Mr. Ravindra Patil" src="assets/images/co-teaching/ravindra-patil.png"/>
 <div class="activity-content">
 <h4 class="activity-title">Expert Session on Machine Translation Concepts using Machine Learning</h4>
 <div class="activity-details">
@@ -195,7 +195,7 @@
 </div>
 </div>
 <div class="activity-card">
-<img alt="Mr. Tanmay Patil" src="https://computer.pccoepune.com/assets/images/co-teaching/tanmay-patil.png"/>
+<img alt="Mr. Tanmay Patil" src="assets/images/co-teaching/tanmay-patil.png"/>
 <div class="activity-content">
 <h4 class="activity-title">Session on Practical Approach to Hashing and Skip Lists</h4>
 <div class="activity-details">
@@ -349,7 +349,7 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
       var modal = document.getElementById('sessionModal');

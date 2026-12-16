@@ -12,7 +12,7 @@
     content="PCCOE computer engineering, computer engineering Pune, B.Tech computer science Pune, autonomous engineering college, NBA accredited engineering, PCCOE vision mission, NAAC A Grade college, Pimpri Chinchwad College of Engineering, top engineering colleges in Pune, computer engineering admissions 2025">
 
   <!-- Favicon -->
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
   <!-- Core Custom Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -453,7 +453,7 @@
 
   <!-- JavaScript -->
   
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/main.js"></script>
 
   <!-- Interactive Accordion & BOS Search Script -->
   <script>

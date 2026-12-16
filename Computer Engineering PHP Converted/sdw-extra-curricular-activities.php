@@ -18,8 +18,8 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -70,7 +70,7 @@
 <div class="card-body p-3 p-lg-4">
 <div class="chapter-awards-grid">
 <article class="chapter-award-card">
-<img alt="Teacher's Day Celebration" loading="lazy" src="https://computer.pccoepune.com/assets/images/extra-activities/teacher-day.png"/>
+<img alt="Teacher's Day Celebration" loading="lazy" src="assets/images/extra-activities/teacher-day.png"/>
 <h3>
           Teacher's Day Celebration
          </h3>
@@ -83,7 +83,7 @@
          </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Pookalam (Flower Rangoli) Competition" loading="lazy" src="https://computer.pccoepune.com/assets/images/extra-activities/rangoli-event.png"/>
+<img alt="Pookalam (Flower Rangoli) Competition" loading="lazy" src="assets/images/extra-activities/rangoli-event.png"/>
 <h3>
           Pookalam (Flower Rangoli) Competition
          </h3>
@@ -95,7 +95,7 @@
          </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Action Replay" loading="lazy" src="https://computer.pccoepune.com/assets/images/extra-activities/action-replay.png"/>
+<img alt="Action Replay" loading="lazy" src="assets/images/extra-activities/action-replay.png"/>
 <h3>
           Action Replay
          </h3>
@@ -107,7 +107,7 @@
          </p>
 </article>
 <article class="chapter-award-card">
-<img alt="PCCoE Champions 2026 (Department Level)" loading="lazy" src="https://computer.pccoepune.com/assets/images/extra-activities/champions.png"/>
+<img alt="PCCoE Champions 2026 (Department Level)" loading="lazy" src="assets/images/extra-activities/champions.png"/>
 <h3>
           PCCoE Champions 2026 (Department Level)
          </h3>
@@ -128,7 +128,7 @@
 <div class="card-body p-3 p-lg-4">
 <div class="chapter-awards-grid">
 <article class="chapter-award-card">
-<img alt="Light up the Joy (Social Activity)" loading="lazy" src="https://computer.pccoepune.com/assets/images/extra-activities/light-up-joy.png"/>
+<img alt="Light up the Joy (Social Activity)" loading="lazy" src="assets/images/extra-activities/light-up-joy.png"/>
 <h3>
           Light up the Joy (Social Activity)
          </h3>
@@ -140,7 +140,7 @@
          </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Gurupurnima Celebration" loading="lazy" src="https://computer.pccoepune.com/assets/images/activities/guru-poornima-celebration-2024.jpeg"/>
+<img alt="Gurupurnima Celebration" loading="lazy" src="assets/images/activities/guru-poornima-celebration-2024.jpeg"/>
 <h3>
           Gurupurnima Celebration
          </h3>
@@ -152,7 +152,7 @@
          </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Teacher's Day Celebration (2024)" loading="lazy" src="https://computer.pccoepune.com/assets/images/activities/teachers-day-celebration.jpeg"/>
+<img alt="Teacher's Day Celebration (2024)" loading="lazy" src="assets/images/activities/teachers-day-celebration.jpeg"/>
 <h3>
           Teacher's Day Celebration (2024)
          </h3>
@@ -173,7 +173,7 @@
 <div class="card-body p-3 p-lg-4">
 <div class="chapter-awards-grid">
 <article class="chapter-award-card">
-<img alt="Teacher's Day Celebration (2023)" loading="lazy" src="https://computer.pccoepune.com/assets/images/extra-activities/teacherday23--24.png"/>
+<img alt="Teacher's Day Celebration (2023)" loading="lazy" src="assets/images/extra-activities/teacherday23--24.png"/>
 <h3>
           Teacher's Day Celebration (2023)
          </h3>
@@ -185,7 +185,7 @@
          </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Stress Management Session" loading="lazy" src="https://computer.pccoepune.com/assets/images/extra-activities/stress-mgmt.png"/>
+<img alt="Stress Management Session" loading="lazy" src="assets/images/extra-activities/stress-mgmt.png"/>
 <h3>
           Stress Management Session
          </h3>
@@ -197,7 +197,7 @@
          </p>
 </article>
 <article class="chapter-award-card">
-<img alt="PCCoE Champions 2024" loading="lazy" src="https://computer.pccoepune.com/assets/images/extra-activities/champ24.png"/>
+<img alt="PCCoE Champions 2024" loading="lazy" src="assets/images/extra-activities/champ24.png"/>
 <h3>
           PCCoE Champions 2024
          </h3>
@@ -218,7 +218,7 @@
 <div class="card-body p-3 p-lg-4">
 <div class="chapter-awards-grid">
 <article class="chapter-award-card">
-<img alt="Tiranga Photography Competition" loading="lazy" src="https://computer.pccoepune.com/assets/images/extra-activities/tiranga.png"/>
+<img alt="Tiranga Photography Competition" loading="lazy" src="assets/images/extra-activities/tiranga.png"/>
 <h3>
           Tiranga Photography Competition
          </h3>
@@ -230,7 +230,7 @@
          </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Teacher's Day Celebration (2022)" loading="lazy" src="https://computer.pccoepune.com/assets/images/extra-activities/teacherday23--24.png"/>
+<img alt="Teacher's Day Celebration (2022)" loading="lazy" src="assets/images/extra-activities/teacherday23--24.png"/>
 <h3>
           Teacher's Day Celebration (2022)
          </h3>
@@ -242,7 +242,7 @@
          </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Visit to Nachiket Balgram (Social Activity)" loading="lazy" src="https://computer.pccoepune.com/assets/images/extra-activities/nachiket.png"/>
+<img alt="Visit to Nachiket Balgram (Social Activity)" loading="lazy" src="assets/images/extra-activities/nachiket.png"/>
 <h3>
           Visit to Nachiket Balgram (Social Activity)
          </h3>
@@ -263,7 +263,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
 </script>
 
-<script src="../assets/js/main.js">
+<script src="assets/js/main.js">
 </script>
 </body>
 </html>

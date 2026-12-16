@@ -17,8 +17,8 @@
 <link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer" rel="stylesheet"/>
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -55,7 +55,7 @@
 <div class="col-12 col-md-4 text-center">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
-<img alt="Dr. Srinivas Ambala, III Coordinator" class="profile-photo" src="https://computer.pccoepune.com/assets/images/faculty/dr-s-ambala.jpeg"/>
+<img alt="Dr. Srinivas Ambala, III Coordinator" class="profile-photo" src="assets/images/faculty/dr-s-ambala.jpeg"/>
 </div>
 <h3 class="faculty-card-name">Dr. Srinivas Ambala</h3>
 <p class="faculty-card-desig">III Coordinator</p>
@@ -74,6 +74,6 @@
 <?php require __DIR__ . '/partials/site-footer.php'; ?>
 <script crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

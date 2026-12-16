@@ -16,8 +16,8 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -49,7 +49,7 @@
 <article class="faculty-card profile-card">
 <span class="faculty-card-role-badge">2014 Batch</span>
 <div class="profile-photo-wrap">
-<img alt="Mr. Birudev Khandekar" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/dist-alumini/birudev-khandekar.jpg"/>
+<img alt="Mr. Birudev Khandekar" class="profile-photo" loading="lazy" src="assets/images/dist-alumini/birudev-khandekar.jpg"/>
 </div>
 <h3 class="faculty-card-name">Mr. Birudev Khandekar</h3>
 <p class="faculty-card-desig">Selected as a PSI in Maharashtra Police from 2021 MPSC Batch.</p>
@@ -57,7 +57,7 @@
 <article class="faculty-card profile-card">
 <span class="faculty-card-role-badge">2017 Batch</span>
 <div class="profile-photo-wrap">
-<img alt="Ms. Aishwarya Sureban" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/dist-alumini/aishwarya-sureban.jpg"/>
+<img alt="Ms. Aishwarya Sureban" class="profile-photo" loading="lazy" src="assets/images/dist-alumini/aishwarya-sureban.jpg"/>
 </div>
 <h3 class="faculty-card-name">Ms. Aishwarya Sureban</h3>
 <p class="faculty-card-desig">Completed MS from Illinois Institute of Technology, USA and currently working as Software Developer at Amazon, USA.</p>
@@ -65,7 +65,7 @@
 <article class="faculty-card profile-card">
 <span class="faculty-card-role-badge">2018 Batch</span>
 <div class="profile-photo-wrap">
-<img alt="Mr. Ankush Pathak" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/dist-alumini/ankush-pathak.jpg"/>
+<img alt="Mr. Ankush Pathak" class="profile-photo" loading="lazy" src="assets/images/dist-alumini/ankush-pathak.jpg"/>
 </div>
 <h3 class="faculty-card-name">Mr. Ankush Pathak</h3>
 <p class="faculty-card-desig">Completed MS from Indiana University Bloomington, USA and currently working as Software Developer at Canonical (Ubuntu).</p>
@@ -73,7 +73,7 @@
 <article class="faculty-card profile-card">
 <span class="faculty-card-role-badge">2016 Batch</span>
 <div class="profile-photo-wrap">
-<img alt="Mr. Akash Shinde" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/dist-alumini/akash-shinde.jpg"/>
+<img alt="Mr. Akash Shinde" class="profile-photo" loading="lazy" src="assets/images/dist-alumini/akash-shinde.jpg"/>
 </div>
 <h3 class="faculty-card-name">Mr. Akash Shinde</h3>
 <p class="faculty-card-desig">Founder &amp; Director, Annapurna Lakadi Ghana Oil.</p>
@@ -81,7 +81,7 @@
 <article class="faculty-card profile-card">
 <span class="faculty-card-role-badge">2011 Batch</span>
 <div class="profile-photo-wrap">
-<img alt="Mr. Swapnil Kahalekar" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/dist-alumini/swapnil-kahalekar.jpg"/>
+<img alt="Mr. Swapnil Kahalekar" class="profile-photo" loading="lazy" src="assets/images/dist-alumini/swapnil-kahalekar.jpg"/>
 </div>
 <h3 class="faculty-card-name">Mr. Swapnil Kahalekar</h3>
 <p class="faculty-card-desig">Working as Consultant at Microsoft India.</p>
@@ -93,21 +93,21 @@
 <h2 class="card-header text-light bg-info text-uppercase site-section-heading" id="alumni-engagement-heading">Alumni Interaction</h2>
 <div class="card-body p-3 p-lg-4">
 <div class="industry-achievement-grid">
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 1" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/alumini-session-2024-25-01.JPG"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 2" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/alumini-session-2024-25-02.jpg"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 3" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/alumini-session-2024-25-03.jpg"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 4" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/alumini-session-2024-25-04.jpg"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 5" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/alumini-session-2024-25-05.jpg"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 6" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/image23.png"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 7" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/image20.png"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 8" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/oie_GDVdHvE2tso7.png"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 9" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/oie_RDsql7W8eyyy.png"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 10" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/alumni-meet-24-25-01.JPG"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 11" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/alumni-meet-24-25-02.JPG"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 12" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/ALM1.webp"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 13" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/ALM2.webp"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 14" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/ALM3.webp"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 15" loading="lazy" src="https://computer.pccoepune.com/assets/images/alumini/ALM4.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 1" loading="lazy" src="assets/images/alumini/alumini-session-2024-25-01.JPG"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 2" loading="lazy" src="assets/images/alumini/alumini-session-2024-25-02.jpg"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 3" loading="lazy" src="assets/images/alumini/alumini-session-2024-25-03.jpg"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 4" loading="lazy" src="assets/images/alumini/alumini-session-2024-25-04.jpg"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 5" loading="lazy" src="assets/images/alumini/alumini-session-2024-25-05.jpg"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 6" loading="lazy" src="assets/images/alumini/image23.png"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 7" loading="lazy" src="assets/images/alumini/image20.png"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 8" loading="lazy" src="assets/images/alumini/oie_GDVdHvE2tso7.png"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 9" loading="lazy" src="assets/images/alumini/oie_RDsql7W8eyyy.png"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 10" loading="lazy" src="assets/images/alumini/alumni-meet-24-25-01.JPG"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 11" loading="lazy" src="assets/images/alumini/alumni-meet-24-25-02.JPG"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 12" loading="lazy" src="assets/images/alumini/ALM1.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 13" loading="lazy" src="assets/images/alumini/ALM2.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 14" loading="lazy" src="assets/images/alumini/ALM3.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 15" loading="lazy" src="assets/images/alumini/ALM4.webp"/></figure>
 </div>
 </div>
 </section>
@@ -116,7 +116,7 @@
 <div class="card-body p-3 p-lg-4">
 <div class="industry-testimonial-grid">
 <article class="industry-testimonial-card">
-<div class="industry-testimonial-person"><img alt="Mr. Akash Sunthwal" loading="lazy" src="https://computer.pccoepune.com/assets/images/test-alumini/akash-sunthwal.jpg"/>
+<div class="industry-testimonial-person"><img alt="Mr. Akash Sunthwal" loading="lazy" src="assets/images/test-alumini/akash-sunthwal.jpg"/>
 <div>
 <h3>Mr. Akash Sunthwal</h3>
 <p>Co-Founder &amp; CEO, SalesTrendz Technologies Pvt Ltd · 2015 batch</p>
@@ -130,7 +130,7 @@
                                     confidence and professional mindset.</blockquote>
 </article>
 <article class="industry-testimonial-card">
-<div class="industry-testimonial-person"><img alt="Mr. Akash Rajendra Shinde" loading="lazy" src="https://computer.pccoepune.com/assets/images/dist-alumini/akash-shinde.jpg"/>
+<div class="industry-testimonial-person"><img alt="Mr. Akash Rajendra Shinde" loading="lazy" src="assets/images/dist-alumini/akash-shinde.jpg"/>
 <div>
 <h3>Mr. Akash Rajendra Shinde</h3>
 <p>Founder, Annapurna Lakadi Ghana Cold Pressed Oil · 2016 batch</p>
@@ -144,7 +144,7 @@
                                     brand.</blockquote>
 </article>
 <article class="industry-testimonial-card">
-<div class="industry-testimonial-person"><img alt="Ms. Amrita Anilkumar Nair" loading="lazy" src="https://computer.pccoepune.com/assets/images/test-alumini/amrita-nair.jpg"/>
+<div class="industry-testimonial-person"><img alt="Ms. Amrita Anilkumar Nair" loading="lazy" src="assets/images/test-alumini/amrita-nair.jpg"/>
 <div>
 <h3>Ms. Amrita Anilkumar Nair</h3>
 <p>Assistant General Manager / Internal Vigilance Officer at NABFINS Ltd · 2016
@@ -157,7 +157,7 @@
                                     NABARD Grade A Examination in 2021 has been a significant milestone.</blockquote>
 </article>
 <article class="industry-testimonial-card">
-<div class="industry-testimonial-person"><img alt="Mr. Birudev Khandekar" loading="lazy" src="https://computer.pccoepune.com/assets/images/test-alumini/birudev-khandekar.jpg"/>
+<div class="industry-testimonial-person"><img alt="Mr. Birudev Khandekar" loading="lazy" src="assets/images/test-alumini/birudev-khandekar.jpg"/>
 <div>
 <h3>Mr. Birudev Khandekar</h3>
 <p>PSI, Maharashtra Police · 2014 batch</p>
@@ -178,6 +178,6 @@
 <?php require __DIR__ . '/partials/site-footer.php'; ?>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

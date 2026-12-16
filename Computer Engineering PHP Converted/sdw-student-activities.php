@@ -18,8 +18,8 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -73,31 +73,31 @@
        </p>
 <div class="chapter-logo-grid">
 <div class="industry-partner-logo">
-<img alt="ACM" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/ACM.png"/>
+<img alt="ACM" loading="lazy" src="assets/images/CESA/sdw-activities/ACM.png"/>
 <h3>
           ACM
          </h3>
 </div>
 <div class="industry-partner-logo">
-<img alt="ACM-W" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/ACMW.png"/>
+<img alt="ACM-W" loading="lazy" src="assets/images/CESA/sdw-activities/ACMW.png"/>
 <h3>
           ACM-W
          </h3>
 </div>
 <div class="industry-partner-logo">
-<img alt="GDGC" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/GDGC.png"/>
+<img alt="GDGC" loading="lazy" src="assets/images/CESA/sdw-activities/GDGC.png"/>
 <h3>
           GDGC
          </h3>
 </div>
 <div class="industry-partner-logo">
-<img alt="LFDT" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/LFDT.png"/>
+<img alt="LFDT" loading="lazy" src="assets/images/CESA/sdw-activities/LFDT.png"/>
 <h3>
           LFDT
          </h3>
 </div>
 <div class="industry-partner-logo">
-<img alt="OWASP" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/OWASP.png"/>
+<img alt="OWASP" loading="lazy" src="assets/images/CESA/sdw-activities/OWASP.png"/>
 <h3>
           OWASP
          </h3>
@@ -112,49 +112,49 @@
 <div class="card-body p-3 p-lg-4">
 <div class="chapter-event-grid">
 <figure class="chapter-event-card">
-<img alt="Event 1" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/11.png"/>
+<img alt="Event 1" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/11.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Event 2" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/12.png"/>
+<img alt="Event 2" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/12.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Event 3" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/13.png"/>
+<img alt="Event 3" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/13.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Event 4" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/14.png"/>
+<img alt="Event 4" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/14.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Event 5" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/15.png"/>
+<img alt="Event 5" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/15.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="ACM-W" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/ACMW%20(2).png"/>
+<img alt="ACM-W" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/ACMW%20(2).png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="ACM-W" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/ACMW%20(3).png"/>
+<img alt="ACM-W" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/ACMW%20(3).png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="ACM-W" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/ACMW%20(4).png"/>
+<img alt="ACM-W" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/ACMW%20(4).png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="FDP" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/FDP.png"/>
+<img alt="FDP" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/FDP.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="GDGC" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/GDGC.png"/>
+<img alt="GDGC" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/GDGC.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Hacktoberfest" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/hacktober%20(2).png"/>
+<img alt="Hacktoberfest" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/hacktober%20(2).png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Hacktoberfest" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/hacktober.png"/>
+<img alt="Hacktoberfest" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/hacktober.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Hour of Code" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/hour.png"/>
+<img alt="Hour of Code" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/hour.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="LFDT" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/LFDT%20(2).png"/>
+<img alt="LFDT" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/LFDT%20(2).png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="LFDT" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/LFDT.png"/>
+<img alt="LFDT" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/LFDT.png"/>
 </figure>
 </div>
 </div>
@@ -1676,7 +1676,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
 </script>
 
-<script src="../assets/js/main.js">
+<script src="assets/js/main.js">
 </script>
 </body>
 </html>

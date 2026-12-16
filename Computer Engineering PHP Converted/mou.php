@@ -18,8 +18,8 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -80,37 +80,37 @@
 <div class="card-body p-3 p-lg-4">
 <div class="industry-partner-logo-grid">
 <div class="industry-partner-logo">
-<img alt="WorldLine logo" loading="lazy" src="https://computer.pccoepune.com/assets/images/mou/worldline.png"/>
+<img alt="WorldLine logo" loading="lazy" src="assets/images/mou/worldline.png"/>
 <button aria-label="View details for WorldLine" class="industry-partner-details" data-activities="Course development, student skill development." data-bs-target="#mouCompanyDetailsModal" data-bs-toggle="modal" data-company="WorldLine" data-contact="Mr. Venkata Sriramagiri" data-duration="15-06-2023 to 15-06-2028" data-faculty="Prof. Dr. K. Rajeswari" data-organization="Worldline Global Services and Private Limited" type="button">
           View details
          </button>
 </div>
 <div class="industry-partner-logo">
-<img alt="Decloud Labs logo" loading="lazy" src="https://computer.pccoepune.com/assets/images/mou/decloudlabs.png"/>
+<img alt="Decloud Labs logo" loading="lazy" src="assets/images/mou/decloudlabs.png"/>
 <button aria-label="View details for Decloud Labs" class="industry-partner-details" data-activities="Internships, lab development." data-bs-target="#mouCompanyDetailsModal" data-bs-toggle="modal" data-company="Decloud Labs" data-contact="Mr. Vishnu Korde" data-duration="30-09-2024 to 30-09-2029" data-faculty="Dr. Pravin Game" data-organization="DeCloud Labs LLC, Austin, Texas, USA" type="button">
           View details
          </button>
 </div>
 <div class="industry-partner-logo">
-<img alt="ESCOSS logo" loading="lazy" src="https://computer.pccoepune.com/assets/images/mou/escoss.png"/>
+<img alt="ESCOSS logo" loading="lazy" src="assets/images/mou/escoss.png"/>
 <button aria-label="View details for ESCOSS" class="industry-partner-details" data-activities="Planning for internship, sponsored projects, expert sessions, project support." data-bs-target="#mouCompanyDetailsModal" data-bs-toggle="modal" data-company="ESCOSS" data-contact="Mr. Saumitra Kulkarni" data-duration="22-12-2025 to 22-12-2026" data-faculty="Dr. Asmita Manna" data-organization="Escoss LLP" type="button">
           View details
          </button>
 </div>
 <div class="industry-partner-logo">
-<img alt="Brain Chain logo" loading="lazy" src="https://computer.pccoepune.com/assets/images/mou/brainchain.png"/>
+<img alt="Brain Chain logo" loading="lazy" src="assets/images/mou/brainchain.png"/>
 <button aria-label="View details for Brain Chain" class="industry-partner-details" data-activities="Sponsored projects, expert sessions, internships, lab development, project reviews." data-bs-target="#mouCompanyDetailsModal" data-bs-toggle="modal" data-company="Brain Chain" data-contact="Mr. Dipesh Walte" data-duration="3-07-2024 to 3-07-2027" data-faculty="Mrs. Sushma Vispute" data-organization="BrainChain (Edudex Educational Foundation)" type="button">
           View details
          </button>
 </div>
 <div class="industry-partner-logo">
-<img alt="Anvenssa AI logo" loading="lazy" src="https://computer.pccoepune.com/assets/images/mou/Anvenssaai.png"/>
+<img alt="Anvenssa AI logo" loading="lazy" src="assets/images/mou/Anvenssaai.png"/>
 <button aria-label="View details for Anvenssa AI" class="industry-partner-details" data-activities="Planning for consultancy-cum-internship, paper publication, infrastructure, hands-on learning." data-bs-target="#mouCompanyDetailsModal" data-bs-toggle="modal" data-company="Anvenssa AI" data-contact="Mr. Vipin Ramakrishnan" data-duration="30-6-2025 to 29-6-2027" data-faculty="Dr. Pravin Game" data-organization="Anvenssa.AI" type="button">
           View details
          </button>
 </div>
 <div class="industry-partner-logo">
-<img alt="i4c logo" loading="lazy" src="https://computer.pccoepune.com/assets/images/mou/i4c.png"/>
+<img alt="i4c logo" loading="lazy" src="assets/images/mou/i4c.png"/>
 <button aria-label="View details for i4c" class="industry-partner-details" data-activities="Sponsored projects, expert sessions, project support, FDP." data-bs-target="#mouCompanyDetailsModal" data-bs-toggle="modal" data-company="i4c" data-contact="Dr. Vivek Kulkarni" data-duration="01-08-2025 to 01-08-2027" data-faculty="Dr. Sonali Patil" data-organization="I4C" type="button">
           View details
          </button>
@@ -505,7 +505,7 @@
    document.getElementById('mouCompanyDetailsModal').addEventListener('show.bs.modal', function (event) { const trigger = event.relatedTarget; const fields = { mouCompanyName: 'company', mouOrganization: 'organization', mouDuration: 'duration', mouFaculty: 'faculty', mouContact: 'contact', mouActivities: 'activities' }; Object.entries(fields).forEach(([id, key]) => { document.getElementById(id).textContent = trigger.dataset[key] || ''; }); });
   </script>
 
-<script src="../assets/js/main.js">
+<script src="assets/js/main.js">
 </script>
 </body>
 </html>

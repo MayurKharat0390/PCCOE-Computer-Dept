@@ -14,9 +14,9 @@
 <meta content="Explore the laboratories, research facilities, digital library, and learning spaces supporting Computer Engineering at PCCOE." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/infrastructure" property="og:url"/>
-<meta content="https://computer.pccoepune.com/assets/images/PCCoE-LOGO/pccoe-logo.webp" property="og:image"/>
+<meta content="assets/images/PCCoE-LOGO/pccoe-logo.webp" property="og:image"/>
 <!-- Favicon -->
-<link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet">
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
 </link></head>
 <body>
@@ -275,7 +275,7 @@
 <div class="card mb-3 lab-card">
 <div class="row">
 <div class="col-12 col-md-4">
-<img alt="PG Lab" class="lab-img" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-lab.jpg"/>
+<img alt="PG Lab" class="lab-img" src="assets/images/m-tech/lab/pg-lab.jpg"/>
 </div>
 <div class="col-12 col-md-8">
 <div class="card-body">
@@ -291,7 +291,7 @@
 <div class="card mb-3 lab-card">
 <div class="row">
 <div class="col-12 col-md-4">
-<img alt="PG Research Lab" class="lab-img" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-research-lab.jpg"/>
+<img alt="PG Research Lab" class="lab-img" src="assets/images/m-tech/lab/pg-research-lab.jpg"/>
 </div>
 <div class="col-12 col-md-8">
 <div class="card-body">
@@ -307,7 +307,7 @@
 <div class="card mb-3 lab-card">
 <div class="row">
 <div class="col-12 col-md-4">
-<img alt="Parallel and Distributed Computing Lab" class="lab-img" src="https://computer.pccoepune.com/assets/images/m-tech/lab/parallel-distributed-computing-02.jpg"/>
+<img alt="Parallel and Distributed Computing Lab" class="lab-img" src="assets/images/m-tech/lab/parallel-distributed-computing-02.jpg"/>
 </div>
 <div class="col-12 col-md-8">
 <div class="card-body">
@@ -323,7 +323,7 @@
 <div class="card mb-3 lab-card">
 <div class="row">
 <div class="col-12 col-md-4">
-<img alt="PG and PhD Research Center" class="lab-img" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-phd-research-center-01.jpg"/>
+<img alt="PG and PhD Research Center" class="lab-img" src="assets/images/m-tech/lab/pg-phd-research-center-01.jpg"/>
 </div>
 <div class="col-12 col-md-8">
 <div class="card-body">
@@ -470,7 +470,7 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
       var modal = document.getElementById('sessionModal');

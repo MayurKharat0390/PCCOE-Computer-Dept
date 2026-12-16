@@ -14,9 +14,9 @@
 <meta content="M.Tech academic program, facilities, research, and student achievements at PCCOE Pune." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/m-tech-academic" property="og:url"/>
-<meta content="https://computer.pccoepune.com/assets/images/m-tech/placement-slider-mtech-01.jpg" property="og:image"/>
+<meta content="assets/images/m-tech/placement-slider-mtech-01.jpg" property="og:image"/>
 <!-- Favicon -->
-<link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
 </head>
 <body>
@@ -108,17 +108,17 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 <!-- Single item -->
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item active">
-<img alt="Placement" class="d-block w-100" src="https://computer.pccoepune.com/assets/images/m-tech/placement-slider-mtech-01.jpg"/>
+<img alt="Placement" class="d-block w-100" src="assets/images/m-tech/placement-slider-mtech-01.jpg"/>
 </div>
 <!-- Single item -->
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Placement" class="d-block w-100" src="https://computer.pccoepune.com/assets/images/m-tech/placement-slider-mtech-02.jpg"/>
+<img alt="Placement" class="d-block w-100" src="assets/images/m-tech/placement-slider-mtech-02.jpg"/>
 </div>
 <!-- Single item -->
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Placement" class="d-block w-100" src="https://computer.pccoepune.com/assets/images/m-tech/placement-slider-mtech-03.jpg"/>
+<img alt="Placement" class="d-block w-100" src="assets/images/m-tech/placement-slider-mtech-03.jpg"/>
 </div>
 </div>
 <!-- Inner -->
@@ -147,19 +147,19 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 <div class="row">
 <!-- First Image -->
 <div class="col-12 col-md-4 mb-4">
-<img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-lab.jpg"/>
+<img alt="Image 1" class="card-img-top" src="assets/images/m-tech/lab/pg-lab.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG Lab</h5>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-lab-02.jpg"/>
+<img alt="Image 1" class="card-img-top" src="assets/images/m-tech/lab/pg-lab-02.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG Lab</h5>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-lab-03.jpg"/>
+<img alt="Image 1" class="card-img-top" src="assets/images/m-tech/lab/pg-lab-03.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG Lab</h5>
 </div>
@@ -168,19 +168,19 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 <div class="row">
 <!-- Second Image -->
 <div class="col-12 col-md-4 mb-4">
-<img alt="Image 2" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-research-lab.jpg"/>
+<img alt="Image 2" class="card-img-top" src="assets/images/m-tech/lab/pg-research-lab.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG Research Lab</h5>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="Image 2" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-research-lab-01.jpg"/>
+<img alt="Image 2" class="card-img-top" src="assets/images/m-tech/lab/pg-research-lab-01.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG Research Lab</h5>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="Image 2" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-research-lab-02.jpg"/>
+<img alt="Image 2" class="card-img-top" src="assets/images/m-tech/lab/pg-research-lab-02.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG Research Lab</h5>
 </div>
@@ -189,19 +189,19 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 <div class="row">
 <!-- First Image -->
 <div class="col-12 col-md-4 mb-4">
-<img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/parallel-distributed-computing-01.jpg"/>
+<img alt="Image 1" class="card-img-top" src="assets/images/m-tech/lab/parallel-distributed-computing-01.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">Parallel &amp; Distributed Computing</h5>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/parallel-distributed-computing-02.jpg"/>
+<img alt="Image 1" class="card-img-top" src="assets/images/m-tech/lab/parallel-distributed-computing-02.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">Parallel &amp; Distributed Computing</h5>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/parallel-distributed-computing-03.jpg"/>
+<img alt="Image 1" class="card-img-top" src="assets/images/m-tech/lab/parallel-distributed-computing-03.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">Parallel &amp; Distributed Computing</h5>
 </div>
@@ -210,19 +210,19 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 <div class="row">
 <!-- First Image -->
 <div class="col-12 col-md-4 mb-4">
-<img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-phd-research-center-01.jpg"/>
+<img alt="Image 1" class="card-img-top" src="assets/images/m-tech/lab/pg-phd-research-center-01.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG/Ph.D Research center</h5>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-phd-research-center-02.jpg"/>
+<img alt="Image 1" class="card-img-top" src="assets/images/m-tech/lab/pg-phd-research-center-02.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG/Ph.D Research center</h5>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-phd-research-center-03.jpg"/>
+<img alt="Image 1" class="card-img-top" src="assets/images/m-tech/lab/pg-phd-research-center-03.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG/Ph.D Research center</h5>
 </div>
@@ -1743,6 +1743,6 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

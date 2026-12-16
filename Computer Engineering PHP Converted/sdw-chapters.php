@@ -18,8 +18,8 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -76,7 +76,7 @@
        </p>
 <div class="industry-partner-logo-grid">
 <article class="industry-partner-logo">
-<img alt="PCCoE ACM Student Chapter logo" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/logo/acm.png"/>
+<img alt="PCCoE ACM Student Chapter logo" loading="lazy" src="assets/images/CESA/logo/acm.png"/>
 <h3>
           PCCoE ACM Student Chapter
          </h3>
@@ -88,7 +88,7 @@
 </a>
 </article>
 <article class="industry-partner-logo">
-<img alt="PCCoE ACM-W Student Chapter logo" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/logo/acm-w.png"/>
+<img alt="PCCoE ACM-W Student Chapter logo" loading="lazy" src="assets/images/CESA/logo/acm-w.png"/>
 <h3>
           PCCoE ACM-W Student Chapter
          </h3>
@@ -100,7 +100,7 @@
 </a>
 </article>
 <article class="industry-partner-logo">
-<img alt="OWASP logo" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/logo/Owasp.jpg"/>
+<img alt="OWASP logo" loading="lazy" src="assets/images/CESA/logo/Owasp.jpg"/>
 <h3>
           OWASP
          </h3>
@@ -111,7 +111,7 @@
 </a>
 </article>
 <article class="industry-partner-logo">
-<img alt="Google Developer Groups on Campus logo" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/logo/GDGC.png"/>
+<img alt="Google Developer Groups on Campus logo" loading="lazy" src="assets/images/CESA/logo/GDGC.png"/>
 <h3>
           Google Developer Groups on Campus
          </h3>
@@ -122,7 +122,7 @@
 </a>
 </article>
 <article class="industry-partner-logo">
-<img alt="Linux Foundation Deep Tech logo" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/logo/LFDT.jpg"/>
+<img alt="Linux Foundation Deep Tech logo" loading="lazy" src="assets/images/CESA/logo/LFDT.jpg"/>
 <h3>
           Linux Foundation Deep Tech
          </h3>
@@ -134,7 +134,7 @@
 </a>
 </article>
 <article class="industry-partner-logo">
-<img alt="IoT, Intelligence &amp; Robotics Innovation Society logo" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/logo/IIRIS.png"/>
+<img alt="IoT, Intelligence &amp; Robotics Innovation Society logo" loading="lazy" src="assets/images/CESA/logo/IIRIS.png"/>
 <h3>
           IoT, Intelligence &amp; Robotics Innovation Society
          </h3>
@@ -174,7 +174,7 @@
 <div class="faculty-cards-grid chapter-officers-grid">
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Ayush Patil" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/team/ayush-patil.webp"/>
+<img alt="Ayush Patil" class="faculty-avatar-img" loading="lazy" src="assets/images/CESA/team/ayush-patil.webp"/>
 </div>
 <h3 class="faculty-card-name">
             Ayush Patil
@@ -185,7 +185,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Mayuresh Rane" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/team/mayuresh-rane.webp"/>
+<img alt="Mayuresh Rane" class="faculty-avatar-img" loading="lazy" src="assets/images/CESA/team/mayuresh-rane.webp"/>
 </div>
 <h3 class="faculty-card-name">
             Mayuresh Rane
@@ -196,7 +196,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Sanskruti Dahiphale" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/team/sanskruti.png"/>
+<img alt="Sanskruti Dahiphale" class="faculty-avatar-img" loading="lazy" src="assets/images/CESA/team/sanskruti.png"/>
 </div>
 <h3 class="faculty-card-name">
             Sanskruti Dahiphale
@@ -207,7 +207,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Aryan Bhujang" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/team/ARYANBHUJANG.png"/>
+<img alt="Aryan Bhujang" class="faculty-avatar-img" loading="lazy" src="assets/images/CESA/team/ARYANBHUJANG.png"/>
 </div>
 <h3 class="faculty-card-name">
             Aryan Bhujang
@@ -218,7 +218,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Aadi Kanchankar" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/team/aadi.png"/>
+<img alt="Aadi Kanchankar" class="faculty-avatar-img" loading="lazy" src="assets/images/CESA/team/aadi.png"/>
 </div>
 <h3 class="faculty-card-name">
             Aadi Kanchankar
@@ -229,7 +229,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Rushikesh Patil" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/team/rushikesh-patil.png"/>
+<img alt="Rushikesh Patil" class="faculty-avatar-img" loading="lazy" src="assets/images/CESA/team/rushikesh-patil.png"/>
 </div>
 <h3 class="faculty-card-name">
             Rushikesh Patil
@@ -240,7 +240,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Prerana Rajput" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/team/prerana-rajput.webp"/>
+<img alt="Prerana Rajput" class="faculty-avatar-img" loading="lazy" src="assets/images/CESA/team/prerana-rajput.webp"/>
 </div>
 <h3 class="faculty-card-name">
             Prerana Rajput
@@ -251,7 +251,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Afia Shaikh" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/team/afia-shaikh.webp"/>
+<img alt="Afia Shaikh" class="faculty-avatar-img" loading="lazy" src="assets/images/CESA/team/afia-shaikh.webp"/>
 </div>
 <h3 class="faculty-card-name">
             Afia Shaikh
@@ -262,7 +262,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Neelay Shah" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/team/neelay-shah.webp"/>
+<img alt="Neelay Shah" class="faculty-avatar-img" loading="lazy" src="assets/images/CESA/team/neelay-shah.webp"/>
 </div>
 <h3 class="faculty-card-name">
             Neelay Shah
@@ -273,7 +273,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Swayam Mandhani" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/team/swayam-mandhani.png"/>
+<img alt="Swayam Mandhani" class="faculty-avatar-img" loading="lazy" src="assets/images/CESA/team/swayam-mandhani.png"/>
 </div>
 <h3 class="faculty-card-name">
             Swayam Mandhani
@@ -284,7 +284,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Likhit Choudhari" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/team/likhit-choudhari.png"/>
+<img alt="Likhit Choudhari" class="faculty-avatar-img" loading="lazy" src="assets/images/CESA/team/likhit-choudhari.png"/>
 </div>
 <h3 class="faculty-card-name">
             Likhit Choudhari
@@ -295,7 +295,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Siddhant Itkar" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/team/siddhant-itkar.webp"/>
+<img alt="Siddhant Itkar" class="faculty-avatar-img" loading="lazy" src="assets/images/CESA/team/siddhant-itkar.webp"/>
 </div>
 <h3 class="faculty-card-name">
             Siddhant Itkar
@@ -309,71 +309,71 @@
 <div aria-labelledby="chapter-activities-tab" class="tab-pane fade" id="chapter-activities-panel" role="tabpanel" tabindex="0">
 <div class="chapter-event-grid">
 <figure class="chapter-event-card">
-<img alt="ACM Events" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/ACM.png"/>
+<img alt="ACM Events" loading="lazy" src="assets/images/CESA/sdw-activities/ACM.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="ACMW Events" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/ACMW.png"/>
+<img alt="ACMW Events" loading="lazy" src="assets/images/CESA/sdw-activities/ACMW.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="GDGC Events" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/GDGC.png"/>
+<img alt="GDGC Events" loading="lazy" src="assets/images/CESA/sdw-activities/GDGC.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="LFDT Events" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/LFDT.png"/>
+<img alt="LFDT Events" loading="lazy" src="assets/images/CESA/sdw-activities/LFDT.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="OWASP Events" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/OWASP.png"/>
+<img alt="OWASP Events" loading="lazy" src="assets/images/CESA/sdw-activities/OWASP.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Event 1" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/11.png"/>
+<img alt="Event 1" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/11.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Event 2" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/12.png"/>
+<img alt="Event 2" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/12.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Event 3" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/13.png"/>
+<img alt="Event 3" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/13.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Event 4" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/14.png"/>
+<img alt="Event 4" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/14.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Event 5" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/15.png"/>
+<img alt="Event 5" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/15.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="ACM-W" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/ACMW%20(2).png"/>
+<img alt="ACM-W" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/ACMW%20(2).png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="ACM-W" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/ACMW%20(3).png"/>
+<img alt="ACM-W" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/ACMW%20(3).png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="ACM-W" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/ACMW%20(4).png"/>
+<img alt="ACM-W" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/ACMW%20(4).png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="FDP" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/FDP.png"/>
+<img alt="FDP" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/FDP.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="GDGC" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/GDGC.png"/>
+<img alt="GDGC" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/GDGC.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Hacktoberfest" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/hacktober%20(2).png"/>
+<img alt="Hacktoberfest" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/hacktober%20(2).png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Hacktoberfest" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/hacktober.png"/>
+<img alt="Hacktoberfest" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/hacktober.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="Hour of Code" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/hour.png"/>
+<img alt="Hour of Code" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/hour.png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="LFDT" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/LFDT%20(2).png"/>
+<img alt="LFDT" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/LFDT%20(2).png"/>
 </figure>
 <figure class="chapter-event-card">
-<img alt="LFDT" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/sdw-activities/small-events/LFDT.png"/>
+<img alt="LFDT" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/LFDT.png"/>
 </figure>
 </div>
 </div>
 <div aria-labelledby="chapter-achievements-tab" class="tab-pane fade" id="chapter-achievements-panel" role="tabpanel" tabindex="0">
 <div class="chapter-awards-grid">
 <article class="chapter-award-card">
-<img alt="Outstanding Chapter Website Award, ACM India, 2025" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/awards/team/website-2025.png"/>
+<img alt="Outstanding Chapter Website Award, ACM India, 2025" loading="lazy" src="assets/images/CESA/awards/team/website-2025.png"/>
 <h3>
             Outstanding Chapter Website Award
            </h3>
@@ -382,7 +382,7 @@
            </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Outstanding Chapter Community Service Award, ACM India, 2025" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/awards/team/community-service-2025.png"/>
+<img alt="Outstanding Chapter Community Service Award, ACM India, 2025" loading="lazy" src="assets/images/CESA/awards/team/community-service-2025.png"/>
 <h3>
             Outstanding Chapter Community Service Award
            </h3>
@@ -391,7 +391,7 @@
            </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Outstanding Chapter Award, ACM India, 2024" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/awards/team/Oustanding.png"/>
+<img alt="Outstanding Chapter Award, ACM India, 2024" loading="lazy" src="assets/images/CESA/awards/team/Oustanding.png"/>
 <h3>
             Outstanding Chapter Award
            </h3>
@@ -400,7 +400,7 @@
            </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Outstanding Chapter Activities Award, ACM India, 2023" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/awards/team/outstanding-act.png"/>
+<img alt="Outstanding Chapter Activities Award, ACM India, 2023" loading="lazy" src="assets/images/CESA/awards/team/outstanding-act.png"/>
 <h3>
             Outstanding Chapter Activities Award
            </h3>
@@ -409,7 +409,7 @@
            </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Outstanding Chapter Community Service Award, ACM India, 2022" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/awards/team/comunity-service-2022.png"/>
+<img alt="Outstanding Chapter Community Service Award, ACM India, 2022" loading="lazy" src="assets/images/CESA/awards/team/comunity-service-2022.png"/>
 <h3>
             Outstanding Chapter Community Service Award
            </h3>
@@ -418,7 +418,7 @@
            </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Runner-up Best Student Chapter Award, ACM India, 2021" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/awards/team/runner-up.png"/>
+<img alt="Runner-up Best Student Chapter Award, ACM India, 2021" loading="lazy" src="assets/images/CESA/awards/team/runner-up.png"/>
 <h3>
             Runner-up Best Student Chapter Award
            </h3>
@@ -427,7 +427,7 @@
            </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Runner-up Best Student Chapter Award, ACM India, 2020" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/awards/team/best-chaoter.png"/>
+<img alt="Runner-up Best Student Chapter Award, ACM India, 2020" loading="lazy" src="assets/images/CESA/awards/team/best-chaoter.png"/>
 <h3>
             Runner-up Best Student Chapter Award
            </h3>
@@ -436,7 +436,7 @@
            </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Best Community Service Award, ACM International, 2020" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/awards/team/community-service-2020.png"/>
+<img alt="Best Community Service Award, ACM International, 2020" loading="lazy" src="assets/images/CESA/awards/team/community-service-2020.png"/>
 <h3>
             Best Community Service Award
            </h3>
@@ -445,7 +445,7 @@
            </p>
 </article>
 <article class="chapter-award-card">
-<img alt="Runner-up Best Student Chapter Award, ACM India, 2018" loading="lazy" src="https://computer.pccoepune.com/assets/images/CESA/awards/team/2018.png"/>
+<img alt="Runner-up Best Student Chapter Award, ACM India, 2018" loading="lazy" src="assets/images/CESA/awards/team/2018.png"/>
 <h3>
             Runner-up Best Student Chapter Award
            </h3>
@@ -465,7 +465,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
 </script>
 
-<script src="../assets/js/main.js">
+<script src="assets/js/main.js">
 </script>
 </body>
 </html>

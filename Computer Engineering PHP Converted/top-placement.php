@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="same-origin" name="view-transition"/><title>Top Placements 2026 | Computer Engineering | PCCOE Pune</title><meta content="Top placement highlights for the 2026 Computer Engineering batch at PCCOE Pune." name="description"/><meta content="PCCOE Department of Computer Engineering" name="author"/><meta content="Top Placements 2026 | Computer Engineering | PCCOE Pune" property="og:title"/><meta content="https://computer.pccoepune.com/top-placement" property="og:url"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head><body>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
 <!-- Page Header Banner: Breadcrumbs, Page Title & Subtitle (styled in assets/css/style.css) -->
@@ -19,12 +19,12 @@
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-inner">
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
-<div class="carousel-item active"><img alt="Top placements 2026, image 1" loading="eager" src="https://computer.pccoepune.com/assets/images/top-placement-2026/top-placement-2026-01.webp"/></div>
+<div class="carousel-item active"><img alt="Top placements 2026, image 1" loading="eager" src="assets/images/top-placement-2026/top-placement-2026-01.webp"/></div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
-<div class="carousel-item"><img alt="Top placements 2026, image 2" loading="lazy" src="https://computer.pccoepune.com/assets/images/top-placement-2026/top-placement-2026-02.webp"/></div>
+<div class="carousel-item"><img alt="Top placements 2026, image 2" loading="lazy" src="assets/images/top-placement-2026/top-placement-2026-02.webp"/></div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
-<div class="carousel-item"><img alt="Top placements 2026, image 3" loading="lazy" src="https://computer.pccoepune.com/assets/images/top-placement-2026/top-placement-2026-03.webp"/></div>
+<div class="carousel-item"><img alt="Top placements 2026, image 3" loading="lazy" src="assets/images/top-placement-2026/top-placement-2026-03.webp"/></div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
-<div class="carousel-item"><img alt="Top placements 2026, image 4" loading="lazy" src="https://computer.pccoepune.com/assets/images/top-placement-2026/top-placement-2026-04.webp"/></div></div><button aria-label="Previous image" class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#topPlacementCarousel" type="button"><span aria-hidden="true" class="carousel-control-prev-icon"></span></button><button aria-label="Next image" class="carousel-control-next" data-bs-slide="next" data-bs-target="#topPlacementCarousel" type="button"><span aria-hidden="true" class="carousel-control-next-icon"></span></button></div></div></section></div></div></main>
+<div class="carousel-item"><img alt="Top placements 2026, image 4" loading="lazy" src="assets/images/top-placement-2026/top-placement-2026-04.webp"/></div></div><button aria-label="Previous image" class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#topPlacementCarousel" type="button"><span aria-hidden="true" class="carousel-control-prev-icon"></span></button><button aria-label="Next image" class="carousel-control-next" data-bs-slide="next" data-bs-target="#topPlacementCarousel" type="button"><span aria-hidden="true" class="carousel-control-next-icon"></span></button></div></div></section></div></div></main>
 <?php require __DIR__ . '/partials/site-footer.php'; ?>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="../assets/js/main.js"></script></body></html>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="assets/js/main.js"></script></body></html>

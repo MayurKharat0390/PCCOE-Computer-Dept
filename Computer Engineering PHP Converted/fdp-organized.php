@@ -14,9 +14,9 @@
 <meta content="Explore AI, research, innovation, and emerging technology Faculty Development Programs organized by PCCOE Computer Engineering for academicians and industry professionals." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/fdp-organized.html" property="og:url"/>
-<meta content="https://computer.pccoepune.com/assets/images/fdp/activities/agentic-ai-ecosystem-01.jpg" property="og:image"/>
+<meta content="assets/images/fdp/activities/agentic-ai-ecosystem-01.jpg" property="og:image"/>
 <!-- Favicon -->
-<link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,7 +27,7 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 </link></head>
 <body>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -98,19 +98,19 @@
 <div class="carousel-inner">
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item active">
-<img alt="Agentic AI Ecosystem Slide 1" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/agentic-ai-ecosystem-01.jpg"/>
+<img alt="Agentic AI Ecosystem Slide 1" class="d-block" src="assets/images/fdp/activities/agentic-ai-ecosystem-01.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Agentic AI Ecosystem Slide 2" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/agentic-ai-ecosystem-02.jpeg"/>
+<img alt="Agentic AI Ecosystem Slide 2" class="d-block" src="assets/images/fdp/activities/agentic-ai-ecosystem-02.jpeg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Agentic AI Ecosystem Slide 3" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/agentic-ai-ecosystem-03.png"/>
+<img alt="Agentic AI Ecosystem Slide 3" class="d-block" src="assets/images/fdp/activities/agentic-ai-ecosystem-03.png"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Agentic AI Ecosystem Slide 4" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/agentic-ai-ecosystem-04.png"/>
+<img alt="Agentic AI Ecosystem Slide 4" class="d-block" src="assets/images/fdp/activities/agentic-ai-ecosystem-04.png"/>
 </div>
 </div>
 <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#fdpCarousel6" type="button">
@@ -156,27 +156,27 @@
 <div class="carousel-inner">
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item active">
-<img alt="Decentralized AI Feb 2026 Slide 1" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-01.jpeg"/>
+<img alt="Decentralized AI Feb 2026 Slide 1" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-01.jpeg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Feb 2026 Slide 2" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-02.jpg"/>
+<img alt="Decentralized AI Feb 2026 Slide 2" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-02.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Feb 2026 Slide 3" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-03.jpg"/>
+<img alt="Decentralized AI Feb 2026 Slide 3" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-03.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Feb 2026 Slide 4" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-04.jpg"/>
+<img alt="Decentralized AI Feb 2026 Slide 4" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-04.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Feb 2026 Slide 5" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-05.jpg"/>
+<img alt="Decentralized AI Feb 2026 Slide 5" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-05.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Feb 2026 Slide 6" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-06.jpg"/>
+<img alt="Decentralized AI Feb 2026 Slide 6" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-06.jpg"/>
 </div>
 </div>
 <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#fdpCarousel5" type="button">
@@ -221,23 +221,23 @@
 <div class="carousel-inner">
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item active">
-<img alt="Medical Imaging AI Slide 1" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/next-generation-ai-medical-imaging-01.jpg"/>
+<img alt="Medical Imaging AI Slide 1" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-01.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Medical Imaging AI Slide 2" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/next-generation-ai-medical-imaging-02.jpeg"/>
+<img alt="Medical Imaging AI Slide 2" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-02.jpeg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Medical Imaging AI Slide 3" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/next-generation-ai-medical-imaging-03.jpg"/>
+<img alt="Medical Imaging AI Slide 3" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-03.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Medical Imaging AI Slide 4" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/next-generation-ai-medical-imaging-04.png"/>
+<img alt="Medical Imaging AI Slide 4" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-04.png"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Medical Imaging AI Slide 5" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/next-generation-ai-medical-imaging-05.png"/>
+<img alt="Medical Imaging AI Slide 5" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-05.png"/>
 </div>
 </div>
 <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#fdpCarousel4" type="button">
@@ -281,19 +281,19 @@
 <div class="carousel-inner">
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item active">
-<img alt="Research Innovations Slide 1" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-01.jpg"/>
+<img alt="Research Innovations Slide 1" class="d-block" src="assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-01.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Research Innovations Slide 2" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-02.jpg"/>
+<img alt="Research Innovations Slide 2" class="d-block" src="assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-02.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Research Innovations Slide 3" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-03.jpg"/>
+<img alt="Research Innovations Slide 3" class="d-block" src="assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-03.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Research Innovations Slide 4" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-04.jpg"/>
+<img alt="Research Innovations Slide 4" class="d-block" src="assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-04.jpg"/>
 </div>
 </div>
 <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#fdpCarousel3" type="button">
@@ -336,19 +336,19 @@
 <div class="carousel-inner">
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item active">
-<img alt="Decentralized AI Aug 2025 Slide 1" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/decentralized-ai-01.jpeg"/>
+<img alt="Decentralized AI Aug 2025 Slide 1" class="d-block" src="assets/images/fdp/activities/decentralized-ai-01.jpeg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Aug 2025 Slide 2" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/decentralized-ai-02.jpeg"/>
+<img alt="Decentralized AI Aug 2025 Slide 2" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02.jpeg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Aug 2025 Slide 3" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/decentralized-ai-03.jpeg"/>
+<img alt="Decentralized AI Aug 2025 Slide 3" class="d-block" src="assets/images/fdp/activities/decentralized-ai-03.jpeg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Aug 2025 Slide 4" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/decentralized-ai-04.jpeg"/>
+<img alt="Decentralized AI Aug 2025 Slide 4" class="d-block" src="assets/images/fdp/activities/decentralized-ai-04.jpeg"/>
 </div>
 </div>
 <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#fdpCarousel2" type="button">
@@ -392,19 +392,19 @@
 <div class="carousel-inner">
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item active">
-<img alt="Pedagogical Methods Slide 1" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-01.jpg"/>
+<img alt="Pedagogical Methods Slide 1" class="d-block" src="assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-01.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Pedagogical Methods Slide 2" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-02.jpg"/>
+<img alt="Pedagogical Methods Slide 2" class="d-block" src="assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-02.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Pedagogical Methods Slide 3" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-03.jpg"/>
+<img alt="Pedagogical Methods Slide 3" class="d-block" src="assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-03.jpg"/>
 </div>
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel-item">
-<img alt="Pedagogical Methods Slide 4" class="d-block" src="https://computer.pccoepune.com/assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-04.jpg"/>
+<img alt="Pedagogical Methods Slide 4" class="d-block" src="assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-04.jpg"/>
 </div>
 </div>
 <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#fdpCarousel1" type="button">
@@ -426,6 +426,6 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

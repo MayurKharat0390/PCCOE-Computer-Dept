@@ -14,9 +14,9 @@
 <meta content="Review the Computer Engineering Student Satisfaction Index and feedback summaries." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/stud-sat-index" property="og:url"/>
-<meta content="https://computer.pccoepune.com/assets/images/faculty/mrs-meghana-lokhande.jpg" property="og:image"/>
+<meta content="assets/images/faculty/mrs-meghana-lokhande.jpg" property="og:image"/>
 <!-- Favicon -->
-<link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet">
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 </link></head>
 <body>
 <!-- ==========================================================================
@@ -151,7 +151,7 @@
 </table></div>
 </div>
 <div class="col-12 col-md-7 text-center">
-<img alt="Student Satisfaction Index 2024-25 Sem II" class="img-fluid" src="https://computer.pccoepune.com/assets/images/student-satisfaction/2024-25-sem-1.png"/>
+<img alt="Student Satisfaction Index 2024-25 Sem II" class="img-fluid" src="assets/images/student-satisfaction/2024-25-sem-1.png"/>
 </div>
 </div>
 </div>
@@ -221,7 +221,7 @@
 </table></div>
 </div>
 <div class="col-12 col-md-7 text-center">
-<img alt="Student Satisfaction Index 2024-25 Sem I" class="img-fluid" src="https://computer.pccoepune.com/assets/images/student-satisfaction/2024-25-sem-2.png"/>
+<img alt="Student Satisfaction Index 2024-25 Sem I" class="img-fluid" src="assets/images/student-satisfaction/2024-25-sem-2.png"/>
 </div>
 </div>
 </div>
@@ -237,6 +237,6 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

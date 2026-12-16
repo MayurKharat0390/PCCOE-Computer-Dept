@@ -18,8 +18,8 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -72,7 +72,7 @@
 <div class="col-12 col-md-4 text-center">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
-<img alt="Mr. Abhishek Raut" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/abhishek-raut.png"/>
+<img alt="Mr. Abhishek Raut" class="profile-photo" loading="lazy" src="assets/images/faculty/abhishek-raut.png"/>
 </div>
 <h3 class="faculty-card-name">
            Mr. Abhishek Raut
@@ -100,7 +100,7 @@
 <div class="faculty-cards-grid sdw-initiative-grid">
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Shantanu Mali" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/Shantanu-mali.png"/>
+<img alt="Shantanu Mali" class="faculty-avatar-img" loading="lazy" src="assets/images/nss-isr/Shantanu-mali.png"/>
 </div>
 <h3 class="faculty-card-name">
           Shantanu Mali
@@ -111,7 +111,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Manali Thorat" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/manali-thorat.png"/>
+<img alt="Manali Thorat" class="faculty-avatar-img" loading="lazy" src="assets/images/nss-isr/manali-thorat.png"/>
 </div>
 <h3 class="faculty-card-name">
           Manali Thorat
@@ -122,7 +122,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Aadesh Samudre" class="faculty-avatar-img" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/adesh-sumodre.png"/>
+<img alt="Aadesh Samudre" class="faculty-avatar-img" loading="lazy" src="assets/images/nss-isr/adesh-sumodre.png"/>
 </div>
 <h3 class="faculty-card-name">
           Aadesh Samudre
@@ -142,7 +142,7 @@
 <div class="sdw-initiative-grid sdw-featured-initiative-grid">
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Light of Literacy (Book Donation)" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/light-of-literacy.jpg"/>
+<img alt="Light of Literacy (Book Donation)" loading="lazy" src="assets/images/nss-isr/light-of-literacy.jpg"/>
 <span class="sdw-initiative-category">
            Education
           </span>
@@ -161,7 +161,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Eco-Friendly Festival Initiative" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/eco-friendly-festival-initiative.jpg"/>
+<img alt="Eco-Friendly Festival Initiative" loading="lazy" src="assets/images/nss-isr/eco-friendly-festival-initiative.jpg"/>
 <span class="sdw-initiative-category">
            Environment
           </span>
@@ -180,7 +180,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Eco-Friendly Environment Drive" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/eco-friendly-environment-drive.jpg"/>
+<img alt="Eco-Friendly Environment Drive" loading="lazy" src="assets/images/nss-isr/eco-friendly-environment-drive.jpg"/>
 <span class="sdw-initiative-category">
            Cleanliness
           </span>
@@ -199,7 +199,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="NSS Seva Setu – River Cleaning Drive" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/nss-seva-setu-river-cleaning-drive.jpg"/>
+<img alt="NSS Seva Setu – River Cleaning Drive" loading="lazy" src="assets/images/nss-isr/nss-seva-setu-river-cleaning-drive.jpg"/>
 <span class="sdw-initiative-category">
            Sustainability
           </span>
@@ -218,7 +218,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Digital &amp; Finance Literacy Session" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/digital-finance-literacy-session.jpg"/>
+<img alt="Digital &amp; Finance Literacy Session" loading="lazy" src="assets/images/nss-isr/digital-finance-literacy-session.jpg"/>
 <span class="sdw-initiative-category">
            Awareness
           </span>
@@ -246,7 +246,7 @@
 <div class="sdw-initiative-grid sdw-featured-initiative-grid">
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Solidarity Candles March" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/solidarity-candles-march.jpg"/>
+<img alt="Solidarity Candles March" loading="lazy" src="assets/images/nss-isr/solidarity-candles-march.jpg"/>
 <span class="sdw-initiative-category">
            Social Awareness
           </span>
@@ -265,7 +265,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Har Ghar Tiranga" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/har-ghar-tiranga.jpg"/>
+<img alt="Har Ghar Tiranga" loading="lazy" src="assets/images/nss-isr/har-ghar-tiranga.jpg"/>
 <span class="sdw-initiative-category">
            Patriotism
           </span>
@@ -284,7 +284,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Swami Vivekananda Session" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/swami-vivekananda-session.jpg"/>
+<img alt="Swami Vivekananda Session" loading="lazy" src="assets/images/nss-isr/swami-vivekananda-session.jpg"/>
 <span class="sdw-initiative-category">
            Inspiration
           </span>
@@ -303,7 +303,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Cancer Awareness Session" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/cancer-awareness-session.jpg"/>
+<img alt="Cancer Awareness Session" loading="lazy" src="assets/images/nss-isr/cancer-awareness-session.jpg"/>
 <span class="sdw-initiative-category">
            Health
           </span>
@@ -322,7 +322,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Voter Registration Drive" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/voter-registration-drive.jpg"/>
+<img alt="Voter Registration Drive" loading="lazy" src="assets/images/nss-isr/voter-registration-drive.jpg"/>
 <span class="sdw-initiative-category">
            Civic Engagement
           </span>
@@ -341,7 +341,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Plastic Collection" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/plastic-collection.jpg"/>
+<img alt="Plastic Collection" loading="lazy" src="assets/images/nss-isr/plastic-collection.jpg"/>
 <span class="sdw-initiative-category">
            Environment
           </span>
@@ -360,7 +360,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Anika (Sex Education)" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/anika-sex-education.jpg"/>
+<img alt="Anika (Sex Education)" loading="lazy" src="assets/images/nss-isr/anika-sex-education.jpg"/>
 <span class="sdw-initiative-category">
            Well-being
           </span>
@@ -388,7 +388,7 @@
 <div class="sdw-initiative-grid sdw-featured-initiative-grid">
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Blood Donation" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/blood-donation.jpg"/>
+<img alt="Blood Donation" loading="lazy" src="assets/images/nss-isr/blood-donation.jpg"/>
 <span class="sdw-initiative-category">
            Health
           </span>
@@ -407,7 +407,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Ganpati Visarjan" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/ganpati-visarjan.jpg"/>
+<img alt="Ganpati Visarjan" loading="lazy" src="assets/images/nss-isr/ganpati-visarjan.jpg"/>
 <span class="sdw-initiative-category">
            Community
           </span>
@@ -426,7 +426,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Meri Matti Mera Desh (Pledge)" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/meri-matti-mera-desh.jpg"/>
+<img alt="Meri Matti Mera Desh (Pledge)" loading="lazy" src="assets/images/nss-isr/meri-matti-mera-desh.jpg"/>
 <span class="sdw-initiative-category">
            Nation Building
           </span>
@@ -445,7 +445,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Anika (Navdurga)" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/anika-navdurga.jpg"/>
+<img alt="Anika (Navdurga)" loading="lazy" src="assets/images/nss-isr/anika-navdurga.jpg"/>
 <span class="sdw-initiative-category">
            Women Empowerment
           </span>
@@ -464,7 +464,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Selfie with Matti" loading="lazy" src="https://computer.pccoepune.com/assets/images/nss-isr/selfie-with-matti.jpg"/>
+<img alt="Selfie with Matti" loading="lazy" src="assets/images/nss-isr/selfie-with-matti.jpg"/>
 <span class="sdw-initiative-category">
            Cultural Connect
           </span>
@@ -491,7 +491,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
 </script>
 
-<script src="../assets/js/main.js">
+<script src="assets/js/main.js">
 </script>
 </body>
 </html>

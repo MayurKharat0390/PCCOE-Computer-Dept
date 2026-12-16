@@ -14,9 +14,9 @@
 <meta content="Explore patents granted and published by the Computer Engineering Department at PCCOE Pune." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/intellectual-property-rights" property="og:url"/>
-<meta content="https://computer.pccoepune.com/assets/images/faculty/mrs-meghana-lokhande.jpg" property="og:image"/>
+<meta content="assets/images/faculty/mrs-meghana-lokhande.jpg" property="og:image"/>
 <!-- Favicon -->
-<link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 </head>
 <body>
 <!-- ==========================================================================
@@ -89,7 +89,7 @@
 <div class="row">
 <div class="col-12 col-md-6">
 <p class="para1"><strong>Patents </strong></p>
-<img alt="Graph" class="img-fluid" src="https://computer.pccoepune.com/assets/images/m-tech/patent-granted-graph-2026.webp" style="width: 100%;"/>
+<img alt="Graph" class="img-fluid" src="assets/images/m-tech/patent-granted-graph-2026.webp" style="width: 100%;"/>
 </div>
 <div class="table-responsive">
 <p>   </p>
@@ -179,9 +179,9 @@
                         </table-->
 </div>
 <div class="col-12 pdf-download-grid">
-<a aria-label="Open PDF: Recent Patent Data for AY 2025-2026" class="pdf-card pdf-download-card" href="https://computer.pccoepune.com/assets/pdf/ipr-data-patents-2025-26.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">Recent Patent Data for AY 2025-2026</span><span class="pdf-meta">PDF document</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
-<a aria-label="Open PDF: IPR Granted Report" class="pdf-card pdf-download-card" href="https://computer.pccoepune.com/assets/pdf/nba-ipr-granted-8-8-2025.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">IPR Granted Report</span><span class="pdf-meta">PDF document</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
-<a aria-label="Open PDF: IPR Published Report" class="pdf-card pdf-download-card" href="https://computer.pccoepune.com/assets/pdf/nba-ipr-published-8-8-25.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">IPR Published Report</span><span class="pdf-meta">PDF document</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
+<a aria-label="Open PDF: Recent Patent Data for AY 2025-2026" class="pdf-card pdf-download-card" href="assets/pdf/ipr-data-patents-2025-26.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">Recent Patent Data for AY 2025-2026</span><span class="pdf-meta">PDF document</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
+<a aria-label="Open PDF: IPR Granted Report" class="pdf-card pdf-download-card" href="assets/pdf/nba-ipr-granted-8-8-2025.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">IPR Granted Report</span><span class="pdf-meta">PDF document</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
+<a aria-label="Open PDF: IPR Published Report" class="pdf-card pdf-download-card" href="assets/pdf/nba-ipr-published-8-8-25.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">IPR Published Report</span><span class="pdf-meta">PDF document</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
 </div>
 </div>
 </div>
@@ -197,6 +197,6 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

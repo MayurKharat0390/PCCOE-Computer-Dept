@@ -14,9 +14,9 @@
 <meta content="View the academic calendar for B.Tech and M.Tech Computer Engineering at PCCOE Pune." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/academic-calender" property="og:url"/>
-<meta content="https://computer.pccoepune.com/assets/images/faculty/mrs-meghana-lokhande.jpg" property="og:image"/>
+<meta content="assets/images/faculty/mrs-meghana-lokhande.jpg" property="og:image"/>
 <!-- Favicon -->
-<link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet">
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet">
 </link></head>
 <body>
 <!-- ==========================================================================
@@ -89,9 +89,9 @@
 </h6>
 <div class="card-body">
 <div class="pdf-download-grid">
-<a aria-label="Open PDF: Academic Calendar Sem I 2026-27" class="pdf-card pdf-download-card" href="https://computer.pccoepune.com/assets/pdf/Academic-Calendar-Sem-I-2026-27.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">Academic Calendar Sem I 2026-27</span><span class="pdf-meta">PDF document</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
-<a aria-label="Open PDF: B.Tech Sem II 2025-26" class="pdf-card pdf-download-card" href="https://computer.pccoepune.com/assets/pdf/B.Tech-sem-II-2025-26.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">B.Tech Sem II 2025-26</span><span class="pdf-meta">PDF document</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
-<a aria-label="Open PDF: M.Tech Sem II 2025-26" class="pdf-card pdf-download-card" href="https://computer.pccoepune.com/assets/pdf/M.Tech-sem-II-2025-26.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">M.Tech Sem II 2025-26</span><span class="pdf-meta">PDF document</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
+<a aria-label="Open PDF: Academic Calendar Sem I 2026-27" class="pdf-card pdf-download-card" href="assets/pdf/Academic-Calendar-Sem-I-2026-27.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">Academic Calendar Sem I 2026-27</span><span class="pdf-meta">PDF document</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
+<a aria-label="Open PDF: B.Tech Sem II 2025-26" class="pdf-card pdf-download-card" href="assets/pdf/B.Tech-sem-II-2025-26.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">B.Tech Sem II 2025-26</span><span class="pdf-meta">PDF document</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
+<a aria-label="Open PDF: M.Tech Sem II 2025-26" class="pdf-card pdf-download-card" href="assets/pdf/M.Tech-sem-II-2025-26.pdf" rel="noopener noreferrer" target="_blank"><div class="pdf-card-left"><div class="pdf-icon"><i aria-hidden="true" class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><span class="pdf-title">M.Tech Sem II 2025-26</span><span class="pdf-meta">PDF document</span></div></div><span class="pdf-download-btn" title="Open or download PDF"><i aria-hidden="true" class="fa-solid fa-arrow-down"></i></span></a>
 </div>
 </div>
 </div>
@@ -105,6 +105,6 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>

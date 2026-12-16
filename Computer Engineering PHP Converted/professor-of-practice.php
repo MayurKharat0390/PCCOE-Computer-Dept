@@ -20,10 +20,10 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://computer.pccoepune.com/professor-of-practice.html">
   <meta property="og:image"
-    content="https://computer.pccoepune.com/assets/images/PCCoE-LOGO/pccoe-logo.webp">
+    content="assets/images/PCCoE-LOGO/pccoe-logo.webp">
 
   <!-- Favicon -->
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,7 +44,7 @@
   <!-- Core Design System Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -136,7 +136,7 @@
           <div class="faculty-accordion-item open">
             <button class="faculty-accordion-header" type="button" aria-expanded="true" aria-controls="collapse147">
               <div class="faculty-header-left">
-                <img src="https://computer.pccoepune.com/assets/images/faculty2/r-venkateaswharan.jpg"
+                <img src="assets/images/faculty2/r-venkateaswharan.jpg"
                   alt="Dr. R. Venkateaswharan" class="faculty-thumb-img">
                 <div class="faculty-header-title">
                   <span>Dr.R.Venkateaswharan</span>
@@ -149,7 +149,7 @@
               <div class="faculty-profile-split">
                 <article class="faculty-card profile-card">
                   <div class="profile-photo-wrap">
-                    <img src="https://computer.pccoepune.com/assets/images/faculty2/r-venkateaswharan.jpg"
+                    <img src="assets/images/faculty2/r-venkateaswharan.jpg"
                       alt="Dr. R. Venkateaswharan" class="profile-photo">
                   </div>
                   <h3 class="faculty-card-name">Dr.R.Venkateaswharan</h3>
@@ -185,7 +185,7 @@
           <div class="faculty-accordion-item open">
             <button class="faculty-accordion-header" type="button" aria-expanded="true" aria-controls="collapse1118">
               <div class="faculty-header-left">
-                <img src="https://computer.pccoepune.com/assets/images/faculty2/rahul-kulkarni.jpg"
+                <img src="assets/images/faculty2/rahul-kulkarni.jpg"
                   alt="Rahul Kulkarni" class="faculty-thumb-img">
                 <div class="faculty-header-title">
                   <span>Rahul Kulkarni</span>
@@ -198,7 +198,7 @@
               <div class="faculty-profile-split">
                 <article class="faculty-card profile-card">
                   <div class="profile-photo-wrap">
-                    <img src="https://computer.pccoepune.com/assets/images/faculty2/rahul-kulkarni.jpg"
+                    <img src="assets/images/faculty2/rahul-kulkarni.jpg"
                       alt="Rahul Kulkarni" class="profile-photo">
                   </div>
                   <h3 class="faculty-card-name">Rahul Kulkarni</h3>
@@ -234,7 +234,7 @@
           <div class="faculty-accordion-item open">
             <button class="faculty-accordion-header" type="button" aria-expanded="true" aria-controls="collapse1114">
               <div class="faculty-header-left">
-                <img src="https://computer.pccoepune.com/assets/images/faculty2/hemant-selmokar.jpg"
+                <img src="assets/images/faculty2/hemant-selmokar.jpg"
                   alt="Hemant Selmokar" class="faculty-thumb-img">
                 <div class="faculty-header-title">
                   <span>Hemant Selmokar</span>
@@ -247,7 +247,7 @@
               <div class="faculty-profile-split">
                 <article class="faculty-card profile-card">
                   <div class="profile-photo-wrap">
-                    <img src="https://computer.pccoepune.com/assets/images/faculty2/hemant-selmokar.jpg"
+                    <img src="assets/images/faculty2/hemant-selmokar.jpg"
                       alt="Hemant Selmokar" class="profile-photo">
                   </div>
                   <h3 class="faculty-card-name">Hemant Selmokar</h3>
@@ -298,7 +298,7 @@
 
   <!-- JavaScript -->
   
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/main.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const items = document.querySelectorAll('#popAccordionContainer .faculty-accordion-item');

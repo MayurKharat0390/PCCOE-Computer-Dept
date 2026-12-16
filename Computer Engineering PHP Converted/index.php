@@ -23,7 +23,7 @@
   <meta property="og:description"
     content="Discover PCCoE's NBA-accredited B.Tech, M.Tech & PhD programs in Computer Engineering in Pune. Get top placements, expert faculty & advanced labs for 2025 admissions.">
   <meta property="og:image"
-    content="https://computer.pccoepune.com/assets/images/banner/sized_banner/computer-department-faculty-photo.webp">
+    content="assets/images/banner/sized_banner/computer-department-faculty-photo.webp">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
@@ -32,12 +32,12 @@
   <meta property="twitter:description"
     content="Discover PCCoE's NBA-accredited B.Tech, M.Tech & PhD programs in Computer Engineering in Pune. Get top placements, expert faculty & advanced labs for 2025 admissions.">
   <meta property="twitter:image"
-    content="https://computer.pccoepune.com/assets/images/banner/sized_banner/computer-department-faculty-photo.webp">
+    content="assets/images/banner/sized_banner/computer-department-faculty-photo.webp">
 
   <!-- Favicons -->
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 
   <!-- Google Fonts: Plus Jakarta Sans & Outfit -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,7 +58,7 @@
   <!-- Custom Refined Design System -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 
   <!-- Structured Data JSON-LD for Search Engines -->
   <script type="application/ld+json">
@@ -68,7 +68,7 @@
     "name": "PCCoE Department of Computer Engineering",
     "alternateName": "PCCOE Computer Engineering",
     "url": "https://computer.pccoepune.com/",
-    "logo": "https://computer.pccoepune.com/assets/images/PCCoE-LOGO/pccoe-logo.webp",
+    "logo": "assets/images/PCCoE-LOGO/pccoe-logo.webp",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Near Akurdi Railway Station Road, Sector No. 26, Pradhikaran, Nigdi",
@@ -171,34 +171,34 @@
         <!-- Slide 1: Faculty Team Photo Banner -->
         <div class="slide-item active">
           <img
-            src="https://computer.pccoepune.com/assets/images/banner/sized_banner/computer-department-faculty-photo.webp"
+            src="assets/images/banner/sized_banner/computer-department-faculty-photo.webp"
             alt="Department of Computer Engineering Faculty Team" class="broad-slide-img">
         </div>
 
         <!-- Slide 2: Industry MoU -->
         <div class="slide-item">
           <img
-            src="https://computer.pccoepune.com/assets/images/banner/sized_banner/pccoe-signs-mou-big-zero-tech-llp.webp"
+            src="assets/images/banner/sized_banner/pccoe-signs-mou-big-zero-tech-llp.webp"
             alt="PCCOE Signs MoU with Big Zero Tech LLP" class="broad-slide-img">
         </div>
 
         <!-- Slide 3: Distinguished Global Expert Talk -->
         <div class="slide-item">
           <img
-            src="https://computer.pccoepune.com/assets/images/banner/sized_banner/dr-ashutosh-kotwal-expert-talk.webp"
+            src="assets/images/banner/sized_banner/dr-ashutosh-kotwal-expert-talk.webp"
             alt="Global Expert Talk Dr. Ashutosh Kotwal" class="broad-slide-img">
         </div>
 
         <!-- Slide 4: Algix Technology Patent Achievement -->
         <div class="slide-item">
           <img
-            src="https://computer.pccoepune.com/assets/images/banner/sized_banner/algix-technology-patent-achievement.webp"
+            src="assets/images/banner/sized_banner/algix-technology-patent-achievement.webp"
             alt="Algix Technology Patent Achievement" class="broad-slide-img">
         </div>
 
         <!-- Slide 5: Placement Leadership -->
         <div class="slide-item">
-          <img src="https://computer.pccoepune.com/assets/images/banner/sized_banner/shivam-rai-placement.webp"
+          <img src="assets/images/banner/sized_banner/shivam-rai-placement.webp"
             alt="Shivam Rai Top Placement" class="broad-slide-img">
         </div>
 
@@ -348,7 +348,7 @@
             </div>
             <div class="notice-item">
               <div class="notice-date"><i class="fa-regular fa-clock"></i> STTP Announcement</div>
-              <a href="https://computer.pccoepune.com/" class="notice-link">Online STTP on Emerging Trends in Blockchain
+              <a href="index.php" class="notice-link">Online STTP on Emerging Trends in Blockchain
                 Technology & Smart Contracts</a>
             </div>
           </div>
@@ -438,7 +438,7 @@
               <!-- From HOD's Desk -->
               <div class="glance-card">
                 <div class="glance-media-box">
-                  <img src="https://computer.pccoepune.com/assets/images/faculty/mrs-sonali-patil.JPG"
+                  <img src="assets/images/faculty/mrs-sonali-patil.JPG"
                     alt="Head of Department - Dr. Sonali Patil" class="glance-img">
                   <span class="glance-badge-tag">Leadership</span>
                 </div>
@@ -454,7 +454,7 @@
               <!-- Computer Department -->
               <div class="glance-card">
                 <div class="glance-media-box">
-                  <img src="https://computer.pccoepune.com/assets/images/logo/latestlogopccoe.png" alt="PCCOE Logo"
+                  <img src="assets/images/logo/latestlogopccoe.png" alt="PCCOE Logo"
                     class="glance-img contain-mode">
                   <span class="glance-badge-tag">Commitment</span>
                 </div>
@@ -469,7 +469,7 @@
               <!-- Vision and Mission -->
               <div class="glance-card">
                 <div class="glance-media-box">
-                  <img src="https://computer.pccoepune.com/assets/images/vision-mission-logo.PNG"
+                  <img src="assets/images/vision-mission-logo.PNG"
                     alt="Vision and Mission" class="glance-img contain-mode">
                   <span class="glance-badge-tag">Future Ready</span>
                 </div>
@@ -670,7 +670,7 @@
 
                   <div class="testimonial-modern-card">
                     <div class="testi-avatar-frame">
-                      <img src="https://computer.pccoepune.com/assets/images/Amrita-Nair.jpg" alt="Amrita Nair"
+                      <img src="assets/images/Amrita-Nair.jpg" alt="Amrita Nair"
                         class="testi-avatar-img">
                     </div>
                     <h4 class="testi-name">Amrita Nair</h4>
@@ -687,7 +687,7 @@
 
                   <div class="testimonial-modern-card">
                     <div class="testi-avatar-frame">
-                      <img src="https://computer.pccoepune.com/assets/images/abdul.jpg" alt="Abdul Wasay"
+                      <img src="assets/images/abdul.jpg" alt="Abdul Wasay"
                         class="testi-avatar-img">
                     </div>
                     <h4 class="testi-name">Abdul Wasay</h4>
@@ -704,7 +704,7 @@
 
                   <div class="testimonial-modern-card">
                     <div class="testi-avatar-frame">
-                      <img src="https://computer.pccoepune.com/assets/images/darshit.png" alt="Darshit Patel"
+                      <img src="assets/images/darshit.png" alt="Darshit Patel"
                         class="testi-avatar-img">
                     </div>
                     <h4 class="testi-name">Darshit Patel</h4>
@@ -725,7 +725,7 @@
 
                   <div class="testimonial-modern-card">
                     <div class="testi-avatar-frame">
-                      <img src="https://computer.pccoepune.com/assets/images/shruti.jpg" alt="Shruti Kaliya"
+                      <img src="assets/images/shruti.jpg" alt="Shruti Kaliya"
                         class="testi-avatar-img">
                     </div>
                     <h4 class="testi-name">Shruti Kaliya</h4>
@@ -741,7 +741,7 @@
 
                   <div class="testimonial-modern-card">
                     <div class="testi-avatar-frame">
-                      <img src="https://computer.pccoepune.com/assets/images/shrutibhat.jpeg" alt="Shruti Bhat"
+                      <img src="assets/images/shrutibhat.jpeg" alt="Shruti Bhat"
                         class="testi-avatar-img">
                     </div>
                     <h4 class="testi-name">Shruti Bhat</h4>
@@ -757,7 +757,7 @@
 
                   <div class="testimonial-modern-card">
                     <div class="testi-avatar-frame">
-                      <img src="https://computer.pccoepune.com/assets/images/Yugali.png" alt="Yugali Bafna"
+                      <img src="assets/images/Yugali.png" alt="Yugali Bafna"
                         class="testi-avatar-img">
                     </div>
                     <h4 class="testi-name">Yugali Bafna</h4>
@@ -807,7 +807,7 @@
 
   <!-- Scripts -->
   
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/main.js"></script>
 
 </body>
 

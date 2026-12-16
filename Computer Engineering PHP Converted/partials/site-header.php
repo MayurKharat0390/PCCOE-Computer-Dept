@@ -47,7 +47,7 @@ ob_start();
         <a class="top-nav-link" href="https://www.aicte-india.org/feedback/index.php" target="_blank"
           rel="noopener noreferrer">AICTE</a>
         <span class="strip-divider">|</span>
-        <a class="top-nav-link" href="https://computer.pccoepune.com/nba-docs" target="_blank"
+        <a class="top-nav-link" href="nba-docs.php" target="_blank"
           rel="noopener noreferrer">NBA Portal</a>
 
         <!-- Accessibility Switchers -->
@@ -76,7 +76,7 @@ ob_start();
       <!-- PCCOE Main Emblem -->
       <div class="brand-logo-left">
         <a href="./" class="logo-link" title="PCCOE Pune Computer Dept">
-          <img src="https://computer.pccoepune.com/assets/images/PCCoE-LOGO/pccoe-logo.webp" alt="PCCoE Logo"
+          <img src="assets/images/PCCoE-LOGO/pccoe-logo.webp" alt="PCCoE Logo"
             class="main-logo-img">
         </a>
       </div>
@@ -160,7 +160,7 @@ ob_start();
       <div class="brand-logo-right">
         <a href="http://pcet.org.in/" class="logo-link" title="PCET Trust Portal" target="_blank"
           rel="noopener noreferrer">
-          <img src="https://computer.pccoepune.com/assets/images/PCCoE-LOGO/pcet-trust-logo.webp" alt="PCET Trust Logo"
+          <img src="assets/images/PCCoE-LOGO/pcet-trust-logo.webp" alt="PCET Trust Logo"
             class="trust-logo-img">
         </a>
       </div>

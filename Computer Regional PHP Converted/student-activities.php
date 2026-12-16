@@ -373,7 +373,7 @@
                                                     With <strong>67 graduates and 75%+ placements,</strong> this historic event proved that technical education in the mother tongue is both powerful and employable.<br>
                                                     Graced by Presence of <strong>Dr. Anil Sahasrabudhe</strong> (Ex-Chairman, AICTE) &amp; Shri Harshvardhan Patil (Ex Minister), Ashwamedh 2025 stands as a milestone in the journey of regional language <strong>engineering education under NEP 2020.</strong><br>
                                                     Heartiest congratulations to all our graduates &ndash; the torchbearers of a new era!</p>
-                                                    <div class="text-center"><img src="assets/images/slider/slider-latest-01-converted.webp" class="img-fluid rounded border shadow-sm" alt="Ashwamedh 25"></div>
+                                                    <div class="text-center"><img src="assets/images/slider/ashwamedh-2025-graduation-ceremony.webp" class="img-fluid rounded border shadow-sm" alt="Ashwamedh 25"></div>
                                                 </div>
                                             </div>
                                         </div>

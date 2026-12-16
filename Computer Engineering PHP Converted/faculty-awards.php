@@ -14,9 +14,9 @@
 <meta content="Explore awards, recognitions, achievements, research contributions, and academic excellence of the faculty members at PCCOE Computer Engineering." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/faculty-awards.html" property="og:url"/>
-<meta content="https://computer.pccoepune.com/assets/images/PCCoE-LOGO/pccoe-logo.webp" property="og:image"/>
+<meta content="assets/images/PCCoE-LOGO/pccoe-logo.webp" property="og:image"/>
 <!-- Favicon -->
-<link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,7 +27,7 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
 </link></head>
 <body>
@@ -80,7 +80,7 @@
 <!-- Dr. Sonali D. Patil Section -->
 <section class="faculty-section" id="sonali-patil">
 <div class="faculty-header">
-<img alt="Dr. Sonali D. Patil" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty/mrs-sonali-patil.JPG"/>
+<img alt="Dr. Sonali D. Patil" class="faculty-profile" src="assets/images/faculty/mrs-sonali-patil.JPG"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Dr. Sonali D. Patil <span class="award-count">9</span></h2>
 <p class="faculty-bio">Academic Leadership with Purpose and Impact</p>
@@ -128,7 +128,7 @@
 <!-- Dr. K. Rajeswari Section -->
 <section class="faculty-section" id="k-rajeswari">
 <div class="faculty-header">
-<img alt="Dr. K. Rajeswari" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty/Prof.%20Dr.%20K.%20Rajeswari.webp"/>
+<img alt="Dr. K. Rajeswari" class="faculty-profile" src="assets/images/faculty/Prof.%20Dr.%20K.%20Rajeswari.webp"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Dr. K. Rajeswari <span class="award-count">8</span></h2>
 <p class="faculty-bio">Accomplished academician and researcher with significant contributions to journal reviews.</p>
@@ -188,7 +188,7 @@
 <!-- Dr. Anagha Chaudhari Section -->
 <section class="faculty-section" id="anagha-chaudhari">
 <div class="faculty-header">
-<img alt="Dr. Anagha Chaudhari" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty2/anagha-chaudhari.jpg"/>
+<img alt="Dr. Anagha Chaudhari" class="faculty-profile" src="assets/images/faculty2/anagha-chaudhari.jpg"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Dr. Anagha Chaudhari <span class="award-count">10</span></h2>
 <p class="faculty-bio">Classified achievements in education, funded research, academic contributions, and recognition.</p>
@@ -262,7 +262,7 @@
 <!-- Dr. Meghana Lokhande Section -->
 <section class="faculty-section" id="meghana-lokhande">
 <div class="faculty-header">
-<img alt="Dr. Meghana Lokhande" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty/dr-meghana-lokhande.jpeg"/>
+<img alt="Dr. Meghana Lokhande" class="faculty-profile" src="assets/images/faculty/dr-meghana-lokhande.jpeg"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Dr. Meghana Lokhande <span class="award-count">2</span></h2>
 <p class="faculty-bio">Associate Professor recognized for international research excellence and editorial contributions.</p>
@@ -286,7 +286,7 @@
 <!-- Dr. Pooja Bidwai Section -->
 <section class="faculty-section" id="pooja-bidwai">
 <div class="faculty-header">
-<img alt="Dr. Pooja Bidwai" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty/dr-pooja-bidwai.jpeg"/>
+<img alt="Dr. Pooja Bidwai" class="faculty-profile" src="assets/images/faculty/dr-pooja-bidwai.jpeg"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Dr. Pooja Bidwai <span class="award-count">6</span></h2>
 <p class="faculty-bio">Assistant Professor with global academic leadership in healthcare and high-impact research.</p>
@@ -335,7 +335,7 @@
 <!-- Dr. Supriya Mahadevkar Section -->
 <section class="faculty-section" id="supriya-mahadevkar">
 <div class="faculty-header">
-<img alt="Dr. Supriya Mahadevkar" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty/dr-supriya-vikram-mahadevkar.jpg"/>
+<img alt="Dr. Supriya Mahadevkar" class="faculty-profile" src="assets/images/faculty/dr-supriya-vikram-mahadevkar.jpg"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Dr. Supriya Mahadevkar <span class="award-count">5</span></h2>
 <p class="faculty-bio">Assistant Professor recognized for patents, awards, and multi-disciplinary academic excellence.</p>
@@ -380,7 +380,7 @@
 <!-- Dr. Aparna Joshi Section -->
 <section class="faculty-section" id="aparna-joshi">
 <div class="faculty-header">
-<img alt="Dr. Aparna Joshi" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty/aparna-joshi.jpeg"/>
+<img alt="Dr. Aparna Joshi" class="faculty-profile" src="assets/images/faculty/aparna-joshi.jpeg"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Dr. Aparna Joshi <span class="award-count">1</span></h2>
 </div>
@@ -397,7 +397,7 @@
 <!-- Dr. Reena Kharat Section -->
 <section class="faculty-section" id="reena-kharat">
 <div class="faculty-header">
-<img alt="Dr. Reena Kharat" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty2/reena%20kharat.jpg"/>
+<img alt="Dr. Reena Kharat" class="faculty-profile" src="assets/images/faculty2/reena%20kharat.jpg"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Dr. Reena Kharat <span class="award-count">1</span></h2>
 </div>
@@ -414,7 +414,7 @@
 <!-- Mrs. B. Mahalakshmi Section -->
 <section class="faculty-section" id="b-mahalakshmi">
 <div class="faculty-header">
-<img alt="Mrs. B. Mahalakshmi" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty/B-Mahalaxmi.jpg"/>
+<img alt="Mrs. B. Mahalakshmi" class="faculty-profile" src="assets/images/faculty/B-Mahalaxmi.jpg"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Mrs. B. Mahalakshmi <span class="award-count">1</span></h2>
 <p class="faculty-bio">Assistant Professor contributing to industry-relevant project-based learning.</p>
@@ -432,7 +432,7 @@
 <!-- Mrs. Archana Kadam Section -->
 <section class="faculty-section" id="archana-kadam">
 <div class="faculty-header">
-<img alt="Mrs. Archana Kadam" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty/archana-kadam.jpeg"/>
+<img alt="Mrs. Archana Kadam" class="faculty-profile" src="assets/images/faculty/archana-kadam.jpeg"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Mrs. Archana Kadam <span class="award-count">2</span></h2>
 <p class="faculty-bio">Assistant Professor with recognized innovation in AI and NLP research.</p>
@@ -456,7 +456,7 @@
 <!-- Mrs. Harshada Mhaske Section -->
 <section class="faculty-section" id="harshada-mhaske">
 <div class="faculty-header">
-<img alt="Mrs. Harshada Mhaske" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty/harshada-mhaske.jpeg"/>
+<img alt="Mrs. Harshada Mhaske" class="faculty-profile" src="assets/images/faculty/harshada-mhaske.jpeg"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Mrs. Harshada Mhaske <span class="award-count">1</span></h2>
 <p class="faculty-bio">Assistant Professor with notable recognition in technical paper presentation.</p>
@@ -475,7 +475,7 @@
 <!-- Dr. Swati Shinde Section -->
 <section class="faculty-section" id="swati-shinde">
 <div class="faculty-header">
-<img alt="Dr. Swati Shinde" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty2/swati%20(3).jpeg"/>
+<img alt="Dr. Swati Shinde" class="faculty-profile" src="assets/images/faculty2/swati%20(3).jpeg"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Dr. Swati Shinde <span class="award-count">12</span></h2>
 <p class="faculty-bio">Distinguished researcher and educator pursuing Post Doc. at LMU, London, UK.</p>
@@ -559,7 +559,7 @@
 <!-- Dr. Srinivas Ambala Section -->
 <section class="faculty-section" id="srinivas-ambala">
 <div class="faculty-header">
-<img alt="Dr. Srinivas Ambala" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty/Dr.%20Srinivas%20Ambala%202.webp"/>
+<img alt="Dr. Srinivas Ambala" class="faculty-profile" src="assets/images/faculty/Dr.%20Srinivas%20Ambala%202.webp"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Dr. Srinivas Ambala <span class="award-count">1</span></h2>
 <p class="faculty-bio">Expert reviewer and member of prestigious technical societies.</p>
@@ -577,7 +577,7 @@
 <!-- Dr. Smita Khairnar Section -->
 <section class="faculty-section" id="smita-khairnar">
 <div class="faculty-header">
-<img alt="Dr. Smita Khairnar" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty/dr-smita-khairnar.jpeg"/>
+<img alt="Dr. Smita Khairnar" class="faculty-profile" src="assets/images/faculty/dr-smita-khairnar.jpeg"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Dr. Smita Khairnar <span class="award-count">7</span></h2>
 </div>
@@ -630,7 +630,7 @@
 <!-- Dr. Sarika Deokate Section -->
 <section class="faculty-section" id="sarika-deokate">
 <div class="faculty-header">
-<img alt="Dr. Sarika Deokate" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty/Dr.Sarika%20Deokate.webp"/>
+<img alt="Dr. Sarika Deokate" class="faculty-profile" src="assets/images/faculty/Dr.Sarika%20Deokate.webp"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Dr. Sarika Deokate <span class="award-count">1</span></h2>
 <p class="faculty-bio">Accomplished researcher and academic professional.</p>
@@ -648,7 +648,7 @@
 <!-- Prof. Rahul Pitale Section -->
 <section class="faculty-section" id="rahul-pitale">
 <div class="faculty-header">
-<img alt="Prof. Rahul Pitale" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty/Mr.%20Rahul%20Pitale.webp"/>
+<img alt="Prof. Rahul Pitale" class="faculty-profile" src="assets/images/faculty/Mr.%20Rahul%20Pitale.webp"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Prof. Rahul Pitale <span class="award-count">3</span></h2>
 <p class="faculty-bio">Distinguished ACM committee member and technology leader.</p>
@@ -678,7 +678,7 @@
 <!-- Mr. Kapil Tajane Section -->
 <section class="faculty-section" id="kapil-tajane">
 <div class="faculty-header">
-<img alt="Mr. Kapil Tajane" class="faculty-profile" src="https://computer.pccoepune.com/assets/images/faculty/Mr.%20Kapil%20Tajane.webp"/>
+<img alt="Mr. Kapil Tajane" class="faculty-profile" src="assets/images/faculty/Mr.%20Kapil%20Tajane.webp"/>
 <div class="faculty-info">
 <h2 class="faculty-name">Mr. Kapil Tajane <span class="award-count">2</span></h2>
 <p class="faculty-bio">Technology expert and educational innovator.</p>
@@ -708,7 +708,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
       var container = document.querySelector('.container_award');

@@ -14,7 +14,7 @@
   <meta name="author" content="PCCOE Computer Engineering Dept">
 
   <!-- Favicon -->
-  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,7 +35,7 @@
   <!-- Core Design System Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -233,7 +233,7 @@
 
           <div class="pdf-grid">
             <!-- 11th BOS MoM -->
-            <a class="pdf-card" href="https://computer.pccoepune.com/assets/docs/BOS/11th-BOS-MOM-2025-22-nov.pdf"
+            <a class="pdf-card" href="assets/docs/BOS/11th-BOS-MOM-2025-22-nov.pdf"
               target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -246,7 +246,7 @@
             </a>
 
             <!-- 10th BOS MoM -->
-            <a class="pdf-card" href="https://computer.pccoepune.com/assets/docs/BOS/bos-10th-mom-2025-may.pdf"
+            <a class="pdf-card" href="assets/docs/BOS/bos-10th-mom-2025-may.pdf"
               target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -260,7 +260,7 @@
 
             <!-- 9th BOS MoM -->
             <a class="pdf-card"
-              href="https://computer.pccoepune.com/assets/docs/BOS/Computer_MoM_%209th_BoS_29112024-1.pdf"
+              href="assets/docs/BOS/Computer_MoM_%209th_BoS_29112024-1.pdf"
               target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -273,7 +273,7 @@
             </a>
 
             <!-- 8th BOS MoM -->
-            <a class="pdf-card" href="https://computer.pccoepune.com/assets/docs/BOS/8th%20BOS_0001.pdf" target="_blank"
+            <a class="pdf-card" href="assets/docs/BOS/8th%20BOS_0001.pdf" target="_blank"
               rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -286,7 +286,7 @@
             </a>
 
             <!-- 7th BOS MoM -->
-            <a class="pdf-card" href="https://computer.pccoepune.com/assets/docs/BOS/MoM_7th%20BOS_25_07_2023.PDF"
+            <a class="pdf-card" href="assets/docs/BOS/MoM_7th%20BOS_25_07_2023.PDF"
               target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -300,7 +300,7 @@
 
             <!-- 6th BOS MoM -->
             <a class="pdf-card"
-              href="https://computer.pccoepune.com/assets/docs/BOS/MoM_6th%20BoS_Computer%20Engg_22.5.23%20(3).pdf"
+              href="assets/docs/BOS/MoM_6th%20BoS_Computer%20Engg_22.5.23%20(3).pdf"
               target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -313,7 +313,7 @@
             </a>
 
             <!-- 5th BOS MoM -->
-            <a class="pdf-card" href="https://computer.pccoepune.com/assets/docs/BOS/MoM_5th%20BOS_27_01_2023.PDF"
+            <a class="pdf-card" href="assets/docs/BOS/MoM_5th%20BOS_27_01_2023.PDF"
               target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -326,7 +326,7 @@
             </a>
 
             <!-- 4th BOS MoM -->
-            <a class="pdf-card" href="https://computer.pccoepune.com/assets/docs/BOS/MoM_4th%20BOS_14_06_2022.PDF"
+            <a class="pdf-card" href="assets/docs/BOS/MoM_4th%20BOS_14_06_2022.PDF"
               target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -339,7 +339,7 @@
             </a>
 
             <!-- 3rd BOS MoM -->
-            <a class="pdf-card" href="https://computer.pccoepune.com/assets/docs/BOS/MoM_3rd%20BoS_13_10_2021.pdf"
+            <a class="pdf-card" href="assets/docs/BOS/MoM_3rd%20BoS_13_10_2021.pdf"
               target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -352,7 +352,7 @@
             </a>
 
             <!-- 2nd BOS MoM -->
-            <a class="pdf-card" href="https://computer.pccoepune.com/assets/docs/BOS/MoM_2nd%20BoS_23_06_2021.PDF"
+            <a class="pdf-card" href="assets/docs/BOS/MoM_2nd%20BoS_23_06_2021.PDF"
               target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -365,7 +365,7 @@
             </a>
 
             <!-- 1st BOS MoM -->
-            <a class="pdf-card" href="https://computer.pccoepune.com/assets/docs/BOS/MoM_1st%20BoS_07_1_2021.PDF"
+            <a class="pdf-card" href="assets/docs/BOS/MoM_1st%20BoS_07_1_2021.PDF"
               target="_blank" rel="noopener noreferrer">
               <div class="pdf-card-left">
                 <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -397,7 +397,7 @@
 
   <!-- JavaScript -->
   
-  <script src="../assets/js/main.js"></script>
+  <script src="assets/js/main.js"></script>
 
   <!-- Live BOS Search Filter Script -->
   <script>

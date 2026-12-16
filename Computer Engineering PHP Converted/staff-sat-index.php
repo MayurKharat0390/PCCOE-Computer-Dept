@@ -14,9 +14,9 @@
 <meta content="Review staff satisfaction initiatives, faculty feedback mechanisms, workplace wellbeing practices, and quality enhancement efforts at PCCOE Computer Engineering." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/staff-sat-index.html" property="og:url"/>
-<meta content="https://computer.pccoepune.com/assets/images/staff-satisfaction/2024-2025-sem-2.png" property="og:image"/>
+<meta content="assets/images/staff-satisfaction/2024-2025-sem-2.png" property="og:image"/>
 <!-- Favicon -->
-<link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet">
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
 </link></head>
 <body>
@@ -113,11 +113,11 @@
 </div>
 </div>
 <div class="col-12 col-lg-7 text-center">
-<img alt="Staff Satisfaction Metrics 2024-25 Sem II" class="img-fluid ssi-chart" src="https://computer.pccoepune.com/assets/images/staff-satisfaction/2024-2025-sem-2.png"/>
+<img alt="Staff Satisfaction Metrics 2024-25 Sem II" class="img-fluid ssi-chart" src="assets/images/staff-satisfaction/2024-2025-sem-2.png"/>
 </div>
 </div>
 <div class="text-center mt-4 pt-2">
-<a class="btn btn-primary px-4 py-2 fw-semibold" href="https://computer.pccoepune.com/assets/pdf/Saff-sat-Index-AY-2024-25-SEM-II.pdf" rel="noopener noreferrer" role="button" target="_blank">
+<a class="btn btn-primary px-4 py-2 fw-semibold" href="assets/pdf/Saff-sat-Index-AY-2024-25-SEM-II.pdf" rel="noopener noreferrer" role="button" target="_blank">
 <i class="fa-solid fa-file-pdf me-2"></i> Click to view the report
               </a>
 </div>
@@ -133,6 +133,6 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="../assets/js/main.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>
