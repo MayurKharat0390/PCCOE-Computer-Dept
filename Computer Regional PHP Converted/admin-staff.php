@@ -33,7 +33,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -64,7 +64,7 @@
     <div class="container">
       <div class="row g-4">
         <!-- Left Sidebar: People -->
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <?php $sidebarSection = 'People'; require __DIR__ . '/partials/sidebar.php'; ?>
             <?php require __DIR__ . '/partials/video-card.php'; ?>
@@ -72,7 +72,7 @@
         </aside>
 
         <!-- Main Content -->
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <section class="content-card overflow-hidden">
             <div class="content-card-header">
               <h2 class="content-card-title">
@@ -83,7 +83,7 @@
             <div class="p-4">
               <div class="row g-4">
 
-                <div class="col-sm-6 col-lg-4">
+                <div class="col-12 col-sm-6 col-lg-4">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap">
                       <img class="profile-photo" src="assets/images/faculty/mrs-prajakta-ghogare.webp" alt="Mrs. Prajakta R. Ghogare">
@@ -93,7 +93,7 @@
                   </article>
                 </div>
 
-                <div class="col-sm-6 col-lg-4">
+                <div class="col-12 col-sm-6 col-lg-4">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap">
                       <img class="profile-photo" src="assets/images/faculty/Preeti-Jadhav.webp" alt="Mrs. Priti Jadhav">
@@ -103,7 +103,7 @@
                   </article>
                 </div>
 
-                <div class="col-sm-6 col-lg-4">
+                <div class="col-12 col-sm-6 col-lg-4">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap">
                       <img class="profile-photo" src="assets/images/faculty/Balasaheb-Gopale.webp" alt="Mr. Balasaheb Gopale">

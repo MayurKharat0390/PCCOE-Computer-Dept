@@ -24,7 +24,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
 
     <!-- Shared Department Stylesheet -->
-    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd" />
 </head>
 
 <body class="bg-light">
@@ -51,7 +51,7 @@
         <div class="container">
             <div class="row g-4">
                 <!-- Sticky Left Sidebar -->
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
                             <div class="card-header bg-primary text-white fw-bold py-3">
@@ -74,14 +74,14 @@
                 </aside>
 
                 <!-- Right Content Area -->
-                <div class="col-lg-9 col-md-8">
+                <div class="col-12 col-lg-9 col-md-8">
                     <!-- Coordinator Card -->
                     <div class="content-card mb-4">
                         <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fas fa-palette me-2"></i>Art Circle Coordinator
                         </h2>
                         <div class="row g-4 justify-content-center align-items-start">
-                            <div class="col-lg-4 col-md-6">
+                            <div class="col-12 col-lg-4 col-md-6">
                                 <div class="faculty-card profile-card" style="min-height: 360px;">
                                     <div class="profile-photo-wrap">
                                         <img src="https://mechanical.pccoepune.com/faculty%20photo/Dr.%20Masnaji%20Nukulwar.JPG"
@@ -228,15 +228,15 @@
                         </div>
 
                         <div class="row g-3 mb-4">
-                            <div class="col-md-4">
+                            <div class="col-12 col-md-4">
                                 <img src="https://mechanical.pccoepune.com/Student_development&Welfare/artcircle/artcircle-25-26-3.jpg"
                                     alt="Ganesh Idol Making Workshop 1" class="img-fluid rounded shadow-sm w-100" style="height: 220px; object-fit: cover;" />
                             </div>
-                            <div class="col-md-4">
+                            <div class="col-12 col-md-4">
                                 <img src="https://mechanical.pccoepune.com/Student_development&Welfare/artcircle/artcircle-25-26-4.jpg"
                                     alt="Ganesh Idol Making Workshop 2" class="img-fluid rounded shadow-sm w-100" style="height: 220px; object-fit: cover;" />
                             </div>
-                            <div class="col-md-4">
+                            <div class="col-12 col-md-4">
                                 <img src="https://mechanical.pccoepune.com/Student_development&Welfare/artcircle/artcircle-25-26-5.jpg"
                                     alt="Ganesh Idol Making Workshop 3" class="img-fluid rounded shadow-sm w-100" style="height: 220px; object-fit: cover;" />
                             </div>

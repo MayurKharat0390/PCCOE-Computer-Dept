@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css" rel="stylesheet"/>
+<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
 </head>
 <body>
@@ -59,7 +59,7 @@
 <main class="container py-4" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: M.Tech Computer Engineering Navigation (col-lg-3 col-md-4) -->
-<aside aria-label="M.Tech Computer Engineering Navigation" class="col-lg-3 col-md-4">
+<aside aria-label="M.Tech Computer Engineering Navigation" class="col-12 col-lg-3 col-md-4">
 <div>
 <!-- M.Tech Navigation Card -->
 <?php $sidebarSection = 'mtech'; require __DIR__ . '/partials/sidebar.php'; ?>
@@ -80,7 +80,7 @@
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8 mtech-activities-page">
+<div class="col-12 col-lg-9 col-md-8 mtech-activities-page">
 <div class="card">
 <h6 class="card-header text-light bg-info text-uppercase site-section-heading">
 <b>

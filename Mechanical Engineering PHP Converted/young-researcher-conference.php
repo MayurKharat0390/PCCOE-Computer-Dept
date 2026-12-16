@@ -14,7 +14,7 @@
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
-  <link href="../assets/css/style.css" rel="stylesheet" />
+  <link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet" />
 </head>
 <body class="bg-light">
   <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -37,7 +37,7 @@
     <div class="container">
       <div class="row g-4">
         <!-- Sticky Left Sidebar -->
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
               <div class="card-header bg-primary text-white fw-bold py-3">
@@ -60,7 +60,7 @@
         </aside>
 
         <!-- Main Content -->
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="card border-0 shadow-sm rounded-3 p-4">
             <h2 class="h4 fw-bold text-primary border-bottom pb-2 mb-3">
               <i class="fa-solid fa-award me-2"></i> 2nd Young Researcher Conference, 2026
@@ -79,12 +79,12 @@
 
             <h3 class="h6 fw-bold text-primary mb-2">Conference Themes:</h3>
             <div class="row g-2 small">
-              <div class="col-sm-6"><i class="fa-solid fa-check-circle text-primary me-2"></i>Thermo-Fluidics</div>
-              <div class="col-sm-6"><i class="fa-solid fa-check-circle text-primary me-2"></i>Modelling &amp; Simulation</div>
-              <div class="col-sm-6"><i class="fa-solid fa-check-circle text-primary me-2"></i>Design Engineering</div>
-              <div class="col-sm-6"><i class="fa-solid fa-check-circle text-primary me-2"></i>Future Mobility</div>
-              <div class="col-sm-6"><i class="fa-solid fa-check-circle text-primary me-2"></i>Manufacturing Excellence</div>
-              <div class="col-sm-6"><i class="fa-solid fa-check-circle text-primary me-2"></i>Entrepreneurship &amp; Innovation</div>
+              <div class="col-12 col-sm-6"><i class="fa-solid fa-check-circle text-primary me-2"></i>Thermo-Fluidics</div>
+              <div class="col-12 col-sm-6"><i class="fa-solid fa-check-circle text-primary me-2"></i>Modelling &amp; Simulation</div>
+              <div class="col-12 col-sm-6"><i class="fa-solid fa-check-circle text-primary me-2"></i>Design Engineering</div>
+              <div class="col-12 col-sm-6"><i class="fa-solid fa-check-circle text-primary me-2"></i>Future Mobility</div>
+              <div class="col-12 col-sm-6"><i class="fa-solid fa-check-circle text-primary me-2"></i>Manufacturing Excellence</div>
+              <div class="col-12 col-sm-6"><i class="fa-solid fa-check-circle text-primary me-2"></i>Entrepreneurship &amp; Innovation</div>
             </div>
           </div>
         </div>

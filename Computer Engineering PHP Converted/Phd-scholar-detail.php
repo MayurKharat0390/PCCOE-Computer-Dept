@@ -28,7 +28,7 @@
 <!-- Core Design System Stylesheet -->
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link href="../assets/css/style.css" rel="stylesheet"/>
+  <link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 </link></head>
 <body>
 <!-- ==========================================================================
@@ -63,7 +63,7 @@
   <main class="container py-4" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: Computer Engineering Ph.D. Navigation (col-lg-3 col-md-4) -->
-<aside aria-label="Computer Engineering Ph.D. Navigation" class="col-lg-3 col-md-4">
+<aside aria-label="Computer Engineering Ph.D. Navigation" class="col-12 col-lg-3 col-md-4">
 <div>
 <!-- Ph.D. Navigation Card -->
 <div class="card shadow-sm border-0 mb-4 overflow-hidden">
@@ -105,7 +105,7 @@
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8 phd-scholars-page">
+<div class="col-12 col-lg-9 col-md-8 phd-scholars-page">
 <div class="card">
 <h6 class="card-header text-light bg-info site-section-heading">
 <b>List of Registered Ph.D. Students and Research Topic

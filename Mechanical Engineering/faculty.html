@@ -37,7 +37,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -68,14 +68,14 @@
   <main class="page-content-wrapper py-5" id="main-content">
     <div class="container">
       <div class="row g-4">
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class=\'sticky-lg-top\' style=\'top: 85px; z-index: 10;\'>
           <div data-pccoe-sidebar="People"></div>
           <div class="mt-4" data-pccoe-video></div>
           </div>
         </aside>
 
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="card border-0 shadow-sm p-4 mb-4">
             <h3 class="fw-bold border-bottom border-primary pb-2 mb-4" style="color: var(--pccoe-navy-darkest);">
               <i class="fa-solid fa-chalkboard-user text-primary me-2"></i>Faculty Strength Overview
@@ -83,12 +83,12 @@
 
             <!-- Chart & Summary -->
             <div class="row g-4 align-items-center mb-4">
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <div class="mx-auto" style="max-width: 300px;">
                   <canvas id="facultyChart" aria-label="Faculty distribution chart"></canvas>
                 </div>
               </div>
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <p class="text-muted lh-lg mb-3">
                   The Department of Mechanical Engineering has a strong team of <strong>46</strong> experienced
                   faculty members across Design, Thermal, Manufacturing, and Robotics &amp; Automation domains.
@@ -103,7 +103,7 @@
 
             <!-- Category Cards -->
             <div class="row g-3">
-              <div class="col-md-4">
+              <div class="col-12 col-md-4">
                 <a href="professor.html"
                   class="card h-100 border-0 shadow-sm text-decoration-none text-dark bg-light p-4 text-center">
                   <div class="fs-2 text-primary mb-2"><i class="fa-solid fa-user-tie"></i></div>
@@ -112,7 +112,7 @@
                   <div class="small text-muted mt-1">View Profiles <i class="fa-solid fa-arrow-right ms-1"></i></div>
                 </a>
               </div>
-              <div class="col-md-4">
+              <div class="col-12 col-md-4">
                 <a href="associate-professor.html"
                   class="card h-100 border-0 shadow-sm text-decoration-none text-dark bg-light p-4 text-center">
                   <div class="fs-2 text-success mb-2"><i class="fa-solid fa-user-graduate"></i></div>
@@ -121,7 +121,7 @@
                   <div class="small text-muted mt-1">View Profiles <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i></div>
                 </a>
               </div>
-              <div class="col-md-4">
+              <div class="col-12 col-md-4">
                 <a href="assistant-professor.html"
                   class="card h-100 border-0 shadow-sm text-decoration-none text-dark bg-light p-4 text-center">
                   <div class="fs-2 text-warning mb-2"><i class="fa-solid fa-user"></i></div>

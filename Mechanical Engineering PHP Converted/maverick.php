@@ -24,7 +24,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
 
     <!-- Shared Department Stylesheet -->
-    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd" />
 </head>
 
 <body class="bg-light">
@@ -51,7 +51,7 @@
         <div class="container">
             <div class="row g-4">
                 <!-- Sticky Left Sidebar -->
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
                             <div class="card-header bg-primary text-white fw-bold py-3">
@@ -72,7 +72,7 @@
                 </aside>
 
                 <!-- Right Content Area -->
-                <div class="col-lg-9 col-md-8">
+                <div class="col-12 col-lg-9 col-md-8">
                     <!-- About Us -->
                     <div class="content-card mb-4">
                         <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 border-bottom pb-3 mb-4">
@@ -93,12 +93,12 @@
                         </div>
 
                         <div class="row g-4 align-items-center mb-4">
-                            <div class="col-md-3 text-center">
+                            <div class="col-12 col-md-3 text-center">
                                 <img src="https://mechanical.pccoepune.com/clubs/img/teammaverick/mv_img0.png"
                                     class="img-fluid rounded-3 shadow-sm border p-2 bg-white" style="max-height: 170px;"
                                     alt="Team Maverick Logo" />
                             </div>
-                            <div class="col-md-9">
+                            <div class="col-12 col-md-9">
                                 <p class="mb-0">
                                     Team Maverick is a multifaceted motorsport team at Pimpri Chinchwad College of Engineering Pune. We design, innovate, manufacture and test fixed Wing Radio controlled planes. The main aim of the team is to participate in <strong>SAE ADC (Aero Design Challenge)</strong> organised by SAE India and SAE International. We also develop applications based on aeroplanes manufactured for competitions.
                                 </p>
@@ -106,7 +106,7 @@
                         </div>
 
                         <div class="row g-4 align-items-start mb-4">
-                            <div class="col-lg-8 col-md-7">
+                            <div class="col-12 col-lg-8 col-md-7">
                                 <p>
                                     The team was founded in 2021 and is about to manufacture its first aircraft. Putting all the brainstorming, design and sleepless nights together, the team aims to be part of the expanding field and we are committed to build better aircraft in the future and contribute to society. The team aspires to develop an application that will help society over a period of time.
                                 </p>
@@ -125,7 +125,7 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-5">
+                            <div class="col-12 col-lg-4 col-md-5">
                                 <div class="faculty-card profile-card mb-3" style="min-height: 320px;">
                                     <div class="profile-photo-wrap" style="width: 170px; height: 170px;">
                                         <img src="https://mechanical.pccoepune.com/clubs/img/teammaverick/mv_img1_1.jpg"
@@ -150,7 +150,7 @@
                             <i class="fas fa-users me-2"></i>Team Leadership
                         </h2>
                         <div class="row g-4 justify-content-center">
-                            <div class="col-md-5 col-sm-6">
+                            <div class="col-12 col-md-5 col-sm-6">
                                 <div class="faculty-card profile-card" style="min-height: 320px;">
                                     <div class="profile-photo-wrap" style="width: 170px; height: 170px;">
                                         <img src="https://mechanical.pccoepune.com/clubs/img/teammaverick/ritik-lipate.jpeg"
@@ -160,7 +160,7 @@
                                     <p class="faculty-card-desig mb-0">(Managing Director &amp; CFO) Team Maverick India</p>
                                 </div>
                             </div>
-                            <div class="col-md-5 col-sm-6">
+                            <div class="col-12 col-md-5 col-sm-6">
                                 <div class="faculty-card profile-card" style="min-height: 320px;">
                                     <div class="profile-photo-wrap" style="width: 170px; height: 170px;">
                                         <img src="https://mechanical.pccoepune.com/clubs/img/teammaverick/nimisha-halabe.jpeg"
@@ -193,19 +193,19 @@
                                     <div class="accordion-body bg-white p-4">
                                         <h6 class="fw-bold text-dark mb-3">NIDAR (National Innovation Challenge for Drone Application &amp; Research)</h6>
                                         <div class="row g-4 align-items-center mb-3">
-                                            <div class="col-lg-6">
+                                            <div class="col-12 col-lg-6">
                                                 <p class="small mb-2"><strong>Overall Performance:</strong> AIR 2nd in Disaster Management Category</p>
                                                 <p class="small mb-2"><strong>Organizing Committee:</strong> Drone Federation of India (DFI)</p>
                                                 <p class="small mb-2"><strong>Cash Prize:</strong> 4,00,000/- INR</p>
                                                 <p class="small mb-2"><strong>Location:</strong> Gautam Buddha University, Greater Noida, UP</p>
                                                 <p class="small mb-0"><strong>Dates:</strong> 10th Jan - 16th Jan 2026</p>
                                             </div>
-                                            <div class="col-lg-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/nidar-2026-01.jpeg" alt="NIDAR 2026 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/nidar-2026-01.jpeg" alt="NIDAR 2026 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                         <div class="row g-3">
-                                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/nidar-2026-02.jpeg" alt="NIDAR 2026 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/nidar-2026-03.jpeg" alt="NIDAR 2026 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/nidar-2026-04.jpeg" alt="NIDAR 2026 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/nidar-2026-02.jpeg" alt="NIDAR 2026 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/nidar-2026-03.jpeg" alt="NIDAR 2026 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/nidar-2026-04.jpeg" alt="NIDAR 2026 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -224,7 +224,7 @@
                                     <div class="accordion-body bg-white p-4">
                                         <h6 class="fw-bold text-dark mb-3">ADC (Aero Design Challenge)</h6>
                                         <div class="row g-4 align-items-center mb-3">
-                                            <div class="col-lg-6">
+                                            <div class="col-12 col-lg-6">
                                                 <p class="small fw-bold mb-1">Overall Performance:</p>
                                                 <ul class="small mb-3">
                                                     <li>World Rank 2 – Design Report</li>
@@ -238,11 +238,11 @@
                                                 <p class="small mb-1"><strong>Location:</strong> Van Nuys, California (USA)</p>
                                                 <p class="small mb-0"><strong>Dates:</strong> 4th to 6th April 2025</p>
                                             </div>
-                                            <div class="col-lg-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-adc-2025-01.jpeg" alt="SAE ADC 2025 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-adc-2025-01.jpeg" alt="SAE ADC 2025 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                         <div class="row g-3">
-                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-adc-2025-02.jpeg" alt="SAE ADC 2025 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-adc-2025-03.jpg" alt="SAE ADC 2025 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-adc-2025-02.jpeg" alt="SAE ADC 2025 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-adc-2025-03.jpg" alt="SAE ADC 2025 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -261,7 +261,7 @@
                                     <div class="accordion-body bg-white p-4">
                                         <h6 class="fw-bold text-dark mb-3">ADC (Aero Design Challenge)</h6>
                                         <div class="row g-4 align-items-center mb-3">
-                                            <div class="col-lg-6">
+                                            <div class="col-12 col-lg-6">
                                                 <p class="small fw-bold mb-1">Overall Performance:</p>
                                                 <ul class="small mb-3">
                                                     <li>Mission Performance Rank 4</li>
@@ -271,11 +271,11 @@
                                                 <p class="small mb-1"><strong>Location:</strong> Van Nuys, California (USA)</p>
                                                 <p class="small mb-0"><strong>Dates:</strong> 4th to 6th April 2025</p>
                                             </div>
-                                            <div class="col-lg-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-adc-2024-01.jpg" alt="SAE ADC 2024 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-adc-2024-01.jpg" alt="SAE ADC 2024 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                         <div class="row g-3">
-                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-adc-2024-02.jpg" alt="SAE ADC 2024 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-adc-2024-03.jpg" alt="SAE ADC 2024 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-adc-2024-02.jpg" alt="SAE ADC 2024 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-adc-2024-03.jpg" alt="SAE ADC 2024 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -294,7 +294,7 @@
                                     <div class="accordion-body bg-white p-4">
                                         <h6 class="fw-bold text-dark mb-3">SAE DDC (Society of Automotive Engineers- Drone Development Challenge)</h6>
                                         <div class="row g-4 align-items-center mb-3">
-                                            <div class="col-lg-6">
+                                            <div class="col-12 col-lg-6">
                                                 <p class="small fw-bold mb-1">Overall Performance:</p>
                                                 <ul class="small mb-3">
                                                     <li>All India Rank 1: Won the Prize money of 1,00,000/- INR</li>
@@ -304,11 +304,11 @@
                                                 <p class="small mb-1"><strong>Location:</strong> Rajlaxmi Engineering College, Chennai</p>
                                                 <p class="small mb-0"><strong>Dates:</strong> 23rd to 25th July 2023</p>
                                             </div>
-                                            <div class="col-lg-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-ddc-2023-01.jpg" alt="SAE DDC 2023 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-ddc-2023-01.jpg" alt="SAE DDC 2023 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                         <div class="row g-3">
-                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-ddc-2023-02.jpg" alt="SAE DDC 2023 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-ddc-2023-03.jpg" alt="SAE DDC 2023 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-ddc-2023-02.jpg" alt="SAE DDC 2023 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/sae-ddc-2023-03.jpg" alt="SAE DDC 2023 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -326,7 +326,7 @@
                                 <div id="collapseMav2022" class="accordion-collapse collapse show" aria-labelledby="headingMav2022">
                                     <div class="accordion-body bg-white p-4">
                                         <div class="row g-4 align-items-center mb-4">
-                                            <div class="col-lg-6">
+                                            <div class="col-12 col-lg-6">
                                                 <h6 class="fw-bold text-primary">List of Competitions Participated in 22-23</h6>
                                                 <p class="small mb-2">Society of Automotive Engineers Indian Southern Section Drone Development Challenge (SAE ISS DDC)- INDIA 2023</p>
                                                 <ol class="small mb-3">
@@ -336,28 +336,28 @@
                                                 <p class="small mb-2"><strong>- OVERALL PERFORMANCE REGULAR CLASS:</strong><br>RANK: 1st | CASH PRIZE: 1,00,000/-</p>
                                                 <p class="small mb-0"><strong>- SPECIAL CATEGORY AWARD (TECHNICAL PRESENTATION - REGULAR CLASS):</strong><br>RANK: 1st | CASH PRIZE: 10,000/-</p>
                                             </div>
-                                            <div class="col-lg-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-1.jpg" alt="Team Maverick 22-23 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-1.jpg" alt="Team Maverick 22-23 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
 
                                         <div class="row g-3 mb-4">
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-2.jpg" alt="Maverick 22-23 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-3.jpg" alt="Maverick 22-23 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-4.jpg" alt="Maverick 22-23 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-5.jpg" alt="Maverick 22-23 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-6.jpg" alt="Maverick 22-23 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-2.jpg" alt="Maverick 22-23 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-3.jpg" alt="Maverick 22-23 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-4.jpg" alt="Maverick 22-23 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-5.jpg" alt="Maverick 22-23 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-6.jpg" alt="Maverick 22-23 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
 
                                         <div class="border-top pt-3 mb-4">
                                             <h6 class="fw-bold text-primary mb-3">ABOUT TEAM MAVERICK INDIA</h6>
                                             <div class="row g-4 align-items-center">
-                                                <div class="col-lg-5">
+                                                <div class="col-12 col-lg-5">
                                                     <div class="row g-2">
                                                         <div class="col-12"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-7.jpg" alt="Maverick 22-23 7"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                                         <div class="col-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-8.jpg" alt="Maverick 22-23 8"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                                         <div class="col-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/team-maverick-india-22-23-9.jpg" alt="Maverick 22-23 9"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                                     </div>
                                                 </div>
-                                                <div class="col-lg-7">
+                                                <div class="col-12 col-lg-7">
                                                     <p class="small">Team Maverick India is a dynamic aero team from Pimpri Chinchwad College of Engineering, Pune. It is a dedicated group of students who have been soaring towards the skies, driven by the passion for aeronautics in the pursuit of innovation.</p>
                                                     <p class="small">Team Maverick was established in 2021. It designs, innovates, fabricates and tests fixed-wing UAVs. Putting all the brainstorming, design and sleepless nights together, the team aims to be part of the expanding field and is committed to building better aircraft in the future and contributing to society. The team aspires to develop an application that will help society over a period of time.</p>
                                                     <p class="small mb-0">The team's objective is to allow students to transcend themselves and sharpen their skills in the aero domain. The team is enriching this learning experience by participating in a hands-on engineering challenge at the Aero Design Series at the national and international levels. Apart from this, team ventures comprise Project and resource management skills, Team collaboration, and the Application of industry rules and regulations. Apart from this team is also gaining knowledge by participating in various other events like Aakruti, KPIT Sparkle, National Movers Summit and other sessions. We have also conducted a few workshops to spread our knowledge.</p>
@@ -366,7 +366,7 @@
                                         </div>
 
                                         <div class="row g-3">
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="border rounded-3 p-3 h-100 bg-light">
                                                     <div class="bg-white border rounded-3 p-2 mb-3 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/TRAIL-BLAZZER.jpg" alt="TRAIL BLAZZER"  style="max-height: 250px; object-fit: contain;"/></div>
                                                     <h6 class="fw-bold text-primary text-center mb-1">TRAIL BLAZZER</h6>
@@ -374,7 +374,7 @@
                                                     <p class="small mb-0"><strong>EVENT HIGHLIGHTS:</strong> SHORTEST TAKE OFF, SHORTEST LANDING, MAXIMUM PAYLOAD LIFTED</p>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="border rounded-3 p-3 h-100 bg-light">
                                                     <div class="bg-white border rounded-3 p-2 mb-3 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/VAYUTEJ.jpg" alt="VAYUTEJ"  style="max-height: 250px; object-fit: contain;"/></div>
                                                     <h6 class="fw-bold text-primary text-center mb-1">VAYUTEJ</h6>
@@ -399,7 +399,7 @@
                                     <div class="accordion-body bg-white p-4">
                                         <h6 class="fw-bold text-dark mb-3">Boeing IIT national Aeromodelling competition</h6>
                                         <div class="row g-4 align-items-center mb-3">
-                                            <div class="col-lg-7">
+                                            <div class="col-12 col-lg-7">
                                                 <p class="small fw-bold mb-2">Outcome:</p>
                                                 <ol class="small mb-0">
                                                     <li>Students get hands-on experience and skills like designing, manufacturing, marketing and expenditure management.</li>
@@ -409,11 +409,11 @@
                                                     <li>Participation in the event will ensure the enhanced productivity and efficiency of an individual student.</li>
                                                 </ol>
                                             </div>
-                                            <div class="col-lg-5"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/mv_img4.jpg" alt="SAE ADC 2021-22"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-5"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/mv_img4.jpg" alt="SAE ADC 2021-22"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                         <div class="row g-3">
-                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/mv_img3.jpg" alt="SAE ADC 2021-22 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/mv_img5.jpg" alt="SAE ADC 2021-22 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/mv_img3.jpg" alt="SAE ADC 2021-22 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teammaverick/mv_img5.jpg" alt="SAE ADC 2021-22 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>

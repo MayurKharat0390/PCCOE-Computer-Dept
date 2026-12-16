@@ -35,7 +35,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -66,7 +66,7 @@
   <main class="page-content-wrapper py-5" id="main-content">
     <div class="container">
       <div class="row g-4">
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="sidebar-card">
               <div class="sidebar-header">
@@ -87,7 +87,7 @@
           </div>
         </aside>
 
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="card border-0 shadow-sm p-4 mb-4">
             <h3 class="fw-bold border-bottom border-primary pb-2 mb-4" style="color: var(--pccoe-navy-darkest);">
               <i class="fa-solid fa-chalkboard-user text-primary me-2"></i>Faculty
@@ -151,7 +151,7 @@
         }).join('');
         var cid = 'compFacMore' + (i + 1);
         return (
-          '<div class="col-lg-4 col-md-6">' +
+          '<div class="col-12 col-lg-4 col-md-6">' +
             '<article class="faculty-card profile-card p-3 border rounded-3 bg-light d-flex flex-column" style="min-height: 480px;">' +
               '<div class="text-center mb-2">' +
                 '<div class="profile-photo-wrap mb-2" style="width: 180px; height: 180px;"><img src="' + f.img + '" alt="' + f.name + '" class="profile-photo rounded"></div>' +
@@ -182,7 +182,7 @@
       document.getElementById("compStaffGrid").innerHTML = staff.map(function (s, i) {
         var sid = 'compStaffMore' + (i + 1);
         return (
-          '<div class="col-lg-4 col-md-6">' +
+          '<div class="col-12 col-lg-4 col-md-6">' +
             '<article class="faculty-card profile-card p-3 border rounded-3 bg-light d-flex flex-column" style="min-height: 480px;">' +
               '<div class="text-center mb-2">' +
                 '<div class="profile-photo-wrap mb-2" style="width: 180px; height: 180px;"><img src="' + s.img + '" alt="' + s.name + '" class="profile-photo rounded"></div>' +

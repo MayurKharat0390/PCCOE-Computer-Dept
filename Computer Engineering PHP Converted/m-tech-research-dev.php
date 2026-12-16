@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css" rel="stylesheet"/>
+<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
 </head>
 <body>
@@ -59,7 +59,7 @@
 <main class="container py-4" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: M.Tech Computer Engineering Navigation (col-lg-3 col-md-4) -->
-<aside aria-label="M.Tech Computer Engineering Navigation" class="col-lg-3 col-md-4">
+<aside aria-label="M.Tech Computer Engineering Navigation" class="col-12 col-lg-3 col-md-4">
 <div>
 <!-- M.Tech Navigation Card -->
 <?php $sidebarSection = 'mtech'; require __DIR__ . '/partials/sidebar.php'; ?>
@@ -80,16 +80,16 @@
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8 mtech-academic-page mtech-rnd-page">
+<div class="col-12 col-lg-9 col-md-8 mtech-academic-page mtech-rnd-page">
 <div class="card">
 <h6 class="card-header text-light bg-info text-uppercase">Research and Development</h6>
-<div class="col-md-12 department-padding paddright50" style="padding: 10px 15px;">
+<div class="col-12 col-md-12 department-padding paddright50" style="padding: 10px 15px;">
 <div class="row">
-<div class="col-md-6">
+<div class="col-12 col-md-6">
 <p class="para1"><strong>Quality Research Publication</strong></p>
 <img alt="Quality research publications by the department" class="img-fluid research-publication-image" src="https://computer.pccoepune.com/assets/images/m-tech/Quality-Research-Publication.JPG"/>
 </div>
-<div class="col-md-6">
+<div class="col-12 col-md-6">
 <p class="para1"><strong>Patents &amp; Copyrights</strong></p>
 <img alt="Department patents and copyrights" class="img-fluid research-publication-image" src="https://computer.pccoepune.com/assets/images/m-tech/Patent-Copyright.JPG"/>
 </div>
@@ -376,7 +376,7 @@
 <div class="container mt-4">
 <div class="row">
 <!-- First Image -->
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <div class="card">
 <img alt="M.Tech research facility equipment" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/nvidia-jetson-TX2-developer-kit.png" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
@@ -384,7 +384,7 @@
 </div>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <div class="card">
 <img alt="M.Tech research facility equipment" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/arduino-mega-adk-board.png" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
@@ -392,7 +392,7 @@
 </div>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <div class="card">
 <img alt="M.Tech research facility equipment" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/arducam-8mp-sony-imx219-camera-module.png" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
@@ -404,7 +404,7 @@
 <br/>
 <div class="row">
 <!-- First Image -->
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <div class="card">
 <img alt="M.Tech research facility equipment" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/full-hd-wifi-sports-camera.png" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
@@ -412,7 +412,7 @@
 </div>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <div class="card">
 <img alt="M.Tech research facility equipment" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/AI-Vision-Developer-Kit.png" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
@@ -420,7 +420,7 @@
 </div>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <div class="card">
 <img alt="M.Tech research facility equipment" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/mac-system.png" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
@@ -432,7 +432,7 @@
 <br/>
 <div class="row">
 <!-- First Image -->
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <div class="card">
 <img alt="M.Tech research facility equipment" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/hp-proliant-sever.png" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
@@ -440,7 +440,7 @@
 </div>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <div class="card">
 <img alt="M.Tech research facility equipment" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/41ff-server.png" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
@@ -448,7 +448,7 @@
 </div>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <div class="card">
 <img alt="M.Tech research facility equipment" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/16g-41ff-Server.png" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">

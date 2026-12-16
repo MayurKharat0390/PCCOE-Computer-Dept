@@ -24,7 +24,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
 
     <!-- Shared Department Stylesheet -->
-    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd" />
 </head>
 
 <body class="bg-light">
@@ -51,7 +51,7 @@
         <div class="container">
             <div class="row g-4">
                 <!-- Sticky Left Sidebar -->
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
                             <div class="card-header bg-primary text-white fw-bold py-3">
@@ -72,7 +72,7 @@
                 </aside>
 
                 <!-- Right Content Area -->
-                <div class="col-lg-9 col-md-8">
+                <div class="col-12 col-lg-9 col-md-8">
                     <!-- About Us -->
                     <div class="content-card mb-4">
                         <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 border-bottom pb-3 mb-4">
@@ -102,12 +102,12 @@
                         </div>
 
                         <div class="row g-4 align-items-center mb-4">
-                            <div class="col-md-3 text-center">
+                            <div class="col-12 col-md-3 text-center">
                                 <img src="https://mechanical.pccoepune.com/clubs/img/robocon/rb_img0_1.png"
                                     class="img-fluid rounded-3 shadow-sm border p-2 bg-white" style="max-height: 170px;"
                                     alt="Team Automatons Logo" />
                             </div>
-                            <div class="col-md-9">
+                            <div class="col-12 col-md-9">
                                 <p class="mb-0">
                                     <strong>Robocon</strong> is an international level robotics competition held in various Asian countries organized by <strong>Asia Broadcasting Union (ABU)</strong>. In India the event is organized by ‘Doordarshan’. Each year in the month of August a theme is proposed by one of the countries for the contest.
                                 </p>
@@ -115,7 +115,7 @@
                         </div>
 
                         <div class="row g-4 align-items-start">
-                            <div class="col-lg-8 col-md-7">
+                            <div class="col-12 col-lg-8 col-md-7">
                                 <p>
                                     The statement is very challenging and gives student brains a real engineering exercise. Each year two robots are manufactured, Autonomous and Manual. These are designed and built by the students from Mechanical, Electronics and Telecommunication, Computer and Information Technology. Through this they gain knowledge of all the disciplines like manufacturing, purchase, sensors selection, programming etc. This helps students to sharpen their skills and to work as a homogeneous team, helping them in their careers.
                                 </p>
@@ -123,7 +123,7 @@
                                     By participating in such international competitive events, student confidence to face difficult challenges and critical demanding situations improves. <strong>PCCOE is participating in this event since 2012</strong>. Following are the themes of each year and the team position in it.
                                 </p>
                             </div>
-                            <div class="col-lg-4 col-md-5">
+                            <div class="col-12 col-lg-4 col-md-5">
                                 <div class="faculty-card profile-card" style="min-height: 330px;">
                                     <div class="profile-photo-wrap" style="width: 175px; height: 175px;">
                                         <img src="https://mechanical.pccoepune.com/clubs/img/robocon/SBMatekar.jpg"
@@ -155,7 +155,7 @@
                                 <div id="collapseRob2025" class="accordion-collapse collapse show" aria-labelledby="headingRob2025">
                                     <div class="accordion-body bg-white p-4">
                                         <div class="row g-4 align-items-center">
-                                            <div class="col-lg-4">
+                                            <div class="col-12 col-lg-4">
                                                 <p class="small mb-1"><strong>Theme:</strong> ‘Playing Badminton’, From <strong>Mongolia</strong></p>
                                                 <p class="small mb-2"><strong>Venue:</strong> Indian Institute of Technology Delhi, Hauz Khas, New Delhi on <strong>12th and 13th July 2025</strong> at Thyagaraj Stadium, New Delhi</p>
                                                 <p class="small fw-bold mb-1">Achievement:</p>
@@ -163,8 +163,8 @@
                                                     <li><strong>Overall 7th Position</strong></li>
                                                 </ul>
                                             </div>
-                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2025-01.jpg" alt="Robocon 2025 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2025-02.jpg" alt="Robocon 2025 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2025-01.jpg" alt="Robocon 2025 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2025-02.jpg" alt="Robocon 2025 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -182,7 +182,7 @@
                                 <div id="collapseRob2024" class="accordion-collapse collapse show" aria-labelledby="headingRob2024">
                                     <div class="accordion-body bg-white p-4">
                                         <div class="row g-4 align-items-center">
-                                            <div class="col-lg-4">
+                                            <div class="col-12 col-lg-4">
                                                 <p class="small mb-1"><strong>Theme:</strong> ‘Harvest Day’, From <strong>Vietnam</strong></p>
                                                 <p class="small mb-2"><strong>Venue:</strong> Indian Institute of Technology Delhi, Hauz Khas, New Delhi on <strong>13th and 14th July 2024</strong> at Thyagaraj Stadium, New Delhi</p>
                                                 <p class="small fw-bold mb-1">Achievement:</p>
@@ -191,8 +191,8 @@
                                                     <li><strong>First Runner-up Award</strong></li>
                                                 </ul>
                                             </div>
-                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2024-01.jpg" alt="Robocon 2024 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2024-02.jpg" alt="Robocon 2024 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2024-01.jpg" alt="Robocon 2024 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2024-02.jpg" alt="Robocon 2024 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -210,7 +210,7 @@
                                 <div id="collapseRob2023" class="accordion-collapse collapse show" aria-labelledby="headingRob2023">
                                     <div class="accordion-body bg-white p-4">
                                         <div class="row g-4 align-items-center">
-                                            <div class="col-lg-4">
+                                            <div class="col-12 col-lg-4">
                                                 <p class="small mb-1"><strong>Theme:</strong> ‘Casting Flowers over Angkor Wat’, From <strong>Cambodia</strong></p>
                                                 <p class="small mb-2"><strong>Venue:</strong> Indian Institute of Technology Delhi, Hauz Khas, New Delhi on 16th and 17th June 2023 at Thyagaraj Stadium, New Delhi</p>
                                                 <p class="small fw-bold mb-1">Achievement:</p>
@@ -218,8 +218,8 @@
                                                     <li><strong>Overall 10th Position</strong></li>
                                                 </ul>
                                             </div>
-                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2023-01.jpg" alt="Robocon 2023 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2023-02.jpg" alt="Robocon 2023 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2023-01.jpg" alt="Robocon 2023 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2023-02.jpg" alt="Robocon 2023 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -237,7 +237,7 @@
                                 <div id="collapseRob2022" class="accordion-collapse collapse show" aria-labelledby="headingRob2022">
                                     <div class="accordion-body bg-white p-4">
                                         <div class="row g-4 align-items-center mb-3">
-                                            <div class="col-lg-4">
+                                            <div class="col-12 col-lg-4">
                                                 <p class="small mb-1"><strong>Theme:</strong> ‘Playing Lagori’, From <strong>India</strong></p>
                                                 <p class="small mb-2"><strong>Venue:</strong> Indian Institute of Technology Delhi, Hauz Khas, New Delhi on 16th and 17th July 2022 at Thyagaraj Stadium, New Delhi</p>
                                                 <p class="small fw-bold mb-1">Achievement:</p>
@@ -246,11 +246,11 @@
                                                     <li><strong>2nd Runner-up award</strong></li>
                                                 </ul>
                                             </div>
-                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2022-01.jpg" alt="Robocon 2022 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2022-02.jpg" alt="Robocon 2022 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2022-01.jpg" alt="Robocon 2022 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2022-02.jpg" alt="Robocon 2022 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                         <div class="row justify-content-center">
-                                            <div class="col-md-5"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2022-03.jpg" alt="Robocon 2022 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-5"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2022-03.jpg" alt="Robocon 2022 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -268,7 +268,7 @@
                                 <div id="collapseRob2021" class="accordion-collapse collapse show" aria-labelledby="headingRob2021">
                                     <div class="accordion-body bg-white p-4">
                                         <div class="row g-4 align-items-center">
-                                            <div class="col-lg-4">
+                                            <div class="col-12 col-lg-4">
                                                 <p class="small mb-1"><strong>Theme:</strong> ‘Throwing arrows into pots’, From <strong>China</strong></p>
                                                 <p class="small mb-1"><strong>Venue:</strong> Indian Institute of Technology Delhi, Hauz Khas, New Delhi</p>
                                                 <p class="small mb-2">The event was conducted in online mode on <strong>18th August 2021</strong>.</p>
@@ -278,8 +278,8 @@
                                                     <li><strong>Won the ‘Promising Performer award’</strong></li>
                                                 </ul>
                                             </div>
-                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2021-01.jpg" alt="Robocon 2021 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2021-02.jpg" alt="Robocon 2021 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2021-01.jpg" alt="Robocon 2021 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2021-02.jpg" alt="Robocon 2021 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -297,7 +297,7 @@
                                 <div id="collapseRob2020" class="accordion-collapse collapse show" aria-labelledby="headingRob2020">
                                     <div class="accordion-body bg-white p-4">
                                         <div class="row g-4 align-items-center">
-                                            <div class="col-lg-5">
+                                            <div class="col-12 col-lg-5">
                                                 <p class="small mb-1"><strong>Theme:</strong> to play rugby 7’s game using two robots and five obstacles as five defending players. Slogan ‘<em>ROBO Rugby 7s</em>’, from Fiji</p>
                                                 <p class="small mb-1"><strong>Venue:</strong> Indian Institute of Technology Delhi, Hauz Khas, New Delhi</p>
                                                 <p class="small mb-2">The event was conducted in online mode on 27th October 2020.</p>
@@ -307,7 +307,7 @@
                                                     <li><strong>Won the Judge’s special award</strong></li>
                                                 </ul>
                                             </div>
-                                            <div class="col-lg-7"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2020-01.jpg" alt="Robocon 2020"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-7"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/robocon-2020-01.jpg" alt="Robocon 2020"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -325,7 +325,7 @@
                                 <div id="collapseRob2019" class="accordion-collapse collapse show" aria-labelledby="headingRob2019">
                                     <div class="accordion-body bg-white p-4">
                                         <div class="row g-4 align-items-center mb-3">
-                                            <div class="col-lg-4">
+                                            <div class="col-12 col-lg-4">
                                                 <p class="small mb-1"><strong>Theme:</strong> “Great Uruttu” which means exchanging information for long distance. The slogan is ‘<em>Sharing the Knowledge</em>’, from Mongolia.</p>
                                                 <p class="small mb-2"><strong>Venue:</strong> Indian Institute of Technology Delhi, Hauz Khas, New Delhi</p>
                                                 <p class="small fw-bold mb-1">Achievements:</p>
@@ -334,12 +334,12 @@
                                                     <li>Won ‘Mathworks Modelling Award’, <strong>2nd Prize (₹ 25,000/-)</strong></li>
                                                 </ul>
                                             </div>
-                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/rb_img4.jpg" alt="Robocon 2019 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/rb_img5.jpg" alt="Robocon 2019 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/rb_img4.jpg" alt="Robocon 2019 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-lg-4 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/rb_img5.jpg" alt="Robocon 2019 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                         <div class="row g-3">
-                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/rb_img6.png" alt="Robocon 2019 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/rb_img7.jpg" alt="Robocon 2019 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/rb_img6.png" alt="Robocon 2019 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/robocon/rb_img7.jpg" alt="Robocon 2019 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>

@@ -24,7 +24,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
 
     <!-- Shared Department Stylesheet -->
-    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd" />
 </head>
 
 <body class="bg-light">
@@ -51,7 +51,7 @@
         <div class="container">
             <div class="row g-4">
                 <!-- Sticky Left Sidebar -->
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
                             <div class="card-header bg-primary text-white fw-bold py-3">
@@ -74,18 +74,18 @@
                 </aside>
 
                 <!-- Right Content Area -->
-                <div class="col-lg-9 col-md-8">
+                <div class="col-12 col-lg-9 col-md-8">
                     <!-- About, Objectives & Coordinator -->
                     <div class="content-card mb-4">
                         <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fas fa-cogs me-2"></i>About MESA
                         </h2>
                         <div class="row g-4 align-items-center mb-4">
-                            <div class="col-md-3 text-center">
+                            <div class="col-12 col-md-3 text-center">
                                 <img src="https://mechanical.pccoepune.com/clubs/img/mesa/logo.jpg" alt="MESA Logo"
                                     class="img-fluid rounded-3 shadow-sm border p-2 bg-white" style="max-width: 170px;" />
                             </div>
-                            <div class="col-md-9">
+                            <div class="col-12 col-md-9">
                                 <p class="lead fs-6 mb-0">
                                     Mechanical Engineering Students Association (MESA) at Pimpri Chinchwad College of Engineering
                                     believes in the holistic development of the students to meet their professional &amp; societal
@@ -95,7 +95,7 @@
                         </div>
 
                         <div class="row g-4 align-items-start mb-4">
-                            <div class="col-lg-8">
+                            <div class="col-12 col-lg-8">
                                 <div class="p-3 bg-light rounded-3 border h-100">
                                     <h5 class="fw-bold text-primary mb-3"><i class="fas fa-bullseye me-2"></i>Objectives</h5>
                                     <ul class="mb-0 small">
@@ -106,7 +106,7 @@
                                     </ul>
                                 </div>
                             </div>
-                            <div class="col-lg-4">
+                            <div class="col-12 col-lg-4">
                                 <div class="faculty-card profile-card" style="min-height: 360px;">
                                     <div class="profile-photo-wrap">
                                         <img src="https://mechanical.pccoepune.com/faculty%20photo/shinde_sir.webp"
@@ -128,7 +128,7 @@
 
                         <h5 class="fw-bold text-primary mb-3"><i class="fas fa-book-open me-2"></i>Department Magazines</h5>
                         <div class="row g-3">
-                            <div class="col-md-4">
+                            <div class="col-12 col-md-4">
                                 <a href="https://mechanical.pccoepune.com/vender/files/magzine/Magazine-2024-25.pdf" target="_blank" rel="noopener" class="pdf-card pdf-download-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -140,7 +140,7 @@
                   <span class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></span>
                 </a>
                             </div>
-                            <div class="col-md-4">
+                            <div class="col-12 col-md-4">
                                 <a href="https://mechanical.pccoepune.com/vender/files/magzine/Magazine-2023-24.pdf" target="_blank" rel="noopener" class="pdf-card pdf-download-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -152,7 +152,7 @@
                   <span class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></span>
                 </a>
                             </div>
-                            <div class="col-md-4">
+                            <div class="col-12 col-md-4">
                                 <a href="https://mechanical.pccoepune.com/vender/files/magzine/Magazine-2022-23.pdf" target="_blank" rel="noopener" class="pdf-card pdf-download-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -181,55 +181,55 @@
                             planning, organizing, and executing technical and non-technical activities to groom fellow students.
                         </p>
                         <div class="row g-3">
-                            <div class="col-lg-4 col-md-6">
+                            <div class="col-12 col-lg-4 col-md-6">
                                 <div class="p-3 bg-light rounded-3 border-start border-4 border-primary shadow-sm h-100">
                                     <span class="badge bg-primary mb-2">President</span>
                                     <h6 class="fw-bold mb-0">Ashay Jambhorkar</h6>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6">
+                            <div class="col-12 col-lg-4 col-md-6">
                                 <div class="p-3 bg-light rounded-3 border-start border-4 border-primary shadow-sm h-100">
                                     <span class="badge bg-primary mb-2">Vice President</span>
                                     <h6 class="fw-bold mb-0">Aditya Patil</h6>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6">
+                            <div class="col-12 col-lg-4 col-md-6">
                                 <div class="p-3 bg-light rounded-3 border-start border-4 border-primary shadow-sm h-100">
                                     <span class="badge bg-primary mb-2">Female Representative</span>
                                     <h6 class="fw-bold mb-0">Simran Dandge</h6>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6">
+                            <div class="col-12 col-lg-4 col-md-6">
                                 <div class="p-3 bg-light rounded-3 border-start border-4 border-info shadow-sm h-100">
                                     <span class="badge bg-info text-dark mb-2">Treasurer</span>
                                     <h6 class="fw-bold mb-0">Abhishek Wanare</h6>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6">
+                            <div class="col-12 col-lg-4 col-md-6">
                                 <div class="p-3 bg-light rounded-3 border-start border-4 border-info shadow-sm h-100">
                                     <span class="badge bg-info text-dark mb-2">Human Resource Manager</span>
                                     <h6 class="fw-bold mb-0">Fahad Devinikar</h6>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6">
+                            <div class="col-12 col-lg-4 col-md-6">
                                 <div class="p-3 bg-light rounded-3 border-start border-4 border-info shadow-sm h-100">
                                     <span class="badge bg-info text-dark mb-2">Social Media Head</span>
                                     <h6 class="fw-bold mb-0">Dashmeet Singh Suri</h6>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6">
+                            <div class="col-12 col-lg-4 col-md-6">
                                 <div class="p-3 bg-light rounded-3 border-start border-4 border-secondary shadow-sm h-100">
                                     <span class="badge bg-secondary mb-2">Marketing Head</span>
                                     <h6 class="fw-bold mb-0">Ranjeetsingh Suryavanshi</h6>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6">
+                            <div class="col-12 col-lg-4 col-md-6">
                                 <div class="p-3 bg-light rounded-3 border-start border-4 border-secondary shadow-sm h-100">
                                     <span class="badge bg-secondary mb-2">Event Management Head</span>
                                     <h6 class="fw-bold mb-0">Rugved Chemate</h6>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-6">
+                            <div class="col-12 col-lg-4 col-md-6">
                                 <div class="p-3 bg-light rounded-3 border-start border-4 border-secondary shadow-sm h-100">
                                     <span class="badge bg-secondary mb-2">Senior Editor</span>
                                     <h6 class="fw-bold mb-0">Karan Kale</h6>
@@ -284,14 +284,14 @@
                                                 </div>
 
                                                 <div class="row g-3">
-                                                    <div class="col-md-6">
+                                                    <div class="col-12 col-md-6">
                                                         <div class="p-3 bg-light rounded border h-100">
                                                             <span class="badge bg-primary mb-2">1) Spellbound (Debate) — 62 Participants</span>
                                                             <p class="small mb-2">Structured debate emphasizing logical reasoning, technical articulation, spontaneous thinking, and public speaking.</p>
                                                             <img src="https://mechanical.pccoepune.com/clubs/img/mesa/2025-26/incendio-2026-1.jpg" class="img-fluid rounded shadow-sm w-100" style="height: 190px; object-fit: cover;" alt="Spellbound" />
                                                         </div>
                                                     </div>
-                                                    <div class="col-md-6">
+                                                    <div class="col-12 col-md-6">
                                                         <div class="p-3 bg-light rounded border h-100">
                                                             <span class="badge bg-primary mb-2">2) Technical Quiz — 16 Participants</span>
                                                             <p class="small mb-2">Multi-round quiz on core mechanical engineering concepts, practical applications, and rapid problem-solving.</p>
@@ -301,7 +301,7 @@
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <div class="col-md-6">
+                                                    <div class="col-12 col-md-6">
                                                         <div class="p-3 bg-light rounded border h-100">
                                                             <span class="badge bg-primary mb-2">3) Elocution (HVAC) — 9 Participants</span>
                                                             <p class="small mb-2">5-minute technical talk on HVAC systems, working principles, applications, and energy considerations.</p>
@@ -311,7 +311,7 @@
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <div class="col-md-6">
+                                                    <div class="col-12 col-md-6">
                                                         <div class="p-3 bg-light rounded border h-100">
                                                             <span class="badge bg-primary mb-2">4) The Final Trial — 100 Participants</span>
                                                             <p class="small mb-2">3-round challenge: Green Light Red Light, Minesweeper logic, and Mega challenge (defect detection, bot balancing, Jenga).</p>
@@ -321,7 +321,7 @@
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <div class="col-md-6">
+                                                    <div class="col-12 col-md-6">
                                                         <div class="p-3 bg-light rounded border h-100">
                                                             <span class="badge bg-primary mb-2">5) TEM Guest Lecture (with IIF) — 40 Participants</span>
                                                             <p class="small mb-2">Guest Lecture on Transmission Electron Microscopy in association with IIF.</p>
@@ -331,7 +331,7 @@
                                                             </div>
                                                         </div>
                                                     </div>
-                                                    <div class="col-md-6">
+                                                    <div class="col-12 col-md-6">
                                                         <div class="p-3 bg-light rounded border h-100">
                                                             <span class="badge bg-primary mb-2">6) 3D Printing Workshop — 37 Participants</span>
                                                             <p class="small mb-2">Hands-on session covering FDM additive manufacturing, CAD-to-print workflow, materials, and rapid prototyping. Also: <strong>7) BGMI Tournament (140 Participants)</strong>.</p>
@@ -376,8 +376,8 @@
                                             </div>
                                             <div class="card-body">
                                                 <div class="row g-2">
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/2025-26/visionary-talk-01.jpg" class="img-fluid rounded shadow-sm w-100" style="height: 220px; object-fit: cover;" alt="Visionary Talk 1" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/2025-26/visionary-talk-02.jpg" class="img-fluid rounded shadow-sm w-100" style="height: 220px; object-fit: cover;" alt="Visionary Talk 2" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/2025-26/visionary-talk-01.jpg" class="img-fluid rounded shadow-sm w-100" style="height: 220px; object-fit: cover;" alt="Visionary Talk 1" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/2025-26/visionary-talk-02.jpg" class="img-fluid rounded shadow-sm w-100" style="height: 220px; object-fit: cover;" alt="Visionary Talk 2" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -438,37 +438,37 @@
                                     aria-labelledby="heading2024-25" data-bs-parent="#mesaEventsAccordion">
                                     <div class="accordion-body bg-light">
                                         <div class="row g-3">
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white fw-bold text-primary">Maze Runner</div>
                                                     <div class="card-body"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/maze_runner.jpg" class="img-fluid rounded w-100" style="height: 220px; object-fit: cover;" alt="Maze Runner" /></div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white fw-bold text-primary">Bid to Built</div>
                                                     <div class="card-body"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/bid_to_build.jpg" class="img-fluid rounded w-100" style="height: 220px; object-fit: cover;" alt="Bid to Built" /></div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white fw-bold text-primary">Live Painting Competition</div>
                                                     <div class="card-body"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/live_painting.jpg" class="img-fluid rounded w-100" style="height: 220px; object-fit: cover;" alt="Live Painting" /></div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white fw-bold text-primary">Diplomat</div>
                                                     <div class="card-body"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/diplomat_1.jpg" class="img-fluid rounded w-100" style="height: 220px; object-fit: cover;" alt="Diplomat" /></div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white fw-bold text-primary">Football Tournament</div>
                                                     <div class="card-body"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/football_tournament.jpg" class="img-fluid rounded w-100" style="height: 220px; object-fit: cover;" alt="Football Tournament" /></div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white fw-bold text-primary">Chess Tournament</div>
                                                     <div class="card-body">
@@ -487,8 +487,8 @@
                                                     </div>
                                                     <div class="card-body">
                                                         <div class="row g-2">
-                                                            <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/engineer_day_1.jpg" class="img-fluid rounded w-100" style="height: 220px; object-fit: cover;" alt="Engineers Day 1" /></div>
-                                                            <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/engineer_day_2.jpg" class="img-fluid rounded w-100" style="height: 220px; object-fit: cover;" alt="Engineers Day 2" /></div>
+                                                            <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/engineer_day_1.jpg" class="img-fluid rounded w-100" style="height: 220px; object-fit: cover;" alt="Engineers Day 1" /></div>
+                                                            <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/engineer_day_2.jpg" class="img-fluid rounded w-100" style="height: 220px; object-fit: cover;" alt="Engineers Day 2" /></div>
                                                         </div>
                                                     </div>
                                                 </div>
@@ -510,7 +510,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-2">
                                                         <strong class="text-primary">IGNITED YOUTH FORUM</strong>
@@ -528,7 +528,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-2">
                                                         <strong class="text-primary">IIC Startup</strong>
@@ -570,9 +570,9 @@
                                                 <p class="small mb-1"><strong>Student coordinators and their role:</strong> President: Shreyas Mogaveera, Vice President: Prajakta Wagh</p>
                                                 <p class="small mb-3"><strong>About Event:</strong> This event is all about the Induction of Team MESA as well as Oath Ceremony in front of all the dignitaries and Mechanical Engineering student community. At this event, first of all, video was shown, which consisted of information about MESA and the journey of MESA in academic year 2022-23. Then, badges were distributed to all MESA members with an oath ceremony by the MESA president and members. An Alumni Talk was also organised in which Shubhada Padwal gave her experience in her career as well as her journey in Germany while doing her further studies. She also gave information about career options in mechanical engineering and planning for the same.</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event1_2023_1.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Induction 1" /></div>
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event1_2023_2.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Induction 2" /></div>
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event1_2023_3.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Induction 3" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event1_2023_1.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Induction 1" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event1_2023_2.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Induction 2" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event1_2023_3.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Induction 3" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -590,8 +590,8 @@
                                                 <p class="small mb-1"><strong>Student coordinators and their role:</strong> Event managed by: Aditya Pathak; Others: Prajakta Wagh, Shrutika Kale, Parth Lekule, Chaitanya Kulkarni, Geeta Shinde, Prasad Jadhav, Shravani Sakhare, Tanuja londe</p>
                                                 <p class="small mb-3"><strong>About Event:</strong> A mock Interview was arranged by Training and placement cell in association with Team MESA for Pimpri Chinchwad College of Engineering students in Online mode on Google Meet. The jury consisted of 13 members and more than 50 students registered. Coordinated under the guidance of Mr. Nikhil Surwade &amp; Mr. Shreyash Shinde, every participant received feedback on their Resume, confidence, presentation and communication skills.</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event2_2023_1.jpeg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Mock Interview 1" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event2_2023_2.jpeg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Mock Interview 2" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event2_2023_1.jpeg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Mock Interview 1" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event2_2023_2.jpeg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Mock Interview 2" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -609,9 +609,9 @@
                                                 <p class="small mb-1"><strong>About Event:</strong> Organised by PCCOE Olympics in association with MESA at Architecture Hall, attracting players of various skill levels with exemplary sportsmanship.</p>
                                                 <p class="small mb-3"><strong>Winners of the Event:</strong> Singles Winner: Mayur Chaudhari (Runner-up: Ketan Sonar); Doubles Winner: Mayur Chaudhari and Ketan Sonar (Runner-up: Sameer Khatiwada and Dharin Dave); Mixed Doubles Winner: Ketan Sonar and Siddhi (Runner-up: Sushrut Dudhane and Ayushi Kumbhare); Women's Winner: Siddhi (Runner-up: Ayushi Kumbhare).</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event3_2023_1.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="TT 1" /></div>
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event3_2023_2.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="TT 2" /></div>
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event3_2023_3.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="TT 3" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event3_2023_1.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="TT 1" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event3_2023_2.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="TT 2" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event3_2023_3.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="TT 3" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -628,8 +628,8 @@
                                                 <p class="small mb-1"><strong>Student coordinators and their role:</strong> Vinil Patil, Pratik Rohokale, Aditi Rade, Veena Waghmare</p>
                                                 <p class="small mb-2"><strong>About Event:</strong> Organized by PCCOE’s First Fitness in association with MESA at Aliens Badminton School, Ravet.</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event4_2023_1.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Badminton 1" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event4_2023_2.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Badminton 2" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event4_2023_1.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Badminton 1" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event4_2023_2.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Badminton 2" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -663,9 +663,9 @@
                                                 <p class="small mb-1"><strong>Student coordinators and their role:</strong> Shreyash Mogaveera, Prajakta Wagh</p>
                                                 <p class="small mb-2"><strong>About Event:</strong> Held in the seminar hall of the mechanical building. Mr. Sangram Jagtap (Inspector of Motor Vehicle) and Mrs. Tejaswini Chorage (Assistant Inspector of Motor Vehicle &amp; PCCoE Alumni) shared safety measurements, rules and standard symbols.</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event6_2023_1.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Road Safety 1" /></div>
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event6_2023_2.jpeg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Road Safety 2" /></div>
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event6_2023_3.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Road Safety 3" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event6_2023_1.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Road Safety 1" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event6_2023_2.jpeg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Road Safety 2" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event6_2023_3.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Road Safety 3" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -699,8 +699,8 @@
                                                 <p class="small mb-1"><strong>About Event:</strong> Organised in association with the ISHRAE PCCOE Student Chapter (Poster Making Competition, Escape Room, Vivad) to test logical reasoning, technical, creative and speaking skills.</p>
                                                 <p class="small mb-2"><strong>Winners of the Event:</strong> Poster Making Competition: Gaurav Patil; Vivad: Rishi Giri and team; Escape Room: Darshan Nair and team.</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event8_2023_1.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Eng Day 1" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event8_2023_2.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Eng Day 2" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event8_2023_1.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Eng Day 1" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event8_2023_2.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Eng Day 2" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -716,8 +716,8 @@
                                                 <p class="small mb-1"><strong>Student coordinators and their role:</strong> Shreyash Mogaveera, Prajakta Wagh, Shrutika Kale, Pratik Rohokale, Yash Salve, Shreyas Upadhyay, Somesh Singh, Parth Lekule, Ankush Khandare, Prathamesh Bari</p>
                                                 <p class="small mb-2"><strong>About Event:</strong> YIN, in association with Team Mesa, organised mono act performances, poetry reading, skits, solo singing, street plays, raps, stand-up comedy, clay work, fashion shows, collage work, solo/group dances, caricature, photography, debates, mehendi, elocution, rangoli, drawing, mime acts, and more.</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event9_2023_1.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="YIN-KALA 1" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event9_2023_2.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="YIN-KALA 2" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event9_2023_1.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="YIN-KALA 1" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event9_2023_2.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="YIN-KALA 2" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -734,9 +734,9 @@
                                                 <p class="small mb-1"><strong>Student coordinators and their role:</strong> Shreyash Mogaveera, Shravani Mahajan, Abhinav Ujjainkar, Siddhi Tiwari, Shravani Wakchaure</p>
                                                 <p class="small mb-2"><strong>About Event:</strong> Held at PCCOE Lawn with an inspiring speech by the Guest highlighting the vision and mission of Fitness First.</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event10_2024_1.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Fitness 1" /></div>
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event10_2024_2.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Fitness 2" /></div>
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event10_2024_3.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Fitness 3" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event10_2024_1.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Fitness 1" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event10_2024_2.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Fitness 2" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event10_2024_3.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Fitness 3" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -754,14 +754,14 @@
                                                 <p class="small mb-1"><strong>Student coordinators:</strong> Event Manager: Kartik Joshi; Social Media Team: Pritesh Amrutkar, Rajvardhan Kadam, Kaushal Mohite, Shravani Wakchaure, Shravani Mahajan, Siddhi Tiwari; Technical Team: Abhinav Ujjainkar, Ankush Khandare, Abhay Narwade, Prathamesh Bari, Kaushik Ashtekar</p>
                                                 <p class="small mb-2"><strong>About Event:</strong> In association with IIF Chapter Pune, Guest Speaker Mr. D. D. Limaye (B.E. COEP, M.Tech IIT BOMBAY) explained heat treatments on steel and Al-Cu Alloy, felicitated by Dean SDW Dr. P. R. Kale.</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event11_2024_1.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Tech Talk 1" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event11_2024_.jpeg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Tech Talk 2" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event11_2024_1.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Tech Talk 1" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event11_2024_.jpeg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Tech Talk 2" /></div>
                                                 </div>
                                             </div>
                                         </div>
                                         <!-- 12 & 13 -->
                                         <div class="row g-3 mb-3">
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center">
                                                         <strong class="text-primary">12. FUN FAIR</strong>
@@ -777,7 +777,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center">
                                                         <strong class="text-primary">13. ESPORTS</strong>
@@ -808,9 +808,9 @@
                                                 <p class="small mb-1"><strong>Student coordinators:</strong> Event Managers: Shrutika Kale, Shreyash Mogaveera, Prajakta Wagh &amp; Pratik Rohokale; Marketing Lead: Tanaya Sutar and Team; Social Media Lead: Pritesh Amrutkar and Team; Technical Team: Abhishek Salunkhe, Yash Salve, Devraj Patil &amp; Team</p>
                                                 <p class="small mb-2"><strong>About Event:</strong> Invited Mr. Vinayak Mahamuni (IAS officer posted in Nandurbar district) to answer questions on UPSC preparation and career challenges, organised in association with ISHRAE PCCOE Student Chapter.</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event14_2024_1.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Adhyay 1" /></div>
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event14_2024_2.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Adhyay 2" /></div>
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event14_2024_3.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Adhyay 3" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event14_2024_1.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Adhyay 1" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event14_2024_2.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Adhyay 2" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event14_2024_3.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Adhyay 3" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -827,8 +827,8 @@
                                                 <p class="small mb-1"><strong>Student coordinators and their role:</strong> Shravani Mahajan, Aditi Mane, Tanmay Shaha and Shravani Sakhare</p>
                                                 <p class="small mb-2"><strong>About Event:</strong> Held at LRDC Hall, PCCOE, Akurdi for 45 participants under TECHNOPHILIA. Instructors Shubham and Kushal led hands-on training with 3D printers, design software, live printing demonstrations, and Q&amp;A.</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event15_2024_1.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="3D 1" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event15_2024_2.png" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="3D 2" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event15_2024_1.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="3D 1" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event15_2024_2.png" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="3D 2" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -845,9 +845,9 @@
                                                 <p class="small mb-1"><strong>Student coordinators and their role:</strong> Shriram Nimbalkar, Parth Lekule, Kartik Joshi, Prasad Gadekar, Samiksha</p>
                                                 <p class="small mb-2"><strong>About Event:</strong> Hosted under Technophilia 2024 with 3 rounds (technical question paper, 2-hour CAD modeling, and 24-hour model manufacturing within fixed budget constraints). 13 teams enrolled, 11 attended (4 members per team).</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event16_2024_1.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Krafty 1" /></div>
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event16_2024_2.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Krafty 2" /></div>
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event16_2024_.jpeg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Krafty 3" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event16_2024_1.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Krafty 1" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event16_2024_2.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Krafty 2" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event16_2024_.jpeg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Krafty 3" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -866,8 +866,8 @@
                                                 <p class="small mb-1"><strong>Runner Up:</strong> Team Civil (Himanshu Marathe, Om pawar, Prajwal Surwase, Harshal Raut, Manas Tendulkar, Prathamesh Zore)</p>
                                                 <p class="small mb-2"><strong>Man of the Match:</strong> Tanish Patil</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event17_2024_1.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Box Cricket 1" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event17_2024_2.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Box Cricket 2" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event17_2024_1.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Box Cricket 1" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event17_2024_2.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Box Cricket 2" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -902,8 +902,8 @@
                                                 <p class="small mb-1"><strong>Student coordinators and their role:</strong> Event Manager: Omkar Raut; Technical support: Karan Burgute, Avdhoot Pandit; Others: Akin Chavan, Om Badgujar, Abhishek Walunj, Aniket Chavan, Karan Burgute</p>
                                                 <p class="small mb-2"><strong>About Event:</strong> MESA PCCOE in collaboration with T&amp;P cell (PCCOE) organized a session on "Opportunities of Core Job profiles in Capgemini Engineering" for Mechanical students for the 2023, 2024 &amp; 2025 batches under Model-Based Systems Engineering Domain. Mr. Girish Bora sir, Director at Capgemini Engineering along with Pierre-André VANDELLE sir, Systems Engineering &amp; MBSE Leader from Capgemini Engineering, France delivered the session under the guidance of Dr. Vivekanandan N, Atul Kashid Sir and Ishan Sathone Sir.</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event1.1.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="MBSE 1" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event1.2.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="MBSE 2" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event1.1.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="MBSE 1" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event1.2.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="MBSE 2" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -923,8 +923,8 @@
                                                 <p class="small mb-1"><strong>Student coordinators and their role:</strong> Event Manager: Prathamesh Palhade, Jyoti Biradar; Technical support: Avdhoot Kulkarni, Karan Burgute; Event Coordinators: Akin Chavan, Sakshi Kokane, Ashlesha Meshram, Anahita Puthanpura, Jyoti Biradar, Shreyash Mogaveera, Nilesh Patil, Aniket Chavan, Mihir Bhansali</p>
                                                 <p class="small mb-2"><strong>About Event:</strong> MESA celebrated Teachers day as a token of Gratitude towards all the Teaching, Non-Teaching staff. Various games were also arranged like Antakshari, Guessing Game, Tail to Donkey. A Speech was delivered by our honorable Dr. Padmakar Deshmukh sir and Dr. Vivekanandan sir.</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event2.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Teachers Day 1" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/2.2.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Teachers Day 2" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/event2.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Teachers Day 1" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/2.2.jpg" class="img-fluid rounded w-100" style="height: 200px; object-fit: cover;" alt="Teachers Day 2" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -956,7 +956,7 @@
                                         </div>
                                         <!-- Yoga & Chakravyuh -->
                                         <div class="row g-3 mb-3">
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center">
                                                         <strong class="text-primary">Yoga Session</strong>
@@ -976,7 +976,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center">
                                                         <strong class="text-primary">CHAKRAVYUH (Sports Fest)</strong>
@@ -1019,7 +1019,7 @@
                                             </div>
                                         </div>
                                         <div class="row g-3 mb-3">
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center">
                                                         <strong class="text-primary">Guest lecture with SKODA company Delegates</strong>
@@ -1039,7 +1039,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center">
                                                         <strong class="text-primary">Mindcrafts the Battle of Brains</strong>
@@ -1076,8 +1076,8 @@
                                                     <div class="col-md-4 col-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Carniva-Cinema-event-01.jpg" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="Carnival 1" /></div>
                                                     <div class="col-md-4 col-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Carniva-Cinema-event-02.jpg" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="Carnival 2" /></div>
                                                     <div class="col-md-4 col-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Carniva-Cinema-event-03.PNG" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="Carnival 3" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Carniva-Cinema-event-04.PNG" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="Carnival 4" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Carniva-Cinema-event-05.PNG" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="Carnival 5" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Carniva-Cinema-event-04.PNG" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="Carnival 4" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Carniva-Cinema-event-05.PNG" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="Carnival 5" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -1117,8 +1117,8 @@
                                                     <div class="col-md-4 col-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Adhyay-activity-01.jpg" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="Adhyay 1" /></div>
                                                     <div class="col-md-4 col-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Adhyay-activity-02.jpg" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="Adhyay 2" /></div>
                                                     <div class="col-md-4 col-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Adhyay-activity-03.jpg" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="Adhyay 3" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Adhyay-activity-04.jpg" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="Adhyay 4" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Adhyay-activity-05.jpg" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="Adhyay 5" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Adhyay-activity-04.jpg" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="Adhyay 4" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Adhyay-activity-05.jpg" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="Adhyay 5" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -1134,9 +1134,9 @@
                                                 <p class="small mb-1"><strong>Event Coordinator:</strong> Prof. Nikhil Suravade</p>
                                                 <p class="small mb-2"><strong>Faculty Incharge:</strong> Mrs. Varsha Gaikhe</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/guest-lecture-alumini-session-02.jpg" class="img-fluid rounded w-100" style="height: 160px; object-fit: cover;" alt="Alumni 1" /></div>
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/guest-lecture-alumini-session-03.jpg" class="img-fluid rounded w-100" style="height: 160px; object-fit: cover;" alt="Alumni 2" /></div>
-                                                    <div class="col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/guest-lecture-alumini-session-01.jpg" class="img-fluid rounded w-100" style="height: 160px; object-fit: cover;" alt="Alumni 3" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/guest-lecture-alumini-session-02.jpg" class="img-fluid rounded w-100" style="height: 160px; object-fit: cover;" alt="Alumni 1" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/guest-lecture-alumini-session-03.jpg" class="img-fluid rounded w-100" style="height: 160px; object-fit: cover;" alt="Alumni 2" /></div>
+                                                    <div class="col-12 col-md-4"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/guest-lecture-alumini-session-01.jpg" class="img-fluid rounded w-100" style="height: 160px; object-fit: cover;" alt="Alumni 3" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -1176,8 +1176,8 @@
                                                     <div class="col-md-4 col-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/BE-Farewell-activity-01.jpg" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="BE 1" /></div>
                                                     <div class="col-md-4 col-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/BE-Farewell-activity-02.jpg" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="BE 2" /></div>
                                                     <div class="col-md-4 col-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/BE-Farewell-activity-03.PNG" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="BE 3" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/BE-Farewell-activity-04.PNG" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="BE 4" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/BE-Farewell-activity-05.PNG" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="BE 5" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/BE-Farewell-activity-04.PNG" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="BE 4" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/BE-Farewell-activity-05.PNG" class="img-fluid rounded w-100" style="height: 140px; object-fit: cover;" alt="BE 5" /></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -1197,7 +1197,7 @@
                                     aria-labelledby="heading2021-22" data-bs-parent="#mesaEventsAccordion">
                                     <div class="accordion-body bg-light">
                                         <div class="row g-3">
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center"><strong class="text-primary">MBSE Webinar</strong><span class="badge bg-info text-dark">110 Students</span></div>
                                                     <div class="card-body">
@@ -1208,7 +1208,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center"><strong class="text-primary">Inauguration of Model Based System Engineering Lab (MBSE)</strong><span class="badge bg-light text-dark border">25th April 2022</span></div>
                                                     <div class="card-body">
@@ -1217,7 +1217,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center"><strong class="text-primary">Guest Lecture on EV's and Hybrid vehicle by ARAI</strong><span class="badge bg-info text-dark">130 Students</span></div>
                                                     <div class="card-body">
@@ -1230,7 +1230,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center"><strong class="text-primary">MESA Cricket league</strong><span class="badge bg-info text-dark">110 Students (11 Teams)</span></div>
                                                     <div class="card-body">
@@ -1253,8 +1253,8 @@
                                                         <p class="small mb-1"><strong>Winner 1:</strong> (per contest)</p>
                                                         <p class="small mb-2"><strong>About:</strong> To recognize the grandeur of The Great Chhatrapati Shivaji Maharaj, MESA organized Drawing Competition, Essay Writing Competition, Digital Poster Making, and Poem Writing Competition.</p>
                                                         <div class="row g-2">
-                                                            <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/event%20images/5.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Shivaji Jayanti 1" /></div>
-                                                            <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/event%20images/5.2.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Shivaji Jayanti 2" /></div>
+                                                            <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/event%20images/5.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Shivaji Jayanti 1" /></div>
+                                                            <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/event%20images/5.2.jpg" class="img-fluid rounded w-100" style="height: 180px; object-fit: cover;" alt="Shivaji Jayanti 2" /></div>
                                                         </div>
                                                     </div>
                                                 </div>
@@ -1276,7 +1276,7 @@
                                     aria-labelledby="heading2020-21" data-bs-parent="#mesaEventsAccordion">
                                     <div class="accordion-body bg-light">
                                         <div class="row g-3">
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center"><strong class="text-primary">5 Days CREO Workshop</strong><span class="badge bg-info text-dark">120 Students</span></div>
                                                     <div class="card-body">
@@ -1288,7 +1288,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center"><strong class="text-primary">Pravaig Dynamics webinar</strong><span class="badge bg-info text-dark">55 Students</span></div>
                                                     <div class="card-body">
@@ -1300,7 +1300,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-4">
+                                            <div class="col-12 col-md-4">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center"><strong class="text-primary">Road safety webinar</strong><span class="badge bg-info text-dark">177 Students</span></div>
                                                     <div class="card-body">
@@ -1312,7 +1312,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-4">
+                                            <div class="col-12 col-md-4">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center"><strong class="text-primary">Tech Tuesday</strong><span class="badge bg-info text-dark">498 Students</span></div>
                                                     <div class="card-body">
@@ -1323,7 +1323,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-4">
+                                            <div class="col-12 col-md-4">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center"><strong class="text-primary">Startup Saturday</strong><span class="badge bg-info text-dark">498 Students</span></div>
                                                     <div class="card-body">
@@ -1363,7 +1363,7 @@
                                             </div>
                                         </div>
                                         <div class="row g-3 mb-3">
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center"><strong class="text-primary">Dance Workshop</strong><span class="badge bg-light text-dark border">07–10/08/2019 (4:10–6:00pm)</span></div>
                                                     <div class="card-body">
@@ -1375,7 +1375,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-6">
+                                            <div class="col-12 col-md-6">
                                                 <div class="card border-0 shadow-sm h-100">
                                                     <div class="card-header bg-white d-flex justify-content-between align-items-center"><strong class="text-primary">5 Days STTP on Geometric Dimensioning and Tolerance (GDnT)</strong><span class="badge bg-light text-dark border">24 Aug–1 Sept 2019 (9am–4pm)</span></div>
                                                     <div class="card-body">
@@ -1521,8 +1521,8 @@
                                                 <p class="small mb-1"><strong>Event Time:</strong> 09:00 am-05:00 pm</p>
                                                 <p class="small mb-2"><strong>No. of Participants:</strong> 50 (registered)</p>
                                                 <div class="row g-2">
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Cloud%20Literacy%20Day-1.jpg" class="img-fluid rounded w-100" style="height: 160px; object-fit: cover;" alt="Cloud 1" /></div>
-                                                    <div class="col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Cloud%20Literacy%20Day-2.jpg" class="img-fluid rounded w-100" style="height: 160px; object-fit: cover;" alt="Cloud 2" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Cloud%20Literacy%20Day-1.jpg" class="img-fluid rounded w-100" style="height: 160px; object-fit: cover;" alt="Cloud 1" /></div>
+                                                    <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/clubs/img/mesa/Cloud%20Literacy%20Day-2.jpg" class="img-fluid rounded w-100" style="height: 160px; object-fit: cover;" alt="Cloud 2" /></div>
                                                 </div>
                                             </div>
                                         </div>

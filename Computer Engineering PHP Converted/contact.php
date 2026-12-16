@@ -43,7 +43,7 @@
   <!-- Core Design System Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -80,7 +80,7 @@
     <div class="row g-4">
 
       <!-- Left Sidebar: PCCOE Virtual Tour Video (col-lg-3 col-md-4) -->
-      <aside class="col-lg-3 col-md-4" aria-label="Campus Tour Sidebar">
+      <aside class="col-12 col-lg-3 col-md-4" aria-label="Campus Tour Sidebar">
         <div>
 
           <!-- PCCOE Virtual Tour Video Card -->
@@ -90,7 +90,7 @@
       </aside>
 
       <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-      <div class="col-lg-9 col-md-8">
+      <div class="col-12 col-lg-9 col-md-8">
 
         <div class="card shadow-sm border-0 mb-4 overflow-hidden">
           <div class="card-header bg-info text-white py-3 px-4">
@@ -108,14 +108,14 @@
 
             <div class="row g-4 align-items-stretch">
               <!-- Contact Form Column -->
-              <div class="col-lg-8 col-md-7">
+              <div class="col-12 col-lg-8 col-md-7">
                 <form id="contact-form" method="POST" novalidate>
                   <div class="row g-3">
-                    <div class="col-md-6">
+                    <div class="col-12 col-md-6">
                       <label for="name" class="form-label contact-form-label">Your name</label>
                       <input type="text" id="name" name="name" class="form-control" placeholder="Enter your name" required>
                     </div>
-                    <div class="col-md-6">
+                    <div class="col-12 col-md-6">
                       <label for="email" class="form-label contact-form-label">Your email</label>
                       <input type="email" id="email" name="email" class="form-control" placeholder="Enter your email" required>
                     </div>
@@ -140,7 +140,7 @@
               </div>
 
               <!-- Direct Contact Details Column -->
-              <div class="col-lg-4 col-md-5">
+              <div class="col-12 col-lg-4 col-md-5">
                 <div class="contact-info-box text-center d-flex flex-column justify-content-center">
                   <ul class="list-unstyled mb-0">
                     <li class="contact-info-item">

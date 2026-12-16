@@ -24,7 +24,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
 
     <!-- Shared Department Stylesheet -->
-    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd" />
 </head>
 
 <body class="bg-light">
@@ -51,7 +51,7 @@
         <div class="container">
             <div class="row g-4">
                 <!-- Sticky Left Sidebar -->
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
                             <div class="card-header bg-primary text-white fw-bold py-3">
@@ -72,7 +72,7 @@
                 </aside>
 
                 <!-- Right Content Area -->
-                <div class="col-lg-9 col-md-8">
+                <div class="col-12 col-lg-9 col-md-8">
                     <!-- About Us -->
                     <div class="content-card mb-4">
                         <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 border-bottom pb-3 mb-4">
@@ -99,12 +99,12 @@
                         </div>
 
                         <div class="row g-4 align-items-center mb-4">
-                            <div class="col-md-3 text-center">
+                            <div class="col-12 col-md-3 text-center">
                                 <img src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_img0.jpg"
                                     class="img-fluid rounded-3 shadow-sm border p-2 bg-white" style="max-height: 170px;"
                                     alt="Team Ambush Logo" />
                             </div>
-                            <div class="col-md-9">
+                            <div class="col-12 col-md-9">
                                 <p class="mb-0">
                                     Team Ambush is a group of undergraduate students from diverse streams studying at Pimpri Chinchwad College of Engineering, Pune, striving to bring change in the agriculture domain. We aim to conceptualize, design, fabricate &amp; test a “Automated Multi - Vegetable Transplanter”. We are team with an ideology and goal to <strong>“Innovate &amp; Mechanize the field of Agriculture in India”</strong>.
                                 </p>
@@ -112,7 +112,7 @@
                         </div>
 
                         <div class="row g-4 align-items-start mb-4">
-                            <div class="col-lg-8 col-md-7">
+                            <div class="col-12 col-lg-8 col-md-7">
                                 <p>
                                     We participate and compete in a National Level Competition SAE TIFAN (“Technology Innovation Forum for Agricultural Nurturing”) organized by SAE INDIA under SAE INDIA Off - Highway Board; and is one of the most popular agri - tech events in the country where student teams from all over the nation participate every year to display their prototypes, projects and ideas on a particular theme at Mahatma Phule Krishi Vidyapeeth, Ahmednagar.
                                 </p>
@@ -120,7 +120,7 @@
                                     The team was founded in 2017 and has successfully designed &amp; manufactured several Self - Propelled Onion Harvesters and Automated multi vegetable Transplanter by putting the theoretical knowledge into test practically in order to achieve Breakthrough Innovations. The constant determination to serve the feeders of the world by analyzing learnings from the past to best ourselves is what keeps us motivated.
                                 </p>
                             </div>
-                            <div class="col-lg-4 col-md-5">
+                            <div class="col-12 col-lg-4 col-md-5">
                                 <div class="faculty-card profile-card" style="min-height: 330px;">
                                     <div class="profile-photo-wrap" style="width: 175px; height: 175px;">
                                         <img src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_img1.jpg"
@@ -133,13 +133,13 @@
                         </div>
 
                         <div class="row g-3">
-                            <div class="col-md-6">
+                            <div class="col-12 col-md-6">
                                 <div class="border rounded-3 p-3 h-100 bg-light">
                                     <h6 class="fw-bold text-primary mb-2"><i class="fas fa-bullseye me-2"></i>Team Goal</h6>
                                     <p class="small mb-0">To make timely technological advancements in the existing farming techniques and encourage the farmers to adopt the same in order to increase the overall productivity and quality with less inputs. Thus, bridging the gap between conventional farming methodologies and mechanized solutions.</p>
                                 </div>
                             </div>
-                            <div class="col-md-6">
+                            <div class="col-12 col-md-6">
                                 <div class="border rounded-3 p-3 h-100 bg-light">
                                     <h6 class="fw-bold text-primary mb-2"><i class="fas fa-crosshairs me-2"></i>Team Objective</h6>
                                     <p class="small mb-0">To acquire the desired skill set and technical soundness while contributing to a larger cause and thus developing as a nation.</p>
@@ -167,7 +167,7 @@
                                 <div id="collapseAmb2024" class="accordion-collapse collapse show" aria-labelledby="headingAmb2024">
                                     <div class="accordion-body bg-white p-4">
                                         <div class="row g-4 align-items-start mb-3">
-                                            <div class="col-lg-8">
+                                            <div class="col-12 col-lg-8">
                                                 <p class="fw-bold mb-1">Introduction:</p>
                                                 <p class="small">Team Ambush is a multidisciplinary group of undergraduate students from Pimpri Chinchwad College of Engineering, Pune, united by the vision of revolutionizing agriculture through technological innovation. The team focuses on designing, conceptualizing, fabricating, and testing an Automatic Tractor-Driven Multi-Vegetable Transplanter that enhances productivity and precision in the farming process.</p>
 
@@ -198,22 +198,22 @@
                                                 </ul>
                                                 <p class="small mb-0">These collaborations enabled valuable learning in design validation, CAE analysis, project management, and manufacturing feasibility.</p>
                                             </div>
-                                            <div class="col-lg-4">
+                                            <div class="col-12 col-lg-4">
                                                 <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-01.jpg" alt="SAE TIFAN 2024-25"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                         </div>
 
                                         <h6 class="fw-bold text-primary mb-3">GLIMPSES: 2024-25</h6>
                                         <div class="row g-3">
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-02.JPG" alt="Glimpse 2024-25 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-03.JPG" alt="Glimpse 2024-25 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-04.jpg" alt="Glimpse 2024-25 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-05.jpg" alt="Glimpse 2024-25 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-06.jpg" alt="Glimpse 2024-25 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-07.jpg" alt="Glimpse 2024-25 7"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-08.jpg" alt="Glimpse 2024-25 8"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-09.jpg" alt="Glimpse 2024-25 9"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-10.jpeg" alt="Glimpse 2024-25 10"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-02.JPG" alt="Glimpse 2024-25 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-03.JPG" alt="Glimpse 2024-25 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-04.jpg" alt="Glimpse 2024-25 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-05.jpg" alt="Glimpse 2024-25 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-06.jpg" alt="Glimpse 2024-25 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-07.jpg" alt="Glimpse 2024-25 7"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-08.jpg" alt="Glimpse 2024-25 8"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-09.jpg" alt="Glimpse 2024-25 9"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2024-25-10.jpeg" alt="Glimpse 2024-25 10"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -231,7 +231,7 @@
                                 <div id="collapseAmb2023" class="accordion-collapse collapse show" aria-labelledby="headingAmb2023">
                                     <div class="accordion-body bg-white p-4">
                                         <div class="row g-4 align-items-center mb-3">
-                                            <div class="col-lg-8">
+                                            <div class="col-12 col-lg-8">
                                                 <p class="small">The team participated in the Sixth season of SAE TIFAN successfully which was held in Phygital (Physical + Digital) Mode in which the Qualifying Round was conducted physically at Sinhgad College of Engineering &amp; Static Evaluation Round were conducted virtually via Microsoft Teams platform. Dynamic Evaluation Round was held at the MPKV Rahuri. Highlights of SAE TIFAN 2023 – 2024 are:</p>
                                                 <ul class="small mb-0">
                                                     <li>Appeared for SAE TIFAN Qualifying Physical Round at Sinhgad College of Engineering on December 26, 2023.</li>
@@ -241,17 +241,17 @@
                                                     <li>Awarded with the Best Sales &amp; Marketing (Runner - Up) at SAE TIFAN 2023 - 2024</li>
                                                 </ul>
                                             </div>
-                                            <div class="col-lg-4">
+                                            <div class="col-12 col-lg-4">
                                                 <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2023-24-01.jpg" alt="SAE TIFAN 2023-24"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                         </div>
                                         <h6 class="fw-bold text-primary mb-3">GLIMPSES: 2023-24</h6>
                                         <div class="row g-3">
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2023-24-03.jpg" alt="Glimpse 2023-24 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2023-24-04.jpg" alt="Glimpse 2023-24 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2023-24-05.jpg" alt="Glimpse 2023-24 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2023-24-06.jpg" alt="Glimpse 2023-24 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2023-24-02.jpg" alt="Glimpse 2023-24 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2023-24-03.jpg" alt="Glimpse 2023-24 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2023-24-04.jpg" alt="Glimpse 2023-24 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2023-24-05.jpg" alt="Glimpse 2023-24 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2023-24-06.jpg" alt="Glimpse 2023-24 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/glimpses-2023-24-02.jpg" alt="Glimpse 2023-24 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -277,9 +277,9 @@
                                         </ul>
                                         <h6 class="fw-bold text-primary mb-3">GLIMPSES: 2022-23</h6>
                                         <div class="row g-3">
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/sae-tifan-2022-23-01.jpg" alt="SAE TIFAN 2022-23 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/sae-tifan-2022-23-02.jpg" alt="SAE TIFAN 2022-23 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/sae-tifan-2022-23-03.jpg" alt="SAE TIFAN 2022-23 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/sae-tifan-2022-23-01.jpg" alt="SAE TIFAN 2022-23 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/sae-tifan-2022-23-02.jpg" alt="SAE TIFAN 2022-23 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/sae-tifan-2022-23-03.jpg" alt="SAE TIFAN 2022-23 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -297,7 +297,7 @@
                                 <div id="collapseAmb2021" class="accordion-collapse collapse show" aria-labelledby="headingAmb2021">
                                     <div class="accordion-body bg-white p-4">
                                         <div class="row g-4 align-items-center mb-3">
-                                            <div class="col-lg-8">
+                                            <div class="col-12 col-lg-8">
                                                 <p class="small">The team participated in the fourth season of SAE TIFAN successfully which was held in Phygital (Physical + Digital) Mode in which the Qualifying Round &amp; Static Evaluation Round were conducted virtually via Microsoft Teams Platform while the Dynamic Evaluation Round was held at the PCCoE Campus and the Field at Punawale, Ravet. Team Ambush stood amongst the Top 05 Teams across India in the Overall Rankings of the event. Highlights of SAE TIFAN 2021 - 2022 are:</p>
                                                 <ul class="small mb-0">
                                                     <li>Appeared for SAE TIFAN Qualifying Virtual Round virtually via Microsoft Teams platform on October 30, 2021</li>
@@ -309,21 +309,21 @@
                                                     <li>The team was led by Vedant Arote for the season 2021 - 2022</li>
                                                 </ul>
                                             </div>
-                                            <div class="col-lg-4">
+                                            <div class="col-12 col-lg-4">
                                                 <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn1.png" alt="SAE TIFAN 2021-22"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                         </div>
                                         <div class="row g-3">
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn2.png" alt="SAE TIFAN 2021-22 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn4.png" alt="SAE TIFAN 2021-22 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn6.png" alt="SAE TIFAN 2021-22 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn9.png" alt="SAE TIFAN 2021-22 9"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn10.png" alt="SAE TIFAN 2021-22 10"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn11.png" alt="SAE TIFAN 2021-22 11"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn3.png" alt="SAE TIFAN 2021-22 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn5.png" alt="SAE TIFAN 2021-22 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn7.png" alt="SAE TIFAN 2021-22 7"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn8.png" alt="SAE TIFAN 2021-22 8"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn2.png" alt="SAE TIFAN 2021-22 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn4.png" alt="SAE TIFAN 2021-22 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn6.png" alt="SAE TIFAN 2021-22 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn9.png" alt="SAE TIFAN 2021-22 9"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn10.png" alt="SAE TIFAN 2021-22 10"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn11.png" alt="SAE TIFAN 2021-22 11"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn3.png" alt="SAE TIFAN 2021-22 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn5.png" alt="SAE TIFAN 2021-22 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn7.png" alt="SAE TIFAN 2021-22 7"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn8.png" alt="SAE TIFAN 2021-22 8"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -349,11 +349,11 @@
                                             <li>The team was led by Shantanu Jagtap for the season 2019 - 2021</li>
                                         </ul>
                                         <div class="row g-3 mb-4">
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_img2.jpg" alt="SAE TIFAN 2019-21 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_img3.jpg" alt="SAE TIFAN 2019-21 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_img4.jpg" alt="SAE TIFAN 2019-21 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn12.png" alt="SAE TIFAN 2019-21 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn27.png" alt="SAE TIFAN 2019-21 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_img2.jpg" alt="SAE TIFAN 2019-21 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_img3.jpg" alt="SAE TIFAN 2019-21 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_img4.jpg" alt="SAE TIFAN 2019-21 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn12.png" alt="SAE TIFAN 2019-21 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn27.png" alt="SAE TIFAN 2019-21 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                         <h6 class="fw-bold text-primary mb-2">Event Statistics:</h6>
                                         <div class="table-responsive" style="max-width: 520px;">
@@ -382,7 +382,7 @@
                                 <div id="collapseKisan2020" class="accordion-collapse collapse show" aria-labelledby="headingKisan2020">
                                     <div class="accordion-body bg-white p-4">
                                         <div class="row g-4 align-items-center">
-                                            <div class="col-lg-7">
+                                            <div class="col-12 col-lg-7">
                                                 <p class="small">The team got a wonderful opportunity to exhibit the prototype i.e., Krushirath 3.0 in Asia’s Largest Agriculture Exhibition that was held digitally via KISAN Application due to pandemic situation between December 16, 2020 - December 20, 2022</p>
                                                 <p class="fw-bold small mb-1">Achievements:</p>
                                                 <ul class="small mb-0">
@@ -390,7 +390,7 @@
                                                     <li>Footfall of around 15000+ farmers to the team’s pavilion.</li>
                                                 </ul>
                                             </div>
-                                            <div class="col-lg-5">
+                                            <div class="col-12 col-lg-5">
                                                 <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn13.png" alt="KISAN EXHIBITION 2020"  style="max-height: 250px; object-fit: contain;"/></div>
                                             </div>
                                         </div>
@@ -417,10 +417,10 @@
                                             <li>The team was led by Akarsh Bharadwaj for the season 2018 - 2019</li>
                                         </ul>
                                         <div class="row g-3 mb-4">
-                                            <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn14.png" alt="SAE TIFAN 2018-19 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn15.png" alt="SAE TIFAN 2018-19 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn16.png" alt="SAE TIFAN 2018-19 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn17.png" alt="SAE TIFAN 2018-19 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn14.png" alt="SAE TIFAN 2018-19 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn15.png" alt="SAE TIFAN 2018-19 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn16.png" alt="SAE TIFAN 2018-19 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn17.png" alt="SAE TIFAN 2018-19 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                         <h6 class="fw-bold text-primary mb-2">Event Statistics:</h6>
                                         <div class="table-responsive" style="max-width: 520px;">
@@ -458,10 +458,10 @@
                                             <li>Team received Krushi Mauli Award 2019 for the Best Innovation in the field of Agriculture and was also granted a stall for displaying the prototype free of cost</li>
                                         </ul>
                                         <div class="row g-3">
-                                            <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn18.png" alt="Krushi Mahotsav 2019 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn19.png" alt="Krushi Mahotsav 2019 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn20.png" alt="Krushi Mahotsav 2019 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn21.png" alt="Krushi Mahotsav 2019 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn18.png" alt="Krushi Mahotsav 2019 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn19.png" alt="Krushi Mahotsav 2019 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn20.png" alt="Krushi Mahotsav 2019 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn21.png" alt="Krushi Mahotsav 2019 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -485,8 +485,8 @@
                                             <li>Leading companies such as John Deere, Force Motors, Shaktiman, KISAN CRAFT, etc. also visited stall to give technical guidance and some of them also assured financial support</li>
                                         </ul>
                                         <div class="row g-3">
-                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn22.png" alt="KISAN EXHIBITION 2018 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn23.png" alt="KISAN EXHIBITION 2018 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn22.png" alt="KISAN EXHIBITION 2018 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn23.png" alt="KISAN EXHIBITION 2018 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                     </div>
                                 </div>
@@ -512,9 +512,9 @@
                                             <li>The team was led by Kshitij Tikale for the season 2017 - 2018</li>
                                         </ul>
                                         <div class="row g-3 mb-4">
-                                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn24.png" alt="SAE TIFAN 2017-18 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn25.png" alt="SAE TIFAN 2017-18 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                            <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn26.png" alt="SAE TIFAN 2017-18 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn24.png" alt="SAE TIFAN 2017-18 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn25.png" alt="SAE TIFAN 2017-18 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                            <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/teamambush/ta_imgn26.png" alt="SAE TIFAN 2017-18 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                         </div>
                                         <h6 class="fw-bold text-primary mb-2">Event Statistics:</h6>
                                         <div class="table-responsive" style="max-width: 520px;">

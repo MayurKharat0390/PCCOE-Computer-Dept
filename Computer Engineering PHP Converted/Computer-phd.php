@@ -28,7 +28,7 @@
 <!-- Core Design System Stylesheet -->
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link href="../assets/css/style.css" rel="stylesheet"/>
+  <link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 </link></head>
 <body>
 <!-- ==========================================================================
@@ -63,7 +63,7 @@
   <main class="container py-4" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: Computer Engineering Ph.D. Navigation (col-lg-3 col-md-4) -->
-<aside aria-label="Computer Engineering Ph.D. Navigation" class="col-lg-3 col-md-4">
+<aside aria-label="Computer Engineering Ph.D. Navigation" class="col-12 col-lg-3 col-md-4">
 <div>
 <!-- Ph.D. Navigation Card -->
 <div class="card shadow-sm border-0 mb-4 overflow-hidden">
@@ -105,7 +105,7 @@
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8 phd-research-page">
+<div class="col-12 col-lg-9 col-md-8 phd-research-page">
 <div class="card">
 <h6 class="card-header text-light bg-info site-section-heading">
 <b>
@@ -120,7 +120,7 @@
 </ul>
 <hr/>
 <div class="row">
-<div class="col-md-4 mb-3">
+<div class="col-12 col-md-4 mb-3">
 <div class="card phd-supervisor-card" style="">
 <center><img alt="Dr. S. D. Thepade" class="phd-supervisor-photo" src="https://computer.pccoepune.com/assets/images/faculty2/sudeeep-web_orig.jpg"/>
 </center>
@@ -150,7 +150,7 @@
 </div>
 </div>
 </div>
-<div class="col-md-4 mb-3">
+<div class="col-12 col-md-4 mb-3">
 <div class="card phd-supervisor-card" style="">
 <center><img alt="Dr. S. V. Shinde" class="phd-supervisor-photo" src="https://computer.pccoepune.com/assets/images/faculty/dr-swati-shinde.jpeg"/>
 </center>
@@ -180,7 +180,7 @@
 </div>
 </div>
 </div>
-<div class="col-md-4 mb-3">
+<div class="col-12 col-md-4 mb-3">
 <div class="card phd-supervisor-card" style="">
 <center><img alt="Dr. K. Rajeswari" class="phd-supervisor-photo" src="https://computer.pccoepune.com/assets/images/faculty/Prof. Dr. K. Rajeswari.webp"/> </center>
 <div class="card-body">
@@ -212,7 +212,7 @@
 </div>
 <br/>
 <div class="row">
-<div class="col-md-4 mb-3">
+<div class="col-12 col-md-4 mb-3">
 <div class="card phd-supervisor-card" style="">
 <center><img alt="Dr. A. D. Thakare" class="phd-supervisor-photo" src="https://computer.pccoepune.com/assets/images/faculty2/Anu1.jpg"/> </center>
 <div class="card-body">
@@ -241,7 +241,7 @@
 </div>
 </div>
 </div>
-<div class="col-md-4 mb-3">
+<div class="col-12 col-md-4 mb-3">
 <div class="card phd-supervisor-card" style="">
 <center><img alt="Dr. Sonali D. Patil" class="phd-supervisor-photo" src="https://computer.pccoepune.com/assets/images/faculty/mrs-sonali-patil.JPG"/>
 </center>
@@ -270,7 +270,7 @@
 </div>
 </div>
 </div>
-<div class="col-md-4 mb-3">
+<div class="col-12 col-md-4 mb-3">
 <div class="card phd-supervisor-card" style="">
 <center><img alt="Dr. Jaya Dewan" class="phd-supervisor-photo" src="https://computer.pccoepune.com/assets/images/faculty2/Dr-Jaya-Dewan.jpg"/>
 </center>
@@ -310,7 +310,7 @@
 </h6>
 <br/>
 <div class="row">
-<div class="col-md-12 phd-outcomes-body">
+<div class="col-12 col-md-12 phd-outcomes-body">
 <p>
 <img align="right" alt="       Conclave at IIT Kanpur " class="img-responsive" src="https://computer.pccoepune.com/assets/images/first-conclave-at-iit-kanpur.png" style="margin:10px 0px 10px 20px; width:350px; height:250px"/>
 <b>DST Sponsored Research DST-BDTD Sanctioned Research Project : Rs. 35,70576
@@ -334,23 +334,23 @@
 <br/>
 <div class="row">
 <h5>Hardware:</h5>
-<div class="col-md-12">
+<div class="col-12 col-md-12">
 <center><img alt=" Ph.D. Research Centre Facilities Contd " class="img-responsive" src="https://computer.pccoepune.com/assets/images/phd-research-centre-facilities.png"/></center>
 </div>
 </div>
 <div class="row">
 <h5>Software:</h5>
-<div class="col-md-12">
+<div class="col-12 col-md-12">
 <center><img alt=" Ph.D. Research Centre Facilities Contd " class="img-responsive" height="450" src="https://computer.pccoepune.com/assets/images/phd-research-centre-facilities-software.png" width="1000"/></center>
 </div>
-<!--<div class="col-md-3">
+<!--<div class="col-12 col-md-3">
 							<ul>
 								<li style = "margin: 10px 0;">Quillbot</li>
 								<li style = "margin: 10px 0;">iThenticate</li>
 								<li style = "margin: 10px 0;">Grammarly</li>
 							</ul>
 						</div>
-						<div class="col-md-3">
+						<div class="col-12 col-md-3">
 						<ul>
 							<li style = "margin: 10px 0;">Weka Tool</li>
 							<li style = "margin: 10px 0;">Windows 10 Operating System(64bit)</li>
@@ -372,7 +372,7 @@
 </h6>
 <br/>
 <div class="row">
-<div class="col-md-12">
+<div class="col-12 col-md-12">
 <ul>
 <li style="margin: 10px 0;">Organized <b>Avishkar 2024-25</b> institute-level competition
 								for UG, PG, and Ph.D. on 24th September 2024.</li>

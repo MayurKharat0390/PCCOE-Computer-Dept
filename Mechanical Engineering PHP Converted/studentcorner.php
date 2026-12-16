@@ -35,7 +35,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -66,7 +66,7 @@
   <main class="page-content-wrapper py-5" id="main-content">
     <div class="container">
       <div class="row g-4">
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="sidebar-card">
               <div class="sidebar-header">
@@ -87,7 +87,7 @@
           </div>
         </aside>
 
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="card border-0 shadow-sm p-4">
             <div class="accordion" id="compStudentAccordion">
 
@@ -180,8 +180,8 @@
                   <div class="accordion-body text-center">
                     <h6 class="fw-bold mb-3">University Toppers</h6>
                     <div class="row g-3 mb-4">
-                      <div class="col-md-6"><img src="https://mechanical.pccoepune.com/pg/toppers/university-toppers-1.jfif" class="img-fluid rounded shadow-sm" alt="University Toppers 1"></div>
-                      <div class="col-md-6"><img src="https://mechanical.pccoepune.com/pg/toppers/university-toppers-2.jfif" class="img-fluid rounded shadow-sm" alt="University Toppers 2"></div>
+                      <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/pg/toppers/university-toppers-1.jfif" class="img-fluid rounded shadow-sm" alt="University Toppers 1"></div>
+                      <div class="col-12 col-md-6"><img src="https://mechanical.pccoepune.com/pg/toppers/university-toppers-2.jfif" class="img-fluid rounded shadow-sm" alt="University Toppers 2"></div>
                     </div>
                     <h6 class="fw-bold mb-3">2019-20 SEM-I TOPPERS</h6>
                     <img src="https://mechanical.pccoepune.com/pg/toppers/university-toppers-3.jpg" class="img-fluid rounded shadow-sm" alt="2019-20 Sem-I Toppers">

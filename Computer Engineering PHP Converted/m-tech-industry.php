@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css" rel="stylesheet"/>
+<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
 </head>
 <body>
@@ -59,7 +59,7 @@
 <main class="container py-4" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: M.Tech Computer Engineering Navigation (col-lg-3 col-md-4) -->
-<aside aria-label="M.Tech Computer Engineering Navigation" class="col-lg-3 col-md-4">
+<aside aria-label="M.Tech Computer Engineering Navigation" class="col-12 col-lg-3 col-md-4">
 <div>
 <!-- M.Tech Navigation Card -->
 <?php $sidebarSection = 'mtech'; require __DIR__ . '/partials/sidebar.php'; ?>
@@ -80,7 +80,7 @@
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8 mtech-industry-page">
+<div class="col-12 col-lg-9 col-md-8 mtech-industry-page">
 <!--h6 class="card-header text-light bg-info text-uppercase">
             <b>
             Industry Institute Interaction
@@ -167,7 +167,7 @@
 <div aria-labelledby="headingOne-industry-1" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseOne-industry-1">
 <div class="accordion-body">
 <div class="row">
-<div class="col-md-6">
+<div class="col-12 col-md-6">
 <!-- First Table -->
 <table cellpadding="0" cellspacing="0" class="table table-bordered para1 table-striped" style="">
 <tbody>
@@ -424,7 +424,7 @@
 </tbody>
 </table>
 </div>
-<div class="col-md-6">
+<div class="col-12 col-md-6">
 <!-- Second Table -->
 <table cellpadding="0" cellspacing="0" class="table table-bordered para1 table-striped" style="">
 <tbody>
@@ -852,7 +852,7 @@
 <div class="card">
 <div class="card-body">
 <div class="row">
-<div class="col-md-12">
+<div class="col-12 col-md-12">
 <ol class="para1">
 <li>Session on Idea/ Startup/ Business Plan (startup Idea to innovation) by Mr. Shailesh Hule, director of Scriptanalytica Technologies Private Limited on 23rd Aug 2023. </li>
 <li>Session on CYBERKAVACH by Mr Kamaljeet Singh on 18 October 2023 </li>
@@ -885,21 +885,21 @@
 <div class="container mt-4">
 <div class="row">
 <!-- First Image -->
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/Industry-session/dr-navin-kabra.png" title="Dr. Navin Kabra"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b> Dr. Navin Kabra </b><br/>
 												CTO Reliscore </h6>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/Industry-session/mr-kiran-sabnis.png"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b> Mr. Kiran Sabnis </b><br/>
 												Director 24 DOT</h6>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/Industry-session/mr-rahul-kulkarni.png"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b> Mr. Rahul Kulkarni </b> <br/>
@@ -908,21 +908,21 @@
 </div>
 </div>
 <div class="row">
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/Industry-session/dr-sukendu-das.png"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b>Dr. Sukendu Das  </b><br/>
 											Prof. IIT Madras </h6>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/Industry-session/dr-sachin-lodha.png"/>
 <div class="card-body text-center">
 <h6 class="card-title"><b>Dr. Sachin Lodha </b><br/>
 											TCS Research Head</h6>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/Industry-session/dr-prashant-nair.png"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b> Dr. Prashant Nair </b><br/>Prof, Amrita Vishwa Vidyapeetham </h6>

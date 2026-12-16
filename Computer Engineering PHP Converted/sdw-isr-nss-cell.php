@@ -18,7 +18,7 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css" rel="stylesheet"/>
+<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
   <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
@@ -55,21 +55,21 @@
 <main class="container py-4 sdw-page sdw-isr-page" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: Section Navigation & Campus Virtual Tour (col-lg-3 col-md-4) -->
-<aside aria-label="SDW navigation" class="col-lg-3 col-md-4">
+<aside aria-label="SDW navigation" class="col-12 col-lg-3 col-md-4">
 <div>
 <?php $sidebarSection = 'sdw'; require __DIR__ . '/partials/sidebar.php'; ?>
 <?php require __DIR__ . '/partials/video-card.php'; ?>
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8">
+<div class="col-12 col-lg-9 col-md-8">
 <section aria-labelledby="isr-coordinator-heading" class="content-card overflow-hidden mb-4">
 <h2 class="card-header text-light bg-info text-uppercase site-section-heading" id="isr-coordinator-heading">
        Coordinator's Desk
       </h2>
 <div class="card-body p-3 p-lg-4">
 <div class="row g-4 align-items-stretch profile-layout">
-<div class="col-md-4 text-center">
+<div class="col-12 col-md-4 text-center">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
 <img alt="Mr. Abhishek Raut" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/abhishek-raut.png"/>
@@ -82,7 +82,7 @@
           </p>
 </article>
 </div>
-<div class="col-md-8">
+<div class="col-12 col-md-8">
 <div class="profile-message">
 <p>
            The NSS cell aims to inculcate the idea of social welfare among students and to provide service to society without bias. It aims to develop among members a sense of social and civic responsibility. Responsibilities include working among people and engage in creative and constructive social action. NSS volunteers work to ensure that everyone who is needy gets help to enhance their standard of living. While working for society, volunteers learn how to perform in a team effectively, how to perform various social activities and how to lead a good life despite a scarcity of resources.

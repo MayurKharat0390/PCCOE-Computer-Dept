@@ -33,7 +33,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261216-responsive-fix">
 </head>
 
 <body>
@@ -135,7 +135,7 @@
         </h6>
         <div class="p-4">
           <div class="row g-4 align-items-center">
-            <div class="col-lg-5">
+            <div class="col-12 col-lg-5">
               <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
                 <iframe src="https://www.youtube.com/embed/02X4CteQhRY?si=Li1DLhq6LHtWlUjd"
                   title="YouTube video player"
@@ -143,7 +143,7 @@
                   referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
               </div>
             </div>
-            <div class="col-lg-7">
+            <div class="col-12 col-lg-7">
               <p class="lh-lg text-muted mb-0" style="text-align: justify;">
                 The National Education Policy (NEP) is a landmark initiative aimed at transforming the educational
                 landscape of India. One of the key focuses of the NEP is to promote higher education in regional
@@ -166,7 +166,7 @@
       <div class="row g-4">
 
         <!-- From HOD Desk -->
-        <div class="col-lg-6">
+        <div class="col-12 col-lg-6">
           <div class="content-card h-100 overflow-hidden">
             <h6 class="card-header bg-info text-white text-uppercase py-3 px-4 m-0 fw-bold">
               <i class="fa-solid fa-user-tie me-2"></i>From HOD Desk
@@ -192,7 +192,7 @@
         </div>
 
         <!-- News & Announcements -->
-        <div class="col-lg-6">
+        <div class="col-12 col-lg-6">
           <div class="content-card h-100 overflow-hidden">
             <h6 class="card-header bg-info text-white text-uppercase py-3 px-4 m-0 fw-bold">
               <i class="fa-solid fa-newspaper me-2"></i>News &amp; Announcements

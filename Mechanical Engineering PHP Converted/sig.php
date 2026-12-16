@@ -25,7 +25,7 @@
     crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -48,14 +48,14 @@
 
     <div class="container py-5">
       <div class="row g-4">
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <?php $sidebarSection = 'Research'; require __DIR__ . '/partials/sidebar.php'; ?>
             <?php require __DIR__ . '/partials/video-card.php'; ?>
           </div>
         </aside>
 
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="accordion" id="sigAccordion"></div>
         </div>
       </div>
@@ -178,7 +178,7 @@
 
         var membersHtml = s.members.map(function (m) {
           return (
-            '<div class="col-lg-4 col-md-6">' +
+            '<div class="col-12 col-lg-4 col-md-6">' +
               '<article class="faculty-card profile-card p-3 border rounded-3 bg-light d-flex flex-column text-center" style="min-height: 290px;">' +
                 '<div class="profile-photo-wrap mb-2" style="width: 120px; height: 120px;">' +
                   '<img src="' + m.img + '" alt="' + m.name + '" class="profile-photo rounded">' +
@@ -201,15 +201,15 @@
             '<div id="' + cid + '" class="accordion-collapse collapse ' + showClass + '" aria-labelledby="' + hid + '" data-bs-parent="#sigAccordion">' +
               '<div class="accordion-body bg-white">' +
                 '<div class="row g-4 align-items-center mb-4">' +
-                  '<div class="col-lg-4">' +
+                  '<div class="col-12 col-lg-4">' +
                     '<h6 class="fw-bold text-primary mb-2">Research Areas</h6>' +
                     '<p class="text-muted small mb-0">' + s.areas + '</p>' +
                   '</div>' +
-                  '<div class="col-lg-4 text-center">' +
+                  '<div class="col-12 col-lg-4 text-center">' +
                     '<img src="' + s.convener.img + '" alt="' + s.convener.name + '" class="img-thumbnail mb-2" style="width: 150px; height: 150px; object-fit: cover;">' +
                     '<div class="fw-bold small">' + s.convener.name + '</div>' +
                   '</div>' +
-                  (s.banner ? '<div class="col-lg-4"><img src="' + s.banner + '" alt="' + s.title + '" class="img-fluid rounded shadow-sm"></div>' : '') +
+                  (s.banner ? '<div class="col-12 col-lg-4"><img src="' + s.banner + '" alt="' + s.title + '" class="img-fluid rounded shadow-sm"></div>' : '') +
                 '</div>' +
                 '<h6 class="fw-bold border-bottom border-primary pb-2 mb-3">Team Members</h6>' +
                 '<div class="row g-3 align-items-start">' + membersHtml + '</div>' +

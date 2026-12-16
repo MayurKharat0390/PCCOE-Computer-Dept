@@ -24,7 +24,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
 
     <!-- Shared Department Stylesheet -->
-    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd" />
 </head>
 
 <body class="bg-light">
@@ -51,7 +51,7 @@
         <div class="container">
             <div class="row g-4">
                 <!-- Sticky Left Sidebar -->
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
                             <div class="card-header bg-primary text-white fw-bold py-3">
@@ -74,14 +74,14 @@
                 </aside>
 
                 <!-- Right Content Area -->
-                <div class="col-lg-9 col-md-8">
+                <div class="col-12 col-lg-9 col-md-8">
                     <!-- About Us & Coordinator -->
                     <div class="content-card mb-4">
                         <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fas fa-info-circle me-2"></i>About Us
                         </h2>
                         <div class="row g-4 align-items-start">
-                            <div class="col-lg-8 col-md-7">
+                            <div class="col-12 col-lg-8 col-md-7">
                                 <h5 class="fw-bold text-primary mb-2">Objective</h5>
                                 <p>
                                     To increase the no. of students participated in National and State Level Sports and to organize various sports events in campus.
@@ -96,7 +96,7 @@
                                     <li>To provide facilities and opportunities to staff for sports and other related activates</li>
                                 </ul>
                             </div>
-                            <div class="col-lg-4 col-md-5">
+                            <div class="col-12 col-lg-4 col-md-5">
                                 <div class="faculty-card profile-card" style="min-height: 340px;">
                                     <div class="profile-photo-wrap">
                                         <img src="https://mechanical.pccoepune.com/faculty%20photo/CRIngole.jpg"
@@ -115,7 +115,7 @@
                             <i class="fas fa-trophy me-2"></i>Achievement 2025-26
                         </h2>
                         <div class="row g-4 align-items-start">
-                            <div class="col-lg-4 col-md-5">
+                            <div class="col-12 col-lg-4 col-md-5">
                                 <div class="faculty-card profile-card" style="min-height: 340px;">
                                     <div class="profile-photo-wrap">
                                         <img src="https://mechanical.pccoepune.com/Student_development&Welfare/img/vedant-desai.png"
@@ -125,7 +125,7 @@
                                     <p class="faculty-card-desig mb-0">Selected in SPPU Football Team for West Zone Inter University Competition</p>
                                 </div>
                             </div>
-                            <div class="col-lg-8 col-md-7">
+                            <div class="col-12 col-lg-8 col-md-7">
                                 <h5 class="fw-bold text-primary mb-3"><i class="fas fa-running me-2"></i>Inter Zonal Players</h5>
                                 <div class="table-responsive">
                                     <table class="table table-hover table-bordered align-middle small mb-0">
@@ -181,7 +181,7 @@
                             <i class="fas fa-medal me-2"></i>Achievement 2024-25
                         </h2>
                         <div class="row g-4 align-items-start">
-                            <div class="col-lg-4 col-md-5">
+                            <div class="col-12 col-lg-4 col-md-5">
                                 <div class="faculty-card profile-card" style="min-height: 340px;">
                                     <div class="profile-photo-wrap">
                                         <img src="https://mechanical.pccoepune.com/Student_development&Welfare/img/shreya-rallapalli.png"
@@ -191,7 +191,7 @@
                                     <p class="faculty-card-desig mb-0">Selected in SPPU Volleyball Team for West Zone Inter University Competition</p>
                                 </div>
                             </div>
-                            <div class="col-lg-8 col-md-7">
+                            <div class="col-12 col-lg-8 col-md-7">
                                 <h5 class="fw-bold text-primary mb-3"><i class="fas fa-running me-2"></i>Inter Zonal Players</h5>
                                 <div class="table-responsive">
                                     <table class="table table-hover table-bordered align-middle small mb-0">

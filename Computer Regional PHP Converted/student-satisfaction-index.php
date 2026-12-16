@@ -14,7 +14,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 <body>
     <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -36,11 +36,11 @@
     <main class="main-content-wrapper">
         <div class="container">
             <div class="row g-4">
-                <div class="col-lg-3">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
                     <?php $sidebarSection = 'Academics'; require __DIR__ . '/partials/sidebar.php'; ?>
                     <?php require __DIR__ . '/partials/video-card.php'; ?>
-                </div>
-                <div class="col-lg-9">
+                </aside>
+                <div class="col-12 col-lg-9 col-md-8">
                     <div class="content-card">
                         <h2 class="section-heading">
                             <i class="fa-solid fa-chart-column"></i> Student Satisfaction Index

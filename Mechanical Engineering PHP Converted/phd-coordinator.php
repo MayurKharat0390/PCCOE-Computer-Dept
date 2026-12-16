@@ -25,7 +25,7 @@
     crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -48,7 +48,7 @@
 
     <div class="container py-5">
       <div class="row g-4">
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="sidebar-card">
               <div class="sidebar-header">
@@ -69,14 +69,14 @@
           </div>
         </aside>
 
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="card border-0 shadow-sm p-4 mb-4">
             <div class="block-header">
               <h3 class="block-title"><i class="fa-solid fa-user-graduate text-primary me-2"></i>Coordinator Desk</h3>
             </div>
 
             <div class="row g-4 align-items-start mb-4">
-              <div class="col-lg-4 text-center">
+              <div class="col-12 col-lg-4 text-center">
                 <article class="faculty-card profile-card p-3 border rounded-3 bg-light">
                   <div class="profile-photo-wrap mb-2">
                     <img src="https://mechanical.pccoepune.com/faculty%20photo/n-a-mandhare.PNG" alt="Dr. N.A. Mandhare" class="profile-photo rounded">
@@ -85,7 +85,7 @@
                   <p class="faculty-card-desig text-muted small mb-0">Asst. Professor</p>
                 </article>
               </div>
-              <div class="col-lg-8">
+              <div class="col-12 col-lg-8">
                 <div class="table-responsive">
                   <table class="table table-hover table-bordered align-middle mb-0">
                     <tbody>

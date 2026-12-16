@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css" rel="stylesheet"/>
+<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 </link></head>
 <body>
 <!-- ==========================================================================
@@ -61,7 +61,7 @@
 <main class="container py-4" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: Academics Navigation & PCCOE Virtual Tour Video (col-lg-3 col-md-4) -->
-<aside aria-label="Academics Directory Navigation" class="col-lg-3 col-md-4">
+<aside aria-label="Academics Directory Navigation" class="col-12 col-lg-3 col-md-4">
 <div>
 <!-- Academics Navigation Card -->
 <?php $sidebarSection = 'academics'; require __DIR__ . '/partials/sidebar.php'; ?>
@@ -70,7 +70,7 @@
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8">
+<div class="col-12 col-lg-9 col-md-8">
 <!-- UG Coordinators Block -->
 <div class="content-block-card">
 <div class="block-header">
@@ -82,7 +82,7 @@
 <div class="block-body">
 <div class="row g-3">
 <!-- 1. Dr. Aparna Joshi -->
-<div class="col-sm-6 col-xl-3">
+<div class="col-12 col-sm-6 col-xl-3">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
 <img alt="Dr. Aparna Joshi" class="profile-photo" src="https://computer.pccoepune.com/assets/images/faculty/aparna-joshi.jpeg"/>
@@ -97,7 +97,7 @@
 </article>
 </div>
 <!-- 2. Mrs. Ashwini Matange -->
-<div class="col-sm-6 col-xl-3">
+<div class="col-12 col-sm-6 col-xl-3">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
 <img alt="Mrs. Ashwini Matange" class="profile-photo" src="https://computer.pccoepune.com/assets/images/faculty/ashwini-matange.jpeg"/>
@@ -112,7 +112,7 @@
 </article>
 </div>
 <!-- 3. Dr. Smita C. Khairnar -->
-<div class="col-sm-6 col-xl-3">
+<div class="col-12 col-sm-6 col-xl-3">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
 <img alt="Dr. Smita C. Khairnar" class="profile-photo" src="https://computer.pccoepune.com/assets/images/faculty/dr-smita-khairnar.jpeg"/>
@@ -127,7 +127,7 @@
 </article>
 </div>
 <!-- 4. Dr. Sarika Deoakte -->
-<div class="col-sm-6 col-xl-3">
+<div class="col-12 col-sm-6 col-xl-3">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
 <img alt="Dr. Sarika Deoakte" class="profile-photo" src="https://computer.pccoepune.com/assets/images/faculty/dr-sarika-deokate.jpeg"/>

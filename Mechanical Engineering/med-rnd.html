@@ -35,7 +35,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -66,7 +66,7 @@
   <main class="page-content-wrapper py-5" id="main-content">
     <div class="container">
       <div class="row g-4">
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="sidebar-card">
               <div class="sidebar-header">
@@ -87,7 +87,7 @@
           </div>
         </aside>
 
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="card border-0 shadow-sm p-4">
             <div class="accordion" id="medRndAccordion">
 
@@ -159,9 +159,9 @@
                 <div id="rndComp" class="accordion-collapse collapse" data-bs-parent="#medRndAccordion">
                   <div class="accordion-body">
                     <div class="row g-2 small">
-                      <div class="col-md-4"><ul class="mb-0"><li>Vehicle Dynamics</li><li>Stress Analysis</li><li>Fatigue and Fracture Analysis</li><li>Noise Vibration &amp; Harshness (NVH)</li><li>Safety Engineering</li><li>Reliability Engineering</li><li>Research Methodology</li></ul></div>
-                      <div class="col-md-4"><ul class="mb-0"><li>Machine Design</li><li>Optimization</li><li>Mechanism Synthesis</li><li>Aerodynamics</li><li>Vibration Analysis</li><li>Computer Aided Design</li><li>Biomechanics</li></ul></div>
-                      <div class="col-md-4"><ul class="mb-0"><li>Finite Element Method</li><li>Computational Mechanics</li><li>Composites</li><li>Surface Engineering</li><li>Nanomaterials</li><li>Material Science</li></ul></div>
+                      <div class="col-12 col-md-4"><ul class="mb-0"><li>Vehicle Dynamics</li><li>Stress Analysis</li><li>Fatigue and Fracture Analysis</li><li>Noise Vibration &amp; Harshness (NVH)</li><li>Safety Engineering</li><li>Reliability Engineering</li><li>Research Methodology</li></ul></div>
+                      <div class="col-12 col-md-4"><ul class="mb-0"><li>Machine Design</li><li>Optimization</li><li>Mechanism Synthesis</li><li>Aerodynamics</li><li>Vibration Analysis</li><li>Computer Aided Design</li><li>Biomechanics</li></ul></div>
+                      <div class="col-12 col-md-4"><ul class="mb-0"><li>Finite Element Method</li><li>Computational Mechanics</li><li>Composites</li><li>Surface Engineering</li><li>Nanomaterials</li><li>Material Science</li></ul></div>
                     </div>
                   </div>
                 </div>

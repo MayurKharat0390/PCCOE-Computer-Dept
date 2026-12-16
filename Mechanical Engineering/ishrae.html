@@ -24,7 +24,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
 
     <!-- Shared Department Stylesheet -->
-    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd" />
 </head>
 
 <body class="bg-light">
@@ -51,7 +51,7 @@
         <div class="container">
             <div class="row g-4">
                 <!-- Sticky Left Sidebar -->
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
                             <div class="card-header bg-primary text-white fw-bold py-3">
@@ -72,14 +72,14 @@
                 </aside>
 
                 <!-- Right Content Area -->
-                <div class="col-lg-9 col-md-8">
+                <div class="col-12 col-lg-9 col-md-8">
                     <!-- About Us -->
                     <div class="content-card mb-4">
                         <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fas fa-fan me-2"></i>About ISHRAE Student Chapter
                         </h2>
                         <div class="row g-4 align-items-start">
-                            <div class="col-lg-6">
+                            <div class="col-12 col-lg-6">
                                 <p>
                                     <strong>ISHRAE student chapter</strong> is to get more students interested, concerned, and involved in pursuing a career in the field of heating, ventilating, air conditioning and refrigeration.
                                 </p>
@@ -90,7 +90,7 @@
                                     Total <strong>212+ PCCOE students</strong> have taken ISHRAE student membership which is highest among colleges in SPPU.
                                 </p>
                             </div>
-                            <div class="col-lg-3 col-sm-6">
+                            <div class="col-12 col-lg-3 col-sm-6">
                                 <div class="faculty-card profile-card" style="min-height: 300px;">
                                     <div class="profile-photo-wrap" style="width: 145px; height: 145px;">
                                         <img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img1_21.jpg"
@@ -100,7 +100,7 @@
                                     <p class="faculty-card-desig mb-0">Faculty Coordinator</p>
                                 </div>
                             </div>
-                            <div class="col-lg-3 col-sm-6">
+                            <div class="col-12 col-lg-3 col-sm-6">
                                 <div class="faculty-card profile-card" style="min-height: 300px;">
                                     <div class="profile-photo-wrap" style="width: 145px; height: 145px;">
                                         <img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img2.jpg"
@@ -144,8 +144,8 @@
                                                 <strong>Treasurer:</strong> Ms. Harshal Wagh
                                             </p>
                                             <div class="row g-3">
-                                                <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-1.jpg" alt="Chapter Installation 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-2.jpg" alt="Chapter Installation 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-1.jpg" alt="Chapter Installation 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-2.jpg" alt="Chapter Installation 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                         </div>
 
@@ -170,18 +170,18 @@
                                                 </table>
                                             </div>
                                             <div class="row g-3">
-                                                <div class="col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-3.jpg" alt="Industrial Visit 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-4.jpg" alt="Industrial Visit 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-5.jpg" alt="Industrial Visit 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-6.jpg" alt="Industrial Visit 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-7.jpg" alt="Industrial Visit 7"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-8.jpg" alt="Industrial Visit 8"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-9.jpg" alt="Industrial Visit 9"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-10.jpg" alt="Industrial Visit 10"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-11.png" alt="Industrial Visit 11"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-12.jpg" alt="Industrial Visit 12"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-13.jpg" alt="Industrial Visit 13"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-14.jpg" alt="Industrial Visit 14"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-3.jpg" alt="Industrial Visit 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-4.jpg" alt="Industrial Visit 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-5.jpg" alt="Industrial Visit 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-6.jpg" alt="Industrial Visit 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-7.jpg" alt="Industrial Visit 7"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-8.jpg" alt="Industrial Visit 8"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-9.jpg" alt="Industrial Visit 9"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-10.jpg" alt="Industrial Visit 10"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-11.png" alt="Industrial Visit 11"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-12.jpg" alt="Industrial Visit 12"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-13.jpg" alt="Industrial Visit 13"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-14.jpg" alt="Industrial Visit 14"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                         </div>
 
@@ -189,22 +189,22 @@
                                         <div class="border rounded-3 p-3 mb-4 bg-light">
                                             <h6 class="fw-bold text-primary mb-2">Activity 3: Achievement</h6>
                                             <div class="row g-3 align-items-center mb-3">
-                                                <div class="col-md-7">
+                                                <div class="col-12 col-md-7">
                                                     <p class="small fw-bold mb-1">3.1 Achievement:</p>
                                                     <p class="small mb-0">🎉 Proud Moment for ISHRAE Pune Chapter! 🎉<br>We are delighted to share that Amit Chaudhari has been awarded the prestigious ISHRAE HQ Scholarship of ₹50,000 each. It also highlights our mission to Inspire &bull; Ignite &bull; Involve students through guidance and opportunities. Their success is a testament to the strong student engagement and nurturing culture within IPC. We remain committed to supporting young talent and building future leaders of our industry.</p>
                                                 </div>
-                                                <div class="col-md-5"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-15.jpg" alt="ISHRAE HQ Scholarship"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-5"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-15.jpg" alt="ISHRAE HQ Scholarship"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                             <hr />
                                             <div class="row g-3 align-items-center">
-                                                <div class="col-md-7">
+                                                <div class="col-12 col-md-7">
                                                     <p class="small fw-bold mb-1">3.2 Achievement:</p>
                                                     <p class="small mb-2">PCCOE Students Won Second Prize and a cash amount of Rs. 10000/- in the ISHRAE-sponsored INNOVATE X, A National Level Competition held at PCCOE on 18th February 2026.</p>
                                                     <p class="small mb-2"><strong>Students Name:</strong> 1) Shreeshail Paul, 2) Yash Bhosale, 3) Mitali Mane, 4) Jaswant Rajput<br><strong>Guide Name:</strong> Dr. Abhijeet N Kore</p>
                                                     <p class="small mb-1">Final Year B.Tech Students Won Fourth Prize and a cash amount of Rs. 5000/- in the ISHRAE-sponsored INNOVATE X, A National Level Competition held at PCCOE on 18th February 2026.</p>
                                                     <p class="small mb-0"><strong>Students Name:</strong> 1) Aniruddha Datir, 2) Amit Chaudhary<br><strong>Guide Name:</strong> Dr. Nilesh Gaikwad</p>
                                                 </div>
-                                                <div class="col-md-5"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-16.png" alt="INNOVATE X 2026"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-5"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-16.png" alt="INNOVATE X 2026"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                         </div>
 
@@ -221,10 +221,10 @@
                                                 A highly interactive and insightful session that enriched students with real-world HVACR knowledge.
                                             </p>
                                             <div class="row g-3">
-                                                <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-17.jpg" alt="Knowledge Session 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-18.jpg" alt="Knowledge Session 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-19.jpg" alt="Knowledge Session 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-20.jpg" alt="Knowledge Session 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-17.jpg" alt="Knowledge Session 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-18.jpg" alt="Knowledge Session 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-19.jpg" alt="Knowledge Session 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-20.jpg" alt="Knowledge Session 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                         </div>
 
@@ -232,10 +232,10 @@
                                         <div class="border rounded-3 p-3 mb-4 bg-light">
                                             <h6 class="fw-bold text-primary mb-2">Activity 4: ISHRAE Job Junction</h6>
                                             <div class="row g-3 align-items-center">
-                                                <div class="col-md-7">
+                                                <div class="col-12 col-md-7">
                                                     <p class="small mb-0">IPC successfully conducted the ISHRAE job junction (IJJ) on 24th July 2025 in association with the PCCoE Student Chapter. A total of 46 students appeared for IJJ from various locations like Nanded, Thane, Nashik, Sangamner, Narayangaon and Pune. Around 10 industries from HVAC&amp;R sector extended Job/internship opportunities for passout/current final year students. More than 35 offers were extended to students from various industries. Every student got an opportunity to appear for at least three industries and each industry interviewed around 7 to 8 candidates based on their criteria. Many thanks to IPC President Mr. Chetan Thakur, Mrs Aditi Bagade (IJJ Convener), Dr. Abhijeet Kore (IJJ Co-Convener) and team T&amp;P PCCoE for the flawless execution.</p>
                                                 </div>
-                                                <div class="col-md-5"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-21.jpg" alt="ISHRAE Job Junction"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-5"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-21.jpg" alt="ISHRAE Job Junction"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                         </div>
 
@@ -254,7 +254,7 @@
                                                 <p class="small mb-2"><strong>Judging Criteria:</strong> The evaluation of participants was based on the following parameters: Content Quality – Understanding of the topic and relevance of points; Organization of Ideas – Logical flow and structure; Presentation Skills – Voice modulation, clarity, and fluency; Confidence &amp; Body Language – Stage presence and engagement; Time Management – Ability to effectively use the allotted speaking time.</p>
                                                 <p class="small mb-3"><strong>Prizes &amp; Recognition:</strong> To encourage participation and reward excellence: The total prize pool was ₹6,000. Winners were awarded based on overall performance as per judging criteria. Certificates of participation were provided to all contestants. Judges - Dr. Abhijeet Kore Sir &amp; Mr. Nilesh Gaikwad Sir.</p>
                                                 <div class="row g-3 align-items-center mb-3">
-                                                    <div class="col-md-6">
+                                                    <div class="col-12 col-md-6">
                                                         <p class="small fw-bold mb-1">The list of topics:</p>
                                                         <ol class="small mb-2">
                                                             <li>Mechanical engineering and everyday life</li>
@@ -270,12 +270,12 @@
                                                         <p class="small mb-2"><strong>Distribution:</strong> 1st = Rs 3000 | 2nd = Rs 2000 | 3rd = Rs 1000 | 4th = Rs 500 (Complementary)</p>
                                                         <p class="small mb-0"><strong>Winners:</strong><br>1st = Nimisha Pandey (SY ENTC)<br>2nd = Omkar Joshi (SY Mech)<br>3rd = Jui Harisangam (Mech)<br>4th = Daiwik Badiger (SY Mech)</p>
                                                     </div>
-                                                    <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-22.png" alt="Elocution Poster"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-22.png" alt="Elocution Poster"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                                 </div>
                                                 <div class="row g-3">
-                                                    <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-23.jpg" alt="Elocution 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-24.jpg" alt="Elocution 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-25.jpg" alt="Elocution 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-23.jpg" alt="Elocution 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-24.jpg" alt="Elocution 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-25.jpg" alt="Elocution 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                                 </div>
                                             </div>
 
@@ -285,7 +285,7 @@
                                                 <p class="small mb-2"><strong>Event Report:</strong> Technical Quiz – Big Win | Incendio 2026</p>
                                                 <p class="small mb-2"><strong>Event Overview:</strong> The Technical Quiz – Big Win was organized as part of Incendio 2026 by the Mechanical Engineering Student Association (MESA), PCCOE Pune, in association with ISHRAE. The event was designed to test participants’ technical knowledge, logical thinking, and ability to perform under time pressure in a competitive quiz format. The quiz created an engaging academic environment that blended learning with excitement, encouraging students to showcase both subject knowledge and teamwork.</p>
                                                 <div class="row g-3 align-items-center mb-3">
-                                                    <div class="col-md-7">
+                                                    <div class="col-12 col-md-7">
                                                         <p class="small fw-bold mb-1">Objectives of the Event</p>
                                                         <ul class="small mb-2">
                                                             <li>To promote technical awareness and academic excellence</li>
@@ -312,12 +312,12 @@
                                                         <p class="small mb-2"><strong>Distribution:</strong> 1st = Rs 3000 | 2nd = Rs 2000 | 3rd = Rs 1000 | 4th = Rs 500 (Complementary)</p>
                                                         <p class="small mb-0"><strong>Winners:</strong><br>1st = Aayush A. Chougule &amp; Pranav P. Devkar<br>2nd = Vaishnavi Banekar &amp; Onkar U. Khanaj<br>3rd = Daiwik Badiger &amp; Omkar Dandnaik<br>4th = Nikhil Gupta &amp; Amar Rudrawa</p>
                                                     </div>
-                                                    <div class="col-md-5"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-26.png" alt="Technical Quiz"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-5"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-26.png" alt="Technical Quiz"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                                 </div>
                                                 <div class="row g-3">
-                                                    <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-27.jpg" alt="Quiz 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-28.jpg" alt="Quiz 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-29.jpg" alt="Quiz 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-27.jpg" alt="Quiz 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-28.jpg" alt="Quiz 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-29.jpg" alt="Quiz 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                                 </div>
                                             </div>
 
@@ -333,14 +333,14 @@
                                                 <p class="small mb-2"><strong>Learning Outcomes:</strong> The Innovate-X event provided valuable exposure to emerging technologies and innovative engineering practices. It allowed students to: Observe diverse technical projects and ideas, Learn about real-world HVAC&amp;R applications, Interact with experienced industry professionals, Understand the importance of innovation in engineering.</p>
                                                 <p class="small mb-3"><strong>Conclusion:</strong> The ISHRAE Innovate-X event successfully promoted creativity, innovation, and technical excellence among engineering students. It served as an important platform where young engineers could showcase their ideas and learn from experienced professionals, contributing to their academic and professional growth.</p>
                                                 <div class="row g-3">
-                                                    <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-30.png" alt="Innovate-X 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-31.png" alt="Innovate-X 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-32.png" alt="Innovate-X 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-33.png" alt="Innovate-X 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-34.png" alt="Innovate-X 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-35.png" alt="Innovate-X 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-36.png" alt="Innovate-X 7"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-37.png" alt="Innovate-X 8"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-30.png" alt="Innovate-X 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-31.png" alt="Innovate-X 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-32.png" alt="Innovate-X 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-33.png" alt="Innovate-X 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-34.png" alt="Innovate-X 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-35.png" alt="Innovate-X 6"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-36.png" alt="Innovate-X 7"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-3 col-sm-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2025-26-act-37.png" alt="Innovate-X 8"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                                 </div>
                                             </div>
 
@@ -382,8 +382,8 @@
                                             <p class="small mb-2"><strong>Student Chapter Installation on 30th August 2024.</strong></p>
                                             <p class="small mb-3">The installation ceremony was organised to establish the Student Chapter at PCCoE under the aegis of ISHRAE. Mr. Nilesh Gaikwad gave a brief about activities conducted by PCCoE for ISHRAE student members. The guest for the installation was Mr Tulshidas Choudhari (AGM Daikin Air Conditioning Pvt Ltd) and Mr Chetan Thakur (President-elect, ISHRAE Pune Chapter) and Dr Niyaj Shikalgar (Student Chair, ISHRAE Pune Chapter). All the guests discussed the scope and opportunities in the HVAC&amp;R industry and the role of ISHRAE in making students industry-ready professionals for the industry. Dr. Niyaj Shikalgar gave an oath to the student president, secretary and treasurer of PCCoE ISHRAE students. Dr. Abhijeet Kore proposed the vote of thanks. By establishing this chapter, PCCoE ISHRAE aims to encourage and support research initiatives in the HVAC&amp;R domain.</p>
                                             <div class="row g-3">
-                                                <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2024-25-act-1.jpg" alt="2024-25 Installation 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2024-25-act-2.jpg" alt="2024-25 Installation 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2024-25-act-1.jpg" alt="2024-25 Installation 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2024-25-act-2.jpg" alt="2024-25 Installation 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                         </div>
 
@@ -413,10 +413,10 @@
                                             <h6 class="fw-bold text-primary mb-2">Activity 3: Research Grant &amp; INNOVATE X 2025</h6>
                                             <p class="small mb-2"><strong>3.1 Achievement:</strong> Mr Vishwajit Patil, Mr Ramesh Rathod, Mr Shreyash Venturlekar, and Vishwanath Swami (guide: Mr Nilesh V. Gaikwad &amp; Dr Narendra R. Deore) received a research grant of <strong>Rs. 50000/-</strong> under SRPG UG scheme sponsored by ISHRAE for <em>“Design and development of ultra-thin vapour chamber for microcontrollers/thyristors used in HVAC applications”</em>.</p>
                                             <div class="row g-3 align-items-center">
-                                                <div class="col-md-6">
+                                                <div class="col-12 col-md-6">
                                                     <p class="small mb-0"><strong>3.2 Achievement:</strong> Final Year B.Tech Students (Aditya Suryawanshi, Anand Shinde, Rushikesh Undalkar, Sharvari Salokhe; Guide: Dr. Abhijeet N Kore) won <strong>First Prize and Rs. 20000/-</strong> in ISHRAE INNOVATE X held at Mumbai on 14th February 2025 for <em>“Design and development of Cascade refrigeration test rig for testing components at 40℃”</em>.</p>
                                                 </div>
-                                                <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2024-25-act-3.jpg" alt="INNOVATE X 2025"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/2024-25-act-3.jpg" alt="INNOVATE X 2025"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                         </div>
 
@@ -453,17 +453,17 @@
                                             Later, a cultural program was conducted wherein students performed various art forms like singing, dancing and poetry. All the performers were felicitated by the ISHRAE Pune Chapter. The night ended by the felicitation of students who have done exemplary work at various National level competitions organised by ISHRAE.</p>
                                             <p class="small mb-2"><strong>TechnoCHILL 2025 Glimpses:</strong></p>
                                             <div class="row g-3 mb-3">
-                                                <div class="col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/technochill-2025-1.jpg" alt="TechnoCHILL 2025 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/technochill-2025-2.jpg" alt="TechnoCHILL 2025 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/technochill-2025-3.jpg" alt="TechnoCHILL 2025 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/technochill-2025-4.jpg" alt="TechnoCHILL 2025 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/technochill-2025-1.jpg" alt="TechnoCHILL 2025 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/technochill-2025-2.jpg" alt="TechnoCHILL 2025 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/technochill-2025-3.jpg" alt="TechnoCHILL 2025 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/technochill-2025-4.jpg" alt="TechnoCHILL 2025 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                             <p class="small mb-2"><strong>ISHRAE Student Night Glimpses (21st March 2025):</strong></p>
                                             <div class="row g-3">
-                                                <div class="col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/ishare-student-night-2025-1.jpg" alt="Student Night 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/ishare-student-night-2025-2.jpg" alt="Student Night 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/ishare-student-night-2025-3.jpg" alt="Student Night 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/ishare-student-night-2025-4.jpg" alt="Student Night 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/ishare-student-night-2025-1.jpg" alt="Student Night 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/ishare-student-night-2025-2.jpg" alt="Student Night 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/ishare-student-night-2025-3.jpg" alt="Student Night 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/ishare-student-night-2025-4.jpg" alt="Student Night 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                         </div>
 
@@ -534,17 +534,17 @@
                                         <div class="border rounded-3 p-3 mb-4 bg-light">
                                             <h6 class="fw-bold text-primary mb-2">Tree Plantation Activity on ‘Earth Day’ Occasion (22 April 2022)</h6>
                                             <div class="row g-3 align-items-center mb-3">
-                                                <div class="col-md-8">
+                                                <div class="col-12 col-md-8">
                                                     <p class="small mb-2">Tree plantation activity was conducted with NSS &amp; ISHRAE Student members on the occasion of Earth Day on 22 April 2022 in PCCoE Campus.</p>
                                                     <p class="small mb-0">Dignitaries present: Ar. Anshul Gujarathi (Sustainable energy chair), Siddhant Jain (Youth Chair), Mr. Ulhas Vatpal (Program Chair), Dr. Shitalkumar Rawandale (Student Chair), Abhijeet Pawar (Student Co Chair), Vishal Pawar, Prof. Abhijeet Kore &amp; Prof. Nilesh Gaikwad (Faculty Advisor PCCoE Student chapter).</p>
                                                 </div>
-                                                <div class="col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img15_1.jpg" alt="Earth Day 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img15_1.jpg" alt="Earth Day 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                             <div class="row g-3">
-                                                <div class="col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img17_1.jpg" alt="Earth Day 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img23.jpg" alt="Earth Day 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img18_1.jpg" alt="Earth Day 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img16_1.jpg" alt="Earth Day 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img17_1.jpg" alt="Earth Day 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img23.jpg" alt="Earth Day 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img18_1.jpg" alt="Earth Day 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-3 col-sm-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img16_1.jpg" alt="Earth Day 5"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                         </div>
 
@@ -555,8 +555,8 @@
                                             <p class="small mb-2">For this program different dignitaries from ISHRAE fraternity such as Siddhant Jain (Youth Chair), Mr. Ulhas Vatpal (Program Chair), Dr. Shitalkumar Rawandale (Student Chair), Abhijeet Pawar (Student Co Chair), Vishal Pawar, Prof. Abhijeet Kore &amp; Prof. Nilesh Gaikwad (Faculty Advisor PCCoE Student chapter) were present.</p>
                                             <p class="small mb-2">Guest Details: <strong>1. Ar. Anshul Gujrathi (Director Eco System)</strong> | Number of participants: <strong>145</strong></p>
                                             <div class="row g-3">
-                                                <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img20.jpg" alt="Symbiosis Lecture 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img22.jpg" alt="Symbiosis Lecture 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img20.jpg" alt="Symbiosis Lecture 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img22.jpg" alt="Symbiosis Lecture 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                         </div>
 
@@ -564,17 +564,17 @@
                                         <div class="border rounded-3 p-3 mb-4 bg-light">
                                             <h6 class="fw-bold text-primary mb-2">Guest lecture on “Influencer Become an Entrepreneur”</h6>
                                             <div class="row g-3 align-items-center mb-3">
-                                                <div class="col-md-8">
+                                                <div class="col-12 col-md-8">
                                                     <p class="small mb-2">We have successfully organized guest lecture on <strong>“Influencer Become an Entrepreneur”</strong> on 11th April 2022 for all SE, TE &amp; BE Mechanical Students. The main focus of this session was to make students aware that how ISHRAE membership is beneficial to all students in their college as well as professional life.</p>
                                                     <p class="small mb-2">For this program different dignitaries from ISHRAE fraternity such as Chetan Thakur (Secretary), Siddhant Jain (Youth Chair), Dr. Shitalkumar Rawandale (Student Chair), Abhijeet Pawar (Student Co Chair), Prof. Abhijeet Kore &amp; Prof. Nilesh Gaikwad (Faculty Advisor PCCoE Student chapter) were present.</p>
                                                     <p class="small mb-0">Guest Details: <strong>1. Mr. Ulhas Vatpal (Director, Prihoda India Pvt Ltd)</strong> | Number of participants: <strong>120</strong></p>
                                                 </div>
-                                                <div class="col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img24.jpg" alt="Entrepreneur Lecture 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img24.jpg" alt="Entrepreneur Lecture 1"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                             <div class="row g-3">
-                                                <div class="col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img26.jpg" alt="Entrepreneur Lecture 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img25.jpg" alt="Entrepreneur Lecture 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img27.jpg" alt="Entrepreneur Lecture 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img26.jpg" alt="Entrepreneur Lecture 2"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img25.jpg" alt="Entrepreneur Lecture 3"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img27.jpg" alt="Entrepreneur Lecture 4"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                         </div>
 
@@ -582,14 +582,14 @@
                                         <div class="border rounded-3 p-3 bg-light">
                                             <h6 class="fw-bold text-primary mb-2">Techno Chill Event Held At COEP</h6>
                                             <div class="row g-3 align-items-center mb-3">
-                                                <div class="col-md-8">
+                                                <div class="col-12 col-md-8">
                                                     <p class="small mb-2">Techno chill is one of flagship event for all ISHRAE students. Every year students were eagerly waiting for this event to present their technical knowledge to all industrial fraternity. This event gives immense opportunity to students to showcase their talent to others.</p>
                                                     <ul class="small mb-0">
                                                         <li>Prof. Abhijeet Kore worked as Jury for Quiz competition.</li>
                                                         <li>Prof. Nilesh Gaikwad worked as Jury for Paper presentation</li>
                                                     </ul>
                                                 </div>
-                                                <div class="col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img4.jpg" alt="Techno Chill COEP"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img4.jpg" alt="Techno Chill COEP"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                             <p class="small fw-bold mb-2">List of Winners</p>
                                             <div class="table-responsive">
@@ -627,11 +627,11 @@
                                         <div class="border rounded-3 p-3 mb-4 bg-light">
                                             <h6 class="fw-bold text-primary mb-2">ISHRAE Job Junction 2019</h6>
                                             <div class="row g-3 align-items-center mb-3">
-                                                <div class="col-md-8">
+                                                <div class="col-12 col-md-8">
                                                     <p class="small mb-2"><strong>PCCOE</strong> in association with <strong>ISHRAE pune chapter</strong> had organized Job junction for final year engineering students at PCCOE campus in 23rd and 24th January 2019. Prof. Abhijeet Kore had appointed as ISHRAE Job Junction Coordinator for Pune chapter.</p>
                                                     <p class="small mb-0">Students got shortlisted through online aptitude test conducted on November 2018 at their respective institutes. <strong>105</strong> students from PCCOE (highest all over India) shortlisted for job junction. Many major and minor industries from the field of HVAC&amp;R recruited students during Job Junction 2019.</p>
                                                 </div>
-                                                <div class="col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img6.png" alt="ISHRAE Job Junction 2019"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-4"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img6.png" alt="ISHRAE Job Junction 2019"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                             </div>
                                             <p class="small fw-bold mb-2">List of Winners</p>
                                             <div class="table-responsive mb-3">
@@ -648,9 +648,9 @@
                                                 </table>
                                             </div>
                                             <div class="row g-3">
-                                                <div class="col-md-4 text-center"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img5.png" alt="Preplacement Talk" /></div><div class="small fst-italic mt-1">Preplacement Talk &amp; Audience</div></div>
-                                                <div class="col-md-4 text-center"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img7.png" alt="Felicitation of Employer" /></div><div class="small fst-italic mt-1">Felicitation of Employer</div></div>
-                                                <div class="col-md-4 text-center"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img8.png" alt="Technical interviews" /></div><div class="small fst-italic mt-1">Technical interviews</div></div>
+                                                <div class="col-12 col-md-4 text-center"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img5.png" alt="Preplacement Talk" /></div><div class="small fst-italic mt-1">Preplacement Talk &amp; Audience</div></div>
+                                                <div class="col-12 col-md-4 text-center"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img7.png" alt="Felicitation of Employer" /></div><div class="small fst-italic mt-1">Felicitation of Employer</div></div>
+                                                <div class="col-12 col-md-4 text-center"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img8.png" alt="Technical interviews" /></div><div class="small fst-italic mt-1">Technical interviews</div></div>
                                             </div>
                                         </div>
 
@@ -658,18 +658,18 @@
                                         <div class="border rounded-3 p-3 mb-4 bg-light">
                                             <h6 class="fw-bold text-primary mb-2">Guest Lecture On “Building Energy Codes &amp; Standards”</h6>
                                             <div class="row g-3 align-items-center mb-3">
-                                                <div class="col-md-8">
+                                                <div class="col-12 col-md-8">
                                                     <p class="small mb-2">The expert session on “Building Energy Codes &amp; Design” was held on 30th January, 2019. <strong>Mr. Akshay Pahade, Consultant, Gratitude Synergy LLB, Pune</strong> was invited as an expert for the same.</p>
                                                     <p class="small mb-2">During the session Mr. Pahade emphasized on the importance of building energy conservation and the need for skilled manpower in this arena. He gave details on different standards such as ASHRAE 90.1, ECBC, Griha and LEED codes used for building certification.</p>
                                                     <p class="small mb-0">There were about 48 participants of which about 30 students were from UG and 18 students from SY&amp;FYME(Heat Power). A very positive feedback about the lecture was received and a longer duration course in the future on the same topic is planned.</p>
                                                 </div>
-                                                <div class="col-md-4 text-center">
+                                                <div class="col-12 col-md-4 text-center">
                                                     <div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img13.png" alt="Welcoming Mr. Akshay Pahade" /></div>
                                                     <div class="small fst-italic mt-1">Dr. Deore, HOD, Welcoming Mr. Akshay Pahade</div>
                                                 </div>
                                             </div>
                                             <div class="row justify-content-center">
-                                                <div class="col-md-7 text-center">
+                                                <div class="col-12 col-md-7 text-center">
                                                     <div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img14.png" alt="All participants" /></div>
                                                     <div class="small fst-italic mt-1">All participants &amp; faculties</div>
                                                 </div>
@@ -683,10 +683,10 @@
                                             <p class="small mb-2"><strong>Ms. Anthonette Miller</strong> from the Volkswagen group (Production Head and Industrial Engineering) spoke about global scenario about women in industries. It was a highly motivational session. The next speaker was <strong>Amisha Madan</strong> who is zonal chair, women in ishrae.</p>
                                             <p class="small mb-3">She spoke on generalized motivational topic and about pros &amp; cons of settling overseas. Also she shares her thoughts about the importance of career opportunities in HVAC for women candidates.</p>
                                             <div class="row g-3">
-                                                <div class="col-md-3 col-sm-6 text-center"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img9.jpg" alt="Lamp Lighting" /></div><div class="small fst-italic mt-1">Lamp Lighting</div></div>
-                                                <div class="col-md-3 col-sm-6 text-center"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img10.jpg" alt="Content Delivered" /></div><div class="small fst-italic mt-1">Content Delivered</div></div>
-                                                <div class="col-md-3 col-sm-6 text-center"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img11.jpg" alt="Audience" /></div><div class="small fst-italic mt-1">Audience</div></div>
-                                                <div class="col-md-3 col-sm-6 text-center"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img12.jpg" alt="Closure" /></div><div class="small fst-italic mt-1">Closure of Guest Lecture</div></div>
+                                                <div class="col-12 col-md-3 col-sm-6 text-center"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img9.jpg" alt="Lamp Lighting" /></div><div class="small fst-italic mt-1">Lamp Lighting</div></div>
+                                                <div class="col-12 col-md-3 col-sm-6 text-center"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img10.jpg" alt="Content Delivered" /></div><div class="small fst-italic mt-1">Content Delivered</div></div>
+                                                <div class="col-12 col-md-3 col-sm-6 text-center"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img11.jpg" alt="Audience" /></div><div class="small fst-italic mt-1">Audience</div></div>
+                                                <div class="col-12 col-md-3 col-sm-6 text-center"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center" style="height:auto;"><img src="https://mechanical.pccoepune.com/clubs/img/ishrae/is_img12.jpg" alt="Closure" /></div><div class="small fst-italic mt-1">Closure of Guest Lecture</div></div>
                                             </div>
                                         </div>
                                     </div>

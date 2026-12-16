@@ -43,7 +43,7 @@
   <!-- Core Design System Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -82,7 +82,7 @@
     <div class="row g-4">
 
       <!-- Left Sidebar: Achievements Navigation & PCCOE Virtual Tour Video (col-lg-3 col-md-4) -->
-      <aside class="col-lg-3 col-md-4" aria-label="Achievements Directory Navigation">
+      <aside class="col-12 col-lg-3 col-md-4" aria-label="Achievements Directory Navigation">
         <div>
 
           <?php $sidebarSection = 'achievements'; require __DIR__ . '/partials/sidebar.php'; ?>
@@ -94,7 +94,7 @@
       </aside>
 
       <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-      <div class="col-lg-9 col-md-8">
+      <div class="col-12 col-lg-9 col-md-8">
 
         <!-- Student Chapter Awards Card -->
         <div class="card shadow-sm border-0 mb-4 overflow-hidden">
@@ -111,7 +111,7 @@
             <div class="row g-4">
 
               <!-- Award 1: 2025 ACM -->
-              <div class="col-lg-4 col-md-6">
+              <div class="col-12 col-lg-4 col-md-6">
                 <div class="award-card-wrap">
                   <div class="award-img-area">
                     <span class="year-badge">2025</span>
@@ -126,7 +126,7 @@
               </div>
 
               <!-- Award 2: 2025 ACM-W -->
-              <div class="col-lg-4 col-md-6">
+              <div class="col-12 col-lg-4 col-md-6">
                 <div class="award-card-wrap">
                   <div class="award-img-area">
                     <span class="year-badge">2025</span>
@@ -146,7 +146,7 @@
               </div>
 
               <!-- Award 3: 2024 ACM -->
-              <div class="col-lg-4 col-md-6">
+              <div class="col-12 col-lg-4 col-md-6">
                 <div class="award-card-wrap">
                   <div class="award-img-area">
                     <span class="year-badge">2024</span>
@@ -161,7 +161,7 @@
               </div>
 
               <!-- Award 4: 2023 ACM -->
-              <div class="col-lg-4 col-md-6">
+              <div class="col-12 col-lg-4 col-md-6">
                 <div class="award-card-wrap">
                   <div class="award-img-area">
                     <span class="year-badge">2023</span>
@@ -176,7 +176,7 @@
               </div>
 
               <!-- Award 5: 2022 ACM -->
-              <div class="col-lg-4 col-md-6">
+              <div class="col-12 col-lg-4 col-md-6">
                 <div class="award-card-wrap">
                   <div class="award-img-area">
                     <span class="year-badge">2022</span>
@@ -191,7 +191,7 @@
               </div>
 
               <!-- Award 6: 2021 ACM -->
-              <div class="col-lg-4 col-md-6">
+              <div class="col-12 col-lg-4 col-md-6">
                 <div class="award-card-wrap">
                   <div class="award-img-area">
                     <span class="year-badge">2021</span>
@@ -206,7 +206,7 @@
               </div>
 
               <!-- Award 7: 2020 ACM -->
-              <div class="col-lg-4 col-md-6">
+              <div class="col-12 col-lg-4 col-md-6">
                 <div class="award-card-wrap">
                   <div class="award-img-area">
                     <span class="year-badge">2020</span>
@@ -221,7 +221,7 @@
               </div>
 
               <!-- Award 8: 2018 ACM -->
-              <div class="col-lg-4 col-md-6">
+              <div class="col-12 col-lg-4 col-md-6">
                 <div class="award-card-wrap">
                   <div class="award-img-area">
                     <span class="year-badge">2018</span>

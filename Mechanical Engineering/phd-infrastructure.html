@@ -25,7 +25,7 @@
     crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -48,7 +48,7 @@
 
     <div class="container py-5">
       <div class="row g-4">
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="sidebar-card">
               <div class="sidebar-header">
@@ -69,7 +69,7 @@
           </div>
         </aside>
 
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="card border-0 shadow-sm p-4">
             <h3 class="fw-bold border-bottom border-primary pb-2 mb-4" style="color: var(--pccoe-navy-darkest);">
               <i class="fa-solid fa-flask text-primary me-2"></i>Infrastructure Details
@@ -98,22 +98,22 @@
             </ul>
 
             <div class="row g-3">
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <div class="card border shadow-sm overflow-hidden">
                   <img src="https://mechanical.pccoepune.com/phd/img/infra-01.jpg" class="img-fluid w-100" alt="PCCOE Infrastructure and Facility 1" style="height: 260px; object-fit: cover;">
                 </div>
               </div>
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <div class="card border shadow-sm overflow-hidden">
                   <img src="https://mechanical.pccoepune.com/phd/img/infra-02.jpg" class="img-fluid w-100" alt="PCCOE Infrastructure and Facility 2" style="height: 260px; object-fit: cover;">
                 </div>
               </div>
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <div class="card border shadow-sm overflow-hidden">
                   <img src="https://mechanical.pccoepune.com/phd/img/infra-03.jpg" class="img-fluid w-100" alt="PCCOE Infrastructure and Facility 3" style="height: 260px; object-fit: cover;">
                 </div>
               </div>
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <div class="card border shadow-sm overflow-hidden">
                   <img src="https://mechanical.pccoepune.com/phd/img/infra-04.jpg" class="img-fluid w-100" alt="PCCOE Infrastructure and Facility 4" style="height: 260px; object-fit: cover;">
                 </div>

@@ -17,7 +17,7 @@
 <link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer" rel="stylesheet"/>
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css" rel="stylesheet"/>
+<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
   <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
@@ -39,9 +39,9 @@
 <!-- Main Page Content Container (Bootstrap 5 Grid) -->
 <main class="container py-4 placements-page industry-interaction-page" id="main-content"><div class="row g-4">
 <!-- Left Sidebar: Section Navigation & Campus Virtual Tour (col-lg-3 col-md-4) -->
-<aside aria-label="Industry Interaction navigation" class="col-lg-3 col-md-4"><div><?php $sidebarSection = 'industry'; require __DIR__ . '/partials/sidebar.php'; ?><?php require __DIR__ . '/partials/video-card.php'; ?></div></aside>
+<aside aria-label="Industry Interaction navigation" class="col-12 col-lg-3 col-md-4"><div><?php $sidebarSection = 'industry'; require __DIR__ . '/partials/sidebar.php'; ?><?php require __DIR__ . '/partials/video-card.php'; ?></div></aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8"><section aria-label="Placement photo highlights" class="placement-carousel-wrap mb-4">
+<div class="col-12 col-lg-9 col-md-8"><section aria-label="Placement photo highlights" class="placement-carousel-wrap mb-4">
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel slide placement-carousel" data-bs-interval="5000" data-bs-ride="carousel" id="placementsImageCarousel">
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
@@ -2433,17 +2433,17 @@
 <h2 class="card-header text-light bg-info text-uppercase site-section-heading" id="placement-testimonials-heading">Placement Testimonials — 2021 Batch</h2>
 <div class="card-body">
 <div class="row g-3">
-<div class="col-md-6 col-xl-4">
+<div class="col-12 col-md-6 col-xl-4">
 <article class="placement-testimonial-card">
 <div class="placement-testimonial-person"><img alt="Tejaswini Yesugade" class="placement-testimonial-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/placement/WhatsApp%20Image%202021-09-16%20at%205.54.58%20PM.jpeg"/><div><h3>Tejaswini Yesugade</h3><p class="placement-testimonial-role">ENO — Full Stack Developer</p></div></div><div class="placement-testimonial-quote"><p>“Department of Computer Engineering PCCOE has always provided new ways of learning and training students. I was part of a Persistent summer school camp organised by the department and Persistent Systems Ltd., which helped me understand the industry better. Training in soft skills, aptitude, and Google Cloud was helpful as I entered the industry. I am grateful to all the faculty members and the Placement Cell for effectively and sincerely helping me find a good opportunity.”</p></div>
 </article>
 </div>
-<div class="col-md-6 col-xl-4">
+<div class="col-12 col-md-6 col-xl-4">
 <article class="placement-testimonial-card">
 <div class="placement-testimonial-person"><img alt="Aditya Kawale" class="placement-testimonial-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/placement/aditya.JPG"/><div><h3>Aditya Kawale</h3><p class="placement-testimonial-role">Associate Business System Analyst · PTC Software</p></div></div><div class="placement-testimonial-quote"><p>“PCCOE and its TnP Cell have set the tone for my bright future. I now work at PTC Software (India) Pvt. Ltd. as an Associate Business System Analyst. I received four campus placement offers, supported by aptitude and coding sessions, mock interviews, and group discussions. The department also encouraged coding competitions, national hackathons, and technical coursework. The dedicated efforts and trust in PCCOE and its TnP Cell activities will surely help students get the best offers.”</p></div>
 </article>
 </div>
-<div class="col-md-6 col-xl-4">
+<div class="col-12 col-md-6 col-xl-4">
 <article class="placement-testimonial-card">
 <div class="placement-testimonial-person"><img alt="Payal Narkhede" class="placement-testimonial-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/placement/WhatsApp%20Image%202021-09-15%20at%2010.52.26%20PM.jpeg"/><div><h3>Payal Narkhede</h3><p class="placement-testimonial-role">Software Developer · BlueConch Technologies — UST Global</p></div></div><div class="placement-testimonial-quote"><p>“It was a great learning experience at PCCOE. The support and knowledge offered by faculty and classmates helped me get a challenging internship at Credit Suisse, which later converted into a pre-placement offer.”</p></div>
 </article>

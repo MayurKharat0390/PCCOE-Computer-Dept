@@ -16,7 +16,7 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css" rel="stylesheet"/>
+<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
   <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
@@ -47,14 +47,14 @@
 <main class="container py-4 sdw-page sdw-coordinators-page" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: Section Navigation & Campus Virtual Tour (col-lg-3 col-md-4) -->
-<aside aria-label="Student Development and Welfare navigation" class="col-lg-3 col-md-4">
+<aside aria-label="Student Development and Welfare navigation" class="col-12 col-lg-3 col-md-4">
 <div>
 <?php $sidebarSection = 'fdw'; require __DIR__ . '/partials/sidebar.php'; ?>
 <?php require __DIR__ . '/partials/video-card.php'; ?>
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8"><section aria-labelledby="fdw-coordinator-heading" class="content-card overflow-hidden mb-4"><h2 class="card-header text-light bg-info text-uppercase site-section-heading" id="fdw-coordinator-heading">Coordinator’s Desk</h2><div class="card-body p-3 p-lg-4"><div class="row align-items-center g-4 profile-layout"><div class="col-md-4 text-center"><article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Mr. Ganesh Vitthal Kadam, Faculty Development and Workshops Coordinator" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/ganesh-kadam.jpeg"/></div><h3 class="faculty-card-name">Mr. Ganesh Vitthal Kadam</h3><p class="faculty-card-desig">Faculty Development &amp; Workshops Coordinator</p></article></div><div class="col-md-8"><div class="profile-message"><p>Welcome to the Faculty Development and Welfare (FDW).</p><p>This platform is dedicated to empowering our teaching and non-teaching staff through continuous professional development, skill enhancement programs, well-being initiatives, and collaborative opportunities. Explore our workshops, training programs, and professional engagement activities organized to strengthen competencies and enrich careers.</p></div></div></div></div></section></div>
+<div class="col-12 col-lg-9 col-md-8"><section aria-labelledby="fdw-coordinator-heading" class="content-card overflow-hidden mb-4"><h2 class="card-header text-light bg-info text-uppercase site-section-heading" id="fdw-coordinator-heading">Coordinator’s Desk</h2><div class="card-body p-3 p-lg-4"><div class="row align-items-center g-4 profile-layout"><div class="col-12 col-md-4 text-center"><article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Mr. Ganesh Vitthal Kadam, Faculty Development and Workshops Coordinator" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/ganesh-kadam.jpeg"/></div><h3 class="faculty-card-name">Mr. Ganesh Vitthal Kadam</h3><p class="faculty-card-desig">Faculty Development &amp; Workshops Coordinator</p></article></div><div class="col-12 col-md-8"><div class="profile-message"><p>Welcome to the Faculty Development and Welfare (FDW).</p><p>This platform is dedicated to empowering our teaching and non-teaching staff through continuous professional development, skill enhancement programs, well-being initiatives, and collaborative opportunities. Explore our workshops, training programs, and professional engagement activities organized to strengthen competencies and enrich careers.</p></div></div></div></div></section></div>
 </div>
 </main>
 <?php require __DIR__ . '/partials/site-footer.php'; ?>

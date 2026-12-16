@@ -58,7 +58,7 @@
   <!-- Custom Refined Design System -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 
   <!-- Structured Data JSON-LD for Search Engines -->
   <script type="application/ld+json">
@@ -279,7 +279,7 @@
       <!-- LEFT SIDEBAR -->
       
       <!-- Left Sidebar: Section Navigation & Campus Virtual Tour (col-lg-3 col-md-4) -->
-      <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+      <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
 
         <!-- Quick Navigation Box -->
         <div class="sidebar-card">
@@ -376,7 +376,7 @@
       <!-- RIGHT / MAIN CONTENT STREAM (col-lg-9 col-md-8) -->
       
   <!-- Main Page Content Container (Bootstrap 5 Grid) -->
-  <main class="col-lg-9 col-md-8 main-content-stream" role="main">
+  <main class="col-12 col-lg-9 col-md-8 main-content-stream" role="main">
 
         <!-- 1. ABOUT US OVERVIEW BLOCK -->
         <section class="content-block-card" id="about">

@@ -14,7 +14,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 <body>
     <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -36,13 +36,13 @@
     <main class="page-content-wrapper py-5" id="main-content">
         <div class="container">
             <div class="row g-4">
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <?php $sidebarSection = 'Research'; require __DIR__ . '/partials/sidebar.php'; ?>
                         <?php require __DIR__ . '/partials/video-card.php'; ?>
                     </div>
                 </aside>
-                <div class="col-lg-9 col-md-8 d-flex flex-column gap-4">
+                <div class="col-12 col-lg-9 col-md-8 d-flex flex-column gap-4">
                     <section class="content-card overflow-hidden">
                         <div class="content-card-header">
                             <h2 class="content-card-title">
@@ -98,13 +98,13 @@
                                 <img src="assets/images/research/specialized-labs/specialized-lab-01.webp" alt="Specialized Lab" class="img-fluid rounded border shadow-sm w-100">
                             </div>
                             <div class="row g-3">
-                                <div class="col-md-4">
+                                <div class="col-12 col-md-4">
                                     <img src="assets/images/research/specialized-labs/activities/coe-activites-01.webp" alt="COE Activity 1" class="img-fluid rounded border shadow-sm w-100 h-100 object-fit-cover">
                                 </div>
-                                <div class="col-md-4">
+                                <div class="col-12 col-md-4">
                                     <img src="assets/images/research/specialized-labs/activities/coe-activites-02.webp" alt="COE Activity 2" class="img-fluid rounded border shadow-sm w-100 h-100 object-fit-cover">
                                 </div>
-                                <div class="col-md-4">
+                                <div class="col-12 col-md-4">
                                     <img src="assets/images/research/specialized-labs/activities/coe-activites-03.webp" alt="COE Activity 3" class="img-fluid rounded border shadow-sm w-100 h-100 object-fit-cover">
                                 </div>
                             </div>

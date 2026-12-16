@@ -14,7 +14,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 <body>
     <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -36,13 +36,13 @@
     <main class="page-content-wrapper py-5" id="main-content">
         <div class="container">
             <div class="row g-4">
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <?php $sidebarSection = 'Research'; require __DIR__ . '/partials/sidebar.php'; ?>
                         <?php require __DIR__ . '/partials/video-card.php'; ?>
                     </div>
                 </aside>
-                <div class="col-lg-9 col-md-8">
+                <div class="col-12 col-lg-9 col-md-8">
                     <section class="content-card overflow-hidden">
                         <div class="content-card-header">
                             <h2 class="content-card-title">
@@ -122,9 +122,9 @@
                                             <div id="collapse9" class="accordion-collapse collapse show" aria-labelledby="heading9" data-bs-parent="#accordion1">
                                                 <div class="accordion-body">
                                                     <div class="row g-3 mb-3">
-                                                        <div class="col-md-4"><img src="assets/images/research-activities/2025-26/young-researchers-conference-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Young Researchers Conference 1"></div>
-                                                        <div class="col-md-4"><img src="assets/images/research-activities/2025-26/young-researchers-conference-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Young Researchers Conference 2"></div>
-                                                        <div class="col-md-4"><img src="assets/images/research-activities/2025-26/young-researchers-conference-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="Young Researchers Conference 3"></div>
+                                                        <div class="col-12 col-md-4"><img src="assets/images/research-activities/2025-26/young-researchers-conference-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Young Researchers Conference 1"></div>
+                                                        <div class="col-12 col-md-4"><img src="assets/images/research-activities/2025-26/young-researchers-conference-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Young Researchers Conference 2"></div>
+                                                        <div class="col-12 col-md-4"><img src="assets/images/research-activities/2025-26/young-researchers-conference-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="Young Researchers Conference 3"></div>
                                                     </div>
                                                     <p style="text-align: justify;">The Young Researchers Conference 2.0 &ndash; INNOVATE 2025 aimed to foster Intelligence, Networking, and New Opportunities in Vision, Analytics, and Technology Exploration. The conference provided a collaborative platform for students to exchange innovative ideas, explore cutting-edge technologies, and strengthen the research culture. The event focused on three key thematic tracks: Visual Dynamics, Insight Intelligence, Open Innovation. Following dignitaries graced this event with their valuable guidance.</p>
                                                     <p class="mb-0"><strong>Chief Guest:</strong> Ms. Shalaka Charkha, Vice President &ndash; Product Management, JP Morgan Chase<br>
@@ -176,8 +176,8 @@
                                             <div id="collapse6" class="accordion-collapse collapse" aria-labelledby="heading6" data-bs-parent="#accordion1">
                                                 <div class="accordion-body">
                                                     <div class="row g-3 mb-3">
-                                                        <div class="col-md-6"><img src="assets/images/research-activities/2025-26/techno-insights-symposium-2.0-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Techno-Insights Symposium 2.0 - 1"></div>
-                                                        <div class="col-md-6"><img src="assets/images/research-activities/2025-26/techno-insights-symposium-2.0-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Techno-Insights Symposium 2.0 - 2"></div>
+                                                        <div class="col-12 col-md-6"><img src="assets/images/research-activities/2025-26/techno-insights-symposium-2.0-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Techno-Insights Symposium 2.0 - 1"></div>
+                                                        <div class="col-12 col-md-6"><img src="assets/images/research-activities/2025-26/techno-insights-symposium-2.0-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Techno-Insights Symposium 2.0 - 2"></div>
                                                     </div>
                                                     <p style="text-align: justify;">We have successfully organized a one day &ldquo;Techno-Insights Symposium 2.0&rdquo; for TY and BTech Computer Engineering (Regional Language), under the BTP Mela and Seminar guidance session, on 7th July, 2025. Total 98 students from TY and B.Tech have participated.<br>Following experts were invited for the symposium:</p>
                                                     <div class="table-responsive mb-3">
@@ -266,8 +266,8 @@
                                                     <strong>Resource Person:</strong> Mr. Aman Bandvi, Co-Founder IBA<br>
                                                     <strong>No. of students benefited:</strong> 85</p>
                                                     <div class="row g-3 mb-3">
-                                                        <div class="col-md-6"><img src="assets/images/research-activities/2024-25/nation-block-by-block-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Building the nation Block by Block 1"></div>
-                                                        <div class="col-md-6"><img src="assets/images/research-activities/2024-25/nation-block-by-block-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Building the nation Block by Block 2"></div>
+                                                        <div class="col-12 col-md-6"><img src="assets/images/research-activities/2024-25/nation-block-by-block-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Building the nation Block by Block 1"></div>
+                                                        <div class="col-12 col-md-6"><img src="assets/images/research-activities/2024-25/nation-block-by-block-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Building the nation Block by Block 2"></div>
                                                     </div>
                                                     <p class="mb-0" style="text-align: justify;">The webinar &ldquo;Building the Nation Block by Block&rdquo; was conducted to emphasize the growing importance of blockchain technology in shaping the future of various sectors such as finance, supply chain, healthcare, and governance. Mr. Aman Bandvi, an expert in blockchain innovation, shared valuable insights into the fundamentals of blockchain, its architecture, smart contracts, and how the technology is being leveraged to drive transparency and efficiency in public and private sectors. The session included case studies and an interactive Q&amp;A segment, encouraging participants to explore blockchain-related opportunities.</p>
                                                 </div>
@@ -287,8 +287,8 @@
                                                     <strong>Resource Person:</strong> Mr. Dipesh Walte, Founder Brainchain<br>
                                                     <strong>No. of students benefited:</strong> 62</p>
                                                     <div class="row g-3 mb-3">
-                                                        <div class="col-md-6"><img src="assets/images/research-activities/2024-25/ideate-innovate-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Ideate & Innovate 1"></div>
-                                                        <div class="col-md-6"><img src="assets/images/research-activities/2024-25/ideate-innovate-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Ideate & Innovate 2"></div>
+                                                        <div class="col-12 col-md-6"><img src="assets/images/research-activities/2024-25/ideate-innovate-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Ideate & Innovate 1"></div>
+                                                        <div class="col-12 col-md-6"><img src="assets/images/research-activities/2024-25/ideate-innovate-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Ideate & Innovate 2"></div>
                                                     </div>
                                                     <p class="mb-0" style="text-align: justify;">The session was conducted by Mr. Dipesh Walte, Founder Brainchain | Building Strategic network of 1 Million P.R.I.M.E. People - Government Network State (GNS). The session covered various aspects of idea generation, innovation, and the steps involved in filing a patent. The participants gained knowledge about the significance of patents in research and innovation, the legalities involved, and how to safeguard their intellectual property. The session also featured student idea presentations, with guest Mr. Dipesh providing guidance on the patentability of their topics.</p>
                                                 </div>

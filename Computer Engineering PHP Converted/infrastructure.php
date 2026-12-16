@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet">
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css" rel="stylesheet"/>
+<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
 </link></head>
 <body>
@@ -61,7 +61,7 @@
 <main class="container py-4" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: Academics Navigation & PCCOE Virtual Tour Video (col-lg-3 col-md-4) -->
-<aside aria-label="Academics Directory Navigation" class="col-lg-3 col-md-4">
+<aside aria-label="Academics Directory Navigation" class="col-12 col-lg-3 col-md-4">
 <div>
 <!-- Academics Navigation Card -->
 <?php $sidebarSection = 'academics'; require __DIR__ . '/partials/sidebar.php'; ?>
@@ -70,7 +70,7 @@
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8 infra-page">
+<div class="col-12 col-lg-9 col-md-8 infra-page">
 <div class="card">
 <h6 class="card-header bg-info text-light text-uppercase">Labs</h6>
 <div class="card-body">
@@ -271,13 +271,13 @@
 <h6 class="card-header bg-info text-light text-uppercase">Research Center</h6>
 <div class="card-body">
 <div class="row lab-grid">
-<div class="col-md-6">
+<div class="col-12 col-md-6">
 <div class="card mb-3 lab-card">
 <div class="row">
-<div class="col-md-4">
+<div class="col-12 col-md-4">
 <img alt="PG Lab" class="lab-img" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-lab.jpg"/>
 </div>
-<div class="col-md-8">
+<div class="col-12 col-md-8">
 <div class="card-body">
 <a href="m-tech-about.php">
 <h5 class="card-title">PG Lab</h5>
@@ -287,13 +287,13 @@
 </div>
 </div>
 </div>
-<div class="col-md-6">
+<div class="col-12 col-md-6">
 <div class="card mb-3 lab-card">
 <div class="row">
-<div class="col-md-4">
+<div class="col-12 col-md-4">
 <img alt="PG Research Lab" class="lab-img" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-research-lab.jpg"/>
 </div>
-<div class="col-md-8">
+<div class="col-12 col-md-8">
 <div class="card-body">
 <a href="m-tech-about.php">
 <h5 class="card-title">PG Research Lab</h5>
@@ -303,13 +303,13 @@
 </div>
 </div>
 </div>
-<div class="col-md-6">
+<div class="col-12 col-md-6">
 <div class="card mb-3 lab-card">
 <div class="row">
-<div class="col-md-4">
+<div class="col-12 col-md-4">
 <img alt="Parallel and Distributed Computing Lab" class="lab-img" src="https://computer.pccoepune.com/assets/images/m-tech/lab/parallel-distributed-computing-02.jpg"/>
 </div>
-<div class="col-md-8">
+<div class="col-12 col-md-8">
 <div class="card-body">
 <a href="m-tech-about.php">
 <h5 class="card-title">Parallel &amp; Distributed Computing Lab</h5>
@@ -319,13 +319,13 @@
 </div>
 </div>
 </div>
-<div class="col-md-6">
+<div class="col-12 col-md-6">
 <div class="card mb-3 lab-card">
 <div class="row">
-<div class="col-md-4">
+<div class="col-12 col-md-4">
 <img alt="PG and PhD Research Center" class="lab-img" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-phd-research-center-01.jpg"/>
 </div>
-<div class="col-md-8">
+<div class="col-12 col-md-8">
 <div class="card-body">
 <a href="m-tech-about.php">
 <h5 class="card-title">PG/Ph.D Research Center</h5>

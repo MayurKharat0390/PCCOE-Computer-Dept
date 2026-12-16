@@ -14,7 +14,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 <body>
     <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -36,13 +36,13 @@
     <main class="page-content-wrapper py-5" id="main-content">
         <div class="container">
             <div class="row g-4">
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <?php $sidebarSection = 'FDW'; require __DIR__ . '/partials/sidebar.php'; ?>
                         <?php require __DIR__ . '/partials/video-card.php'; ?>
                     </div>
                 </aside>
-                <div class="col-lg-9 col-md-8">
+                <div class="col-12 col-lg-9 col-md-8">
                     <section class="content-card overflow-hidden">
                         <div class="content-card-header">
                             <h2 class="content-card-title">
@@ -67,13 +67,13 @@
                                                 <strong>Duration:</strong> 1st December 2025 &ndash; 6th December 2025
                                             </p>
                                             <div class="row g-3">
-                                                <div class="col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 1"></div>
-                                                <div class="col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 2"></div>
-                                                <div class="col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 3"></div>
-                                                <div class="col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-04.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 4"></div>
-                                                <div class="col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-05.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 5"></div>
-                                                <div class="col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-06.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 6"></div>
-                                                <div class="col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-07.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 7"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 1"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 2"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 3"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-04.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 4"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-05.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 5"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-06.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 6"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/applied-ai-building-foundation-07.webp" class="img-fluid rounded border shadow-sm w-100" alt="Applied AI FDP 7"></div>
                                             </div>
                                         </div>
                                     </div>
@@ -94,10 +94,10 @@
                                                 <strong>Duration:</strong> 13th Oct 2025 &ndash; 18th Oct 2025
                                             </p>
                                             <div class="row g-3">
-                                                <div class="col-md-6"><img src="assets/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 1"></div>
-                                                <div class="col-md-6"><img src="assets/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 2"></div>
-                                                <div class="col-md-6"><img src="assets/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 3"></div>
-                                                <div class="col-md-6"><img src="assets/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-04.webp" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 4"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 1"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 2"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 3"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/cutting-edge-technologies-and-future-avenues-in-ai-04.webp" class="img-fluid rounded border shadow-sm w-100" alt="Cutting Edge Technologies in AI 4"></div>
                                             </div>
                                         </div>
                                     </div>
@@ -118,9 +118,9 @@
                                                 <strong>Duration:</strong> 30-09-25 [1 Day]
                                             </p>
                                             <div class="row g-3">
-                                                <div class="col-md-6"><img src="assets/images/fdw/ai-tools-for-transformative-teaching-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="AI Tools for Transformative Teaching 1"></div>
-                                                <div class="col-md-6"><img src="assets/images/fdw/ai-tools-for-transformative-teaching-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="AI Tools for Transformative Teaching 2"></div>
-                                                <div class="col-md-6"><img src="assets/images/fdw/ai-tools-for-transformative-teaching-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="AI Tools for Transformative Teaching 3"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/ai-tools-for-transformative-teaching-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="AI Tools for Transformative Teaching 1"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/ai-tools-for-transformative-teaching-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="AI Tools for Transformative Teaching 2"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/ai-tools-for-transformative-teaching-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="AI Tools for Transformative Teaching 3"></div>
                                             </div>
                                         </div>
                                     </div>
@@ -141,9 +141,9 @@
                                                 <strong>Duration:</strong> 23rd June 2025 &ndash; 28th June 2025
                                             </p>
                                             <div class="row g-3">
-                                                <div class="col-md-6"><img src="assets/images/fdw/empowering-educators-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Empowering Educators 1"></div>
-                                                <div class="col-md-6"><img src="assets/images/fdw/empowering-educators-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Empowering Educators 2"></div>
-                                                <div class="col-md-6"><img src="assets/images/fdw/empowering-educators-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="Empowering Educators 3"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/empowering-educators-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Empowering Educators 1"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/empowering-educators-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Empowering Educators 2"></div>
+                                                <div class="col-12 col-md-6"><img src="assets/images/fdw/empowering-educators-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="Empowering Educators 3"></div>
                                             </div>
                                         </div>
                                     </div>

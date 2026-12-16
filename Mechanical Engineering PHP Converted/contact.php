@@ -24,7 +24,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
 
     <!-- Shared Department Stylesheet -->
-    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd" />
 </head>
 
 <body class="bg-light">
@@ -50,7 +50,7 @@
             <!-- Contact Form, Location & Directions -->
             <div class="content-card mb-4">
                 <div class="row g-4">
-                    <div class="col-lg-6">
+                    <div class="col-12 col-lg-6">
                         <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fas fa-envelope-open-text me-2"></i>Send us your message
                         </h2>
@@ -61,7 +61,7 @@
                         </div>
                     </div>
 
-                    <div class="col-lg-6">
+                    <div class="col-12 col-lg-6">
                         <div class="mb-4">
                             <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                                 <i class="fas fa-map-marker-alt me-2"></i>Location

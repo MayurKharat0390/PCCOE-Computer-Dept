@@ -35,7 +35,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -66,14 +66,14 @@
   <main class="page-content-wrapper py-5" id="main-content">
     <div class="container">
       <div class="row g-4">
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <?php $sidebarSection = 'Academics'; require __DIR__ . '/partials/sidebar.php'; ?>
             <?php require __DIR__ . '/partials/video-card.php'; ?>
           </div>
         </aside>
 
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
 
           <!-- 1. ACADEMIC COORDINATORS -->
           <div class="card border-0 shadow-sm p-4 mb-4">
@@ -81,7 +81,7 @@
               <i class="fa-solid fa-user-tie text-primary me-2"></i>Academic Coordinators
             </h3>
             <div class="row g-3">
-              <div class="col-sm-6 col-lg-3">
+              <div class="col-12 col-sm-6 col-lg-3">
                 <article class="faculty-card profile-card h-100 p-3 border rounded-3 bg-light text-center">
                   <div class="profile-photo-wrap mb-2">
                     <img src="https://mechanical.pccoepune.com/faculty%20photo/JPWagh.jpg" alt="Dr. J. P. Wagh" class="profile-photo rounded">
@@ -91,7 +91,7 @@
                   <span class="badge bg-primary-subtle text-primary">BE All Division</span>
                 </article>
               </div>
-              <div class="col-sm-6 col-lg-3">
+              <div class="col-12 col-sm-6 col-lg-3">
                 <article class="faculty-card profile-card h-100 p-3 border rounded-3 bg-light text-center">
                   <div class="profile-photo-wrap mb-2">
                     <img src="https://mechanical.pccoepune.com/faculty%20photo/ASKashid.jpg" alt="Mr. A. S. Kashid" class="profile-photo rounded">
@@ -101,7 +101,7 @@
                   <span class="badge bg-primary-subtle text-primary">Second Year</span>
                 </article>
               </div>
-              <div class="col-sm-6 col-lg-3">
+              <div class="col-12 col-sm-6 col-lg-3">
                 <article class="faculty-card profile-card h-100 p-3 border rounded-3 bg-light text-center">
                   <div class="profile-photo-wrap mb-2">
                     <img src="https://mechanical.pccoepune.com/faculty%20photo/RSPimpalkar.jpg" alt="Dr. R. S. Pimpalkar" class="profile-photo rounded">
@@ -111,7 +111,7 @@
                   <span class="badge bg-primary-subtle text-primary">Third Year</span>
                 </article>
               </div>
-              <div class="col-sm-6 col-lg-3">
+              <div class="col-12 col-sm-6 col-lg-3">
                 <article class="faculty-card profile-card h-100 p-3 border rounded-3 bg-light text-center">
                   <div class="profile-photo-wrap mb-2">
                     <img src="https://mechanical.pccoepune.com/faculty%20photo/SRWankhede.jpg" alt="Dr. S. R. Wankhede" class="profile-photo rounded">
@@ -152,9 +152,9 @@
                     <div id="syTeachers" class="accordion-collapse collapse show" data-bs-parent="#syAccordion">
                       <div class="accordion-body">
                         <div class="row g-3">
-                          <div class="col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/Dr-Upendra-K-Maurya.jpg" alt="Dr. Upendra K. Maurya" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Dr. Upendra K. Maurya</h6><span class="badge bg-primary-subtle text-primary">SY Division-A</span></article></div>
-                          <div class="col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/Dr.%20Masnaji%20Nukulwar.JPG" alt="Dr. M. R. Nukulwar" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Dr. M. R. Nukulwar</h6><span class="badge bg-primary-subtle text-primary">SY Division-B</span></article></div>
-                          <div class="col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/Dr-Rahul-A-Mali.jpeg" alt="Dr. Rahul A Mali" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Dr. Rahul A Mali</h6><span class="badge bg-primary-subtle text-primary">SY Division-C</span></article></div>
+                          <div class="col-12 col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/Dr-Upendra-K-Maurya.jpg" alt="Dr. Upendra K. Maurya" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Dr. Upendra K. Maurya</h6><span class="badge bg-primary-subtle text-primary">SY Division-A</span></article></div>
+                          <div class="col-12 col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/Dr.%20Masnaji%20Nukulwar.JPG" alt="Dr. M. R. Nukulwar" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Dr. M. R. Nukulwar</h6><span class="badge bg-primary-subtle text-primary">SY Division-B</span></article></div>
+                          <div class="col-12 col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/Dr-Rahul-A-Mali.jpeg" alt="Dr. Rahul A Mali" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Dr. Rahul A Mali</h6><span class="badge bg-primary-subtle text-primary">SY Division-C</span></article></div>
                         </div>
                       </div>
                     </div>
@@ -166,9 +166,9 @@
                     <div id="syAssistants" class="accordion-collapse collapse" data-bs-parent="#syAccordion">
                       <div class="accordion-body">
                         <div class="row g-3">
-                          <div class="col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/daundkar.jpg" alt="Mr. B. D. Daundkar" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. B. D. Daundkar</h6><span class="badge bg-secondary-subtle text-dark">SY Division-A</span></article></div>
-                          <div class="col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/Ashish%20Kumkar.jpg" alt="Mr. A. R. Kumkar" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. A. R. Kumkar</h6><span class="badge bg-secondary-subtle text-dark">SY Division-B</span></article></div>
-                          <div class="col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/Rahul%20Gogawale%202.jpg" alt="Mr. R. S. Gogawale" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. R. S. Gogawale</h6><span class="badge bg-secondary-subtle text-dark">SY Division-C</span></article></div>
+                          <div class="col-12 col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/daundkar.jpg" alt="Mr. B. D. Daundkar" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. B. D. Daundkar</h6><span class="badge bg-secondary-subtle text-dark">SY Division-A</span></article></div>
+                          <div class="col-12 col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/Ashish%20Kumkar.jpg" alt="Mr. A. R. Kumkar" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. A. R. Kumkar</h6><span class="badge bg-secondary-subtle text-dark">SY Division-B</span></article></div>
+                          <div class="col-12 col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/Rahul%20Gogawale%202.jpg" alt="Mr. R. S. Gogawale" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. R. S. Gogawale</h6><span class="badge bg-secondary-subtle text-dark">SY Division-C</span></article></div>
                         </div>
                       </div>
                     </div>
@@ -193,9 +193,9 @@
                     <div id="syTimetable" class="accordion-collapse collapse" data-bs-parent="#syAccordion">
                       <div class="accordion-body">
                         <div class="row g-3">
-                          <div class="col-md-4"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">Time Table S.Y. Division A</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/SY-B.Tech-Div-A-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
-                          <div class="col-md-4"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">Time Table S.Y. Division B</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/SY-B.Tech-Div-B-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
-                          <div class="col-md-4"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">Time Table S.Y. Division C</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/SY-B.Tech-Div-C-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
+                          <div class="col-12 col-md-4"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">Time Table S.Y. Division A</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/SY-B.Tech-Div-A-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
+                          <div class="col-12 col-md-4"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">Time Table S.Y. Division B</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/SY-B.Tech-Div-B-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
+                          <div class="col-12 col-md-4"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">Time Table S.Y. Division C</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/SY-B.Tech-Div-C-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
                         </div>
                       </div>
                     </div>
@@ -215,9 +215,9 @@
                     <div id="tyTeachers" class="accordion-collapse collapse show" data-bs-parent="#tyAccordion">
                       <div class="accordion-body">
                         <div class="row g-3">
-                          <div class="col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/Gauri_Phadtare.jpeg" alt="Dr. G. V. Phadtare" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Dr. G. V Phadtare</h6><span class="badge bg-primary-subtle text-primary">TY Division-A</span></article></div>
-                          <div class="col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/GDKale.jpg" alt="Mr. G. D. Kale" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. G. D. Kale</h6><span class="badge bg-primary-subtle text-primary">TY Division-B</span></article></div>
-                          <div class="col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/HHKadam.jpg" alt="Dr. H. H. Kadam" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Dr. H. H. Kadam</h6><span class="badge bg-primary-subtle text-primary">TY Division-C</span></article></div>
+                          <div class="col-12 col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/Gauri_Phadtare.jpeg" alt="Dr. G. V. Phadtare" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Dr. G. V Phadtare</h6><span class="badge bg-primary-subtle text-primary">TY Division-A</span></article></div>
+                          <div class="col-12 col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/GDKale.jpg" alt="Mr. G. D. Kale" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. G. D. Kale</h6><span class="badge bg-primary-subtle text-primary">TY Division-B</span></article></div>
+                          <div class="col-12 col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/HHKadam.jpg" alt="Dr. H. H. Kadam" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Dr. H. H. Kadam</h6><span class="badge bg-primary-subtle text-primary">TY Division-C</span></article></div>
                         </div>
                       </div>
                     </div>
@@ -229,9 +229,9 @@
                     <div id="tyAssistants" class="accordion-collapse collapse" data-bs-parent="#tyAccordion">
                       <div class="accordion-body">
                         <div class="row g-3">
-                          <div class="col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/Avinash%20Tapkir.jpg" alt="Mr. A. S. Tapkir" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. A. S. Tapkir</h6><span class="badge bg-secondary-subtle text-dark">TY Division-A</span></article></div>
-                          <div class="col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/Shantaram%20Nalawade.jpg" alt="Mr. S. D. Narawade" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. S. D. Narawade</h6><span class="badge bg-secondary-subtle text-dark">TY Division-B</span></article></div>
-                          <div class="col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/R.%20D.%20Bhandari.jpg" alt="Mr. R. D. Bhandari" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. R. D. Bhandari</h6><span class="badge bg-secondary-subtle text-dark">TY Division-C</span></article></div>
+                          <div class="col-12 col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/Avinash%20Tapkir.jpg" alt="Mr. A. S. Tapkir" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. A. S. Tapkir</h6><span class="badge bg-secondary-subtle text-dark">TY Division-A</span></article></div>
+                          <div class="col-12 col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/Shantaram%20Nalawade.jpg" alt="Mr. S. D. Narawade" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. S. D. Narawade</h6><span class="badge bg-secondary-subtle text-dark">TY Division-B</span></article></div>
+                          <div class="col-12 col-md-4"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/R.%20D.%20Bhandari.jpg" alt="Mr. R. D. Bhandari" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. R. D. Bhandari</h6><span class="badge bg-secondary-subtle text-dark">TY Division-C</span></article></div>
                         </div>
                       </div>
                     </div>
@@ -256,9 +256,9 @@
                     <div id="tyTimetable" class="accordion-collapse collapse" data-bs-parent="#tyAccordion">
                       <div class="accordion-body">
                         <div class="row g-3">
-                          <div class="col-md-4"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">Time Table TY B.Tech Div A</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/TY-B.Tech-Div-A-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
-                          <div class="col-md-4"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">Time Table TY B.Tech Div B</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/TY-B.Tech-Div-B-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
-                          <div class="col-md-4"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">Time Table TY B.Tech Div C</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/TY-B.Tech-Div-C-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
+                          <div class="col-12 col-md-4"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">Time Table TY B.Tech Div A</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/TY-B.Tech-Div-A-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
+                          <div class="col-12 col-md-4"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">Time Table TY B.Tech Div B</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/TY-B.Tech-Div-B-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
+                          <div class="col-12 col-md-4"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">Time Table TY B.Tech Div C</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/TY-B.Tech-Div-C-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
                         </div>
                       </div>
                     </div>
@@ -278,8 +278,8 @@
                     <div id="beTeachers" class="accordion-collapse collapse show" data-bs-parent="#beAccordion">
                       <div class="accordion-body">
                         <div class="row g-3">
-                          <div class="col-md-6"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/NVGaikwad.jpg" alt="Mr. N. V. Gaikwad" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. N. V. Gaikwad</h6><span class="badge bg-primary-subtle text-primary">B.Tech Division C</span></article></div>
-                          <div class="col-md-6"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/Gaffar_G._Momin.jpg" alt="Dr. G. G. Momin" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Dr. G. G. Momin</h6><span class="badge bg-primary-subtle text-primary">B.Tech Division D &amp; E</span></article></div>
+                          <div class="col-12 col-md-6"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/NVGaikwad.jpg" alt="Mr. N. V. Gaikwad" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. N. V. Gaikwad</h6><span class="badge bg-primary-subtle text-primary">B.Tech Division C</span></article></div>
+                          <div class="col-12 col-md-6"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/faculty%20photo/Gaffar_G._Momin.jpg" alt="Dr. G. G. Momin" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Dr. G. G. Momin</h6><span class="badge bg-primary-subtle text-primary">B.Tech Division D &amp; E</span></article></div>
                         </div>
                       </div>
                     </div>
@@ -291,8 +291,8 @@
                     <div id="beAssistants" class="accordion-collapse collapse" data-bs-parent="#beAccordion">
                       <div class="accordion-body">
                         <div class="row g-3">
-                          <div class="col-md-6"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/Kanifnath%20Mhaske.jpg" alt="Mr. K. T. Mhaske" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. K. T. Mhaske</h6><span class="badge bg-secondary-subtle text-dark">BE Division-C</span></article></div>
-                          <div class="col-md-6"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/Madhukar%20Landge.jpg" alt="Mr. M. N. Landge" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. M. N. Landge</h6><span class="badge bg-secondary-subtle text-dark">BE Division-D &amp; E</span></article></div>
+                          <div class="col-12 col-md-6"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/Kanifnath%20Mhaske.jpg" alt="Mr. K. T. Mhaske" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. K. T. Mhaske</h6><span class="badge bg-secondary-subtle text-dark">BE Division-C</span></article></div>
+                          <div class="col-12 col-md-6"><article class="faculty-card profile-card p-3 border rounded-3 bg-light text-center"><div class="profile-photo-wrap mb-2"><img src="https://mechanical.pccoepune.com/people/Staff%20Photo/Madhukar%20Landge.jpg" alt="Mr. M. N. Landge" class="profile-photo rounded"></div><h6 class="faculty-card-name fw-bold mb-1">Mr. M. N. Landge</h6><span class="badge bg-secondary-subtle text-dark">BE Division-D &amp; E</span></article></div>
                         </div>
                       </div>
                     </div>
@@ -317,8 +317,8 @@
                     <div id="beTimetable" class="accordion-collapse collapse" data-bs-parent="#beAccordion">
                       <div class="accordion-body">
                         <div class="row g-3">
-                          <div class="col-md-6"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">B.Tech Division A (Mechanical Engineering)</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/Final-Year-B.Tech-Div-A-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
-                          <div class="col-md-6"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">B.Tech Division B (Mechanical Engineering)</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/Final-Year-B.Tech-Div-B-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
+                          <div class="col-12 col-md-6"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">B.Tech Division A (Mechanical Engineering)</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/Final-Year-B.Tech-Div-A-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
+                          <div class="col-12 col-md-6"><div class="pdf-card"><div class="pdf-card-left"><div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div><div class="pdf-info"><div class="pdf-title">B.Tech Division B (Mechanical Engineering)</div><div class="pdf-meta">2026-27 Sem 1</div></div></div><a href="https://mechanical.pccoepune.com/vender/files/time_table/Final-Year-B.Tech-Div-B-2026-27-sem-1.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a></div></div>
                         </div>
                       </div>
                     </div>

@@ -14,7 +14,7 @@
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
-  <link href="../assets/css/style.css" rel="stylesheet" />
+  <link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet" />
 </head>
 <body class="bg-light">
   <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -37,7 +37,7 @@
     <div class="container">
       <div class="row g-4">
         <!-- Sticky Left Sidebar -->
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
               <div class="card-header bg-primary text-white fw-bold py-3">
@@ -60,14 +60,14 @@
         </aside>
 
         <!-- Main Content -->
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <!-- About & Coordinator -->
           <div class="card border-0 shadow-sm rounded-3 p-4 mb-4">
             <h2 class="h4 fw-bold text-primary border-bottom pb-2 mb-3">
               <i class="fa-solid fa-graduation-cap me-2"></i> About Higher Study Cell
             </h2>
             <div class="row g-4 align-items-center">
-              <div class="col-lg-8">
+              <div class="col-12 col-lg-8">
                 <h3 class="h6 fw-bold text-primary mb-2">Objective</h3>
                 <p class="text-muted small mb-3">
                   To promote higher studies awareness among the students, motivate them for pursuing higher studies &amp; ensure maximum enrollment and to prepare the students for higher studies entrance exams.
@@ -82,7 +82,7 @@
                   <li>To develop liaison with reputed institutes and universities within the country and abroad regarding admissions, fees, financial assistance schemes etc.</li>
                 </ul>
               </div>
-              <div class="col-lg-4">
+              <div class="col-12 col-lg-4">
                 <article class="faculty-card profile-card">
                   <div class="profile-photo-wrap" style="width: 180px; height: 180px;">
                     <img src="https://mechanical.pccoepune.com/faculty%20photo/CRIngole.jpg" alt="Mr. Chandan R. Ingole" class="profile-photo" />
@@ -225,7 +225,7 @@
               <i class="fa-solid fa-images me-2"></i> Activities Under Higher Study Cell
             </h2>
             <div class="row g-4">
-              <div class="col-lg-4 col-md-6">
+              <div class="col-12 col-lg-4 col-md-6">
                 <div class="card h-100 border-0 shadow-sm">
                   <img src="https://mechanical.pccoepune.com/Student_development&Welfare/hsc_images/HSC%20(4).jpg" class="card-img-top object-fit-cover" style="height: 200px;" alt="GATE Awareness Program" />
                   <div class="card-body">
@@ -233,7 +233,7 @@
                   </div>
                 </div>
               </div>
-              <div class="col-lg-4 col-md-6">
+              <div class="col-12 col-lg-4 col-md-6">
                 <div class="card h-100 border-0 shadow-sm">
                   <img src="https://mechanical.pccoepune.com/Student_development&Welfare/hsc_images/HSC%20(2).jpg" class="card-img-top object-fit-cover" style="height: 200px;" alt="Mock CAT Examination" />
                   <div class="card-body">
@@ -241,7 +241,7 @@
                   </div>
                 </div>
               </div>
-              <div class="col-lg-4 col-md-6">
+              <div class="col-12 col-lg-4 col-md-6">
                 <div class="card h-100 border-0 shadow-sm">
                   <img src="https://mechanical.pccoepune.com/Student_development&Welfare/hsc_images/HSC%20(3).jpg" class="card-img-top object-fit-cover" style="height: 200px;" alt="UPSC-ESE Awareness Program" />
                   <div class="card-body">
@@ -249,7 +249,7 @@
                   </div>
                 </div>
               </div>
-              <div class="col-lg-4 col-md-6">
+              <div class="col-12 col-lg-4 col-md-6">
                 <div class="card h-100 border-0 shadow-sm">
                   <img src="https://mechanical.pccoepune.com/Student_development&Welfare/hsc_images/HSC%20(1).jpg" class="card-img-top object-fit-cover" style="height: 200px;" alt="US Admission Expert Session" />
                   <div class="card-body">
@@ -257,7 +257,7 @@
                   </div>
                 </div>
               </div>
-              <div class="col-lg-4 col-md-6">
+              <div class="col-12 col-lg-4 col-md-6">
                 <div class="card h-100 border-0 shadow-sm">
                   <img src="https://mechanical.pccoepune.com/Student_development&Welfare/hsc_images/HSC%20(5).jpg" class="card-img-top object-fit-cover" style="height: 200px;" alt="UPSC Awareness Program" />
                   <div class="card-body">
@@ -265,7 +265,7 @@
                   </div>
                 </div>
               </div>
-              <div class="col-lg-4 col-md-6">
+              <div class="col-12 col-lg-4 col-md-6">
                 <div class="card h-100 border-0 shadow-sm">
                   <img src="https://mechanical.pccoepune.com/Student_development&Welfare/hsc_images/HSC%20(6).jpg" class="card-img-top object-fit-cover" style="height: 200px;" alt="Guest Lecture on Civil Services" />
                   <div class="card-body">

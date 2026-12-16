@@ -24,7 +24,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
 
     <!-- Shared Department Stylesheet -->
-    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd" />
 </head>
 
 <body class="bg-light">
@@ -51,7 +51,7 @@
         <div class="container">
             <div class="row g-4">
                 <!-- Sticky Left Sidebar -->
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
                             <div class="card-header bg-primary text-white fw-bold py-3">
@@ -74,14 +74,14 @@
                 </aside>
 
                 <!-- Right Content Area -->
-                <div class="col-lg-9 col-md-8">
+                <div class="col-12 col-lg-9 col-md-8">
                     <!-- About & Coordinator -->
                     <div class="content-card mb-4">
                         <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fas fa-shield-alt me-2"></i>About Student Welfare Committee
                         </h2>
                         <div class="row g-4 align-items-start">
-                            <div class="col-lg-8 col-md-7">
+                            <div class="col-12 col-lg-8 col-md-7">
                                 <p>
                                     The Student Welfare Committee (SWC) is constituted to ensure the holistic development, well-being,
                                     safety, and discipline of students. The committee functions in accordance with the guidelines of
@@ -97,7 +97,7 @@
                                     <li>To support inclusive education by extending facilities to students with special needs.</li>
                                 </ul>
                             </div>
-                            <div class="col-lg-4 col-md-5">
+                            <div class="col-12 col-lg-4 col-md-5">
                                 <div class="faculty-card profile-card" style="min-height: 360px;">
                                     <div class="profile-photo-wrap">
                                         <img src="https://mechanical.pccoepune.com/faculty%20photo/AVSuryavashi.png"
@@ -173,7 +173,7 @@
                         </p>
 
                         <div class="row g-3">
-                            <div class="col-md-4">
+                            <div class="col-12 col-md-4">
                                 <a href="https://mechanical.pccoepune.com/Student_development&Welfare/pdf/Anti-Ragging-Committee-(ARC).pdf" target="_blank" rel="noopener" class="pdf-card pdf-download-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -185,7 +185,7 @@
                   <span class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></span>
                 </a>
                             </div>
-                            <div class="col-md-4">
+                            <div class="col-12 col-md-4">
                                 <a href="https://mechanical.pccoepune.com/Student_development&Welfare/pdf/Anti-Ragging-Squad-(ARS).PDF" target="_blank" rel="noopener" class="pdf-card pdf-download-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -197,7 +197,7 @@
                   <span class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></span>
                 </a>
                             </div>
-                            <div class="col-md-4">
+                            <div class="col-12 col-md-4">
                                 <a href="https://mechanical.pccoepune.com/Student_development&Welfare/pdf/Members-of-Students-Council.pdf" target="_blank" rel="noopener" class="pdf-card pdf-download-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>

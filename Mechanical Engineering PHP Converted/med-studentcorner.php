@@ -35,7 +35,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -66,7 +66,7 @@
   <main class="page-content-wrapper py-5" id="main-content">
     <div class="container">
       <div class="row g-4">
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="sidebar-card">
               <div class="sidebar-header">
@@ -87,7 +87,7 @@
           </div>
         </aside>
 
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="card border-0 shadow-sm p-4">
             <div class="accordion" id="medStudentAccordion">
 
@@ -158,8 +158,8 @@
                 <div id="medResults" class="accordion-collapse collapse" data-bs-parent="#medStudentAccordion">
                   <div class="accordion-body">
                     <div class="row g-3">
-                      <div class="col-md-6 text-center"><img src="https://mechanical.pccoepune.com/pg/vender/img/result/fy-results.png" class="img-fluid rounded shadow-sm" alt="FY MTech Results"></div>
-                      <div class="col-md-6 text-center"><img src="https://mechanical.pccoepune.com/pg/vender/img/result/sy-results.png" class="img-fluid rounded shadow-sm" alt="SY MTech Results"></div>
+                      <div class="col-12 col-md-6 text-center"><img src="https://mechanical.pccoepune.com/pg/vender/img/result/fy-results.png" class="img-fluid rounded shadow-sm" alt="FY MTech Results"></div>
+                      <div class="col-12 col-md-6 text-center"><img src="https://mechanical.pccoepune.com/pg/vender/img/result/sy-results.png" class="img-fluid rounded shadow-sm" alt="SY MTech Results"></div>
                     </div>
                   </div>
                 </div>
@@ -209,9 +209,9 @@
 
                     <h6 class="fw-bold mb-3">Toppers</h6>
                     <div class="row g-3 text-center">
-                      <div class="col-md-4"><div class="fw-semibold mb-1">ME Design Topper 2014-2016</div><img src="https://mechanical.pccoepune.com/pg/toppers/res1.jpg" class="img-fluid rounded shadow-sm" alt="Topper 2014-2016"></div>
-                      <div class="col-md-4"><div class="fw-semibold mb-1">ME Design Topper 2013-2015</div><img src="https://mechanical.pccoepune.com/pg/toppers/res2.jpg" class="img-fluid rounded shadow-sm" alt="Topper 2013-2015"></div>
-                      <div class="col-md-4"><div class="fw-semibold mb-1">ME Design Topper 2012-2014</div><img src="https://mechanical.pccoepune.com/pg/toppers/res3.jpg" class="img-fluid rounded shadow-sm" alt="Topper 2012-2014"></div>
+                      <div class="col-12 col-md-4"><div class="fw-semibold mb-1">ME Design Topper 2014-2016</div><img src="https://mechanical.pccoepune.com/pg/toppers/res1.jpg" class="img-fluid rounded shadow-sm" alt="Topper 2014-2016"></div>
+                      <div class="col-12 col-md-4"><div class="fw-semibold mb-1">ME Design Topper 2013-2015</div><img src="https://mechanical.pccoepune.com/pg/toppers/res2.jpg" class="img-fluid rounded shadow-sm" alt="Topper 2013-2015"></div>
+                      <div class="col-12 col-md-4"><div class="fw-semibold mb-1">ME Design Topper 2012-2014</div><img src="https://mechanical.pccoepune.com/pg/toppers/res3.jpg" class="img-fluid rounded shadow-sm" alt="Topper 2012-2014"></div>
                     </div>
                   </div>
                 </div>

@@ -34,7 +34,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -65,7 +65,7 @@
     <div class="container">
       <div class="row g-4">
         <!-- Left Sidebar: Student Corner -->
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="sidebar-card">
               <div class="sidebar-header">
@@ -89,14 +89,14 @@
         </aside>
 
         <!-- Main Content -->
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="content-card overflow-hidden">
             <h6 class="card-header bg-info text-white text-uppercase py-3 px-4 m-0 fw-bold">
               <i class="fa-solid fa-bullhorn me-2"></i>Notices and Announcements
             </h6>
             <div class="p-4">
               <div class="row g-3">
-                <div class="col-md-6">
+                <div class="col-12 col-md-6">
                   <a href="https://mechanical.pccoepune.com/vender/files/notices/SY%20B%20Tech_MTE%20Time%20Table%20and%20Guidelines_Exam%202022.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -108,7 +108,7 @@
                     <span class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></span>
                   </a>
                 </div>
-                <div class="col-md-6">
+                <div class="col-12 col-md-6">
                   <a href="https://mechanical.pccoepune.com/vender/files/notices/TY%20B%20Tech%20MTE%20Time%20Table%20and%20guidelines.pdf" target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
                     <div class="pdf-card-left">
                       <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>

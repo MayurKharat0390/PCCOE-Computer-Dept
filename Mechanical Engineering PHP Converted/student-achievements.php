@@ -24,7 +24,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
 
     <!-- Shared Department Stylesheet -->
-    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd" />
 </head>
 
 <body class="bg-light">
@@ -51,7 +51,7 @@
         <div class="container">
             <div class="row g-4">
                 <!-- Sticky Left Sidebar -->
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
                             <div class="card-header bg-primary text-white fw-bold py-3">
@@ -74,7 +74,7 @@
                 </aside>
 
                 <!-- Right Content Area -->
-                <div class="col-lg-9 col-md-8">
+                <div class="col-12 col-lg-9 col-md-8">
                     <div class="content-card">
                         <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fas fa-trophy me-2"></i>Student Achievements
@@ -285,9 +285,9 @@
                                             <div class="p-3 p-md-4">
                                                 <p class="mb-3">Harshal Ravan, a student of the Mechanical Engineering Department, was felicitated during the Annual Prize Distribution 2025 for his selection in the Prime Minister Rally (West Zone) and participation in the Republic Day Parade at New Delhi. His achievement reflects exceptional discipline, dedication, and national representation.</p>
                                                 <div class="row g-3">
-                                                    <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image11.png" alt="Annual Prize Distribution 2025"  style="max-height: 230px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image12.png" alt="Annual Prize Distribution 2025"  style="max-height: 230px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image13.png" alt="Annual Prize Distribution 2025"  style="max-height: 230px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image11.png" alt="Annual Prize Distribution 2025"  style="max-height: 230px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image12.png" alt="Annual Prize Distribution 2025"  style="max-height: 230px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image13.png" alt="Annual Prize Distribution 2025"  style="max-height: 230px; object-fit: contain;"/></div></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -300,10 +300,10 @@
                                             </div>
                                             <div class="p-3 p-md-4">
                                                 <div class="row g-3 align-items-center">
-                                                    <div class="col-md-7">
+                                                    <div class="col-12 col-md-7">
                                                         <p class="mb-0">Final Year B.Tech students Aditya Suryawanshi, Anand Shinde, Rushikesh Undalkar, and Sharvari Salokhe won First Prize and a cash award of ₹20,000 in the ISHRAE-sponsored INNOVATE X Competition held in Mumbai on 14th February 2025. Their project, titled “Design and Development of Cascade Refrigeration Test Rig for Testing Components at -40°C”, impressed the jury with its innovation and practical relevance. The event also featured a challenging HVAC-themed technical quiz, where the team showcased commendable technical acumen among 50 participating groups.</p>
                                                     </div>
-                                                    <div class="col-md-5">
+                                                    <div class="col-12 col-md-5">
                                                         <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image14.png" alt="ISHRAE INNOVATE X 2025"  style="max-height: 230px; object-fit: contain;"/></div>
                                                     </div>
                                                 </div>
@@ -331,10 +331,10 @@
                                                 <div class="border rounded-3 p-3 mb-3 bg-light">
                                                     <h6 class="fw-bold text-primary mb-2">Event Title: IIF student chapter inauguration at PCCoE, Pune</h6>
                                                     <div class="row g-3 align-items-center">
-                                                        <div class="col-md-7">
+                                                        <div class="col-12 col-md-7">
                                                             <p class="small mb-0">IIF student chapter is inaugurated at PCCoE, Pune on 24/01/2025. The dignitaries from the IIF Pune Chapter and Western Region were present for the same. Mr. R. D. Dhumal (Chairman, IIF Pune Chapter) provided an insightful overview of the Indian Institute of Foundrymen (IIF) and its role in connecting academia with the foundry industry. Dignitaries, including Dr. Pravin Kale, Mr. Ajay Yeole, Mr. Shirish Pingale from IIF Pune Chapter, and Mr. Probal Sen, Mr. Saibal Sen from IIF Western Region, delivered insightful speeches on industry-academia collaboration, global foundry statistics, and technological advancements.</p>
                                                         </div>
-                                                        <div class="col-md-5">
+                                                        <div class="col-12 col-md-5">
                                                             <div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image15.png" alt="IIF student chapter inauguration"  style="max-height: 250px; object-fit: contain;"/></div>
                                                         </div>
                                                     </div>
@@ -345,8 +345,8 @@
                                                     <h6 class="fw-bold text-primary mb-2">Event Title: An expert lecture Mr. Rajendra Newadkar on 08/03/2025</h6>
                                                     <p class="small mb-3">The PCCoE IIF student chapter along with Mechanical Engineering Students Association (MESA) of PCCoE, Pune is organizing an insightful expert seminar titled “Smart Foundry: Opportunities and Challenges” by Mr. Rajendra Newadkar on 08/03/2025, 10.00 am at 9319 CR. The speaker is an accomplished industry professional with over 35 years of experience in Strategic Planning, Operations, Quality Assurance, Relationship Management, Product Development, and Process Improvements.</p>
                                                     <div class="row g-3">
-                                                        <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image16.png" alt="Expert lecture"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                        <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image17.png" alt="Expert lecture"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                        <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image16.png" alt="Expert lecture"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                        <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image17.png" alt="Expert lecture"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                                     </div>
                                                 </div>
 
@@ -354,10 +354,10 @@
                                                 <div class="border rounded-3 p-3 mb-3 bg-light">
                                                     <h6 class="fw-bold text-primary mb-2">Event Title: An industrial visit at different foundries and associated industries in and around Solapur on 15/03/2025</h6>
                                                     <div class="row g-3 align-items-center">
-                                                        <div class="col-md-7">
+                                                        <div class="col-12 col-md-7">
                                                             <p class="small mb-0">IIF student chapter is inaugurated at PCCoE, Pune on 24/01/2025. The dignitaries from the IIF Pune Chapter and Western Region were present for the same. Mr. R. D. Dhumal (Chairman, IIF Pune Chapter) provided an insightful overview of the Indian Institute of Foundrymen (IIF) and its role in connecting academia with the foundry industry. Dignitaries, including Dr. Pravin Kale, Mr. Ajay Yeole, Mr. Shirish Pingale from IIF Pune Chapter, and Mr. Probal Sen, Mr. Saibal Sen from IIF Western Region, delivered insightful speeches on industry-academia collaboration, global foundry statistics, and technological advancements.</p>
                                                         </div>
-                                                        <div class="col-md-5">
+                                                        <div class="col-12 col-md-5">
                                                             <div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image18.png" alt="Industrial visit"  style="max-height: 250px; object-fit: contain;"/></div>
                                                         </div>
                                                     </div>
@@ -368,8 +368,8 @@
                                                     <h6 class="fw-bold text-primary mb-2">Event Title: The Job Fair</h6>
                                                     <p class="small mb-3">The Job Fair is jointly organised by IIF western region and PCCoE, Pune on 19/04/2025 at PCCoE wherein 25-30 industries came for recruitment at various levels and nearly 500 students have came to get them placed to these industries.</p>
                                                     <div class="row g-3">
-                                                        <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image19.png" alt="Job Fair"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                        <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image20.png" alt="Job Fair"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                        <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image19.png" alt="Job Fair"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                        <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image20.png" alt="Job Fair"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                                     </div>
                                                 </div>
 
@@ -378,20 +378,20 @@
                                                     <h6 class="fw-bold text-primary mb-2">Event Title: MBSE Honors Program &amp; INCOSE India Chapter Summit 2025</h6>
                                                     <p class="small mb-3">The Mechanical Engineering Department, PCCoE, proudly launched the Honors Program in Model-Based Systems Engineering (MBSE) in collaboration with Capgemini Engineering, offering hands-on training on Dassault Systèmes 3DEXPERIENCE and Cameo software.<br>Faculty members have also undergone training to ensure high-quality curriculum delivery. An awareness session by Mrs. Stueti Gupta, Co-founder, BlueKei Solutions Pvt. Ltd., was conducted on Industrial Applications and Career Opportunities in Systems Engineering.<br>PCCoE is honored to co-host the INCOSE India Chapter Summit 2025 on 14–15 June 2025, a prestigious platform connecting academia and industry in systems engineering.<br>Special thanks to Dr. Amrita Francis, Dr. Upendra K. Maurya, Mr. Ishan Sathone, Mr. Atul Kashid, and Mr. Chandan Ingole for their dedicated efforts and to Dr. Pravin Kale (HoD) and Dr. Shitalkumar Rawandale (Dean III) for their guidance and support.</p>
                                                     <div class="row g-3">
-                                                        <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image21.png" alt="MBSE Honors Program"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                        <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image22.png" alt="MBSE Honors Program"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                        <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image21.png" alt="MBSE Honors Program"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                        <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image22.png" alt="MBSE Honors Program"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                                     </div>
                                                 </div>
 
                                                 <!-- Sub-event 6 & 7 -->
                                                 <div class="row g-3 mb-3">
-                                                    <div class="col-md-6">
+                                                    <div class="col-12 col-md-6">
                                                         <div class="border rounded-3 p-3 h-100 bg-light">
                                                             <h6 class="fw-bold text-primary mb-2">Event Title: Startup Sprint – IIC Entrepreneurship Event</h6>
                                                             <p class="small mb-0">Conducted from 20–22 August 2024 at the Mechanical Block, the Startup Sprint was organized by MESA in collaboration with IIC, coordinated by Shriram Nimbalkar, Devraj Patil, and Kaushik Ashtekar. With participation from 50+ student teams, the event featured idea pitching, product demos, and business model development. Key Highlights: Mentorship sessions with entrepreneur Mr. Ulhas Vatpal, and recognition of the top 3 startup ideas. The event nurtured innovation and provided a platform to bridge classroom learning with real-world entrepreneurship.</p>
                                                         </div>
                                                     </div>
-                                                    <div class="col-md-6">
+                                                    <div class="col-12 col-md-6">
                                                         <div class="border rounded-3 p-3 h-100 bg-light">
                                                             <h6 class="fw-bold text-primary mb-2">Event Title: Adhyay – Oratory and Literary Fest</h6>
                                                             <p class="small mb-0">Held on 18 February 2025 at the PCCoE Auditorium, Adhyay was coordinated by Siddhi Tiwari and saw enthusiastic participation from 600+ students. The event featured speech competitions, storytelling, and essay writing, encouraging communication, creativity, and self-expression. Top performers were recognized with certificates and appreciation, making Adhyay a key non-technical highlight under MESA, fostering holistic student growth.</p>
@@ -403,10 +403,10 @@
                                                 <div class="border rounded-3 p-3 bg-light">
                                                     <h6 class="fw-bold text-primary mb-2">Event Title: Synergia – Departmental Tech Fest</h6>
                                                     <div class="row g-3 align-items-center">
-                                                        <div class="col-md-7">
+                                                        <div class="col-12 col-md-7">
                                                             <p class="small mb-0">Conducted on 7–8 March 2025 at PCCoE, Synergia was the flagship technical event coordinated by Kaushik Shridhar Ashtekar and Abhinav Ujjainkar. The fest included project exhibitions, robotics contests, design challenges, and workshops, judged by industry experts. With strong inter-college participation, Synergia showcased innovation, technical skills, and leadership, effectively bridging academics with real-world applications.</p>
                                                         </div>
-                                                        <div class="col-md-5">
+                                                        <div class="col-12 col-md-5">
                                                             <div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image23.png" alt="Synergia – Departmental Tech Fest"  style="max-height: 250px; object-fit: contain;"/></div>
                                                         </div>
                                                     </div>
@@ -424,8 +424,8 @@
                                                     <p class="fw-bold text-primary mb-1">Activity Title: International Internship – E-Urban Managers Program, France</p>
                                                     <p class="small mb-3">Dr. Narendra R. Deore mentored Shreyash Magarpatil and Kalyani Sangolkar, who were selected for an international internship under the prestigious E-Urban Managers Program at Polytech Nancy, University de Lorraine, France, supported by Dassault Systèmes. Duration: March to June 2025 | Mode: Offline<br>Objective: To gain global exposure in urban management and smart city solutions. Expected Outcome: Enhanced technical skills, international collaboration experience, and future global opportunities.</p>
                                                     <div class="row g-3">
-                                                        <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image24.png" alt="International Internship"  style="max-height: 250px; object-fit: contain;"/></div></div>
-                                                        <div class="col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image25.png" alt="International Internship"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                        <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image24.png" alt="International Internship"  style="max-height: 250px; object-fit: contain;"/></div></div>
+                                                        <div class="col-12 col-md-6"><div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image25.png" alt="International Internship"  style="max-height: 250px; object-fit: contain;"/></div></div>
                                                     </div>
                                                 </div>
 
@@ -437,10 +437,10 @@
                                                 <div class="border rounded-3 p-3 bg-light">
                                                     <h6 class="fw-bold text-primary mb-2">MECHXPLORE 2025 – UG Student Conference</h6>
                                                     <div class="row g-3 align-items-center">
-                                                        <div class="col-md-7">
+                                                        <div class="col-12 col-md-7">
                                                             <p class="small mb-0">The Department of Mechanical Engineering, PCCoE, organized “MECHXPLORE 2025” on 22nd March 2025, a first-of-its-kind baby conference for undergraduate students. With over 325+ registrations, the event provided a dynamic platform for young innovators to showcase their work through research papers, review papers, and case studies across six tracks, including Thermo-Fluidics, Future Mobility, and Entrepreneurship. The conference emphasized teamwork, communication, and research skills, offering participation certificates and prizes to winners.</p>
                                                         </div>
-                                                        <div class="col-md-5">
+                                                        <div class="col-12 col-md-5">
                                                             <div class="bg-white border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image27.jpeg" alt="MECHXPLORE 2025"  style="max-height: 250px; object-fit: contain;"/></div>
                                                         </div>
                                                     </div>
@@ -457,9 +457,9 @@
                                                 <p class="small mb-2"><strong>Event Title:</strong> ANSYS &amp; CADFEM Technical Day and FDP – 27th &amp; 28th January 2025<br>The Department of Mechanical Engineering, PCCoE, in collaboration with ANSYS and CADFEM, successfully organized a two-day event comprising a Technical Day for students and a Faculty Development Program (FDP) for faculty members.<br>Technical Day Highlights:<br>A competitive platform for students to showcase simulation-based solutions using ANSYS tools. Total Prize Money: ₹10,000/-<br>Winners:<br>Deep Vinayak Swami (Third Year) – ₹5000<br>Rushikesh Jagadale (Third Year) – ₹3000<br>Roshan Ghate (Third Year) – ₹2000<br>FDP Highlights:<br>The FDP provided insightful sessions on multidisciplinary applications of ANSYS in Mechanical, Civil, and E&amp;TC Engineering, enhancing faculty competence in simulation-based teaching and research.</p>
                                                 <p class="small mb-3"><strong>Coordinator:</strong> Mr. Ishan Sathone</p>
                                                 <div class="row g-3">
-                                                    <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image28.png" alt="ANSYS &amp; CADFEM Technical Day and FDP"  style="max-height: 230px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image29.png" alt="ANSYS &amp; CADFEM Technical Day and FDP"  style="max-height: 230px; object-fit: contain;"/></div></div>
-                                                    <div class="col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image30.png" alt="ANSYS &amp; CADFEM Technical Day and FDP"  style="max-height: 230px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image28.png" alt="ANSYS &amp; CADFEM Technical Day and FDP"  style="max-height: 230px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image29.png" alt="ANSYS &amp; CADFEM Technical Day and FDP"  style="max-height: 230px; object-fit: contain;"/></div></div>
+                                                    <div class="col-12 col-md-4"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image30.png" alt="ANSYS &amp; CADFEM Technical Day and FDP"  style="max-height: 230px; object-fit: contain;"/></div></div>
                                                 </div>
                                             </div>
                                         </div>
@@ -470,11 +470,11 @@
 
                                             <div class="content-card p-3 mb-3">
                                                 <div class="row g-3 align-items-center">
-                                                    <div class="col-md-7 d-flex align-items-start">
+                                                    <div class="col-12 col-md-7 d-flex align-items-start">
                                                         <span class="badge rounded-pill bg-primary me-2 flex-shrink-0">1</span>
                                                         <p class="small mb-0">On behalf of the entire Mechanical Engineering Department, the HoD and faculty members wholeheartedly congratulate Mr. Ajay Bhujbal, an alumnus of the 2018 batch, for his outstanding accomplishment of securing AIR 2 and earning the prestigious position of Scientist SC in RAC at ISRO. A felicitation ceremony was held on 18th December 2024 to celebrate his remarkable success.</p>
                                                     </div>
-                                                    <div class="col-md-5 text-center">
+                                                    <div class="col-12 col-md-5 text-center">
                                                         <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image31.png" alt="Ajay Bhujbal"  style="max-height: 230px; object-fit: contain;"/></div>
                                                         <div class="small text-muted mt-1">Photograph.1. Ajay Bhujbal</div>
                                                     </div>
@@ -483,11 +483,11 @@
 
                                             <div class="content-card p-3 mb-3">
                                                 <div class="row g-3 align-items-center">
-                                                    <div class="col-md-7 d-flex align-items-start">
+                                                    <div class="col-12 col-md-7 d-flex align-items-start">
                                                         <span class="badge rounded-pill bg-primary me-2 flex-shrink-0">2</span>
                                                         <p class="small mb-0">Vijay Sawant from Mechanical Engg. Dept., representing PCCoE, becomes the youngest presenter at the prestigious World Water Forum in Bali, Indonesia. The event, held from May 18-25, 2024, attracted more than 64,000 attendees from 160 countries, including global leaders from Europe and the Global South, as well as policymakers and industry figures like Tesla CEO Elon Musk.</p>
                                                     </div>
-                                                    <div class="col-md-5 text-center">
+                                                    <div class="col-12 col-md-5 text-center">
                                                         <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image32.png" alt="Vijay Sawant"  style="max-height: 230px; object-fit: contain;"/></div>
                                                         <div class="small text-muted mt-1">Photograph.2 Vijay Sawant from Mechanical Engg. Dept World Water Forum in Bali, Indonesia</div>
                                                     </div>
@@ -496,11 +496,11 @@
 
                                             <div class="content-card p-3 mb-3">
                                                 <div class="row g-3 align-items-center">
-                                                    <div class="col-md-7 d-flex align-items-start">
+                                                    <div class="col-12 col-md-7 d-flex align-items-start">
                                                         <span class="badge rounded-pill bg-primary me-2 flex-shrink-0">3</span>
                                                         <p class="small mb-0">Shubham Aher from PCCoE Mechanical Engineering presented his poster on internship research work, "Materials Science and the Rheology of Soft Condensed Matter," at the prestigious International Conference CompFlu-2024, Organized by IIT Hyderabad. In collaboration with CSIR-NCL (Govt. of India), his work highlighted experimental, theoretical, and simulation advancements in soft matter.<br>Mr. Shubham Aher, a third-year B.Tech Mechanical Engineering student at PCCoE, completed a summer internship at NCL, Pune, from 10th June 2024 to 3rd August 2024. He worked on the project "Recycled Polymer Blends and Composites for Additive Manufacturing," focusing on developing sustainable polymer materials for 3D printing. The experience provided hands-on knowledge in material testing, data analysis, and experimental design, enhancing his technical skills and understanding of eco-friendly engineering practices.<br>Photograph.3 Shubham Aher at IIT Hyderabad Conferece</p>
                                                     </div>
-                                                    <div class="col-md-5 text-center">
+                                                    <div class="col-12 col-md-5 text-center">
                                                         <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image33.png" alt="Shubham Aher"  style="max-height: 230px; object-fit: contain;"/></div>
                                                     </div>
                                                 </div>
@@ -508,11 +508,11 @@
 
                                             <div class="content-card p-3 mb-3">
                                                 <div class="row g-3 align-items-center">
-                                                    <div class="col-md-7 d-flex align-items-start">
+                                                    <div class="col-12 col-md-7 d-flex align-items-start">
                                                         <span class="badge rounded-pill bg-primary me-2 flex-shrink-0">4</span>
                                                         <p class="small mb-0">Vinit Potfode, representing PCCoE, successfully completed the Technical AIML Course from IIT Bombay on October 27, 2024. During his journey, he had the unique opportunity to interact with CEOs of various tech startups and virtually connect with IAS officer Srushti Deshmukh, gaining invaluable insights into cutting-edge technologies and leadership.</p>
                                                     </div>
-                                                    <div class="col-md-5 text-center">
+                                                    <div class="col-12 col-md-5 text-center">
                                                         <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image34.png" alt="Vinit Potfode"  style="max-height: 230px; object-fit: contain;"/></div>
                                                         <div class="small text-muted mt-1">Photograph. Vinit Potfode from TY BTech Mech, Certificate of AIML from IIT Bombay</div>
                                                     </div>
@@ -521,11 +521,11 @@
 
                                             <div class="content-card p-3 mb-3">
                                                 <div class="row g-3 align-items-center">
-                                                    <div class="col-md-7 d-flex align-items-start">
+                                                    <div class="col-12 col-md-7 d-flex align-items-start">
                                                         <span class="badge rounded-pill bg-primary me-2 flex-shrink-0">5</span>
                                                         <p class="small mb-0">A Student team of PCCoE Mech has participated in University level Research for UG at “AAVISHKAR-2024-25” Research Competition, Under Agriculture and Animal Husbandary category, held at Savitribai Phule Pune University on 15/12/2024.</p>
                                                     </div>
-                                                    <div class="col-md-5 text-center">
+                                                    <div class="col-12 col-md-5 text-center">
                                                         <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image35.png" alt="Avishkar Team"  style="max-height: 230px; object-fit: contain;"/></div>
                                                         <div class="small text-muted mt-1">Photograph. Avishkar Team Mechanical Department</div>
                                                     </div>
@@ -534,11 +534,11 @@
 
                                             <div class="content-card p-3 mb-3">
                                                 <div class="row g-3 align-items-center">
-                                                    <div class="col-md-7 d-flex align-items-start">
+                                                    <div class="col-12 col-md-7 d-flex align-items-start">
                                                         <span class="badge rounded-pill bg-primary me-2 flex-shrink-0">6</span>
                                                         <p class="small mb-0">Shubham Gangurde, a B.Tech Mechanical Engineering student at PCCoE, has participated at National level and has been selected to represent PCCoE in collaboration with Savitribai Phule Pune University (SPPU) in the Archery team for the upcoming All India Inter-University Archery Competition. The competition will take place at KIIT, Bhubaneswar, from 24th to 27th December 2024.</p>
                                                     </div>
-                                                    <div class="col-md-5 text-center">
+                                                    <div class="col-12 col-md-5 text-center">
                                                         <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image36.png" alt="Shubham Gangurde"  style="max-height: 230px; object-fit: contain;"/></div>
                                                         <div class="small text-muted mt-1">Photograph. Shubham Gangurde</div>
                                                     </div>
@@ -547,11 +547,11 @@
 
                                             <div class="content-card p-3 mb-3">
                                                 <div class="row g-3 align-items-center">
-                                                    <div class="col-md-7 d-flex align-items-start">
+                                                    <div class="col-12 col-md-7 d-flex align-items-start">
                                                         <span class="badge rounded-pill bg-primary me-2 flex-shrink-0">7</span>
                                                         <p class="small mb-0">BTech Studetns, Suyog mane, Shriram Patil, Atharva Manwadkar from Mechanical Depratment PCCOE presented a Paper titled “ Comparative Study of Battery Thermal Management : Analyzing Natural Convection, Immersion Cooling, and Hybrid Immersion-Theroelectric Technuques” under the Guidance of Prof. Ummid Shaikh during the 5th International Conferece on Recent Advancences in Mechanical Infrastructure (ICRAM-2025) organized by the Department of Mechanical and Aerospace Engineering at Institute of Infrastructure, Technology, Research and Management, Ahmedabad during 10-12 anuary , 2025.</p>
                                                     </div>
-                                                    <div class="col-md-5">
+                                                    <div class="col-12 col-md-5">
                                                         <div class="row g-2">
                                                             <div class="col-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image37.png" alt="ICRAM 2025"  style="max-height: 230px; object-fit: contain;"/></div></div>
                                                             <div class="col-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image38.png" alt="ICRAM 2025"  style="max-height: 230px; object-fit: contain;"/></div></div>
@@ -562,11 +562,11 @@
 
                                             <div class="content-card p-3 mb-3">
                                                 <div class="row g-3 align-items-center">
-                                                    <div class="col-md-7 d-flex align-items-start">
+                                                    <div class="col-12 col-md-7 d-flex align-items-start">
                                                         <span class="badge rounded-pill bg-primary me-2 flex-shrink-0">8</span>
                                                         <p class="small mb-0">B Tech student Utkarsh Banwalkar has presented paper titles “ Modelling Unknown Dynamics Using Scientific Machine Learning”, Under tha Guidance of Dr. Naren Deore at International Conferece on Computational Methods in Engineering and Health Sciences held at Manipal Institute og Tech lology, MAHE, Manipal during December 16-17, 2024.</p>
                                                     </div>
-                                                    <div class="col-md-5">
+                                                    <div class="col-12 col-md-5">
                                                         <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image39.png" alt="Utkarsh Banwalkar"  style="max-height: 230px; object-fit: contain;"/></div>
                                                     </div>
                                                 </div>
@@ -574,11 +574,11 @@
 
                                             <div class="content-card p-3 mb-3">
                                                 <div class="row g-3 align-items-center">
-                                                    <div class="col-md-7 d-flex align-items-start">
+                                                    <div class="col-12 col-md-7 d-flex align-items-start">
                                                         <span class="badge rounded-pill bg-primary me-2 flex-shrink-0">9</span>
                                                         <p class="small mb-0">Mr. Vishwajit Patil, Mr. Ramesh Rathod, Mr. Shreyash Venturlekar, and Mr. Vishwanath Swami, final-year B.Tech Mechanical students, along with Mr. Nilesh V. Gaikwad and Dr. Narendra R. Deore, have been awarded a research grant of ₹50,000 under the SRPG UG scheme, sponsored by ISHRAE for the project titled “Design and Development of Ultra-thin Vapour Chamber for cooling microcontrollers/Thyristors in HVAC application.”</p>
                                                     </div>
-                                                    <div class="col-md-5">
+                                                    <div class="col-12 col-md-5">
                                                         <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image40.jpeg" alt="ISHRAE SRPG Grant"  style="max-height: 230px; object-fit: contain;"/></div>
                                                     </div>
                                                 </div>
@@ -586,11 +586,11 @@
 
                                             <div class="content-card p-3 mb-3">
                                                 <div class="row g-3 align-items-center">
-                                                    <div class="col-md-7 d-flex align-items-start">
+                                                    <div class="col-12 col-md-7 d-flex align-items-start">
                                                         <span class="badge rounded-pill bg-primary me-2 flex-shrink-0">10</span>
                                                         <p class="small mb-0">Mr. Mohit Natekar and Mr. Ishan Date, Final Year B.Tech participated in Mechanical Engineering International Conference (MEICON 1.0) held on 19-20 December, 2024 at O P Jindal University in Hybrid Mode. They presented a research article entitled “Thermal Modulation of Differentially Heated Porous Enclosure with Strategically Inserted Vertical Diathermal Spike” under the guidance of Dr. Jayesh Chordiya. Their paper is selected for publication in SCOPUS Indexed Journal.</p>
                                                     </div>
-                                                    <div class="col-md-5">
+                                                    <div class="col-12 col-md-5">
                                                         <div class="row g-2">
                                                             <div class="col-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image41.jpg" alt="MEICON 1.0"  style="max-height: 230px; object-fit: contain;"/></div></div>
                                                             <div class="col-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image42.jpg" alt="MEICON 1.0"  style="max-height: 230px; object-fit: contain;"/></div></div>
@@ -601,11 +601,11 @@
 
                                             <div class="content-card p-3">
                                                 <div class="row g-3 align-items-center">
-                                                    <div class="col-md-7 d-flex align-items-start">
+                                                    <div class="col-12 col-md-7 d-flex align-items-start">
                                                         <span class="badge rounded-pill bg-primary me-2 flex-shrink-0">11</span>
                                                         <p class="small mb-0">Candidate Harshal Rawan from TY BTech Mechanical Engineering Department PCCoE, has been selected to participate in the prestigious Republic Day Camp, 2024-25, which is scheduled to be held in the Month of January 25.</p>
                                                     </div>
-                                                    <div class="col-md-5">
+                                                    <div class="col-12 col-md-5">
                                                         <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/Student_development&Welfare/img/achievements_2024_25/image43.png" alt="Harshal Rawan"  style="max-height: 230px; object-fit: contain;"/></div>
                                                     </div>
                                                 </div>
@@ -715,7 +715,7 @@
                                             </div>
                                             <div class="p-3 p-md-4">
                                                 <div class="row g-4 mb-4">
-                                                    <div class="col-md-6 text-center">
+                                                    <div class="col-12 col-md-6 text-center">
                                                         <div class="border rounded-3 p-3 h-100 bg-light">
                                                             <img src="https://mechanical.pccoepune.com/research/img/Prathamesh.png" class="img-fluid rounded-circle border border-2 border-primary mb-2" style="width: 120px; height: 120px; object-fit: cover;" alt="Prathamesh Pawar" />
                                                             <h6 class="fw-bold mb-1">Name: Prathamesh Pawar</h6>
@@ -724,7 +724,7 @@
                                                             <span class="badge bg-primary">All India Rank (AIR):- 182</span>
                                                         </div>
                                                     </div>
-                                                    <div class="col-md-6 text-center">
+                                                    <div class="col-12 col-md-6 text-center">
                                                         <div class="border rounded-3 p-3 h-100 bg-light">
                                                             <img src="https://mechanical.pccoepune.com/research/img/nikhil.png" class="img-fluid rounded-circle border border-2 border-primary mb-2" style="width: 120px; height: 120px; object-fit: cover;" alt="Nikhil Somwanshi" />
                                                             <h6 class="fw-bold mb-1">Name: Nikhil Somwanshi</h6>
@@ -738,7 +738,7 @@
 
                                                 <h6 class="fw-bold text-primary mb-3">List of GATE 2022 Qualifying Candidates</h6>
                                                 <div class="row g-3">
-                                                    <div class="col-lg-7">
+                                                    <div class="col-12 col-lg-7">
                                                         <div class="table-responsive">
                                                             <table class="table table-hover table-bordered align-middle small mb-0">
                                                                 <thead class="table-primary">
@@ -759,7 +759,7 @@
                                                             </table>
                                                         </div>
                                                     </div>
-                                                    <div class="col-lg-5">
+                                                    <div class="col-12 col-lg-5">
                                                         <div class="table-responsive">
                                                             <table class="table table-hover table-bordered align-middle small mb-0">
                                                                 <thead class="table-primary">
@@ -781,10 +781,10 @@
                                         <!-- Team Dravya -->
                                         <div class="content-card p-3 p-md-4 mb-4">
                                             <div class="row g-3 align-items-center">
-                                                <div class="col-md-5">
+                                                <div class="col-12 col-md-5">
                                                     <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/research/img/Team%20Dravya%201.jpg" alt="Team Dravya 1"  style="max-height: 230px; object-fit: contain;"/></div>
                                                 </div>
-                                                <div class="col-md-7">
+                                                <div class="col-12 col-md-7">
                                                     <h5 class="fw-bold text-primary mb-2">Team Dravya — KPIT Sparkle 2022</h5>
                                                     <p class="small mb-2">"Team Dravya" of Mechanical Engineering Department participated in KPIT Sparkle 2022.<br>
                                                         The project titled 'Design and Development of an Immersion Cooling system for Battery Packs of Light Electric Vehicles' received the Abhinavi Award for Best Women Entrepreneur - Second Winner with a prize money of Rs. 1 lac.</p>
@@ -801,10 +801,10 @@
                                         <!-- Team Kratos Racing -->
                                         <div class="content-card p-3 p-md-4 mb-4">
                                             <div class="row g-3 align-items-center">
-                                                <div class="col-md-5">
+                                                <div class="col-12 col-md-5">
                                                     <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/research/img/Team%20Kratos%20Racing%20Laurels%20in%20Formula%20Bharat%202022%201.jpg" alt="Team Kratos Racing Formula Bharat 2022"  style="max-height: 230px; object-fit: contain;"/></div>
                                                 </div>
-                                                <div class="col-md-7">
+                                                <div class="col-12 col-md-7">
                                                     <h5 class="fw-bold text-primary mb-2">Team Kratos Racing Laurels in Formula Bharat 2022:</h5>
                                                     <ul class="small mb-3">
                                                         <li>OVERALL WINNER (EV): FIRST RANK</li>
@@ -827,10 +827,10 @@
                                         <!-- Team Solarium -->
                                         <div class="content-card p-3 p-md-4">
                                             <div class="row g-3 align-items-center">
-                                                <div class="col-md-5">
+                                                <div class="col-12 col-md-5">
                                                     <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/research/img/Team%20Solarium%20Awards%20in%20Saur%20Urja%20Vehicle%20Challenge%202022.jpg" alt="Team Solarium SUVC 2022"  style="max-height: 230px; object-fit: contain;"/></div>
                                                 </div>
-                                                <div class="col-md-7">
+                                                <div class="col-12 col-md-7">
                                                     <h5 class="fw-bold text-primary mb-2">Team Solarium Awards in Saur Urja Vehicle Challenge 2022:</h5>
                                                     <ul class="small mb-0">
                                                         <li>OVERALL WINNER : FIRST RANK</li>
@@ -863,7 +863,7 @@
                                     data-bs-parent="#accordionAchievements">
                                     <div class="accordion-body bg-white p-4">
                                         <div class="row g-4">
-                                            <div class="col-md-4 col-sm-6">
+                                            <div class="col-12 col-md-4 col-sm-6">
                                                 <div class="content-card h-100 overflow-hidden">
                                                     <img src="https://mechanical.pccoepune.com/research/img/SAE%20BAJA%20International.jpg" class="w-100" style="height: 185px; object-fit: cover;" alt="SAE BAJA International" />
                                                     <div class="p-3">
@@ -876,7 +876,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-4 col-sm-6">
+                                            <div class="col-12 col-md-4 col-sm-6">
                                                 <div class="content-card h-100 overflow-hidden">
                                                     <img src="https://mechanical.pccoepune.com/research/img/I-2-E.png" class="w-100" style="height: 185px; object-fit: cover;" alt="I-2-E" />
                                                     <div class="p-3">
@@ -889,7 +889,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-4 col-sm-6">
+                                            <div class="col-12 col-md-4 col-sm-6">
                                                 <div class="content-card h-100 overflow-hidden">
                                                     <img src="https://mechanical.pccoepune.com/research/img/SAE%20TIFAN%202020.jpg" class="w-100" style="height: 185px; object-fit: cover;" alt="SAE TIFAN 2020" />
                                                     <div class="p-3">
@@ -902,7 +902,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-4 col-sm-6">
+                                            <div class="col-12 col-md-4 col-sm-6">
                                                 <div class="content-card h-100 overflow-hidden">
                                                     <img src="https://mechanical.pccoepune.com/research/img/ESVC%202020.png" class="w-100" style="height: 185px; object-fit: cover;" alt="ESVC 2020" />
                                                     <div class="p-3">
@@ -914,7 +914,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-4 col-sm-6">
+                                            <div class="col-12 col-md-4 col-sm-6">
                                                 <div class="content-card h-100 overflow-hidden">
                                                     <img src="https://mechanical.pccoepune.com/research/img/DD%20Robocon%202020.jpg" class="w-100" style="height: 185px; object-fit: cover;" alt="DD Robocon 2020" />
                                                     <div class="p-3">
@@ -926,7 +926,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-4 col-sm-6">
+                                            <div class="col-12 col-md-4 col-sm-6">
                                                 <div class="content-card h-100 overflow-hidden">
                                                     <img src="https://mechanical.pccoepune.com/research/img/SAE%20BAJA%20India%202021.jpg" class="w-100" style="height: 185px; object-fit: cover;" alt="SAE BAJA India 2021" />
                                                     <div class="p-3">
@@ -938,7 +938,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-4 col-sm-6">
+                                            <div class="col-12 col-md-4 col-sm-6">
                                                 <div class="content-card h-100 overflow-hidden">
                                                     <img src="https://mechanical.pccoepune.com/research/img/KPIT%20Sparkle%202021.jpg" class="w-100" style="height: 185px; object-fit: cover;" alt="KPIT Sparkle 2021" />
                                                     <div class="p-3">
@@ -949,7 +949,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-4 col-sm-6">
+                                            <div class="col-12 col-md-4 col-sm-6">
                                                 <div class="content-card h-100 overflow-hidden">
                                                     <img src="https://mechanical.pccoepune.com/research/img/KPIT%20Sparkle%202021%20aakruti.png" class="w-100" style="height: 185px; object-fit: cover;" alt="KPIT Sparkle 2021 Aakruti" />
                                                     <div class="p-3">
@@ -960,7 +960,7 @@
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-md-4 col-sm-6">
+                                            <div class="col-12 col-md-4 col-sm-6">
                                                 <div class="content-card h-100 overflow-hidden">
                                                     <img src="https://mechanical.pccoepune.com/research/img/Formula%20Bharat%20Electric%202021.jpg" class="w-100" style="height: 185px; object-fit: cover;" alt="Formula Bharat Electric 2021" />
                                                     <div class="p-3">
@@ -992,8 +992,8 @@
                                     <div class="accordion-body bg-white p-4">
                                         <div class="content-card p-3 p-md-4">
                                             <div class="row g-3 mb-3">
-                                                <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/research/img/avishkar_2019_20_1.jpg" alt="Avishkar 2019-20 1"  style="max-height: 230px; object-fit: contain;"/></div></div>
-                                                <div class="col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/research/img/avishkar_2019_20_2.jpg" alt="Avishkar 2019-20 2"  style="max-height: 230px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/research/img/avishkar_2019_20_1.jpg" alt="Avishkar 2019-20 1"  style="max-height: 230px; object-fit: contain;"/></div></div>
+                                                <div class="col-12 col-md-6"><div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/research/img/avishkar_2019_20_2.jpg" alt="Avishkar 2019-20 2"  style="max-height: 230px; object-fit: contain;"/></div></div>
                                                 <div class="col-12 text-center small text-muted"><strong>Images:</strong> Felicitation of Prof. A.N. Kore and Prof. S.B. Matekar in 14th State level Avishkar Competition, Mumbai</div>
                                             </div>
                                             <ul class="small mb-0">

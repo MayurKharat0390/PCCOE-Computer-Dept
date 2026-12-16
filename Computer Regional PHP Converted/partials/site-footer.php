@@ -4,7 +4,7 @@
       <div class="row g-4 footer-columns-grid">
 
         <!-- Column 1: Direct Contacts -->
-        <div class="col-lg-3 col-md-6 footer-col footer-col-contact">
+        <div class="col-12 col-lg-3 col-md-6 footer-col footer-col-contact">
           <div class="footer-location-title">
             <i class="fa-solid fa-address-book"></i> GET IN TOUCH
           </div>
@@ -25,7 +25,7 @@
         </div>
 
         <!-- Column 2: Important Links -->
-        <div class="col-lg-3 col-md-6 footer-col">
+        <div class="col-12 col-lg-3 col-md-6 footer-col">
           <ul class="footer-nav-menu">
             <li><a href="#" class="footer-menu-heading">Important Links</a></li>
             <li><a href="http://www.pccoepune.com/deandesk.php" target="_blank" rel="noopener noreferrer">Academics</a></li>
@@ -38,7 +38,7 @@
         </div>
 
         <!-- Column 3: Quick Links & Regulatory -->
-        <div class="col-lg-3 col-md-6 footer-col">
+        <div class="col-12 col-lg-3 col-md-6 footer-col">
           <ul class="footer-nav-menu">
             <li><a href="#" class="footer-menu-heading">Quick Links</a></li>
             <li><a href="http://www.pccoepune.com/examinations.php" target="_blank" rel="noopener noreferrer">Examinations</a></li>
@@ -51,7 +51,7 @@
         </div>
 
         <!-- Column 4: Location Map -->
-        <div class="col-lg-3 col-md-6 footer-col footer-col-map">
+        <div class="col-12 col-lg-3 col-md-6 footer-col footer-col-map">
           <div class="footer-location-title">
             <i class="fa-solid fa-location-dot"></i> LOCATION
           </div>

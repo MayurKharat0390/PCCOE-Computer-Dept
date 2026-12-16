@@ -38,7 +38,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -106,7 +106,7 @@
         <div class="row g-4">
 
           <!-- LEFT SIDEBAR: STUDENT CORNER & IMPORTANT LINKS -->
-          <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+          <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
             <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="sidebar-card">
               <div class="sidebar-header">
@@ -143,7 +143,7 @@
           </aside>
 
           <!-- RIGHT MAIN CONTENT -->
-          <div class="col-lg-9 col-md-8">
+          <div class="col-12 col-lg-9 col-md-8">
 
             <!-- ABOUT MECHANICAL -->
             <div class="card border-0 shadow-sm p-4 mb-4">
@@ -157,7 +157,7 @@
                 </div>
               </div>
               <div class="row g-4 align-items-start">
-                <div class="col-lg-5 col-md-6">
+                <div class="col-12 col-lg-5 col-md-6">
                   <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
                     <iframe src="https://www.youtube.com/embed/WYMosExQLgs"
                       title="PCCOE Mechanical Engineering"
@@ -165,7 +165,7 @@
                       allowfullscreen></iframe>
                   </div>
                 </div>
-                <div class="col-lg-7 col-md-6">
+                <div class="col-12 col-lg-7 col-md-6">
                   <p class="text-muted lh-lg mb-3">
                     The <strong>Department of Mechanical Engineering</strong> at Pimpri Chinchwad College of
                     Engineering believes in producing engineers who take a product from an idea to the
@@ -191,7 +191,7 @@
                 <a href="vision-mission.php" class="btn btn-sm btn-outline-primary rounded-pill">View Details</a>
               </div>
               <div class="row g-4">
-                <div class="col-md-6">
+                <div class="col-12 col-md-6">
                   <div class="p-3 bg-light rounded-3 h-100 border-start border-4 border-primary">
                     <h5 class="fw-bold text-primary mb-2"><i class="fa-solid fa-eye me-1"></i> Vision</h5>
                     <p class="mb-2">
@@ -204,7 +204,7 @@
                     </p>
                   </div>
                 </div>
-                <div class="col-md-6">
+                <div class="col-12 col-md-6">
                   <div class="p-3 bg-light rounded-3 h-100 border-start border-4 border-success">
                     <h5 class="fw-bold text-success mb-2"><i class="fa-solid fa-rocket me-1"></i> Mission</h5>
                     <p class="mb-2 small">
@@ -230,7 +230,7 @@
                 Highlighted Achievements
               </h3>
               <div class="row g-3">
-                <div class="col-md-6 col-lg-4">
+                <div class="col-12 col-md-6 col-lg-4">
                   <div class="card h-100 border shadow-sm">
                     <img src="https://mechanical.pccoepune.com/images/awards/mechanical/awards-2026-01.webp" class="card-img-top" alt="Dr. Rita Shrikant Pimpalkar">
                     <div class="card-body p-3 small">
@@ -238,7 +238,7 @@
                     </div>
                   </div>
                 </div>
-                <div class="col-md-6 col-lg-4">
+                <div class="col-12 col-md-6 col-lg-4">
                   <div class="card h-100 border shadow-sm">
                     <img src="https://mechanical.pccoepune.com/images/awards/mechanical/awards-2026-02.webp" class="card-img-top" alt="Dr. Sagar Wankhede">
                     <div class="card-body p-3 small">
@@ -246,7 +246,7 @@
                     </div>
                   </div>
                 </div>
-                <div class="col-md-6 col-lg-4">
+                <div class="col-12 col-md-6 col-lg-4">
                   <div class="card h-100 border shadow-sm">
                     <img src="https://mechanical.pccoepune.com/images/awards/mechanical/awards-2026-03.webp" class="card-img-top" alt="Turbo Titans 2026 Competition">
                     <div class="card-body p-3 small">
@@ -254,7 +254,7 @@
                     </div>
                   </div>
                 </div>
-                <div class="col-md-6 col-lg-4">
+                <div class="col-12 col-md-6 col-lg-4">
                   <div class="card h-100 border shadow-sm">
                     <img src="https://mechanical.pccoepune.com/images/awards/mechanical/awards-2026-04.webp" class="card-img-top" alt="Mr. Nilesh Gaikwad">
                     <div class="card-body p-3 small">
@@ -262,7 +262,7 @@
                     </div>
                   </div>
                 </div>
-                <div class="col-md-6 col-lg-4">
+                <div class="col-12 col-md-6 col-lg-4">
                   <div class="card h-100 border shadow-sm">
                     <img src="https://mechanical.pccoepune.com/images/awards/mechanical/awards-2026-07.webp" class="card-img-top" alt="Mr. Chandan R. Ingole">
                     <div class="card-body p-3 small">
@@ -270,7 +270,7 @@
                     </div>
                   </div>
                 </div>
-                <div class="col-md-6 col-lg-4">
+                <div class="col-12 col-md-6 col-lg-4">
                   <div class="card h-100 border shadow-sm">
                     <img src="https://mechanical.pccoepune.com/vender/files/notices/ajay-bhujbal-rac-securing-air-2.jpg" class="card-img-top" alt="Mr. Ajay Bhujbal">
                     <div class="card-body p-3 small">

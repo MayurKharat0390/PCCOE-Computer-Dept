@@ -18,7 +18,7 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css" rel="stylesheet"/>
+<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
   <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
@@ -55,14 +55,14 @@
 <main class="container py-4 sdw-page" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: Section Navigation & Campus Virtual Tour (col-lg-3 col-md-4) -->
-<aside aria-label="SDW navigation" class="col-lg-3 col-md-4">
+<aside aria-label="SDW navigation" class="col-12 col-lg-3 col-md-4">
 <div>
 <?php $sidebarSection = 'sdw'; require __DIR__ . '/partials/sidebar.php'; ?>
 <?php require __DIR__ . '/partials/video-card.php'; ?>
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8">
+<div class="col-12 col-lg-9 col-md-8">
 <section aria-labelledby="anantya-highlights-heading" class="content-card overflow-hidden mb-4">
 <h2 class="card-header text-light bg-info text-uppercase site-section-heading" id="anantya-highlights-heading">
        Anantya 2026 Highlights

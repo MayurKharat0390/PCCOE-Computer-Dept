@@ -12,7 +12,7 @@
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
-  <link href="../assets/css/style.css" rel="stylesheet" />
+  <link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet" />
 </head>
 <body class="bg-light">
   <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -35,7 +35,7 @@
     <div class="container">
       <div class="row g-4">
         <!-- Sticky Left Sidebar -->
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
               <div class="card-header bg-primary text-white fw-bold py-3">
@@ -54,9 +54,9 @@
         </aside>
 
         <!-- Main Content -->
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="row g-4 align-items-start mb-4">
-            <div class="col-lg-4 col-md-6">
+            <div class="col-12 col-lg-4 col-md-6">
               <article class="faculty-card profile-card" style="min-height: 360px;">
                 <div class="profile-photo-wrap" style="width: 180px; height: 180px;">
                   <img src="https://mechanical.pccoepune.com/faculty%20photo/NJSurwade.jpg" alt="Mr. Nikhil J. Surwade" class="profile-photo" />
@@ -66,7 +66,7 @@
               </article>
             </div>
 
-            <div class="col-lg-4 col-md-6">
+            <div class="col-12 col-lg-4 col-md-6">
               <article class="faculty-card profile-card" style="min-height: 360px;">
                 <div class="profile-photo-wrap" style="width: 180px; height: 180px;">
                   <img src="https://mechanical.pccoepune.com/faculty%20photo/V._Aher.jpg" alt="Mr. Vikram K. Aher" class="profile-photo" />
@@ -76,7 +76,7 @@
               </article>
             </div>
 
-            <div class="col-lg-4 col-md-6">
+            <div class="col-12 col-lg-4 col-md-6">
               <article class="faculty-card profile-card" style="min-height: 360px;">
                 <div class="profile-photo-wrap" style="width: 180px; height: 180px;">
                   <img src="https://mechanical.pccoepune.com/faculty%20photo/Dr-Upendra-K-Maurya.jpg" alt="Dr. Upendra K. Maurya" class="profile-photo" />

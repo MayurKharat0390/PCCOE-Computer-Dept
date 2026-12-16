@@ -33,7 +33,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -64,7 +64,7 @@
     <div class="container">
       <div class="row g-4">
         <!-- Left Sidebar: Academics -->
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <?php $sidebarSection = 'Academics'; require __DIR__ . '/partials/sidebar.php'; ?>
             <?php require __DIR__ . '/partials/video-card.php'; ?>
@@ -72,7 +72,7 @@
         </aside>
 
         <!-- Main Content -->
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <section class="content-card overflow-hidden">
             <div class="content-card-header">
               <h2 class="content-card-title">
@@ -82,7 +82,7 @@
             </div>
             <div class="p-4">
               <div class="row g-4 align-items-start">
-                <div class="col-md-4 col-lg-3">
+                <div class="col-12 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card">
                     <div class="profile-photo-wrap">
                       <img src="assets/images/faculty/dr-sujata-kolhe.webp"
@@ -92,7 +92,7 @@
                     <p class="faculty-card-desig mb-0">Academic Coordinator</p>
                   </article>
                 </div>
-                <div class="col-md-8 col-lg-9">
+                <div class="col-12 col-md-8 col-lg-9">
                   <p class="text-muted lh-lg mb-0" style="text-align: justify;">
                     At Department of Computer Engineering ( Regional Language), we are committed to foster an
                     environment of academic excellence and holistic development. Our academic practices emphasize

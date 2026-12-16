@@ -35,7 +35,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -66,7 +66,7 @@
   <main class="page-content-wrapper py-5" id="main-content">
     <div class="container">
       <div class="row g-4">
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="sidebar-card">
               <div class="sidebar-header">
@@ -87,7 +87,7 @@
           </div>
         </aside>
 
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="card border-0 shadow-sm p-4">
             <div class="accordion" id="medPlacementAccordion">
 
@@ -128,8 +128,8 @@
 
                     <h5 class="fw-bold mb-2">List of Companies Offering Internships</h5>
                     <div class="row g-2 small mb-4">
-                      <div class="col-md-6"><ul class="mb-0"><li>ARAI, Kothrud</li><li>Enpro Industries Pvt Ltd</li><li>Onyx Industries</li><li>Kirloskar Pneumatics Company Limited</li><li>Knorr Bremse</li><li>Dassault Systemes</li><li>GAPS Energy Pvt. Ltd.</li></ul></div>
-                      <div class="col-md-6"><ul class="mb-0"><li>Cummins India Ltd</li><li>Lear Corporation</li><li>Eaton India Innovation Center LLP, Pune</li><li>Trumac Engineering Solutions</li><li>Stellantis</li><li>TATA Motors</li></ul></div>
+                      <div class="col-12 col-md-6"><ul class="mb-0"><li>ARAI, Kothrud</li><li>Enpro Industries Pvt Ltd</li><li>Onyx Industries</li><li>Kirloskar Pneumatics Company Limited</li><li>Knorr Bremse</li><li>Dassault Systemes</li><li>GAPS Energy Pvt. Ltd.</li></ul></div>
+                      <div class="col-12 col-md-6"><ul class="mb-0"><li>Cummins India Ltd</li><li>Lear Corporation</li><li>Eaton India Innovation Center LLP, Pune</li><li>Trumac Engineering Solutions</li><li>Stellantis</li><li>TATA Motors</li></ul></div>
                     </div>
 
                     <h5 class="fw-bold mb-2">Student Internship</h5>
@@ -196,7 +196,7 @@
 
                     <h5 class="fw-bold mb-2">List of Companies Offering Placements</h5>
                     <div class="row g-2 small">
-                      <div class="col-md-6">
+                      <div class="col-12 col-md-6">
                         <ul class="mb-0">
                           <li>TATA Motors</li><li>Stellar Value Chain Solutions Pvt Ltd.</li><li>TATA Technologies</li>
                           <li>Minda Corporation Ltd.</li><li>Dassault Systems India Private Ltd.</li><li>Cummins India Ltd.</li>
@@ -205,7 +205,7 @@
                           <li>Onyx Industries</li><li>LEAR Corporation</li><li>Pioneer CAD and Design Solutions Pvt. Ltd</li>
                         </ul>
                       </div>
-                      <div class="col-md-6">
+                      <div class="col-12 col-md-6">
                         <ul class="mb-0">
                           <li>Matoshri College of Engineering and Research</li><li>3D PLM Software</li><li>ALF Engineering Pvt Ltd</li>
                           <li>Josts Engineering Company Ltd</li><li>JCB India Ltd.</li><li>Forbes Marshall</li>

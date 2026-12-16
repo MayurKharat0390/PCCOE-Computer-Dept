@@ -17,7 +17,7 @@
 <link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer" rel="stylesheet"/>
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css" rel="stylesheet"/>
+<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
   <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head>
 <body>
@@ -40,19 +40,19 @@
 <main class="container py-4 industry-interaction-page" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: Section Navigation & Campus Virtual Tour (col-lg-3 col-md-4) -->
-<aside aria-label="Industry Interaction navigation" class="col-lg-3 col-md-4">
+<aside aria-label="Industry Interaction navigation" class="col-12 col-lg-3 col-md-4">
 <div>
 <?php $sidebarSection = 'industry'; require __DIR__ . '/partials/sidebar.php'; ?>
 <?php require __DIR__ . '/partials/video-card.php'; ?>
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8">
+<div class="col-12 col-lg-9 col-md-8">
 <section aria-labelledby="iii-coordinator-heading" class="content-card overflow-hidden">
 <h2 class="card-header text-light bg-info text-uppercase site-section-heading" id="iii-coordinator-heading">III Coordinator</h2>
 <div class="card-body p-3 p-lg-4">
 <div class="row align-items-center g-4">
-<div class="col-md-4 text-center">
+<div class="col-12 col-md-4 text-center">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
 <img alt="Dr. Srinivas Ambala, III Coordinator" class="profile-photo" src="https://computer.pccoepune.com/assets/images/faculty/dr-s-ambala.jpeg"/>
@@ -61,7 +61,7 @@
 <p class="faculty-card-desig">III Coordinator</p>
 </article>
 </div>
-<div class="col-md-8">
+<div class="col-12 col-md-8">
 <p class="mb-3">The <strong>Industry–Institute Interaction (III) Cell in PCCOE</strong> outlines the roles and responsibilities of the institution in establishing and maintaining strong partnerships with industries to enhance academic quality, research, innovation, and student employability. The III Cell works to identify potential industry partners, facilitate Memoranda of Understanding (MoUs), and organize industrial visits, guest lectures, workshops, internships, and collaborative research activities. It also coordinates with industry experts to review and update the curriculum so academic programs remain relevant to current industry trends and technological advancements.</p>
 <p class="mb-0">Training and Placement (TNP) faculty coordinate training programs, mentor student projects, and collaborate with industries on consultancy and research initiatives. Students are expected to actively participate in internships, industrial visits, certification programs, and placement training while adhering to professional ethics and organizational guidelines. Industry partners contribute internships, live projects, technical expertise, and employment opportunities, while supporting curriculum enhancement and faculty development. The III Cell works continuously to strengthen industry collaborations and improve teaching, learning, research, and graduate employability.</p>
 </div>

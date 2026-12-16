@@ -35,7 +35,7 @@
   <!-- Core Design System Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -74,7 +74,7 @@
     <div class="row g-4">
 
       <!-- Left Sidebar: About Us Navigation & Video Section (col-lg-3 col-md-4) -->
-      <aside class="col-lg-3 col-md-4 internal-sidebar" aria-label="About Us Navigation">
+      <aside class="col-12 col-lg-3 col-md-4 internal-sidebar" aria-label="About Us Navigation">
       <div class="sidebar-heading">
         <i class="fa-solid fa-compass"></i> About Us
       </div>
@@ -90,7 +90,7 @@
     </aside>
 
     <!-- Main Content Area (col-lg-9 col-md-8) -->
-    <article class="col-lg-9 col-md-8 page-article">
+    <article class="col-12 col-lg-9 col-md-8 page-article">
       <section class="content-card">
         <div class="content-card-header">
           <h2 class="content-card-title">

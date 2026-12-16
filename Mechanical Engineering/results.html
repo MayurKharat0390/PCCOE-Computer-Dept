@@ -32,7 +32,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -63,7 +63,7 @@
     <div class="container">
       <div class="row g-4">
         <!-- Left Sidebar: Student Corner -->
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="sidebar-card">
               <div class="sidebar-header">
@@ -87,7 +87,7 @@
         </aside>
 
         <!-- Main Content -->
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
 
           <!-- Academic Results -->
           <div class="content-card mb-4 overflow-hidden">
@@ -98,7 +98,7 @@
               <div class="row g-4">
 
                 <!-- AY 2024-25 -->
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <h6 class="fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">
                     <i class="fa-solid fa-angles-right text-primary me-1"></i> AY 2024-25
                   </h6>
@@ -127,7 +127,7 @@
                 </div>
 
                 <!-- AY 2023-24 -->
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <h6 class="fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">
                     <i class="fa-solid fa-angles-right text-primary me-1"></i> AY 2023-24
                   </h6>
@@ -156,7 +156,7 @@
                 </div>
 
                 <!-- AY 2022-23 -->
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <h6 class="fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">
                     <i class="fa-solid fa-angles-right text-primary me-1"></i> AY 2022-23
                   </h6>
@@ -185,7 +185,7 @@
                 </div>
 
                 <!-- AY 2021-22 -->
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <h6 class="fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">
                     <i class="fa-solid fa-angles-right text-primary me-1"></i> AY 2021-22
                   </h6>
@@ -214,7 +214,7 @@
                 </div>
 
                 <!-- AY 2020-21 -->
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <h6 class="fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">
                     <i class="fa-solid fa-angles-right text-primary me-1"></i> AY 2020-21
                   </h6>
@@ -253,27 +253,27 @@
             </h6>
             <div class="p-4">
               <div class="row g-3">
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center">
                     <img src="https://mechanical.pccoepune.com/vender/files/results/result-analysis-2024-2025.JPG" alt="Result Analysis 2024-2025" class="img-fluid rounded" />
                   </div>
                 </div>
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center">
                     <img src="https://mechanical.pccoepune.com/vender/files/results/result-analysis-2023-2024.JPG" alt="Result Analysis 2023-2024" class="img-fluid rounded" />
                   </div>
                 </div>
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center">
                     <img src="https://mechanical.pccoepune.com/vender/files/results/result-analysis-2022-2023.JPG" alt="Result Analysis 2022-2023" class="img-fluid rounded" />
                   </div>
                 </div>
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center">
                     <img src="https://mechanical.pccoepune.com/vender/files/results/result-analysis-2021-2022.JPG" alt="Result Analysis 2021-2022" class="img-fluid rounded" />
                   </div>
                 </div>
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center">
                     <img src="https://mechanical.pccoepune.com/vender/files/results/result-analysis-2020-2021.JPG" alt="Result Analysis 2020-2021" class="img-fluid rounded" />
                   </div>
@@ -289,32 +289,32 @@
             </h6>
             <div class="p-4">
               <div class="row g-3">
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center">
                     <img src="https://mechanical.pccoepune.com/vender/files/results/BE%20all%20crealred%2020-21-1.JPG" alt="BE All Cleared 2020-21 (1)" class="img-fluid rounded" />
                   </div>
                 </div>
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center">
                     <img src="https://mechanical.pccoepune.com/vender/files/results/BE%20quility%2020-21-1.JPG" alt="BE Quality Result 2020-21 (1)" class="img-fluid rounded" />
                   </div>
                 </div>
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center">
                     <img src="https://mechanical.pccoepune.com/vender/files/results/BE%20all%20cleared%2020-21-2.JPG" alt="BE All Cleared 2020-21 (2)" class="img-fluid rounded" />
                   </div>
                 </div>
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center">
                     <img src="https://mechanical.pccoepune.com/vender/files/results/BE%20quility%2020-21-2.JPG" alt="BE Quality Result 2020-21 (2)" class="img-fluid rounded" />
                   </div>
                 </div>
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center">
                     <img src="https://mechanical.pccoepune.com/vender/files/results/chart-mech-5.jpg" alt="BE Credit System Chart 5" class="img-fluid rounded" />
                   </div>
                 </div>
-                <div class="col-lg-6">
+                <div class="col-12 col-lg-6">
                   <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center">
                     <img src="https://mechanical.pccoepune.com/vender/files/results/chart-mech-6.jpg" alt="BE Credit System Chart 6" class="img-fluid rounded" />
                   </div>

@@ -35,7 +35,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -66,7 +66,7 @@
   <main class="page-content-wrapper py-5" id="main-content">
     <div class="container">
       <div class="row g-4">
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="sidebar-card">
               <div class="sidebar-header">
@@ -87,7 +87,7 @@
           </div>
         </aside>
 
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="card border-0 shadow-sm p-4">
             <h3 class="fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
               About M.Tech. Mechanical (Design Engineering)
@@ -127,9 +127,9 @@
 
             <h4 class="fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">Overview of Program</h4>
             <div class="row g-3 mb-4">
-              <div class="col-md-4"><div class="p-3 bg-light rounded-3"><strong>Year of Establishment:</strong><br>2011 (Intake: 18)</div></div>
-              <div class="col-md-4"><div class="p-3 bg-light rounded-3"><strong>DTE Code:</strong><br>6175</div></div>
-              <div class="col-md-4"><div class="p-3 bg-light rounded-3"><strong>Affiliated with:</strong><br>Savitribai Phule Pune University, Pune</div></div>
+              <div class="col-12 col-md-4"><div class="p-3 bg-light rounded-3"><strong>Year of Establishment:</strong><br>2011 (Intake: 18)</div></div>
+              <div class="col-12 col-md-4"><div class="p-3 bg-light rounded-3"><strong>DTE Code:</strong><br>6175</div></div>
+              <div class="col-12 col-md-4"><div class="p-3 bg-light rounded-3"><strong>Affiliated with:</strong><br>Savitribai Phule Pune University, Pune</div></div>
             </div>
 
             <h4 class="fw-bold mb-2" style="color: var(--pccoe-navy-darkest);">Department Vision &amp; Mission</h4>

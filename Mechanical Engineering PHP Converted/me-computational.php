@@ -35,7 +35,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -66,7 +66,7 @@
   <main class="page-content-wrapper py-5" id="main-content">
     <div class="container">
       <div class="row g-4">
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="sidebar-card">
               <div class="sidebar-header">
@@ -87,13 +87,13 @@
           </div>
         </aside>
 
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="card border-0 shadow-sm p-4">
             <h3 class="fw-bold border-bottom border-primary pb-2 mb-4" style="color: var(--pccoe-navy-darkest);">
               <i class="fa-solid fa-laptop-code text-primary me-2"></i>Co-ordinator Desk
             </h3>
             <div class="row g-4 align-items-start">
-              <div class="col-md-5">
+              <div class="col-12 col-md-5">
                 <article class="faculty-card profile-card text-center p-3 border rounded-3 bg-light">
                   <div class="profile-photo-wrap mb-3">
                     <img src="https://mechanical.pccoepune.com/faculty%20photo/Dr.%20Abhay%20Lingayat.jpg"
@@ -125,7 +125,7 @@
                   </div>
                 </article>
               </div>
-              <div class="col-md-7">
+              <div class="col-12 col-md-7">
                 <p class="text-muted lh-lg mb-3">
                   The M.Tech. program in <strong>"Computational Mechanics (Mechanical Engineering)"</strong> is an innovative and interdisciplinary program that blends mechanical engineering principles with computational techniques. It offers students a unique opportunity to delve deep into the world of simulations and modeling, enabling them to tackle complex engineering problems with precision and efficiency. With a strong emphasis on hands-on learning and cutting-edge research, this program equips graduates with the skills and knowledge needed to excel in diverse industries such as design, aerospace, automotive, biomedical, structural engineering, and many more.
                 </p>

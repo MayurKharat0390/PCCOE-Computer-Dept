@@ -14,7 +14,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 <body>
     <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -36,13 +36,13 @@
     <main class="page-content-wrapper py-5" id="main-content">
         <div class="container">
             <div class="row g-4">
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <?php $sidebarSection = 'Student Corner'; require __DIR__ . '/partials/sidebar.php'; ?>
                         <?php require __DIR__ . '/partials/video-card.php'; ?>
                     </div>
                 </aside>
-                <div class="col-lg-9 col-md-8 d-flex flex-column gap-4">
+                <div class="col-12 col-lg-9 col-md-8 d-flex flex-column gap-4">
                     <!-- Vision & Mission -->
                     <section class="content-card overflow-hidden">
                         <div class="content-card-header">
@@ -53,7 +53,7 @@
                         </div>
                         <div class="p-4">
                             <div class="row g-4">
-                                <div class="col-md-6">
+                                <div class="col-12 col-md-6">
                                     <div class="p-3 rounded border bg-light h-100">
                                         <h3 class="h6 fw-bold text-primary mb-2"><i class="fa-solid fa-eye me-2"></i>Vision</h3>
                                         <p class="text-muted mb-0" style="text-align: justify;">
@@ -61,7 +61,7 @@
                                         </p>
                                     </div>
                                 </div>
-                                <div class="col-md-6">
+                                <div class="col-12 col-md-6">
                                     <div class="p-3 rounded border bg-light h-100">
                                         <h3 class="h6 fw-bold text-primary mb-2"><i class="fa-solid fa-rocket me-2"></i>Mission</h3>
                                         <p class="text-muted mb-0" style="text-align: justify;">
@@ -83,7 +83,7 @@
                         </div>
                         <div class="p-4">
                             <div class="row g-4">
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/president-venu-more.webp" alt="Venu More" class="profile-photo">
@@ -92,7 +92,7 @@
                                         <p class="faculty-card-desig mb-0">President</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/vice-president-shagun-chaudhari.webp" alt="Shagun Chaudhari" class="profile-photo">
@@ -101,7 +101,7 @@
                                         <p class="faculty-card-desig mb-0">Vice-President</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/vice-president-pankaj-bhagat.webp" alt="Pankaj Bhagat" class="profile-photo">
@@ -110,7 +110,7 @@
                                         <p class="faculty-card-desig mb-0">Vice-President</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/secretary-isha-bhamare.webp" alt="Isha Bhamare" class="profile-photo">
@@ -119,7 +119,7 @@
                                         <p class="faculty-card-desig mb-0">Secretary</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/treasurer-sanskruti-soitkar.webp" alt="Sanskruti Soitkar" class="profile-photo">
@@ -128,7 +128,7 @@
                                         <p class="faculty-card-desig mb-0">Treasurer</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/co-treasurer-trushal-katke.webp" alt="Trushal Katke" class="profile-photo">
@@ -137,7 +137,7 @@
                                         <p class="faculty-card-desig mb-0">CO-Treasurer</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/management-executive-ayush-patil.webp" alt="Ayush Patil" class="profile-photo">
@@ -146,7 +146,7 @@
                                         <p class="faculty-card-desig mb-0">Management Executive</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/technical-head-bhumi-mutha.webp" alt="Bhumi Mutha" class="profile-photo">
@@ -155,7 +155,7 @@
                                         <p class="faculty-card-desig mb-0">Technical Head</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/web-master-om-deole.webp" alt="Om Deole" class="profile-photo">
@@ -164,7 +164,7 @@
                                         <p class="faculty-card-desig mb-0">Web Master</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/cp-lead-soham-shahapure.webp" alt="Soham Shahapure" class="profile-photo">
@@ -173,7 +173,7 @@
                                         <p class="faculty-card-desig mb-0">CP Lead</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/design-head-dhanshree-moreshiya.webp" alt="Dhanshree Moreshiya" class="profile-photo">
@@ -182,7 +182,7 @@
                                         <p class="faculty-card-desig mb-0">Design Head</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/pr-and-social-media-head-sanskar-kharad.webp" alt="Sanskar Kharad" class="profile-photo">
@@ -191,7 +191,7 @@
                                         <p class="faculty-card-desig mb-0">PR &amp; Social Media Head</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/marketing-head-kartik-digraskar.webp" alt="Kartik Digraskar" class="profile-photo">
@@ -200,7 +200,7 @@
                                         <p class="faculty-card-desig mb-0">Marketing Head</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/cultural-head-prajkta-mogal.webp" alt="Prajkta Mogal" class="profile-photo">
@@ -209,7 +209,7 @@
                                         <p class="faculty-card-desig mb-0">Cultural Head</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/sports-head-vinay-gaikwad.webp" alt="Vinay Gaikwad" class="profile-photo">
@@ -218,7 +218,7 @@
                                         <p class="faculty-card-desig mb-0">Sports Head</p>
                                     </article>
                                 </div>
-                                <div class="col-sm-6 col-md-4">
+                                <div class="col-12 col-sm-6 col-md-4">
                                     <article class="faculty-card profile-card">
                                         <div class="profile-photo-wrap">
                                             <img src="assets/images/cresa/nss-head-arvind-done.webp" alt="Arvind Done" class="profile-photo">

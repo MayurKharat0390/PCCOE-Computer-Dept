@@ -24,7 +24,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
 
     <!-- Shared Department Stylesheet -->
-    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd" />
 </head>
 
 <body class="bg-light">
@@ -51,7 +51,7 @@
         <div class="container">
             <div class="row g-4">
                 <!-- Sticky Left Sidebar -->
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
                             <div class="card-header bg-primary text-white fw-bold py-3">
@@ -72,14 +72,14 @@
                 </aside>
 
                 <!-- Right Content Area -->
-                <div class="col-lg-9 col-md-8">
+                <div class="col-12 col-lg-9 col-md-8">
                     <!-- About Us -->
                     <div class="content-card mb-4">
                         <h2 class="h5 fw-bold border-bottom border-primary pb-2 mb-3" style="color: var(--pccoe-navy-darkest);">
                             <i class="fas fa-cogs me-2"></i>About IEI Student Chapter
                         </h2>
                         <div class="row g-4 align-items-start">
-                            <div class="col-lg-8 col-md-7">
+                            <div class="col-12 col-lg-8 col-md-7">
                                 <p>
                                     'Student Chapter' of The Institution of Engineers (India) at PCCOE Mechanical Dept. was formed on Wednesday 13th of July, 2016. Moto of IEI Student chapter: <strong>Strengthen Professional Engineering Education</strong>.
                                 </p>
@@ -98,7 +98,7 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-5">
+                            <div class="col-12 col-lg-4 col-md-5">
                                 <div class="faculty-card profile-card" style="min-height: 330px;">
                                     <div class="profile-photo-wrap" style="width: 175px; height: 175px;">
                                         <img src="https://mechanical.pccoepune.com/clubs/img/iei/ie_img2_1.jpg"
@@ -129,12 +129,12 @@
                                 <div id="collapseIeiEvent1" class="accordion-collapse collapse show" aria-labelledby="headingIeiEvent1">
                                     <div class="accordion-body bg-white p-4">
                                         <div class="row g-4 align-items-center mb-4">
-                                            <div class="col-lg-7">
+                                            <div class="col-12 col-lg-7">
                                                 <h6 class="fw-bold text-dark mb-2">Quality management program by PCCOE Mech Student Chapter of the Institution of Engineers (India)</h6>
                                                 <p class="small mb-2">Two days course on Quality management was conducted by Prof. S K Bhoite, mechanical engineering department and Mr. Sandip Roy, Sr Consultant, Nihilent Software technologies Ltd. During this two day program participants were given hands on exercises as well as lectures which deliberated on topics such as basics of quality management, principles of 5S, Six-sigma, JIT and Kanban.</p>
                                                 <p class="small mb-0"><strong>Objective:</strong> To provide participants with the basic understanding and practice of the approaches and the technique to assess and the improve process/ product/service quality and reliability.</p>
                                             </div>
-                                            <div class="col-lg-5 text-center">
+                                            <div class="col-12 col-lg-5 text-center">
                                                 <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/iei/ie_img3.jpg" alt="Participants during hands on at Workshop"  style="max-height: 260px; object-fit: contain;"/></div>
                                                 <div class="small fst-italic text-muted mt-2">Participants during hands on at Workshop</div>
                                             </div>
@@ -143,11 +143,11 @@
                                         <hr />
 
                                         <div class="row g-4 align-items-center">
-                                            <div class="col-lg-7">
+                                            <div class="col-12 col-lg-7">
                                                 <p class="small mb-2"><strong>Outcome:</strong> Understand quality management principles and realize its importance in effective functioning of organization. Use quality tools for problem solving. Practice quality management techniques such as 5S’, JIT, Six Sigma, Kan-ban. Understand quality management system.</p>
                                                 <p class="small mb-0"><strong>Achievement:</strong> There were about 28 participants who have given a very positive feedback about the course and demanded for a longer duration course in the future on the same topic.</p>
                                             </div>
-                                            <div class="col-lg-5 text-center">
+                                            <div class="col-12 col-lg-5 text-center">
                                                 <div class="bg-light border rounded-3 p-2 h-100 d-flex align-items-center justify-content-center"><img class="img-fluid rounded" src="https://mechanical.pccoepune.com/clubs/img/iei/ie_img4_1.jpg" alt="Group photograph of all participants &amp; faculties"  style="max-height: 260px; object-fit: contain;"/></div>
                                                 <div class="small fst-italic text-muted mt-2">Group photograph of all participants &amp; faculties</div>
                                             </div>

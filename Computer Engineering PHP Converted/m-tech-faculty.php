@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css" rel="stylesheet"/>
+<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
 </head>
 <body>
@@ -59,7 +59,7 @@
 <main class="container py-4" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: M.Tech Computer Engineering Navigation (col-lg-3 col-md-4) -->
-<aside aria-label="M.Tech Computer Engineering Navigation" class="col-lg-3 col-md-4">
+<aside aria-label="M.Tech Computer Engineering Navigation" class="col-12 col-lg-3 col-md-4">
 <div>
 <!-- M.Tech Navigation Card -->
 <?php $sidebarSection = 'mtech'; require __DIR__ . '/partials/sidebar.php'; ?>
@@ -80,7 +80,7 @@
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8 mtech-faculty-page">
+<div class="col-12 col-lg-9 col-md-8 mtech-faculty-page">
 <div class="card">
 <h6 class="card-header text-light bg-info text-uppercase">
 <b>
@@ -89,7 +89,7 @@
 
                     </b>
 </h6>
-<div class="col-md-12 department-padding">
+<div class="col-12 col-md-12 department-padding">
 <div class="border1"></div>
 <div class="border2"></div>
 <br/>
@@ -103,10 +103,10 @@
 <div aria-labelledby="heading1" class="accordion-collapse collapse" id="collapse1">
 <div class="accordion-body">
 <div class="row">
-<div class="col-md-4">
+<div class="col-12 col-md-4">
 <article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Dr. Sonali D. Patil" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/dr-sonali-patil.jpg"/></div><h3 class="faculty-card-name">Dr. Sonali D. Patil</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sonalidpatil.com/" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
 </div>
-<div class="col-md-8 table-responsive">
+<div class="col-12 col-md-8 table-responsive">
 <table class="table">
 <thead>
 </thead>
@@ -148,10 +148,10 @@
 <div aria-labelledby="heading2" class="accordion-collapse collapse" id="collapse2">
 <div class="accordion-body">
 <div class="row">
-<div class="col-md-4">
+<div class="col-12 col-md-4">
 <article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Prof. Dr. K. Rajeswari" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/Prof. Dr. K. Rajeswari.webp"/></div><h3 class="faculty-card-name">Prof. Dr. K. Rajeswari</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sites.google.com/pccoepune.org/dr-k-rajeswari" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
 </div>
-<div class="col-md-8 table-responsive">
+<div class="col-12 col-md-8 table-responsive">
 <table class="table">
 <thead>
 </thead>
@@ -197,10 +197,10 @@
 <div aria-labelledby="heading3" class="accordion-collapse collapse" id="collapse3">
 <div class="accordion-body">
 <div class="row">
-<div class="col-md-4">
+<div class="col-12 col-md-4">
 <article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Prof. Dr. Sudeep D. Thepade" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty2/sudeeep thepade.jpg"/></div><h3 class="faculty-card-name">Prof. Dr. Sudeep D. Thepade</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sudeepthepade.weebly.com/" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
 </div>
-<div class="col-md-8 table-responsive">
+<div class="col-12 col-md-8 table-responsive">
 <table class="table">
 <thead>
 </thead>
@@ -248,10 +248,10 @@
 <div aria-labelledby="heading4" class="accordion-collapse collapse" id="collapse4">
 <div class="accordion-body">
 <div class="row">
-<div class="col-md-4">
+<div class="col-12 col-md-4">
 <article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Prof. Dr. Swati V. Shinde" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty2/swati (3).jpeg"/></div><h3 class="faculty-card-name">Prof. Dr. Swati V. Shinde</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sites.google.com/view/swatishinde/" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
 </div>
-<div class="col-md-8 table-responsive">
+<div class="col-12 col-md-8 table-responsive">
 <table class="table">
 <thead>
 </thead>
@@ -299,10 +299,10 @@
 <div aria-labelledby="heading5" class="accordion-collapse collapse" id="collapse5">
 <div class="accordion-body">
 <div class="row">
-<div class="col-md-4">
+<div class="col-12 col-md-4">
 <article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Dr. G. B. Sambare" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/Dr. Govinda B.Sambare .webp"/></div><h3 class="faculty-card-name">Dr. G. B. Sambare</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sites.google.com/pccoepune.org/santoshsambare/home" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
 </div>
-<div class="col-md-8 table-responsive">
+<div class="col-12 col-md-8 table-responsive">
 <table class="table">
 <thead>
 </thead>
@@ -346,7 +346,7 @@
                                    >
                                     <div class="accordion-body">
                                         <div class="row">
-                                            <div class="col-md-4">
+                                            <div class="col-12 col-md-4">
                                                 <center>
                                                     <div class="card">
                                                         <div class="card-body">
@@ -361,7 +361,7 @@
                                                 </center>
 
                                             </div>
-                                            <div class="col-md-8 table-responsive" >
+                                            <div class="col-12 col-md-8 table-responsive" >
                                                 <table class="table">
                                                     <thead>
                                                     </thead>
@@ -410,7 +410,7 @@
                                    >
                                     <div class="accordion-body">
                                         <div class="row">
-                                            <div class="col-md-4">
+                                            <div class="col-12 col-md-4">
                                                 <center>
                                                     <div class="card">
                                                         <div class="card-body">
@@ -425,7 +425,7 @@
                                                 </center>
 
                                             </div>
-                                            <div class="col-md-8 table-responsive" >
+                                            <div class="col-12 col-md-8 table-responsive" >
                                                 <table class="table">
                                                     <thead>
                                                     </thead>
@@ -472,10 +472,10 @@
 <div aria-labelledby="heading7b" class="accordion-collapse collapse" id="collapse7b">
 <div class="accordion-body">
 <div class="row">
-<div class="col-md-4">
+<div class="col-12 col-md-4">
 <article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Dr. Reena S. Kharat" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/reena kharat.jpg"/></div><h3 class="faculty-card-name">Dr. Reena S. Kharat</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sites.google.com/view/reenakharat/" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
 </div>
-<div class="col-md-8 table-responsive">
+<div class="col-12 col-md-8 table-responsive">
 <table class="table">
 <thead>
 </thead>
@@ -517,10 +517,10 @@
 <div aria-labelledby="heading8" class="accordion-collapse collapse" id="collapse8">
 <div class="accordion-body">
 <div class="row">
-<div class="col-md-4">
+<div class="col-12 col-md-4">
 <article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Dr. Aparna Joshi" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty/aparna-joshi.jpeg"/></div><h3 class="faculty-card-name">Dr. Aparna Joshi</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sites.google.com/pccoepune.org/aparna-joshi" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
 </div>
-<div class="col-md-8 table-responsive">
+<div class="col-12 col-md-8 table-responsive">
 <table class="table">
 <thead>
 </thead>
@@ -571,10 +571,10 @@
 <div aria-labelledby="heading9" class="accordion-collapse collapse" id="collapse9">
 <div class="accordion-body">
 <div class="row">
-<div class="col-md-4">
+<div class="col-12 col-md-4">
 <article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Mrs. M.R. Nawale" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/faculty2/mangal navle (1).jpg"/></div><h3 class="faculty-card-name">Mrs. M.R. Nawale</h3></article>
 </div>
-<div class="col-md-8 table-responsive">
+<div class="col-12 col-md-8 table-responsive">
 <table class="table">
 <thead>
 </thead>
@@ -613,10 +613,10 @@
 <div aria-labelledby="heading10" class="accordion-collapse collapse" id="collapse10">
 <div class="accordion-body">
 <div class="row">
-<div class="col-md-4">
+<div class="col-12 col-md-4">
 <article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Mrs. Mr. A. D. Landge" class="profile-photo" loading="lazy" src="https://computer.pccoepune.com/assets/images/admin/a.d.landge.jpg"/></div><h3 class="faculty-card-name">Mrs. Mr. A. D. Landge</h3></article>
 </div>
-<div class="col-md-8 table-responsive">
+<div class="col-12 col-md-8 table-responsive">
 <table class="table">
 <thead>
 </thead>

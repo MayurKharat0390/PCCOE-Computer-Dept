@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="same-origin" name="view-transition"/><title>Internships | Computer Engineering | PCCOE Pune</title><meta content="Internship highlights, student achievements, and batch records for Computer Engineering at PCCOE Pune." name="description"/><meta content="PCCOE Department of Computer Engineering" name="author"/><meta content="Internships | Computer Engineering | PCCOE Pune" property="og:title"/><meta content="https://computer.pccoepune.com/internships" property="og:url"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css" rel="stylesheet"/>  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>  <link href="https://computer.pccoepune.com/assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
 </head><body>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
 <!-- Page Header Banner: Breadcrumbs, Page Title & Subtitle (styled in assets/css/style.css) -->
@@ -9,9 +9,9 @@
 <!-- Main Page Content Container (Bootstrap 5 Grid) -->
 <main class="container py-4 industry-interaction-page" id="main-content"><div class="row g-4">
 <!-- Left Sidebar: Section Navigation & Campus Virtual Tour (col-lg-3 col-md-4) -->
-<aside aria-label="Industry Interaction navigation" class="col-lg-3 col-md-4"><div><?php $sidebarSection = 'industry'; require __DIR__ . '/partials/sidebar.php'; ?><?php require __DIR__ . '/partials/video-card.php'; ?></div></aside>
+<aside aria-label="Industry Interaction navigation" class="col-12 col-lg-3 col-md-4"><div><?php $sidebarSection = 'industry'; require __DIR__ . '/partials/sidebar.php'; ?><?php require __DIR__ . '/partials/video-card.php'; ?></div></aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8"><section aria-labelledby="internship-highlights-heading" class="content-card overflow-hidden mb-4"><h2 class="card-header text-light bg-info text-uppercase site-section-heading" id="internship-highlights-heading">Internship Highlights</h2><div class="card-body p-3 p-lg-4">
+<div class="col-12 col-lg-9 col-md-8"><section aria-labelledby="internship-highlights-heading" class="content-card overflow-hidden mb-4"><h2 class="card-header text-light bg-info text-uppercase site-section-heading" id="internship-highlights-heading">Internship Highlights</h2><div class="card-body p-3 p-lg-4">
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
 <div class="carousel slide placement-carousel industry-image-carousel" data-bs-interval="5000" data-bs-ride="carousel" id="internshipHighlightsCarousel">
 <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->

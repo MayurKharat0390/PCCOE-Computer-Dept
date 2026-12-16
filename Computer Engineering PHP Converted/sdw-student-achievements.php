@@ -27,7 +27,7 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css" rel="stylesheet"/>
+<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
 </link></head>
 <body>
@@ -58,7 +58,7 @@
 <main class="container py-4" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: Achievements Navigation & PCCOE Virtual Tour Video (col-lg-3 col-md-4) -->
-<aside aria-label="Achievements Directory Navigation" class="col-lg-3 col-md-4">
+<aside aria-label="Achievements Directory Navigation" class="col-12 col-lg-3 col-md-4">
 <div>
 <?php $sidebarSection = 'achievements'; require __DIR__ . '/partials/sidebar.php'; ?>
 <!-- PCCOE Virtual Tour Video Card -->
@@ -66,7 +66,7 @@
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8">
+<div class="col-12 col-lg-9 col-md-8">
 <!-- 1. Recent Achievements (2025-26) -->
 <div class="content-block-card mb-4">
 <div class="block-header">

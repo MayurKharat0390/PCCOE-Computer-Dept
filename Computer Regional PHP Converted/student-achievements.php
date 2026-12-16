@@ -14,7 +14,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
 </head>
 <body>
     <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -36,13 +36,13 @@
     <main class="page-content-wrapper py-5" id="main-content">
         <div class="container">
             <div class="row g-4">
-                <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+                <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
                     <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
                         <?php $sidebarSection = 'Student Corner'; require __DIR__ . '/partials/sidebar.php'; ?>
                         <?php require __DIR__ . '/partials/video-card.php'; ?>
                     </div>
                 </aside>
-                <div class="col-lg-9 col-md-8 d-flex flex-column gap-4">
+                <div class="col-12 col-lg-9 col-md-8 d-flex flex-column gap-4">
                     <!-- Featured Student Achievements -->
                     <section class="content-card overflow-hidden">
                         <div class="content-card-header">
@@ -126,45 +126,45 @@
 
                             <!-- Individual & Team Highlights -->
                             <div class="row g-4 align-items-center pt-3 border-top">
-                                <div class="col-md-5"><img src="assets/images/student-achievement/achievements-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Sahil Dhanwani"></div>
-                                <div class="col-md-7"><p class="mb-0" style="text-align: justify;">Sahil Dhanwani, Gaurav Mahale, Abhishek Bhosale and Mohini Mehta, awarded with TEAM KARN, PCET&rsquo;s Pimpri Chinchwad College of Engineering for recognising as one of the best performing team in the idea pitching session in Innovation, Design and Entrepreneurship (IDE) Bootcamp from 29th January 2024 to 2nd February 2024 at Sri Ramakrishna Engineering College, Coimbatore organised by Ministry of Education&rsquo;s Innovation Cell (MIC) &amp; All India Council for Technical Education (AICTE).</p></div>
+                                <div class="col-12 col-md-5"><img src="assets/images/student-achievement/achievements-01.webp" class="img-fluid rounded border shadow-sm w-100" alt="Sahil Dhanwani"></div>
+                                <div class="col-12 col-md-7"><p class="mb-0" style="text-align: justify;">Sahil Dhanwani, Gaurav Mahale, Abhishek Bhosale and Mohini Mehta, awarded with TEAM KARN, PCET&rsquo;s Pimpri Chinchwad College of Engineering for recognising as one of the best performing team in the idea pitching session in Innovation, Design and Entrepreneurship (IDE) Bootcamp from 29th January 2024 to 2nd February 2024 at Sri Ramakrishna Engineering College, Coimbatore organised by Ministry of Education&rsquo;s Innovation Cell (MIC) &amp; All India Council for Technical Education (AICTE).</p></div>
                             </div>
 
                             <div class="row g-4 align-items-center pt-3 border-top">
-                                <div class="col-md-5"><img src="assets/images/student-achievement/achievements-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="Abhijit Fasate"></div>
-                                <div class="col-md-7"><p class="mb-0" style="text-align: justify;">Abhijit Fasate, Chetan Padhen, Akshay Patil secured Second place (First Runner Up) at the &ldquo;Alphabyte&rdquo; National Level Hackathon hosted by Pimpri Chinchwad College of Engineering, Pune, as part of the &ldquo;Anantya&rdquo; Event!</p></div>
+                                <div class="col-12 col-md-5"><img src="assets/images/student-achievement/achievements-03.webp" class="img-fluid rounded border shadow-sm w-100" alt="Abhijit Fasate"></div>
+                                <div class="col-12 col-md-7"><p class="mb-0" style="text-align: justify;">Abhijit Fasate, Chetan Padhen, Akshay Patil secured Second place (First Runner Up) at the &ldquo;Alphabyte&rdquo; National Level Hackathon hosted by Pimpri Chinchwad College of Engineering, Pune, as part of the &ldquo;Anantya&rdquo; Event!</p></div>
                             </div>
 
                             <div class="row g-4 align-items-center pt-3 border-top">
-                                <div class="col-md-5"><img src="assets/images/student-achievement/achievements-10.webp" class="img-fluid rounded border shadow-sm w-100" alt="Prajakta Maratkar"></div>
-                                <div class="col-md-7"><p class="mb-0" style="text-align: justify;">Prajakta Maratkar, Prajwal More, Shubham Sangle, Prathamesh Theurkar and Deep Dhakate awarded with certificates and a book as the token of appreciation for being selected for an In-campus 30 hour hackathon after presenting their ideas to the judges virtually at KCG college, Chennai in the domain of web development.</p></div>
+                                <div class="col-12 col-md-5"><img src="assets/images/student-achievement/achievements-10.webp" class="img-fluid rounded border shadow-sm w-100" alt="Prajakta Maratkar"></div>
+                                <div class="col-12 col-md-7"><p class="mb-0" style="text-align: justify;">Prajakta Maratkar, Prajwal More, Shubham Sangle, Prathamesh Theurkar and Deep Dhakate awarded with certificates and a book as the token of appreciation for being selected for an In-campus 30 hour hackathon after presenting their ideas to the judges virtually at KCG college, Chennai in the domain of web development.</p></div>
                             </div>
 
                             <div class="row g-4 align-items-center pt-3 border-top">
-                                <div class="col-md-4"><img src="assets/images/student-achievement/achievements-05.webp" class="img-fluid rounded border shadow-sm w-100" alt="Team Ayurmarg"></div>
-                                <div class="col-md-8"><p class="mb-0" style="text-align: justify;">Team Ayurmarg: Siddhi Bajpal, Mohit Bagul, Prathamesh Wakade &amp; Mrunal Gaikawad of PCET&rsquo;s PCCOE, Pune has secured &ldquo;1st Runner Up&rdquo; place in one of India&rsquo;s largest Generative AI (Gen AI), data analytics, IoT, AR/VR and Blockchain Hackathons of Cognizant &ldquo;Digital Nurture Technoverse Hackathon 2023&rdquo; - Unleash innovation.</p></div>
+                                <div class="col-12 col-md-4"><img src="assets/images/student-achievement/achievements-05.webp" class="img-fluid rounded border shadow-sm w-100" alt="Team Ayurmarg"></div>
+                                <div class="col-12 col-md-8"><p class="mb-0" style="text-align: justify;">Team Ayurmarg: Siddhi Bajpal, Mohit Bagul, Prathamesh Wakade &amp; Mrunal Gaikawad of PCET&rsquo;s PCCOE, Pune has secured &ldquo;1st Runner Up&rdquo; place in one of India&rsquo;s largest Generative AI (Gen AI), data analytics, IoT, AR/VR and Blockchain Hackathons of Cognizant &ldquo;Digital Nurture Technoverse Hackathon 2023&rdquo; - Unleash innovation.</p></div>
                             </div>
 
                             <div class="row g-4 align-items-center pt-3 border-top">
-                                <div class="col-md-4"><img src="assets/images/student-achievement/achievements-06.webp" class="img-fluid rounded border shadow-sm w-100" alt="Piyush Parab"></div>
-                                <div class="col-md-8"><p class="mb-0" style="text-align: justify;">I, Piyush Parab of PCET&rsquo;s PCCOE, Pune, would like to express my feelings and experience about how I secured an internship at a multinational company Fujitsu Consulting India Pvt Ltd. It was incredibly exciting to get an offer letter for Intern from Japan&rsquo;s number one Company and World&rsquo;s 6th Largest company as IT Service Provider. My success stemmed from a multi-pronged approach. However, I believe the key differentiator was my genuine passion for the company&rsquo;s mission and my insatiable curiosity about the industry, which ultimately made me a standout candidate for the team.</p></div>
+                                <div class="col-12 col-md-4"><img src="assets/images/student-achievement/achievements-06.webp" class="img-fluid rounded border shadow-sm w-100" alt="Piyush Parab"></div>
+                                <div class="col-12 col-md-8"><p class="mb-0" style="text-align: justify;">I, Piyush Parab of PCET&rsquo;s PCCOE, Pune, would like to express my feelings and experience about how I secured an internship at a multinational company Fujitsu Consulting India Pvt Ltd. It was incredibly exciting to get an offer letter for Intern from Japan&rsquo;s number one Company and World&rsquo;s 6th Largest company as IT Service Provider. My success stemmed from a multi-pronged approach. However, I believe the key differentiator was my genuine passion for the company&rsquo;s mission and my insatiable curiosity about the industry, which ultimately made me a standout candidate for the team.</p></div>
                             </div>
 
                             <div class="row g-4 align-items-center pt-3 border-top">
-                                <div class="col-md-4"><img src="assets/images/student-achievement/achievements-07.webp" class="img-fluid rounded border shadow-sm w-100" alt="Krishna Girish Kalaspurkar - Vinoduttam Karandak"></div>
-                                <div class="col-md-8"><p class="mb-0" style="text-align: justify;">I, Krishna Girish Kalaspurkar from Second year Computer (RL) department got Best set and backstage award at Vinoduttam Karandak state level drama competition on 8th October 2023. I thank PCCOE college for giving me such platform and supporting Artcircle of our college.</p></div>
+                                <div class="col-12 col-md-4"><img src="assets/images/student-achievement/achievements-07.webp" class="img-fluid rounded border shadow-sm w-100" alt="Krishna Girish Kalaspurkar - Vinoduttam Karandak"></div>
+                                <div class="col-12 col-md-8"><p class="mb-0" style="text-align: justify;">I, Krishna Girish Kalaspurkar from Second year Computer (RL) department got Best set and backstage award at Vinoduttam Karandak state level drama competition on 8th October 2023. I thank PCCOE college for giving me such platform and supporting Artcircle of our college.</p></div>
                             </div>
 
                             <div class="row g-4 align-items-center pt-3 border-top">
-                                <div class="col-md-4"><img src="assets/images/student-achievement/achievements-08.webp" class="img-fluid rounded border shadow-sm w-100" alt="Krishna Girish Kalaspurkar - Durgavedh"></div>
-                                <div class="col-md-8"><p class="mb-0" style="text-align: justify;">Krishna Girish Kalaspurkar from Second year Computer (RL) department got 2nd prize in judge and voting round of Durgavedh Fort making Competition on 11th November 2023 organized by Pimpri Chinchwad College of Engineering, Akurdi.</p></div>
+                                <div class="col-12 col-md-4"><img src="assets/images/student-achievement/achievements-08.webp" class="img-fluid rounded border shadow-sm w-100" alt="Krishna Girish Kalaspurkar - Durgavedh"></div>
+                                <div class="col-12 col-md-8"><p class="mb-0" style="text-align: justify;">Krishna Girish Kalaspurkar from Second year Computer (RL) department got 2nd prize in judge and voting round of Durgavedh Fort making Competition on 11th November 2023 organized by Pimpri Chinchwad College of Engineering, Akurdi.</p></div>
                             </div>
 
                             <!-- Additional Gallery -->
                             <div class="row g-3 pt-3 border-top">
-                                <div class="col-md-6"><img src="assets/images/student-achievement/achievements-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Student Achievement"></div>
-                                <div class="col-md-6"><img src="assets/images/student-achievement/achievements-04.webp" class="img-fluid rounded border shadow-sm w-100" alt="Student Achievement"></div>
-                                <div class="col-md-6"><img src="assets/images/student-achievement/achievements-09.webp" class="img-fluid rounded border shadow-sm w-100" alt="Student Achievement"></div>
+                                <div class="col-12 col-md-6"><img src="assets/images/student-achievement/achievements-02.webp" class="img-fluid rounded border shadow-sm w-100" alt="Student Achievement"></div>
+                                <div class="col-12 col-md-6"><img src="assets/images/student-achievement/achievements-04.webp" class="img-fluid rounded border shadow-sm w-100" alt="Student Achievement"></div>
+                                <div class="col-12 col-md-6"><img src="assets/images/student-achievement/achievements-09.webp" class="img-fluid rounded border shadow-sm w-100" alt="Student Achievement"></div>
                             </div>
                         </div>
                     </section>

@@ -960,6 +960,13 @@ button {
   align-self: flex-start;
 }
 
+/* On phones, show the page content before its navigation and video sidebar. */
+@media (max-width: 767.98px) {
+  .sidebar-wrapper {
+    order: 2;
+  }
+}
+
 .sidebar-card {
   background: #ffffff;
   border-radius: var(--radius-md);
@@ -2902,16 +2909,26 @@ button {
 
 @media (max-width: 992px) {
   .brand-header-grid {
-    grid-template-columns: auto 1fr;
-    text-align: left;
+    grid-template-columns: 72px minmax(0, 1fr) 68px;
+    text-align: center;
+    gap: 0.75rem;
   }
 
   .brand-logo-right {
-    display: none;
+    display: flex;
   }
 
   .brand-text-center {
-    text-align: left;
+    min-width: 0;
+    text-align: center;
+  }
+
+  .main-logo-img {
+    width: 68px;
+  }
+
+  .trust-logo-img {
+    width: 64px;
   }
 
   .college-name {
@@ -2919,7 +2936,7 @@ button {
   }
 
   .accreditation-ribbon {
-    justify-content: flex-start;
+    justify-content: center;
   }
 
   .internal-page-grid {
@@ -3114,18 +3131,41 @@ button {
   }
 
   .brand-header {
-    padding: 10px 0;
+    padding: 6px 0 8px;
   }
 
   .brand-header-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr) 58px 58px minmax(0, 1fr);
+    width: 100%;
     text-align: center;
     justify-items: center;
-    gap: 0.65rem;
+    gap: 0.35rem 0.75rem;
+  }
+
+  .brand-logo-left {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .brand-logo-right {
+    display: flex;
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .brand-text-center {
+    grid-column: 1 / -1;
+    grid-row: 2;
   }
 
   .main-logo-img {
-    max-width: 72px;
+    max-width: 58px;
+    height: auto;
+  }
+
+  .trust-logo-img {
+    width: 58px;
+    max-width: 58px;
     height: auto;
   }
 
@@ -3134,19 +3174,72 @@ button {
   }
 
   .trust-title {
-    font-size: 0.68rem;
-    letter-spacing: 0.08em;
+    font-size: 0.58rem;
+    letter-spacing: 0.06em;
+    line-height: 1.2;
   }
 
   .college-name {
-    font-size: 1.08rem;
-    line-height: 1.25;
+    font-size: 0.96rem;
+    line-height: 1.14;
+    margin-bottom: 2px;
+  }
+
+  .dept-title-text {
+    width: 100%;
+    max-width: 420px;
+    margin: 2px 0 4px;
+    padding: 0.32rem 0.7rem;
+    border-radius: 16px;
+    gap: 0.25rem;
+    font-size: 0.78rem;
+    line-height: 1.2;
+    letter-spacing: 0.025em;
+    flex-direction: column;
+  }
+
+  .dept-title-text i {
+    font-size: 0.95rem;
   }
 
   .accreditation-ribbon {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    font-size: 0.66rem;
+    line-height: 1.2;
+    gap: 3px;
+  }
+
+  .accreditation-item {
+    display: flex;
+    min-width: 0;
+    align-items: center;
     justify-content: center;
-    font-size: 0.72rem;
-    gap: 4px 8px;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+
+  .accreditation-sep {
+    display: none;
+  }
+
+  .nav-container {
+    gap: 0.5rem;
+  }
+
+  .mobile-nav-brand {
+    flex-shrink: 0;
+    gap: 6px;
+    white-space: nowrap;
+    font-size: 0.8rem;
+  }
+
+  .mobile-menu-toggle {
+    flex-shrink: 0;
   }
 
   .nav-cta-apply {
@@ -4710,9 +4803,21 @@ a:hover {
 
 @media (max-width: 640px) {
   .content-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
     margin-right: -28px;
     margin-left: -28px;
     padding: 12px 16px;
+  }
+
+  .content-card-title {
+    min-width: 0;
+    font-size: 1.05rem;
+  }
+
+  .content-card-badge {
+    align-self: flex-start;
   }
 
   .mtech-faculty-page .accordion-body {
@@ -7632,3 +7737,333 @@ body.contrast-high .list-group-item.active span {
       border-radius: 10px;
       box-shadow: 0 2px 10px rgba(7, 56, 96, 0.08);
     }
+
+/* Responsive safety net shared by Computer and Mechanical department pages. */
+img,
+video,
+iframe,
+svg,
+canvas {
+  max-width: 100%;
+}
+
+.row > *,
+[class*="col-"] {
+  min-width: 0;
+}
+
+.table-responsive,
+.ssi-table-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.pdf-card-left,
+.pdf-info {
+  min-width: 0;
+}
+
+@media (max-width: 991.98px) {
+  .brand-header-grid {
+    grid-template-columns: 72px minmax(0, 1fr) 68px;
+    gap: 0.75rem;
+    text-align: center;
+  }
+
+  .brand-logo-left,
+  .brand-logo-right {
+    display: flex;
+    min-width: 0;
+  }
+
+  .brand-text-center {
+    min-width: 0;
+    text-align: center;
+  }
+
+  .main-logo-img {
+    width: 68px;
+    max-width: 100%;
+  }
+
+  .trust-logo-img {
+    width: 64px;
+    max-width: 100%;
+  }
+
+  .college-name {
+    font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+    overflow-wrap: normal;
+  }
+
+  .dept-title-text {
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.25;
+  }
+
+  .accreditation-ribbon {
+    justify-content: center;
+    row-gap: 0.4rem;
+  }
+
+  .internal-page-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mobile-nav-brand {
+    min-width: 0;
+    max-width: calc(100% - 56px);
+    line-height: 1.2;
+  }
+
+  .mobile-menu-toggle {
+    flex: 0 0 42px;
+    min-height: 42px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sidebar-wrapper {
+    order: 2;
+  }
+
+  .brand-header {
+    padding: 8px 0;
+  }
+
+  .brand-header-grid {
+    grid-template-columns: minmax(0, 1fr) 52px 52px minmax(0, 1fr);
+    gap: 0.35rem 0.5rem;
+    justify-items: center;
+  }
+
+  .brand-logo-left {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .brand-logo-right {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .brand-text-center {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+  }
+
+  .main-logo-img,
+  .trust-logo-img {
+    width: 52px;
+    max-width: 52px;
+    height: auto;
+  }
+
+  .trust-title {
+    font-size: clamp(0.62rem, 2.8vw, 0.72rem);
+    letter-spacing: 0.06em;
+    line-height: 1.25;
+  }
+
+  .college-name {
+    font-size: clamp(1rem, 5vw, 1.25rem);
+    line-height: 1.18;
+  }
+
+  .dept-title-text {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    gap: 0.4rem;
+    padding: 0.55rem 0.75rem;
+    border-radius: 1.5rem;
+    font-size: clamp(0.85rem, 4vw, 1rem);
+    letter-spacing: 0.02em;
+  }
+
+  .accreditation-ribbon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.76rem;
+    line-height: 1.35;
+  }
+
+  .accreditation-sep {
+    display: none;
+  }
+
+  .accreditation-item {
+    max-width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .container,
+  .container-fluid {
+    --bs-gutter-x: 1.25rem;
+  }
+
+  .page-content-wrapper {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important;
+  }
+
+  .page-header-banner .page-title {
+    font-size: clamp(1.25rem, 6vw, 1.65rem);
+    line-height: 1.2;
+    overflow-wrap: normal;
+  }
+
+  .content-card,
+  .content-card-body,
+  .internal-content,
+  .sidebar-wrapper {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .content-card-header {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .content-card-title,
+  .content-card-badge {
+    min-width: 0;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .faculty-cards-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .faculty-card {
+    min-width: 0;
+    padding: 1rem;
+  }
+
+  .faculty-card-actions,
+  .achievement-tabs-container,
+  .filter-group-row {
+    flex-wrap: wrap;
+  }
+
+  .faculty-card-actions > *,
+  .content-card-body .btn {
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .table-responsive > table,
+  .ssi-table-wrap > table {
+    min-width: 36rem;
+  }
+
+  .ssi-chart,
+  .content-card-body iframe,
+  .content-card-body video {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .nav-container {
+    min-height: 48px;
+    height: auto;
+    gap: 0.5rem;
+  }
+
+  .mobile-nav-brand {
+    font-size: clamp(0.78rem, 3.7vw, 0.95rem);
+  }
+}
+
+@media (max-width: 360px) {
+  .container,
+  .container-fluid {
+    --bs-gutter-x: 1rem;
+  }
+
+  .brand-header-grid {
+    grid-template-columns: minmax(0, 1fr) 46px 46px minmax(0, 1fr);
+  }
+
+  .main-logo-img,
+  .trust-logo-img {
+    width: 46px;
+    max-width: 46px;
+  }
+
+  .dept-title-text {
+    font-size: 0.82rem;
+  }
+}
+
+/* Keep the homepage intro text at full width after its video stacks on phones. */
+@media (max-width: 767.98px) {
+  #main-content .row.g-4 > .col-lg-6 {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #main-content .content-card > .p-4 > .row > .col-lg-5,
+  #main-content .content-card > .p-4 > .row > .col-lg-7 {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #main-content .content-card > .p-4 > .row > .col-lg-7 > p,
+  #about-dept .card-body-text > p {
+    width: 100%;
+    max-width: none;
+    text-align: left !important;
+  }
+
+  #main-content .list-group-item {
+    min-width: 0;
+    width: 100%;
+  }
+
+  #main-content .list-group-item.d-flex {
+    flex-wrap: wrap;
+  }
+
+  #main-content .pdf-card {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+  }
+
+  #main-content .pdf-card-left {
+    flex: 1 1 auto;
+    min-width: 0;
+    gap: 8px;
+    padding-right: 34px;
+  }
+
+  #main-content .pdf-info {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  #main-content .pdf-title {
+    overflow-wrap: anywhere;
+  }
+
+  #main-content .pdf-download-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+  }
+}

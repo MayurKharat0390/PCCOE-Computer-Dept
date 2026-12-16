@@ -27,7 +27,7 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="../assets/css/style.css" rel="stylesheet"/>
+<link href="../assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
 
 </head>
 <body>
@@ -59,7 +59,7 @@
 <main class="container py-4" id="main-content">
 <div class="row g-4">
 <!-- Left Sidebar: M.Tech Computer Engineering Navigation (col-lg-3 col-md-4) -->
-<aside aria-label="M.Tech Computer Engineering Navigation" class="col-lg-3 col-md-4">
+<aside aria-label="M.Tech Computer Engineering Navigation" class="col-12 col-lg-3 col-md-4">
 <div>
 <!-- M.Tech Navigation Card -->
 <?php $sidebarSection = 'mtech'; require __DIR__ . '/partials/sidebar.php'; ?>
@@ -80,14 +80,14 @@
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
-<div class="col-lg-9 col-md-8 mtech-academic-page">
+<div class="col-12 col-lg-9 col-md-8 mtech-academic-page">
 <div class="card">
 <h6 class="card-header text-light bg-info text-uppercase">
 <b>
      Academics
         </b>
 </h6>
-<div class="col-md-12 department-padding paddright50" style="padding: 10px 15px;">
+<div class="col-12 col-md-12 department-padding paddright50" style="padding: 10px 15px;">
 <p class="para1 margtop15">
 Pimpri Chinchwad College of Engineering's postgraduate program adheres to the autonomy curriculum/syllabus. The college has initiated structured academic program since 2011, by introducing innovative assignments and research projects for the students as well as faculties. The department is committed for overall development of the PG students, so that students can grow academically as well asresearch wise. Over the course of the two-year program, students are equipped to meet industry demands and are exposed to a wide range of opportunities, including industry training, sponsored research projects, internships, industry visits, industry expert sessions, conference participation, and research publications, among others.</p>
 <br/>
@@ -146,19 +146,19 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 <div class="container mt-4 lab-gallery">
 <div class="row">
 <!-- First Image -->
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-lab.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG Lab</h5>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-lab-02.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG Lab</h5>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-lab-03.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG Lab</h5>
@@ -167,19 +167,19 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 </div>
 <div class="row">
 <!-- Second Image -->
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="Image 2" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-research-lab.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG Research Lab</h5>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="Image 2" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-research-lab-01.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG Research Lab</h5>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="Image 2" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-research-lab-02.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG Research Lab</h5>
@@ -188,19 +188,19 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 </div>
 <div class="row">
 <!-- First Image -->
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/parallel-distributed-computing-01.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">Parallel &amp; Distributed Computing</h5>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/parallel-distributed-computing-02.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">Parallel &amp; Distributed Computing</h5>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/parallel-distributed-computing-03.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">Parallel &amp; Distributed Computing</h5>
@@ -209,19 +209,19 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 </div>
 <div class="row">
 <!-- First Image -->
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-phd-research-center-01.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG/Ph.D Research center</h5>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-phd-research-center-02.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG/Ph.D Research center</h5>
 </div>
 </div>
-<div class="col-md-4 mb-4">
+<div class="col-12 col-md-4 mb-4">
 <img alt="Image 1" class="card-img-top" src="https://computer.pccoepune.com/assets/images/m-tech/lab/pg-phd-research-center-03.jpg"/>
 <div class="card-body text-center">
 <h5 class="card-title">PG/Ph.D Research center</h5>
@@ -487,7 +487,7 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 			</tbody>
         </table-->
 <!--div class="row">
-			<div class="col-xs-12 col-sm-12 col-md-6">
+			<div class="col-12 col-xs-12 col-sm-12 col-md-6">
 				<h6 class="card-header text-light bg-info text-uppercase">Toppers of Batch 2022-2024 :</h6>
 				<table border="1" cellspacing="0" cellpadding="0" class="table table-bordered para1">
 					<tbody>
@@ -544,7 +544,7 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 				</table>
 			</div>
 
-			<div class="col-xs-12 col-sm-12 col-md-6">
+			<div class="col-12 col-xs-12 col-sm-12 col-md-6">
 
 				<h6 class="card-header text-light bg-info text-uppercase">Toppers of Batch 2021-2023 :</h6>
 				<table border="1" cellspacing="0" cellpadding="0" class="table table-bordered para1">
@@ -603,7 +603,7 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 
 			</div>
 
-			<div class="col-xs-12 col-sm-12 col-md-6">
+			<div class="col-12 col-xs-12 col-sm-12 col-md-6">
 
 
 				<h6 class="card-header text-light bg-info text-uppercase">Toppers of Batch 2020-2022 :</h6>
@@ -662,7 +662,7 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 
 			</div>
 
-			<div class="col-xs-12 col-sm-12 col-md-6">
+			<div class="col-12 col-xs-12 col-sm-12 col-md-6">
 
 				<h6 class="card-header text-light bg-info text-uppercase">Toppers of Batch 2019-2021 :</h6>
 				<table border="1" cellspacing="0" cellpadding="0" class="table table-bordered para1">
@@ -835,7 +835,7 @@ Pimpri Chinchwad College of Engineering's postgraduate program adheres to the au
 			</div>
 
 
-			<div class="col-xs-12 col-sm-12 col-md-6">
+			<div class="col-12 col-xs-12 col-sm-12 col-md-6">
 				<h6 class="card-header text-light bg-info text-uppercase"> Toppers of Batch 2017 - 2019</h6>
 				<table border="1" cellspacing="0" cellpadding="0" class="table table-bordered para1">
 					<tbody></tbody>

@@ -32,7 +32,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -63,7 +63,7 @@
     <div class="container">
       <div class="row g-4">
         <!-- Left Sidebar: Student Corner -->
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="sidebar-card">
               <div class="sidebar-header">
@@ -87,7 +87,7 @@
         </aside>
 
         <!-- Main Content -->
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
 
           <!-- April-May 2020 Sem II -->
           <div class="content-card mb-4 overflow-hidden">
@@ -96,7 +96,7 @@
             </h6>
             <div class="p-4">
               <div class="row g-3 justify-content-center">
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/sabale-bhausaheb.jpg" alt="Sabale Nilesh Bhausaheb"></div>
                     <h3 class="faculty-card-name">Sabale Nilesh Bhausaheb</h3>
@@ -104,7 +104,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Final Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/mujawar-azhar.jpg" alt="Mujawar Azhar Shakil"></div>
                     <h3 class="faculty-card-name">Mujawar Azhar Shakil</h3>
@@ -112,7 +112,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Third Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/chaskar-omkar.jpg" alt="Chaskar Omkar Anil"></div>
                     <h3 class="faculty-card-name">Chaskar Omkar Anil</h3>
@@ -120,7 +120,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Third Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/mukadam-barkat.jpg" alt="Mukadam Barkat Firoj"></div>
                     <h3 class="faculty-card-name">Mukadam Barkat Firoj</h3>
@@ -128,7 +128,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Third Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/Jawale%20Sudarshan%20Netajee.jpg" alt="Jawale Sudarshan Netajee"></div>
                     <h3 class="faculty-card-name">Jawale Sudarshan Netajee</h3>
@@ -136,7 +136,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Third Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/yadav-preeti.jpg" alt="Yadav Preeti Jagdish"></div>
                     <h3 class="faculty-card-name">Yadav Preeti Jagdish</h3>
@@ -144,7 +144,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Third Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/gunjal%20shreya%20mahesh.jpg" alt="Gunjal Shreya Mahesh"></div>
                     <h3 class="faculty-card-name">Gunjal Shreya Mahesh</h3>
@@ -152,7 +152,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/somwanshi%20nikhil%20chhotu.jpg" alt="Somwanshi Nikhil Chhotu"></div>
                     <h3 class="faculty-card-name">Somwanshi Nikhil Chhotu</h3>
@@ -160,7 +160,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/jadhav%20saurabh%20mahesh.jpg" alt="Jadhav Saurabh Mahesh"></div>
                     <h3 class="faculty-card-name">Jadhav Saurabh Mahesh</h3>
@@ -168,7 +168,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/deshpande%20jaai%20prashant.jpg" alt="Deshpande Jaai Prashant"></div>
                     <h3 class="faculty-card-name">Deshpande Jaai Prashant</h3>
@@ -176,7 +176,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/khairnar%20mayur%20balwant.jpg" alt="Khairnar Mayur Balwant"></div>
                     <h3 class="faculty-card-name">Khairnar Mayur Balwant</h3>
@@ -184,7 +184,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/thorat%20prajwal%20vijay.jpg" alt="Thorat Prajwal Vijay"></div>
                     <h3 class="faculty-card-name">Thorat Prajwal Vijay</h3>
@@ -192,7 +192,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/urvesh%20berry%20vikhiat.jpg" alt="Urvesh Berry Vikhiat"></div>
                     <h3 class="faculty-card-name">Urvesh Berry Vikhiat</h3>
@@ -200,7 +200,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/joshi%20atharva%20shyam.jpg" alt="Joshi Atharva Shyam"></div>
                     <h3 class="faculty-card-name">Joshi Atharva Shyam</h3>
@@ -208,7 +208,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/b%20shivakumar.jpg" alt="B Shivakumar"></div>
                     <h3 class="faculty-card-name">B Shivakumar</h3>
@@ -227,7 +227,7 @@
             </h6>
             <div class="p-4">
               <div class="row g-3 justify-content-center">
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/khedekar-hanumant.jpg" alt="Khedekar Shreyash Hanumant"></div>
                     <h3 class="faculty-card-name">Khedekar Shreyash Hanumant</h3>
@@ -235,7 +235,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Third Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/wakchaure-akshay.jpg" alt="Wakchaure Akshay Bhimashankar"></div>
                     <h3 class="faculty-card-name">Wakchaure Akshay Bhimashankar</h3>
@@ -243,7 +243,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Third Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/sabale-bhausaheb.jpg" alt="Sabale Nilesh Bhausaheb"></div>
                     <h3 class="faculty-card-name">Sabale Nilesh Bhausaheb</h3>
@@ -251,7 +251,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Third Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/nimgire-balasaheb.jpg" alt="Nimgire Balasaheb Shivaji"></div>
                     <h3 class="faculty-card-name">Nimgire Balasaheb Shivaji</h3>
@@ -259,7 +259,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Third Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/mujawar-azhar.jpg" alt="Mujawar Azhar Shakil"></div>
                     <h3 class="faculty-card-name">Mujawar Azhar Shakil</h3>
@@ -267,7 +267,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/shelar-prajwal.jpg" alt="Shelar Prajwal Dattatray"></div>
                     <h3 class="faculty-card-name">Shelar Prajwal Dattatray</h3>
@@ -275,7 +275,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/yadav-preeti.jpg" alt="Yadav Preeti Jagdish"></div>
                     <h3 class="faculty-card-name">Yadav Preeti Jagdish</h3>
@@ -283,7 +283,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/mukadam-barkat.jpg" alt="Mukadam Barkat Firoj"></div>
                     <h3 class="faculty-card-name">Mukadam Barkat Firoj</h3>
@@ -291,7 +291,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/chaskar-omkar.jpg" alt="Chaskar Omkar Anil"></div>
                     <h3 class="faculty-card-name">Chaskar Omkar Anil</h3>
@@ -299,7 +299,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/waghmare-pratik.jpg" alt="Waghmare Pratik Dattatray"></div>
                     <h3 class="faculty-card-name">Waghmare Pratik Dattatray</h3>
@@ -318,7 +318,7 @@
             </h6>
             <div class="p-4">
               <div class="row g-3 justify-content-center">
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/sabale-bhausaheb.jpg" alt="Sabale Nilesh Bhausaheb"></div>
                     <h3 class="faculty-card-name">Sabale Nilesh Bhausaheb</h3>
@@ -326,7 +326,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/nimgire-balasaheb.jpg" alt="Nimgire Balasaheb Shivaji"></div>
                     <h3 class="faculty-card-name">Nimgire Balasaheb Shivaji</h3>
@@ -345,7 +345,7 @@
             </h6>
             <div class="p-4">
               <div class="row g-3 justify-content-center">
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/bhosale-prafull.jpg" alt="Bhosale Prafull Pratap"></div>
                     <h3 class="faculty-card-name">Bhosale Prafull Pratap</h3>
@@ -353,7 +353,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Third Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/dhake-yash.jpg" alt="Dhake Yash Kamlakar"></div>
                     <h3 class="faculty-card-name">Dhake Yash Kamlakar</h3>
@@ -372,7 +372,7 @@
             </h6>
             <div class="p-4">
               <div class="row g-3 justify-content-center">
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/bhosale-prafull.jpg" alt="Bhosale Prafull Pratap"></div>
                     <h3 class="faculty-card-name">Bhosale Prafull Pratap</h3>
@@ -380,7 +380,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Second Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/Sawkar%20Krunal.jpg" alt="Sawkar Krunal Sanjay"></div>
                     <h3 class="faculty-card-name">Sawkar Krunal Sanjay</h3>
@@ -388,7 +388,7 @@
                     <span class="badge bg-primary-subtle text-primary">~ Third Year</span>
                   </article>
                 </div>
-                <div class="col-sm-6 col-md-4 col-lg-3">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
                   <article class="faculty-card profile-card h-100">
                     <div class="profile-photo-wrap"><img class="profile-photo" src="https://mechanical.pccoepune.com/vender/files/toppers/Agarwal%20Shubham.jpg" alt="Agarwal Shubham Ravikant"></div>
                     <h3 class="faculty-card-name">Agarwal Shubham Ravikant</h3>

@@ -37,7 +37,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -68,14 +68,14 @@
   <main class="page-content-wrapper py-5" id="main-content">
     <div class="container">
       <div class="row g-4">
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class=\'sticky-lg-top\' style=\'top: 85px; z-index: 10;\'>
           <?php $sidebarSection = 'About us'; require __DIR__ . '/partials/sidebar.php'; ?>
           <?php require __DIR__ . '/partials/video-card.php'; ?>
           </div>
         </aside>
 
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="card border-0 shadow-sm p-4 mb-4">
             <p class="text-muted lh-lg mb-4">
               The Board of Studies of Pimpri Chinchwad College of Engineering (PCCoE) has been constituted for a term
@@ -133,7 +133,7 @@
 
             <h4 class="fw-bold mb-3" style="color: var(--pccoe-navy-darkest);">Minutes of Meetings</h4>
             <div class="row g-3">
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <div class="pdf-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -145,7 +145,7 @@
                   <a href="https://mechanical.pccoepune.com/vender/files/bos_minute_meet/BOS-Mechanical-MOM-7-1-21.PDF" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a>
                 </div>
               </div>
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <div class="pdf-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -157,7 +157,7 @@
                   <a href="https://mechanical.pccoepune.com/vender/files/bos_minute_meet/BOS-MOM-2nd-25.06.2021.PDF" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a>
                 </div>
               </div>
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <div class="pdf-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -169,7 +169,7 @@
                   <a href="https://mechanical.pccoepune.com/vender/files/bos_minute_meet/MOM_BoS_3_dated%2012.10.2021.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a>
                 </div>
               </div>
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <div class="pdf-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -181,7 +181,7 @@
                   <a href="https://mechanical.pccoepune.com/vender/files/bos_minute_meet/MOM_of_4th_BOS_meeting.PDF" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a>
                 </div>
               </div>
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <div class="pdf-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -193,7 +193,7 @@
                   <a href="https://mechanical.pccoepune.com/vender/files/bos_minute_meet/5th%20BOS%20meeting%20MOM_dated%2018%20Jan%202023.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a>
                 </div>
               </div>
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <div class="pdf-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -205,7 +205,7 @@
                   <a href="https://mechanical.pccoepune.com/vender/files/bos_minute_meet/Minutes-of-Meeting-(Dt.%2030%20Nov%202024).pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a>
                 </div>
               </div>
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <div class="pdf-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -217,7 +217,7 @@
                   <a href="https://mechanical.pccoepune.com/vender/files/bos_minute_meet/Minutes-of-Meeting-(Dt-28-May-2025).pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a>
                 </div>
               </div>
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <div class="pdf-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
@@ -229,7 +229,7 @@
                   <a href="https://mechanical.pccoepune.com/vender/files/bos_minute_meet/MOM_Dt_29Nov2025.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn" title="Download PDF" aria-label="Download PDF"><i class="fa-solid fa-download"></i></a>
                 </div>
               </div>
-              <div class="col-md-6">
+              <div class="col-12 col-md-6">
                 <div class="pdf-card">
                   <div class="pdf-card-left">
                     <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>

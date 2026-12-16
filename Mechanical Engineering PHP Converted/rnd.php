@@ -35,7 +35,7 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261216-rwd">
 </head>
 
 <body>
@@ -66,7 +66,7 @@
   <main class="page-content-wrapper py-5" id="main-content">
     <div class="container">
       <div class="row g-4">
-        <aside class="col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
+        <aside class="col-12 col-lg-3 col-md-4 sidebar-wrapper" role="complementary">
           <div class="sticky-lg-top" style="top: 85px; z-index: 10;">
             <div class="sidebar-card">
               <div class="sidebar-header">
@@ -87,7 +87,7 @@
           </div>
         </aside>
 
-        <div class="col-lg-9 col-md-8">
+        <div class="col-12 col-lg-9 col-md-8">
           <div class="card border-0 shadow-sm p-4">
             <div class="accordion" id="compRndAccordion">
 
@@ -184,7 +184,7 @@
                 <div id="compFac" class="accordion-collapse collapse" data-bs-parent="#compRndAccordion">
                   <div class="accordion-body small">
                     <div class="row g-3">
-                      <div class="col-md-6">
+                      <div class="col-12 col-md-6">
                         <h6 class="fw-bold text-primary">Core Facilities</h6>
                         <ul class="mb-0">
                           <li>Battery &amp; Solar Testing Laboratory</li>
@@ -195,7 +195,7 @@
                           <li>Weather station with 12 channel datalogger</li>
                         </ul>
                       </div>
-                      <div class="col-md-6">
+                      <div class="col-12 col-md-6">
                         <h6 class="fw-bold text-primary">Computational Facilities</h6>
                         <ul class="mb-0">
                           <li>Ansys – Structural 13.0 + CFD (Fluent 19.0, CFX)</li>

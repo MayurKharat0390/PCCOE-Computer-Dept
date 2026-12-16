@@ -4,7 +4,7 @@
         <div class="row g-4 footer-columns-grid">
 
           <!-- Column 1: Visitor Counter & Direct Contacts -->
-          <div class="col-lg-3 col-md-6 footer-col footer-col-contact">
+          <div class="col-12 col-lg-3 col-md-6 footer-col footer-col-contact">
             <div class="footer-counter-wrap">
               <img
                 src="https://hitwebcounter.com/counter/counter.php?page=7871008&style=0025&nbdigits=6&type=ip&initCount=129720"
@@ -27,7 +27,7 @@
           </div>
 
           <!-- Column 2: Department Navigation -->
-          <div class="col-lg-3 col-md-6 footer-col">
+          <div class="col-12 col-lg-3 col-md-6 footer-col">
             <ul class="footer-nav-menu">
               <li><a href="./">Home</a></li>
               <li><a href="hod-desk.php">HOD Desk</a></li>
@@ -41,7 +41,7 @@
           </div>
 
           <!-- Column 3: Important Regulatory Links -->
-          <div class="col-lg-3 col-md-6 footer-col">
+          <div class="col-12 col-lg-3 col-md-6 footer-col">
             <ul class="footer-nav-menu">
               <li><a href="#" class="footer-menu-heading">Important Links</a></li>
               <li><a href="http://www.unipune.ac.in/" target="_blank" rel="noopener noreferrer">Savitribai Phule Pune University</a></li>
@@ -52,7 +52,7 @@
           </div>
 
           <!-- Column 4: Location Map -->
-          <div class="col-lg-3 col-md-6 footer-col footer-col-map">
+          <div class="col-12 col-lg-3 col-md-6 footer-col footer-col-map">
             <div class="footer-location-title">
               <i class="fa-solid fa-location-dot"></i> LOCATION
             </div>
