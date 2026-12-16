@@ -12,7 +12,7 @@ $groups = [
  'placement & internships'=>['Placement &amp; Internships',[['iii-coordinator.php','III Coordinator'],['placement.php','Placement'],['internship.php','Internship']]],
 ];
 if (isset($groups[$section])): [$heading,$items]=$groups[$section]; ?>
-<div class="card shadow-sm border-0 mb-4 overflow-hidden"><h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0"><b><?= $heading ?></b></h6><div class="list-group list-group-flush">
+<div class="card department-sidebar-card mb-4 overflow-hidden"><h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0"><b><?= $heading ?></b></h6><div class="list-group list-group-flush">
 <?php foreach($items as [$href,$label]): $active=strtolower($href)===$currentPage; ?><a href="<?= htmlspecialchars($href,ENT_QUOTES,'UTF-8') ?>" class="list-group-item list-group-item-action<?= $active?' active':'' ?>"<?= $active?' aria-current="page"':'' ?>><i class="fa-solid fa-angle-right me-2"></i><?= $label ?></a>
 <?php endforeach; ?></div></div>
 <?php endif; ?>

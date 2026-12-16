@@ -66,7 +66,7 @@
 
       <!-- PCCOE Main Emblem -->
       <div class="brand-logo-left">
-        <a href="./" class="logo-link" title="PCCOE Pune Computer Regional Dept">
+        <a href="https://www.pccoepune.com/" class="logo-link" title="Pimpri Chinchwad College of Engineering main website" target="_blank" rel="noopener noreferrer">
           <img src="assets/images/branding/pccoe-logo.webp" alt="PCCoE Logo"
             class="main-logo-img">
         </a>
@@ -83,11 +83,6 @@
 
         <!-- Accreditation Ribbon -->
         <div class="accreditation-ribbon">
-          <span class="accreditation-item">
-            <i class="fa-solid fa-award"></i>
-            <strong>NBA</strong> Accredited
-          </span>
-          <span class="accreditation-sep">&bull;</span>
           <span class="accreditation-item">
             <i class="fa-solid fa-star"></i>
             <strong>NAAC</strong> Accredited with <strong>'A'</strong> Grade
@@ -266,4 +261,6 @@
 
   </div>
 </nav>
+
+<?php require __DIR__ . '/spotlight.php'; ?>
 
