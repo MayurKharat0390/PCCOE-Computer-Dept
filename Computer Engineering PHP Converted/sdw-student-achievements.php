@@ -14,9 +14,9 @@
 <meta content="Discover student achievements in academics, research, placements, hackathons, innovation competitions, entrepreneurship, and global opportunities." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/sdw-student-achievements.html" property="og:url"/>
-<meta content="assets/images/achivements-2025/agentic-ai.jpg" property="og:image"/>
+<meta content="assets/images/achievements-2025/agentic-ai.webp" property="og:image"/>
 <!-- Favicon -->
-<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,11 +27,12 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
 
 </link></head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- ==========================================================================
        PAGE HEADER BANNER (Breadcrumb & Title)
        ========================================================================== -->
@@ -46,9 +47,6 @@
 <span class="current-page">Student Achievements</span>
 </nav>
 <h1 class="page-title">Student Achievements</h1>
-<p class="page-subtitle">
-        Discover student achievements in academics, research, placements, hackathons, innovation competitions, entrepreneurship, and global opportunities.
-      </p>
 </div>
 </section>
 <!-- ==========================================================================
@@ -79,7 +77,7 @@
 <div class="achievement-section">
 <!-- 1 -->
 <div class="achievement-card">
-<img alt="Google Agentic AI Hackathon" class="achievement-image" loading="lazy" src="assets/images/achivements-2025/agentic-ai.jpg"/>
+<img alt="Google Agentic AI Hackathon" class="achievement-image" loading="lazy" src="assets/images/achievements-2025/agentic-ai.webp"/>
 <div class="achievement-content">
 <h4 class="achievement-title">Google Agentic AI Hackathon</h4>
 <p class="achievement-participants">
@@ -93,7 +91,7 @@
 </div>
 <!-- 2 -->
 <div class="achievement-card">
-<img alt="Vortexa 2.0 Hackathon" class="achievement-image" loading="lazy" src="assets/images/achivements-2025/vortexa.jpg"/>
+<img alt="Vortexa 2.0 Hackathon" class="achievement-image" loading="lazy" src="assets/images/achievements-2025/vortexa.webp"/>
 <div class="achievement-content">
 <h4 class="achievement-title">Vortexa 2.0 Hackathon</h4>
 <p class="achievement-participants">
@@ -107,7 +105,7 @@
 </div>
 <!-- 3 -->
 <div class="achievement-card">
-<img alt="INNOVIK 5.0 Hackathon" class="achievement-image" loading="lazy" src="assets/images/achivements-2025/innovik.jpg"/>
+<img alt="INNOVIK 5.0 Hackathon" class="achievement-image" loading="lazy" src="assets/images/achievements-2025/innovik.webp"/>
 <div class="achievement-content">
 <h4 class="achievement-title">INNOVIK 5.0 Hackathon</h4>
 <p class="achievement-participants">
@@ -121,7 +119,7 @@
 </div>
 <!-- 4 -->
 <div class="achievement-card">
-<img alt="Mindspark 2025" class="achievement-image" loading="lazy" src="assets/images/achivements-2025/mindsparx.jpg"/>
+<img alt="Mindspark 2025" class="achievement-image" loading="lazy" src="assets/images/achievements-2025/mindsparx.webp"/>
 <div class="achievement-content">
 <h4 class="achievement-title">Mindspark 2025</h4>
 <p class="achievement-participants">
@@ -135,7 +133,7 @@
 </div>
 <!-- 5 -->
 <div class="achievement-card">
-<img alt="Revive-X Business Case Competition" class="achievement-image" loading="lazy" src="assets/images/achivements-2025/tampi.jpg"/>
+<img alt="Revive-X Business Case Competition" class="achievement-image" loading="lazy" src="assets/images/achievements-2025/tampi.webp"/>
 <div class="achievement-content">
 <h4 class="achievement-title">Revive-X Business Case Competition</h4>
 <p class="achievement-participants">
@@ -149,7 +147,7 @@
 </div>
 <!-- 6 -->
 <div class="achievement-card">
-<img alt="SheInspires Women’s Hackathon" class="achievement-image" loading="lazy" src="assets/images/achivements-2025/she-inspires.png"/>
+<img alt="SheInspires Women’s Hackathon" class="achievement-image" loading="lazy" src="assets/images/achievements-2025/she-inspires.webp"/>
 <div class="achievement-content">
 <h4 class="achievement-title">SheInspires Women’s Hackathon</h4>
 <p class="achievement-participants">
@@ -163,7 +161,7 @@
 </div>
 <!-- 7 -->
 <div class="achievement-card">
-<img alt="Internships at Google and Amazon" class="achievement-image" loading="lazy" src="assets/images/achivements-2025/google-amazon.png"/>
+<img alt="Internships at Google and Amazon" class="achievement-image" loading="lazy" src="assets/images/achievements-2025/google-amazon.webp"/>
 <div class="achievement-content">
 <h4 class="achievement-title">Internships at Google and Amazon</h4>
 <p class="achievement-participants">
@@ -177,7 +175,7 @@
 </div>
 <!-- 8 -->
 <div class="achievement-card">
-<img alt="HP Dreams Unlocked Season 1" class="achievement-image" loading="lazy" src="assets/images/achivements-2025/hp.png"/>
+<img alt="HP Dreams Unlocked Season 1" class="achievement-image" loading="lazy" src="assets/images/achievements-2025/hp.webp"/>
 <div class="achievement-content">
 <h4 class="achievement-title">HP Dreams Unlocked Season 1</h4>
 <p class="achievement-participants">
@@ -191,7 +189,7 @@
 </div>
 <!-- 9 -->
 <div class="achievement-card">
-<img alt="Winter School" class="achievement-image" loading="lazy" src="assets/images/achivements-2025/winterschool-2025.jpeg"/>
+<img alt="Winter School" class="achievement-image" loading="lazy" src="assets/images/achievements-2025/winterschool-2025.webp"/>
 <div class="achievement-content">
 <h4 class="achievement-title">Winter School</h4>
 <p class="achievement-participants">
@@ -205,7 +203,7 @@
 </div>
 <!-- 10 -->
 <div class="achievement-card">
-<img alt="CyStar Hackathon - IIT Madras" class="achievement-image" loading="lazy" src="assets/images/achivements-2025/iitm.jpg"/>
+<img alt="CyStar Hackathon - IIT Madras" class="achievement-image" loading="lazy" src="assets/images/achievements-2025/iitm.webp"/>
 <div class="achievement-content">
 <h4 class="achievement-title">CyStar Hackathon - IIT Madras</h4>
 <p class="achievement-participants">
@@ -219,7 +217,7 @@
 </div>
 <!-- 11 -->
 <div class="achievement-card">
-<img alt="Lady Ada Coding Event" class="achievement-image" loading="lazy" src="assets/images/achivements-2025/lady-ada.webp"/>
+<img alt="Lady Ada Coding Event" class="achievement-image" loading="lazy" src="assets/images/achievements-2025/lady-ada.webp"/>
 <div class="achievement-content">
 <h4 class="achievement-title">Lady Ada Coding Event</h4>
 <p class="achievement-participants">
@@ -563,7 +561,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
       document.querySelectorAll('.achievement-tab-button').forEach(function (button) {

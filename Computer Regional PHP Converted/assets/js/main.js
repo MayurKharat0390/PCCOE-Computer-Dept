@@ -526,3 +526,37 @@ window.PCCOE_UI = {
     });
   }
 };
+
+document.addEventListener('DOMContentLoaded', () => {
+  const collapsibleCards = document.querySelectorAll('.collapsible-card');
+  if (!collapsibleCards.length) return;
+
+  const setCardOpen = (card, isOpen) => {
+    card.classList.toggle('open', isOpen);
+    const trigger = card.querySelector('.collapsible-trigger');
+    if (trigger) trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  };
+
+  collapsibleCards.forEach(card => {
+    const trigger = card.querySelector('.collapsible-trigger');
+    if (!trigger) return;
+    trigger.addEventListener('click', (e) => {
+      e.preventDefault();
+      setCardOpen(card, !card.classList.contains('open'));
+    });
+  });
+
+  const expandAllBtn = document.getElementById('expandAllBtn');
+  if (expandAllBtn) {
+    expandAllBtn.addEventListener('click', () => {
+      collapsibleCards.forEach(card => setCardOpen(card, true));
+    });
+  }
+
+  const collapseAllBtn = document.getElementById('collapseAllBtn');
+  if (collapseAllBtn) {
+    collapseAllBtn.addEventListener('click', () => {
+      collapsibleCards.forEach(card => setCardOpen(card, false));
+    });
+  }
+});

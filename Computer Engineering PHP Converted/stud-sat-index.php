@@ -14,9 +14,9 @@
 <meta content="Review the Computer Engineering Student Satisfaction Index and feedback summaries." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/stud-sat-index" property="og:url"/>
-<meta content="assets/images/faculty/mrs-meghana-lokhande.jpg" property="og:image"/>
+<meta content="assets/images/faculty/mrs-meghana-lokhande.webp" property="og:image"/>
 <!-- Favicon -->
-<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,13 +27,14 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet">
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
 </link></head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <!-- ==========================================================================
        1. TOP UTILITY STRIP (Contacts, Socials, Direct Admissions & Accessibility)
        ========================================================================== -->
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- ==========================================================================
        4. PAGE HEADER BANNER (Breadcrumb & Title)
        ========================================================================== -->
@@ -48,7 +49,6 @@
 <span class="current-page">Student Satisfaction Index</span>
 </nav>
 <h1 class="page-title">Student Satisfaction Index</h1>
-<p class="page-subtitle">Review student feedback and satisfaction results for the department.</p>
 </div>
 </section>
 <!-- ==========================================================================
@@ -62,23 +62,7 @@
 <div>
 <!-- Ph.D. Navigation Card -->
 <?php $sidebarSection = 'student'; require __DIR__ . '/partials/sidebar.php'; ?>
-<!-- Quick Academics Links -->
-<div class="card shadow-sm border-0 mb-4 overflow-hidden">
-<h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2">
-<i class="fa-solid fa-compass"></i> <b>Academics</b>
-</h6>
-<div class="list-group list-group-flush">
-<a class="list-group-item list-group-item-action" href="academic-coordinators-desk.php">
-<i class="fa-solid fa-angle-right me-2 text-primary"></i> Academic Coordinator Desk
-              </a>
-<a class="list-group-item list-group-item-action" href="B-tech-comp.php">
-<i class="fa-solid fa-angle-right me-2 text-primary"></i> B.Tech Computer Engineering
-              </a>
-<a class="list-group-item list-group-item-action" href="m-tech-about.php">
-<i class="fa-solid fa-angle-right me-2 text-primary"></i> M.Tech Computer Engineering
-              </a>
-</div>
-</div>
+
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
@@ -151,7 +135,7 @@
 </table></div>
 </div>
 <div class="col-12 col-md-7 text-center">
-<img alt="Student Satisfaction Index 2024-25 Sem II" class="img-fluid" src="assets/images/student-satisfaction/2024-25-sem-1.png"/>
+<img alt="Student Satisfaction Index 2024-25 Sem II" class="img-fluid" src="assets/images/student-satisfaction/2024-25-sem-1.webp"/>
 </div>
 </div>
 </div>
@@ -221,7 +205,7 @@
 </table></div>
 </div>
 <div class="col-12 col-md-7 text-center">
-<img alt="Student Satisfaction Index 2024-25 Sem I" class="img-fluid" src="assets/images/student-satisfaction/2024-25-sem-2.png"/>
+<img alt="Student Satisfaction Index 2024-25 Sem I" class="img-fluid" src="assets/images/student-satisfaction/2024-25-sem-2.webp"/>
 </div>
 </div>
 </div>
@@ -237,6 +221,6 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 </body>
 </html>

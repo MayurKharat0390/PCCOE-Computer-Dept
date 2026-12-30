@@ -33,10 +33,10 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261217-pdf-mono">
 </head>
 
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
   <!-- Shared Site Header & Navigation -->
   <?php require __DIR__ . '/partials/site-header.php'; ?>
 
@@ -141,12 +141,12 @@
                     <!-- Computer Graphics and Gaming -->
                     <div class="accordion-item mb-3 border rounded overflow-hidden">
                       <h2 class="accordion-header" id="heading2025Two">
-                        <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse"
-                          data-bs-target="#collapse2025Two" aria-expanded="true" aria-controls="collapse2025Two">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                          data-bs-target="#collapse2025Two" aria-expanded="false" aria-controls="collapse2025Two">
                           Co Teaching: PEC-1 Computer Graphics and Gaming
                         </button>
                       </h2>
-                      <div id="collapse2025Two" class="accordion-collapse collapse show" aria-labelledby="heading2025Two">
+                      <div id="collapse2025Two" class="accordion-collapse collapse" aria-labelledby="heading2025Two">
                         <div class="accordion-body">
                           <p><strong>Conducted by:</strong> Mr. Ashay Agarwal</p>
                           <p><strong>Affiliation:</strong> Director &ndash; Product Management, Chimple</p>
@@ -186,12 +186,12 @@
                     <!-- Data Mining and Warehousing -->
                     <div class="accordion-item border rounded overflow-hidden">
                       <h2 class="accordion-header" id="heading2025One">
-                        <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse"
-                          data-bs-target="#collapse2025One" aria-expanded="true" aria-controls="collapse2025One">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                          data-bs-target="#collapse2025One" aria-expanded="false" aria-controls="collapse2025One">
                           Co Teaching - PEC-1 Data Mining and Warehousing
                         </button>
                       </h2>
-                      <div id="collapse2025One" class="accordion-collapse collapse show" aria-labelledby="heading2025One">
+                      <div id="collapse2025One" class="accordion-collapse collapse" aria-labelledby="heading2025One">
                         <div class="accordion-body">
                           <p><strong>Speaker:</strong> Mr. Yogesh Parulekar- Data and Analytics Professional<br>
                             <strong>Dates:</strong> 11 August 2025, 18 August 2025<br>
@@ -233,12 +233,12 @@
                     <!-- Deep Learning -->
                     <div class="accordion-item mb-3 border rounded overflow-hidden">
                       <h2 class="accordion-header" id="heading2025Eight">
-                        <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse"
-                          data-bs-target="#collapse2025Eight" aria-expanded="true" aria-controls="collapse2025Eight">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                          data-bs-target="#collapse2025Eight" aria-expanded="false" aria-controls="collapse2025Eight">
                           Co Teaching - Deep Learning
                         </button>
                       </h2>
-                      <div id="collapse2025Eight" class="accordion-collapse collapse show" aria-labelledby="heading2025Eight">
+                      <div id="collapse2025Eight" class="accordion-collapse collapse" aria-labelledby="heading2025Eight">
                         <div class="accordion-body">
                           <p><strong>Name of the Event: Dr. Mukul Joshi - Program Director IIT B Trust Lab</strong></p>
                           <p>
@@ -297,12 +297,12 @@
                     <!-- Cloud Computing -->
                     <div class="accordion-item mb-3 border rounded overflow-hidden">
                       <h2 class="accordion-header" id="heading2025Nine">
-                        <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse"
-                          data-bs-target="#collapse2025Nine" aria-expanded="true" aria-controls="collapse2025Nine">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                          data-bs-target="#collapse2025Nine" aria-expanded="false" aria-controls="collapse2025Nine">
                           Co Teaching - Cloud Computing
                         </button>
                       </h2>
-                      <div id="collapse2025Nine" class="accordion-collapse collapse show" aria-labelledby="heading2025Nine">
+                      <div id="collapse2025Nine" class="accordion-collapse collapse" aria-labelledby="heading2025Nine">
                         <div class="accordion-body">
                           <p>
                             <strong>Department:</strong> Computer Engineering (Regional Language)<br>
@@ -354,12 +354,12 @@
                     <!-- UI/UX -->
                     <div class="accordion-item border rounded overflow-hidden">
                       <h2 class="accordion-header" id="heading2025Ten">
-                        <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse"
-                          data-bs-target="#collapse2025Ten" aria-expanded="true" aria-controls="collapse2025Ten">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                          data-bs-target="#collapse2025Ten" aria-expanded="false" aria-controls="collapse2025Ten">
                           Co Teaching - UI/UX
                         </button>
                       </h2>
-                      <div id="collapse2025Ten" class="accordion-collapse collapse show" aria-labelledby="heading2025Ten">
+                      <div id="collapse2025Ten" class="accordion-collapse collapse" aria-labelledby="heading2025Ten">
                         <div class="accordion-body">
                           <p>
                             <strong>Conducted by:</strong> Mr. Kartik Pandey<br>
@@ -513,12 +513,12 @@
                     <!-- Building a Data Warehouse -->
                     <div class="accordion-item border rounded overflow-hidden">
                       <h2 class="accordion-header" id="heading2024Seven">
-                        <button class="accordion-button fw-bold" type="button" data-bs-toggle="collapse"
-                          data-bs-target="#collapse2024Seven" aria-expanded="true" aria-controls="collapse2024Seven">
+                        <button class="accordion-button collapsed fw-bold" type="button" data-bs-toggle="collapse"
+                          data-bs-target="#collapse2024Seven" aria-expanded="false" aria-controls="collapse2024Seven">
                           Expert Lecture on &ldquo;Building a Data Warehouse&rdquo; for the Course PEC-1 Data Mining and Warehousing
                         </button>
                       </h2>
-                      <div id="collapse2024Seven" class="accordion-collapse collapse show" aria-labelledby="heading2024Seven">
+                      <div id="collapse2024Seven" class="accordion-collapse collapse" aria-labelledby="heading2024Seven">
                         <div class="accordion-body">
                           <p><strong>Speaker:</strong> Mr. Yogesh Parulekar &mdash; Advisor, PibyThree Data Analytics (Seasoned professional with 25+ years of experience)</p>
                           <p><strong>Dates:</strong> 16th &amp; 18th October 2024</p>

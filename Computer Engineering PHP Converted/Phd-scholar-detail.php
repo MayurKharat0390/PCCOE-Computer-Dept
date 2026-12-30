@@ -14,9 +14,9 @@
 <meta content="View registered Ph.D. scholars, research topics, supervisors, and completed doctoral research scholars at PCCOE Pune." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/Phd-scholar-detail" property="og:url"/>
-<meta content="assets/images/faculty/mrs-meghana-lokhande.jpg" property="og:image"/>
+<meta content="assets/images/faculty/mrs-meghana-lokhande.webp" property="og:image"/>
 <!-- Favicon -->
-<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -28,14 +28,15 @@
 <!-- Core Design System Stylesheet -->
 
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+  <link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
 </link></head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <!-- ==========================================================================
        1. TOP UTILITY STRIP (Contacts, Socials, Direct Admissions & Accessibility)
        ========================================================================== -->
 
   <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 
 <!-- ==========================================================================
        4. PAGE HEADER BANNER (Breadcrumb & Title)
@@ -52,7 +53,6 @@
 <span class="current-page">Registered Ph.D. Scholars</span>
 </nav>
 <h1 class="page-title">Registered Ph.D. Scholars</h1>
-<p class="page-subtitle">Browse registered Ph.D. scholars, their research topics, and completed doctoral research at PCCOE.</p>
 </div>
 </section>
 <!-- ==========================================================================
@@ -71,15 +71,15 @@
 <i class="fa-solid fa-award"></i> <b>Computer Engineering Ph.D.</b>
 </h6>
 <div class="list-group list-group-flush">
-<a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center" href="phd-Coordinators-desk.php">
+<a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center" href="phd-Coordinators-desk">
 <span><i class="fa-solid fa-user-tie me-2 text-warning"></i> Coordinator's Desk</span>
 <span class="badge bg-warning text-dark rounded-pill">Ph.D.</span>
 </a>
-<a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center" href="Computer-phd.php" rel="noopener noreferrer" target="_blank">
+<a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center" href="Computer-phd" rel="noopener noreferrer" target="_blank">
 <span><i class="fa-solid fa-flask me-2"></i> Ph.D. Computer Engineering Research Center</span>
 <i class="fa-solid fa-arrow-up-right-from-square text-muted small"></i>
 </a>
-<a aria-current="page" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center active" href="Phd-scholar-detail.php" rel="noopener noreferrer" target="_blank">
+<a aria-current="page" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center active" href="Phd-scholar-detail" rel="noopener noreferrer" target="_blank">
 <span><i class="fa-solid fa-list-check me-2"></i> List of Registered Ph.D Students &amp; Research Topic</span>
 <i class="fa-solid fa-arrow-up-right-from-square text-muted small"></i>
 </a>
@@ -91,13 +91,13 @@
 <i class="fa-solid fa-compass"></i> <b>Academics</b>
 </h6>
 <div class="list-group list-group-flush">
-<a class="list-group-item list-group-item-action" href="phd-Coordinators-desk.php">
+<a class="list-group-item list-group-item-action" href="phd-Coordinators-desk">
 <i class="fa-solid fa-angle-right me-2 text-primary"></i> Academic Coordinator Desk
               </a>
-<a class="list-group-item list-group-item-action" href="B-tech-comp.php">
+<a class="list-group-item list-group-item-action" href="B-tech-comp">
 <i class="fa-solid fa-angle-right me-2 text-primary"></i> B.Tech Computer Engineering
               </a>
-<a class="list-group-item list-group-item-action" href="m-tech-about.php">
+<a class="list-group-item list-group-item-action" href="m-tech-about">
 <i class="fa-solid fa-angle-right me-2 text-primary"></i> M.Tech Computer Engineering
               </a>
 </div>
@@ -638,6 +638,6 @@
   <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 </body>
 </html>

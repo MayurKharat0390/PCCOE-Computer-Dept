@@ -14,9 +14,9 @@
 <meta content="Internship records, placements, industry-supported labs, and expert sessions for M.Tech Computer Engineering at PCCOE." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/m-tech-industry" property="og:url"/>
-<meta content="assets/images/m-tech/placement-slider-mtech-01.jpg" property="og:image"/>
+<meta content="assets/images/m-tech/placement-slider-mtech-01.webp" property="og:image"/>
 <!-- Favicon -->
-<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,14 +27,15 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
 
 </head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <!-- ==========================================================================
        1. TOP UTILITY STRIP (Contacts, Socials, Direct Admissions & Accessibility)
        ========================================================================== -->
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- ==========================================================================
        4. PAGE HEADER BANNER (Breadcrumb & Title)
        ========================================================================== -->
@@ -49,7 +50,6 @@
 <span class="current-page">Industry Institute Interaction</span>
 </nav>
 <h1 class="page-title">M.Tech Industry Institute Interaction</h1>
-<p class="page-subtitle">Explore internships, student placements, industry-supported facilities, and expert sessions.</p>
 </div>
 </section>
 <!-- ==========================================================================
@@ -69,10 +69,10 @@
 <i class="fa-solid fa-compass"></i> <b>Academics</b>
 </h6>
 <div class="list-group list-group-flush">
-<a class="list-group-item list-group-item-action" href="academic-coordinators-desk.php">
+<a class="list-group-item list-group-item-action" href="academic-coordinators-desk">
 <i class="fa-solid fa-angle-right me-2 text-primary"></i> Academic Coordinator Desk
               </a>
-<a class="list-group-item list-group-item-action" href="B-tech-comp.php">
+<a class="list-group-item list-group-item-action" href="B-tech-comp">
 <i class="fa-solid fa-angle-right me-2 text-primary"></i> B.Tech Computer Engineering
               </a>
 </div>
@@ -90,10 +90,10 @@
 <h6 class="card-header bg-info text-light text-uppercase site-section-heading">Internship Records </h6>
 <br/>
 <!-- Carousel wrapper -->
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel slide carousel-fade" data-bs-ride="carousel" data-mdb-carousel-init="" id="carouselBasicExample">
 <!-- Indicators -->
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-indicators">
 <button aria-current="true" aria-label="Slide 1" class="active" data-bs-slide-to="0" data-bs-target="#carouselBasicExample" type="button"></button>
 <button aria-label="Slide 2" data-bs-slide-to="1" data-bs-target="#carouselBasicExample" type="button"></button>
@@ -105,42 +105,42 @@
 <button aria-label="Slide 7" data-bs-slide-to="6" data-bs-target="#carouselBasicExample" type="button"></button>
 </div>
 <!-- Inner -->
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-inner">
 <!-- Single item -->
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item active">
-<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-07.jpg"/>
+<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-07.webp"/>
 </div>
 <!-- Single item -->
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-06.jpg"/>
+<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-06.webp"/>
 </div>
 <!-- Single item -->
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-01.jpg"/>
+<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-01.webp"/>
 </div>
 <!-- Single item -->
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-02.jpg"/>
+<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-02.webp"/>
 </div>
 <!-- Single item -->
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-05.jpg"/>
+<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-05.webp"/>
 </div>
 <!-- Single item -->
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-04.jpg"/>
+<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-04.webp"/>
 </div>
 <!-- Single item -->
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-03.jpg"/>
+<img alt="M.Tech student internship program" class="d-block w-100" src="assets/images/internships/mtech-internship-Slider-03.webp"/>
 </div>
 </div>
 <!-- Inner -->
@@ -886,21 +886,21 @@
 <div class="row">
 <!-- First Image -->
 <div class="col-12 col-md-4 mb-4">
-<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/dr-navin-kabra.png" title="Dr. Navin Kabra"/>
+<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/dr-navin-kabra.webp" title="Dr. Navin Kabra"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b> Dr. Navin Kabra </b><br/>
 												CTO Reliscore </h6>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/mr-kiran-sabnis.png"/>
+<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/mr-kiran-sabnis.webp"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b> Mr. Kiran Sabnis </b><br/>
 												Director 24 DOT</h6>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/mr-rahul-kulkarni.png"/>
+<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/mr-rahul-kulkarni.webp"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b> Mr. Rahul Kulkarni </b> <br/>
 												Co founder of Donew technologies  </h6>
@@ -909,21 +909,21 @@
 </div>
 <div class="row">
 <div class="col-12 col-md-4 mb-4">
-<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/dr-sukendu-das.png"/>
+<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/dr-sukendu-das.webp"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b>Dr. Sukendu Das  </b><br/>
 											Prof. IIT Madras </h6>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/dr-sachin-lodha.png"/>
+<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/dr-sachin-lodha.webp"/>
 <div class="card-body text-center">
 <h6 class="card-title"><b>Dr. Sachin Lodha </b><br/>
 											TCS Research Head</h6>
 </div>
 </div>
 <div class="col-12 col-md-4 mb-4">
-<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/dr-prashant-nair.png"/>
+<img alt="M.Tech industry interaction, internship, or expert session" class="card-img-top" src="assets/images/m-tech/Industry-session/dr-prashant-nair.webp"/>
 <div class="card-body text-center">
 <h6 class="card-title"> <b> Dr. Prashant Nair </b><br/>Prof, Amrita Vishwa Vidyapeetham </h6>
 </div>
@@ -946,6 +946,6 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 </body>
 </html>

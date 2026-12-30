@@ -1,0 +1,73 @@
+
+/* Department Overview: stack Establishment, Vision, and Mission vertically. */
+.overview-details-grid {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+.overview-details-grid > .info-pane {
+  align-self: start;
+  height: auto;
+  min-height: 0;
+}
+.overview-details-grid > .info-pane:nth-child(3) {
+  grid-column: auto;
+}
+.department-vision-callout {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+  margin: 0 0 1rem;
+  padding: 1.15rem 1.25rem;
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--pccoe-gold-primary);
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #f2f9ff 0%, #ffffff 75%);
+  box-shadow: var(--shadow-sm);
+}
+.department-vision-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--pccoe-navy);
+  color: #ffffff;
+  font-size: 1.15rem;
+}
+.department-vision-kicker {
+  display: block;
+  margin-bottom: 0.15rem;
+  color: var(--pccoe-gold-dark);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.department-vision-copy h4 {
+  margin: 0 0 0.35rem;
+  color: var(--pccoe-navy);
+  font-size: 1rem;
+  font-weight: 800;
+}
+.department-vision-copy p {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+@media (max-width: 575.98px) {
+  .department-vision-callout {
+    grid-template-columns: 38px minmax(0, 1fr);
+    gap: 0.7rem;
+    padding: 0.9rem;
+  }
+  .department-vision-icon {
+    width: 38px;
+    height: 38px;
+  }
+}
+.faculty-card-actions { display:flex; width:100%; margin-top:auto; }
+.faculty-card-actions .faculty-btn-bio { display:flex; width:100%; min-width:0; min-height:46px; align-items:center; justify-content:center; gap:.45rem; padding:.55rem .65rem; white-space:normal; overflow-wrap:anywhere; word-break:break-word; text-align:center; line-height:1.25; }
+.faculty-card-actions .faculty-btn-bio i { flex:0 0 auto; }
+.coordinator-email-text { min-width:0; max-width:100%; white-space:normal; overflow-wrap:anywhere; word-break:break-word; }
+.faculty-card-actions .faculty-btn-bio { max-width:100%; white-space:normal; overflow-wrap:anywhere; }

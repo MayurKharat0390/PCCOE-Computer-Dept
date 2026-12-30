@@ -14,9 +14,9 @@
 <meta content="Explore the B.Tech program at PCCOE Pune and meet our dedicated Academic Coordinator team. Find info on our 2025 syllabus, admissions, and student support." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/B-tech-comp.html" property="og:url"/>
-<meta content="assets/images/placement/academic-performance-summary-2025.png" property="og:image"/>
+<meta content="assets/images/placement/academic-performance-summary-2025.webp" property="og:image"/>
 <!-- Favicon -->
-<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,14 +27,15 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet">
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
 
 </link></head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <!-- ==========================================================================
        1. TOP UTILITY STRIP (Contacts, Socials, Direct Admissions & Accessibility)
        ========================================================================== -->
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- ==========================================================================
        4. PAGE HEADER BANNER (Breadcrumb & Title)
        ========================================================================== -->
@@ -49,10 +50,6 @@
 <span class="current-page">B.Tech Computer Engineering</span>
 </nav>
 <h1 class="page-title">B.Tech Computer Engineering</h1>
-<p class="page-subtitle">
-        Outcome-based undergraduate education with structured academic planning, project-based learning, and consistent
-        university-level academic excellence at PCCOE Pune.
-      </p>
 </div>
 </section>
 <!-- ==========================================================================
@@ -100,7 +97,7 @@
 <span class="block-badge">A.Y. 2025</span>
 </div>
 <div class="block-body text-center">
-<img alt="Academic Performance Summary 2025" class="img-fluid rounded shadow-sm" src="assets/images/placement/academic-performance-summary-2025.png" style="max-width: 78%;"/>
+<img alt="Academic Performance Summary 2025" class="img-fluid rounded shadow-sm" src="assets/images/placement/academic-performance-summary-2025.webp" style="max-width: 78%;"/>
 </div>
 </div>
 <!-- 3. List of Toppers (B.Tech All Division) A.Y. 2025-26 -->
@@ -296,6 +293,6 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 </body>
 </html>

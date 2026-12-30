@@ -17,11 +17,12 @@
 <link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" referrerpolicy="no-referrer" rel="stylesheet"/>
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 </head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- Page Header Banner: Breadcrumbs, Page Title & Subtitle (styled in assets/css/style.css) -->
 <section aria-label="Page title and hierarchy" class="page-header-banner">
 <div class="container">
@@ -33,7 +34,6 @@
 <span class="current-page">III Coordinator</span>
 </nav>
 <h1 class="page-title">III Coordinator</h1>
-<p class="page-subtitle">Industry–Institute Interaction Cell, Department of Computer Engineering</p>
 </div>
 </section>
 <!-- Main Page Content Container (Bootstrap 5 Grid) -->
@@ -55,7 +55,7 @@
 <div class="col-12 col-md-4 text-center">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
-<img alt="Dr. Srinivas Ambala, III Coordinator" class="profile-photo" src="assets/images/faculty/dr-s-ambala.jpeg"/>
+<img alt="Dr. Srinivas Ambala, III Coordinator" class="profile-photo" src="assets/images/faculty/dr-s-ambala.webp"/>
 </div>
 <h3 class="faculty-card-name">Dr. Srinivas Ambala</h3>
 <p class="faculty-card-desig">III Coordinator</p>
@@ -74,6 +74,6 @@
 <?php require __DIR__ . '/partials/site-footer.php'; ?>
 <script crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 </body>
 </html>

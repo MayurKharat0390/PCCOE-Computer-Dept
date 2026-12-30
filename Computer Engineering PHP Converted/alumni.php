@@ -16,18 +16,17 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 </head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- Page Header Banner: Breadcrumbs, Page Title & Subtitle (styled in assets/css/style.css) -->
 <section aria-label="Page title and hierarchy" class="page-header-banner">
 <div class="container">
 <nav aria-label="Breadcrumbs" class="breadcrumbs-nav"><a href="./"><i aria-hidden="true" class="fa-solid fa-house"></i> Home</a><i aria-hidden="true" class="fa-solid fa-chevron-right"></i><span>Industry Interaction</span><i aria-hidden="true" class="fa-solid fa-chevron-right"></i><span class="current-page">Alumni</span></nav>
 <h1 class="page-title">Alumni</h1>
-<p class="page-subtitle">Connect with PCCOE Computer Engineering alumni and explore alumni interactions and
-                testimonials.</p>
 </div>
 </section>
 <!-- Main Page Content Container (Bootstrap 5 Grid) -->
@@ -49,7 +48,7 @@
 <article class="faculty-card profile-card">
 <span class="faculty-card-role-badge">2014 Batch</span>
 <div class="profile-photo-wrap">
-<img alt="Mr. Birudev Khandekar" class="profile-photo" loading="lazy" src="assets/images/dist-alumini/birudev-khandekar.jpg"/>
+<img alt="Mr. Birudev Khandekar" class="profile-photo" loading="lazy" src="assets/images/distinguished-alumni/birudev-khandekar.webp"/>
 </div>
 <h3 class="faculty-card-name">Mr. Birudev Khandekar</h3>
 <p class="faculty-card-desig">Selected as a PSI in Maharashtra Police from 2021 MPSC Batch.</p>
@@ -57,7 +56,7 @@
 <article class="faculty-card profile-card">
 <span class="faculty-card-role-badge">2017 Batch</span>
 <div class="profile-photo-wrap">
-<img alt="Ms. Aishwarya Sureban" class="profile-photo" loading="lazy" src="assets/images/dist-alumini/aishwarya-sureban.jpg"/>
+<img alt="Ms. Aishwarya Sureban" class="profile-photo" loading="lazy" src="assets/images/distinguished-alumni/aishwarya-sureban.webp"/>
 </div>
 <h3 class="faculty-card-name">Ms. Aishwarya Sureban</h3>
 <p class="faculty-card-desig">Completed MS from Illinois Institute of Technology, USA and currently working as Software Developer at Amazon, USA.</p>
@@ -65,7 +64,7 @@
 <article class="faculty-card profile-card">
 <span class="faculty-card-role-badge">2018 Batch</span>
 <div class="profile-photo-wrap">
-<img alt="Mr. Ankush Pathak" class="profile-photo" loading="lazy" src="assets/images/dist-alumini/ankush-pathak.jpg"/>
+<img alt="Mr. Ankush Pathak" class="profile-photo" loading="lazy" src="assets/images/distinguished-alumni/ankush-pathak.webp"/>
 </div>
 <h3 class="faculty-card-name">Mr. Ankush Pathak</h3>
 <p class="faculty-card-desig">Completed MS from Indiana University Bloomington, USA and currently working as Software Developer at Canonical (Ubuntu).</p>
@@ -73,7 +72,7 @@
 <article class="faculty-card profile-card">
 <span class="faculty-card-role-badge">2016 Batch</span>
 <div class="profile-photo-wrap">
-<img alt="Mr. Akash Shinde" class="profile-photo" loading="lazy" src="assets/images/dist-alumini/akash-shinde.jpg"/>
+<img alt="Mr. Akash Shinde" class="profile-photo" loading="lazy" src="assets/images/distinguished-alumni/akash-shinde.webp"/>
 </div>
 <h3 class="faculty-card-name">Mr. Akash Shinde</h3>
 <p class="faculty-card-desig">Founder &amp; Director, Annapurna Lakadi Ghana Oil.</p>
@@ -81,7 +80,7 @@
 <article class="faculty-card profile-card">
 <span class="faculty-card-role-badge">2011 Batch</span>
 <div class="profile-photo-wrap">
-<img alt="Mr. Swapnil Kahalekar" class="profile-photo" loading="lazy" src="assets/images/dist-alumini/swapnil-kahalekar.jpg"/>
+<img alt="Mr. Swapnil Kahalekar" class="profile-photo" loading="lazy" src="assets/images/distinguished-alumni/swapnil-kahalekar.webp"/>
 </div>
 <h3 class="faculty-card-name">Mr. Swapnil Kahalekar</h3>
 <p class="faculty-card-desig">Working as Consultant at Microsoft India.</p>
@@ -92,22 +91,32 @@
 <section aria-labelledby="alumni-engagement-heading" class="content-card overflow-hidden mb-4">
 <h2 class="card-header text-light bg-info text-uppercase site-section-heading" id="alumni-engagement-heading">Alumni Interaction</h2>
 <div class="card-body p-3 p-lg-4">
+<h3 class="alumni-photo-group-heading">Guest Sessions by Alumni</h3>
 <div class="industry-achievement-grid">
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 1" loading="lazy" src="assets/images/alumini/alumini-session-2024-25-01.JPG"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 2" loading="lazy" src="assets/images/alumini/alumini-session-2024-25-02.jpg"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 3" loading="lazy" src="assets/images/alumini/alumini-session-2024-25-03.jpg"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 4" loading="lazy" src="assets/images/alumini/alumini-session-2024-25-04.jpg"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 5" loading="lazy" src="assets/images/alumini/alumini-session-2024-25-05.jpg"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 6" loading="lazy" src="assets/images/alumini/image23.png"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 7" loading="lazy" src="assets/images/alumini/image20.png"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 8" loading="lazy" src="assets/images/alumini/oie_GDVdHvE2tso7.png"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 9" loading="lazy" src="assets/images/alumini/oie_RDsql7W8eyyy.png"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 10" loading="lazy" src="assets/images/alumini/alumni-meet-24-25-01.JPG"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 11" loading="lazy" src="assets/images/alumini/alumni-meet-24-25-02.JPG"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 12" loading="lazy" src="assets/images/alumini/ALM1.webp"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 13" loading="lazy" src="assets/images/alumini/ALM2.webp"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 14" loading="lazy" src="assets/images/alumini/ALM3.webp"/></figure>
-<figure class="industry-achievement-item"><img alt="Alumni interaction and engagement photo 15" loading="lazy" src="assets/images/alumini/ALM4.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni guest session 2024–25, photo 1" loading="lazy" src="assets/images/alumni/alumini-session-2024-25-01.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni guest session 2024–25, photo 2" loading="lazy" src="assets/images/alumni/alumini-session-2024-25-02.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni guest session 2024–25, photo 3" loading="lazy" src="assets/images/alumni/alumini-session-2024-25-03.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni guest session 2024–25, photo 4" loading="lazy" src="assets/images/alumni/alumini-session-2024-25-04.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni guest session 2024–25, photo 5" loading="lazy" src="assets/images/alumni/alumini-session-2024-25-05.webp"/></figure>
+</div>
+<h3 class="alumni-photo-group-heading">Mock Interviews by Alumni</h3>
+<div class="industry-achievement-grid">
+<figure class="industry-achievement-item"><img alt="Mock interview with an alumnus, photo 1" loading="lazy" src="assets/images/alumni/alumni-interaction-photo-06.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Mock interview with an alumnus, photo 2" loading="lazy" src="assets/images/alumni/alumni-interaction-photo-07.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Mock interview with an alumnus, photo 3" loading="lazy" src="assets/images/alumni/alumni-interaction-photo-08.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Mock interview with an alumnus, photo 4" loading="lazy" src="assets/images/alumni/alumni-interaction-photo-09.webp"/></figure>
+</div>
+<h3 class="alumni-photo-group-heading">Alumni Meet 2024–25</h3>
+<div class="industry-achievement-grid">
+<figure class="industry-achievement-item"><img alt="Alumni Meet 2024–25 group photo 1" loading="lazy" src="assets/images/alumni/alumni-meet-24-25-01.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni Meet 2024–25 group photo 2" loading="lazy" src="assets/images/alumni/alumni-meet-24-25-02.webp"/></figure>
+</div>
+<h3 class="alumni-photo-group-heading">Alumni Meet 2022–23</h3>
+<div class="industry-achievement-grid">
+<figure class="industry-achievement-item"><img alt="Alumni Meet 2022–23 photo 1" loading="lazy" src="assets/images/alumni/alumni-interaction-photo-12.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni Meet 2022–23 photo 2" loading="lazy" src="assets/images/alumni/alumni-interaction-photo-13.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni Meet 2022–23 photo 3" loading="lazy" src="assets/images/alumni/alumni-interaction-photo-14.webp"/></figure>
+<figure class="industry-achievement-item"><img alt="Alumni Meet 2022–23 photo 4" loading="lazy" src="assets/images/alumni/alumni-interaction-photo-15.webp"/></figure>
 </div>
 </div>
 </section>
@@ -116,7 +125,7 @@
 <div class="card-body p-3 p-lg-4">
 <div class="industry-testimonial-grid">
 <article class="industry-testimonial-card">
-<div class="industry-testimonial-person"><img alt="Mr. Akash Sunthwal" loading="lazy" src="assets/images/test-alumini/akash-sunthwal.jpg"/>
+<div class="industry-testimonial-person"><img alt="Mr. Akash Sunthwal" loading="lazy" src="assets/images/alumni-testimonials/akash-sunthwal.webp"/>
 <div>
 <h3>Mr. Akash Sunthwal</h3>
 <p>Co-Founder &amp; CEO, SalesTrendz Technologies Pvt Ltd · 2015 batch</p>
@@ -130,7 +139,7 @@
                                     confidence and professional mindset.</blockquote>
 </article>
 <article class="industry-testimonial-card">
-<div class="industry-testimonial-person"><img alt="Mr. Akash Rajendra Shinde" loading="lazy" src="assets/images/dist-alumini/akash-shinde.jpg"/>
+<div class="industry-testimonial-person"><img alt="Mr. Akash Rajendra Shinde" loading="lazy" src="assets/images/distinguished-alumni/akash-shinde.webp"/>
 <div>
 <h3>Mr. Akash Rajendra Shinde</h3>
 <p>Founder, Annapurna Lakadi Ghana Cold Pressed Oil · 2016 batch</p>
@@ -144,7 +153,7 @@
                                     brand.</blockquote>
 </article>
 <article class="industry-testimonial-card">
-<div class="industry-testimonial-person"><img alt="Ms. Amrita Anilkumar Nair" loading="lazy" src="assets/images/test-alumini/amrita-nair.jpg"/>
+<div class="industry-testimonial-person"><img alt="Ms. Amrita Anilkumar Nair" loading="lazy" src="assets/images/alumni-testimonials/amrita-nair.webp"/>
 <div>
 <h3>Ms. Amrita Anilkumar Nair</h3>
 <p>Assistant General Manager / Internal Vigilance Officer at NABFINS Ltd · 2016
@@ -157,7 +166,7 @@
                                     NABARD Grade A Examination in 2021 has been a significant milestone.</blockquote>
 </article>
 <article class="industry-testimonial-card">
-<div class="industry-testimonial-person"><img alt="Mr. Birudev Khandekar" loading="lazy" src="assets/images/test-alumini/birudev-khandekar.jpg"/>
+<div class="industry-testimonial-person"><img alt="Mr. Birudev Khandekar" loading="lazy" src="assets/images/alumni-testimonials/birudev-khandekar.webp"/>
 <div>
 <h3>Mr. Birudev Khandekar</h3>
 <p>PSI, Maharashtra Police · 2014 batch</p>
@@ -178,6 +187,6 @@
 <?php require __DIR__ . '/partials/site-footer.php'; ?>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 </body>
 </html>

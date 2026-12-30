@@ -18,11 +18,12 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 </head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- Page Header Banner: Breadcrumbs, Page Title & Subtitle (styled in assets/css/style.css) -->
 <section aria-label="Page title and hierarchy" class="page-header-banner">
 <div class="container">
@@ -46,9 +47,6 @@
 <h1 class="page-title">
      Industrial Visits
     </h1>
-<p class="page-subtitle">
-     Industrial visits, industry exposure, and expert engagement for PCCOE Computer Engineering students.
-    </p>
 </div>
 </section>
 <!-- Main Page Content Container (Bootstrap 5 Grid) -->
@@ -80,10 +78,10 @@
         </p>
 <div class="industry-achievement-grid">
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2025–2026: Haridwar, Mussoorie, Nainital and Jim Corbett photo 1" loading="lazy" src="assets/images/industrial-visit/haridwar-massoorie-nainital-jim-1.jpg"/>
+<img alt="Industrial Visit 2025–2026: Haridwar, Mussoorie, Nainital and Jim Corbett photo 1" loading="lazy" src="assets/images/industrial-visit/haridwar-massoorie-nainital-jim-1.webp"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2025–2026: Haridwar, Mussoorie, Nainital and Jim Corbett photo 2" loading="lazy" src="assets/images/industrial-visit/haridwar-massoorie-nainital-jim-2.jpg"/>
+<img alt="Industrial Visit 2025–2026: Haridwar, Mussoorie, Nainital and Jim Corbett photo 2" loading="lazy" src="assets/images/industrial-visit/haridwar-massoorie-nainital-jim-2.webp"/>
 </figure>
 </div>
 </article>
@@ -96,10 +94,10 @@
         </p>
 <div class="industry-achievement-grid">
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2024–25: Amritsar, Dalhousie and Dharamshala photo 1" loading="lazy" src="assets/images/alumini/amritsar-dharamshala-visit-01.jpg"/>
+<img alt="Industrial Visit 2024–25: Amritsar, Dalhousie and Dharamshala photo 1" loading="lazy" src="assets/images/alumni/amritsar-dharamshala-visit-01.webp"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2024–25: Amritsar, Dalhousie and Dharamshala photo 2" loading="lazy" src="assets/images/alumini/amritsar-dharamshala-visit-02.jpg"/>
+<img alt="Industrial Visit 2024–25: Amritsar, Dalhousie and Dharamshala photo 2" loading="lazy" src="assets/images/alumni/amritsar-dharamshala-visit-02.webp"/>
 </figure>
 </div>
 </article>
@@ -112,10 +110,10 @@
         </p>
 <div class="industry-achievement-grid">
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2023–24: Jodhpur, Jaisalmer and Bikaner photo 1" loading="lazy" src="assets/images/alumini/Industrial-Visit-jaisalmer-2023-24.jpg"/>
+<img alt="Industrial Visit 2023–24: Jodhpur, Jaisalmer and Bikaner photo 1" loading="lazy" src="assets/images/alumni/Industrial-Visit-jaisalmer-2023-24.webp"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2023–24: Jodhpur, Jaisalmer and Bikaner photo 2" loading="lazy" src="assets/images/alumini/Industrial-Visit-jodhpur-2023-24.jpg"/>
+<img alt="Industrial Visit 2023–24: Jodhpur, Jaisalmer and Bikaner photo 2" loading="lazy" src="assets/images/alumni/Industrial-Visit-jodhpur-2023-24.webp"/>
 </figure>
 </div>
 </article>
@@ -128,16 +126,16 @@
         </p>
 <div class="industry-achievement-grid">
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 1" loading="lazy" src="assets/images/alumini/chandigarh-seo-discovery-visit-02.jpg"/>
+<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 1" loading="lazy" src="assets/images/alumni/chandigarh-seo-discovery-visit-02.webp"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 2" loading="lazy" src="assets/images/alumini/chandigarh-seo-discovery-visit-01.jpg"/>
+<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 2" loading="lazy" src="assets/images/alumni/chandigarh-seo-discovery-visit-01.webp"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 3" loading="lazy" src="assets/images/alumini/chandigarh-seo-discovery-visit-04.jpg"/>
+<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 3" loading="lazy" src="assets/images/alumni/chandigarh-seo-discovery-visit-04.webp"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 4" loading="lazy" src="assets/images/alumini/chandigarh-seo-discovery-visit-03.jpg"/>
+<img alt="Industrial Visit 2022–23: SEO Discovery, Chandigarh photo 4" loading="lazy" src="assets/images/alumni/chandigarh-seo-discovery-visit-03.webp"/>
 </figure>
 </div>
 </article>
@@ -150,19 +148,19 @@
         </p>
 <div class="industry-achievement-grid">
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 1" loading="lazy" src="assets/images/alumini/image5.png"/>
+<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 1" loading="lazy" src="assets/images/alumni/stpi-noida-industrial-visit-01.webp"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 2" loading="lazy" src="assets/images/alumini/image7.png"/>
+<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 2" loading="lazy" src="assets/images/alumni/stpi-noida-industrial-visit-02.webp"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 3" loading="lazy" src="assets/images/alumini/image10.png"/>
+<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 3" loading="lazy" src="assets/images/alumni/stpi-noida-industrial-visit-03.webp"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 4" loading="lazy" src="assets/images/alumini/image9.png"/>
+<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 4" loading="lazy" src="assets/images/alumni/stpi-noida-industrial-visit-04.webp"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 5" loading="lazy" src="assets/images/alumini/image01.png"/>
+<img alt="Industrial Visit: Software Technology Parks of India, Noida photo 5" loading="lazy" src="assets/images/alumni/stpi-noida-industrial-visit-05.webp"/>
 </figure>
 </div>
 </article>
@@ -175,10 +173,10 @@
         </p>
 <div class="industry-achievement-grid">
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit: CG TechnoSoft Pvt. Ltd., Jodhpur photo 1" loading="lazy" src="assets/images/alumini/image29.png"/>
+<img alt="Industrial Visit: CG TechnoSoft Pvt. Ltd., Jodhpur photo 1" loading="lazy" src="assets/images/alumni/cg-technosoft-jodhpur-visit-01.webp"/>
 </figure>
 <figure class="industry-achievement-item">
-<img alt="Industrial Visit: CG TechnoSoft Pvt. Ltd., Jodhpur photo 2" loading="lazy" src="assets/images/alumini/image30.png"/>
+<img alt="Industrial Visit: CG TechnoSoft Pvt. Ltd., Jodhpur photo 2" loading="lazy" src="assets/images/alumni/cg-technosoft-jodhpur-visit-02.webp"/>
 </figure>
 </div>
 </article>
@@ -357,7 +355,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
 </script>
 
-<script src="assets/js/main.js">
+<script src="assets/js/main.js?v=20261217-sidebar-js">
 </script>
 </body>
 </html>

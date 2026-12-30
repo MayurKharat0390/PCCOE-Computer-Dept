@@ -18,12 +18,13 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
 
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 </head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- Page Header Banner: Breadcrumbs, Page Title & Subtitle (styled in assets/css/style.css) -->
 <section aria-label="Page title and hierarchy" class="page-header-banner">
 <div class="container">
@@ -47,9 +48,6 @@
 <h1 class="page-title">
      SDW Coordinator’s Desk
     </h1>
-<p class="page-subtitle">
-     Student Development &amp; Welfare, Department of Computer Engineering
-    </p>
 </div>
 </section>
 <!-- Main Page Content Container (Bootstrap 5 Grid) -->
@@ -73,7 +71,7 @@
 <div class="col-12 col-md-4 text-center">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
-<img alt="Mr. Rahul Pitale, Student Development and Welfare Coordinator" class="profile-photo" src="assets/images/faculty/Mr.%20Rahul%20Pitale.webp"/>
+<img alt="Mr. Rahul Pitale, Student Development and Welfare Coordinator" class="profile-photo" src="assets/images/faculty/Mr. Rahul Pitale.webp"/>
 </div>
 <h3 class="faculty-card-name">
            Mr. Rahul Pitale
@@ -116,7 +114,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Dr. Aparna Joshi" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/aparna-joshi.jpeg"/>
+<img alt="Dr. Aparna Joshi" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/aparna-joshi.webp"/>
 </div>
 <h3 class="faculty-card-name">
           Dr. Aparna Joshi
@@ -127,7 +125,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Mr. Kapil Tajane" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/kapil-tejane.jpeg"/>
+<img alt="Mr. Kapil Tajane" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/kapil-tejane.webp"/>
 </div>
 <h3 class="faculty-card-name">
           Mr. Kapil Tajane
@@ -138,7 +136,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Dr. Asmita Manna" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/dr-asmita-manna.jpeg"/>
+<img alt="Dr. Asmita Manna" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/dr-asmita-manna.webp"/>
 </div>
 <h3 class="faculty-card-name">
           Dr. Asmita Manna
@@ -149,7 +147,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Dr. Smita Khairnar" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/dr-smita-khairnar.jpeg"/>
+<img alt="Dr. Smita Khairnar" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/dr-smita-khairnar.webp"/>
 </div>
 <h3 class="faculty-card-name">
           Dr. Smita Khairnar
@@ -160,7 +158,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Mrs. Nikita Kapadnis" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/nikita-kapadnis.jpg"/>
+<img alt="Mrs. Nikita Kapadnis" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/nikita-kapadnis.webp"/>
 </div>
 <h3 class="faculty-card-name">
           Mrs. Nikita Kapadnis
@@ -171,7 +169,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Mrs. Shraddha Ovale" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/shraddha-ovhale.jpeg"/>
+<img alt="Mrs. Shraddha Ovale" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/shraddha-ovhale.webp"/>
 </div>
 <h3 class="faculty-card-name">
           Mrs. Shraddha Ovale
@@ -182,7 +180,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Mrs. Trupti Deshmukh" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/mrs-trupti-deshmukh.jpg"/>
+<img alt="Mrs. Trupti Deshmukh" class="faculty-avatar-img" loading="lazy" src="assets/images/faculty/mrs-trupti-deshmukh.webp"/>
 </div>
 <h3 class="faculty-card-name">
           Mrs. Trupti Deshmukh
@@ -201,7 +199,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
 </script>
 
-<script src="assets/js/main.js">
+<script src="assets/js/main.js?v=20261217-sidebar-js">
 </script>
 </body>
 </html>

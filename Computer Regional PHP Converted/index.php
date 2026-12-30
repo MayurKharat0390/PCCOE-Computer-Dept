@@ -33,10 +33,10 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261216-responsive-fix">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261217-pdf-mono">
 </head>
 
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 
   <!-- Shared Site Header & Navigation -->
   <?php require __DIR__ . '/partials/site-header.php'; ?>
@@ -97,11 +97,18 @@
         <div class="p-4">
           <div class="row g-4 align-items-center">
             <div class="col-12 col-lg-5">
-              <div class="ratio ratio-16x9 rounded overflow-hidden shadow-sm">
-                <iframe src="https://www.youtube.com/embed/02X4CteQhRY?si=Li1DLhq6LHtWlUjd"
-                  title="YouTube video player"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <div class="rounded overflow-hidden shadow-sm bg-dark" style="position: relative; width: 100%; height: 0; padding-bottom: 56.25%;">
+                <button type="button"
+                  aria-label="Play Computer Engineering (Regional Language) Video"
+                  onclick="this.outerHTML='<iframe width=&quot;100%&quot; height=&quot;100%&quot; src=&quot;https://www.youtube.com/embed/02X4CteQhRY?autoplay=1&amp;rel=0&quot; title=&quot;YouTube video player&quot; style=&quot;position:absolute;top:0;left:0;width:100%;height:100%;border:0;display:block;&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen></iframe>';"
+                  style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; padding: 0; background: #000; cursor: pointer;">
+                  <img src="https://i.ytimg.com/vi/02X4CteQhRY/hqdefault.jpg"
+                    alt="Computer Engineering (Regional Language) Video"
+                    style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                  <span style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; background: rgba(255, 0, 0, 0.92); border-radius: 12px; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 16px rgba(0,0,0,0.45);">
+                    <i class="fa-solid fa-play text-white fs-4" style="margin-left: 3px;"></i>
+                  </span>
+                </button>
               </div>
             </div>
             <div class="col-12 col-lg-7">
@@ -154,48 +161,23 @@
 
         <!-- News & Announcements -->
         <div class="col-12 col-lg-6">
-          <div class="content-card h-100 overflow-hidden">
-            <h6 class="card-header bg-info text-white text-uppercase py-3 px-4 m-0 fw-bold">
-              <i class="fa-solid fa-newspaper me-2"></i>News &amp; Announcements
+          <div class="content-card h-100 overflow-hidden d-flex flex-column">
+            <h6 class="card-header bg-info text-white text-uppercase py-3 px-4 m-0 fw-bold d-flex align-items-center justify-content-between">
+              <span><i class="fa-solid fa-bullhorn me-2"></i>News &amp; Announcements</span>
+              <span class="badge bg-light text-dark fw-semibold" style="font-size: 0.68rem;">Hover to pause</span>
             </h6>
-            <div class="p-4">
-              <ul class="list-group list-group-flush">
-                <li class="list-group-item px-0 py-3 d-flex align-items-center justify-content-between gap-2">
-                  <div class="d-flex align-items-center gap-2">
-                    <span class="badge bg-danger rounded-pill">New</span>
-                    <span class="fw-semibold" style="color: var(--pccoe-navy-darkest);">
-                      Computer Engineering (Regional Language)
-                    </span>
-                  </div>
-                  <a href="about-department.php" class="btn btn-outline-primary btn-sm">Explore</a>
-                </li>
-                <li class="list-group-item px-0 py-3">
-                  <a href="assets/pdf/One-Day-State-Level-Workshop-under-SPPU-Quality-Improvement-Programme.pdf"
-                    target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
-                    <div class="pdf-card-left">
-                      <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
-                      <div class="pdf-info">
-                        <span class="pdf-title">One-Day State-Level Workshop under SPPU Quality Improvement Programme (QIP)</span>
-                        <span class="pdf-meta">PDF document</span>
-                      </div>
+            <div class="p-4 flex-grow-1 d-flex flex-column justify-content-center">
+              <div class="news-vertical-viewport">
+                <div class="news-vertical-marquee">
+                  <a href="about-department.php" class="news-slide-item">
+                    <div>
+                      <span class="news-slide-tag bg-danger text-white">New</span>
+                      <span class="news-slide-title">Computer Engineering (Regional Language)</span>
                     </div>
-                    <span class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></span>
+                    <i class="fa-solid fa-arrow-right news-slide-arrow"></i>
                   </a>
-                </li>
-                <li class="list-group-item px-0 py-3">
-                  <a href="assets/pdf/Marathi-Bhasha-Gourav-Diwas-Granth-Dindi.pdf"
-                    target="_blank" rel="noopener noreferrer" class="pdf-card pdf-download-card">
-                    <div class="pdf-card-left">
-                      <div class="pdf-icon"><i class="fa-solid fa-file-pdf"></i></div>
-                      <div class="pdf-info">
-                        <span class="pdf-title">Marathi Bhasha Gourav Diwas &ndash; 27 Feb 2026 Celebration: Granth Dindi</span>
-                        <span class="pdf-meta">PDF document</span>
-                      </div>
-                    </div>
-                    <span class="pdf-download-btn" title="Download PDF"><i class="fa-solid fa-arrow-down"></i></span>
-                  </a>
-                </li>
-              </ul>
+                </div>
+              </div>
             </div>
           </div>
         </div>

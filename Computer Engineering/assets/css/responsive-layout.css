@@ -1,0 +1,10 @@
+/* Mobile-only layout for Computer Engineering department pages. */
+@media (max-width: 767.98px) {
+  #main-content > .row > aside {
+    order: 2;
+  }
+
+  #main-content > .row > aside ~ * {
+    order: 1;
+  }
+}

@@ -12,7 +12,7 @@
     content="HOD's message computer engineering, Dr. Sonali Patil PCCOE, Head of Department message, PCCOE Pune computer HOD, engineering college leadership, faculty message to students, Pimpri Chinchwad College of Engineering, computer HOD profile, vision for engineering students">
 
   <!-- Favicon -->
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,16 +33,17 @@
   <!-- Core Custom Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261228-overview-order">
 </head>
 
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 
   <!-- ==========================================================================
        1. TOP UTILITY STRIP (Contacts, Socials, Direct Admissions & Accessibility)
        ========================================================================== -->
   
   <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 
 
   <!-- ==========================================================================
@@ -60,9 +61,6 @@
         <span class="current-page">HOD Desk</span>
       </nav>
       <h1 class="page-title">Head of Department (HOD) Desk</h1>
-      <p class="page-subtitle">
-        Message and educational philosophy from Dr. Sonali D. Patil, Professor and Head of the Department of Computer Engineering.
-      </p>
     </div>
   </section>
 
@@ -80,10 +78,10 @@
         <i class="fa-solid fa-compass"></i> About Us
       </div>
       <ul class="sidebar-menu">
-        <li><a href="about.php"><i class="fa-solid fa-chevron-right"></i> About Department</a></li>
-        <li class="active"><a href="hod-desk.php"><i class="fa-solid fa-chevron-right"></i> HOD Desk</a></li>
-        <li><a href="bos.php"><i class="fa-solid fa-chevron-right"></i> Board Of Studies</a></li>
-        <li><a href="dab.php"><i class="fa-solid fa-chevron-right"></i> Department Advisory Board (DAB)</a></li>
+        <li><a href="about"><i class="fa-solid fa-chevron-right"></i> About Department</a></li>
+        <li class="active"><a href="hod-desk"><i class="fa-solid fa-chevron-right"></i> HOD Desk</a></li>
+        <li><a href="bos"><i class="fa-solid fa-chevron-right"></i> Board Of Studies</a></li>
+        <li><a href="dab"><i class="fa-solid fa-chevron-right"></i> Department Advisory Board (DAB)</a></li>
       </ul>
 
       <!-- PCCOE Virtual Tour Video Section -->
@@ -108,7 +106,7 @@
           <article class="faculty-card profile-card">
             <div class="profile-photo-wrap">
               <img class="profile-photo"
-                src="assets/images/faculty/mrs-sonali-patil.JPG"
+                src="assets/images/faculty/mrs-sonali-patil.webp"
                 alt="Dr. Sonali D. Patil - Head of Department">
             </div>
             <h3 class="faculty-card-name">Dr. Sonali D. Patil</h3>
@@ -128,47 +126,7 @@
         </div>
       </section>
 
-      <!-- Best Practices at Department -->
-      <section class="content-card">
-        <div class="content-card-header">
-          <h2 class="content-card-title">
-            <i class="fa-solid fa-star"></i> Best Practices at Department
-          </h2>
-          <span class="content-card-badge">Excellence Pillars</span>
-        </div>
-        <div class="outcomes-grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
-          <div class="outcome-card">
-            <div class="outcome-tag"><i class="fa-solid fa-graduation-cap"></i> Academic Structure</div>
-            <div class="outcome-title">Academic Coordinators</div>
-            <div class="outcome-desc">Dedicated coordinators ensuring personalized academic tracking, course alignment, and curriculum progress.</div>
-          </div>
-          <div class="outcome-card">
-            <div class="outcome-tag"><i class="fa-solid fa-certificate"></i> Specialized Learning</div>
-            <div class="outcome-title">Honours &amp; Minor Courses</div>
-            <div class="outcome-desc">Advanced specialization opportunities in AI, Cyber Security, Cloud Computing, and Data Science.</div>
-          </div>
-          <div class="outcome-card">
-            <div class="outcome-tag"><i class="fa-solid fa-flask"></i> Scientific Inquiry</div>
-            <div class="outcome-title">Research &amp; Development</div>
-            <div class="outcome-desc">Empowering student and faculty publication in high-impact Scopus/WoS indexed journals and patents.</div>
-          </div>
-          <div class="outcome-card">
-            <div class="outcome-tag"><i class="fa-solid fa-users-gear"></i> Focus Groups</div>
-            <div class="outcome-title">Research Special Interest Groups (SIGs)</div>
-            <div class="outcome-desc">Collaborative student-faculty clusters targeting frontier domains like Blockchain, IoT, and Computer Vision.</div>
-          </div>
-          <div class="outcome-card">
-            <div class="outcome-tag"><i class="fa-solid fa-microchip"></i> Infrastructure</div>
-            <div class="outcome-title">Specialized Labs</div>
-            <div class="outcome-desc">Hands-on computing environments with GPU supercomputing, IoT kits, and industry-sponsored software suites.</div>
-          </div>
-          <div class="outcome-card">
-            <div class="outcome-tag"><i class="fa-solid fa-hands-holding-child"></i> Mentorship</div>
-            <div class="outcome-title">Parent Teacher Guardian (PTG) Scheme</div>
-            <div class="outcome-desc">Continuous personal mentoring, psychological counseling, and active communication with parents.</div>
-          </div>
-        </div>
-      </section>
+      
 
     </article>
     </div>
@@ -187,7 +145,7 @@
 
   <!-- JavaScript -->
   
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 </body>
 
 </html>

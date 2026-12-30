@@ -35,9 +35,9 @@
     content="assets/images/banner/sized_banner/computer-department-faculty-photo.webp">
 
   <!-- Favicons -->
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 
   <!-- Google Fonts: Plus Jakarta Sans & Outfit -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,7 +58,7 @@
   <!-- Custom Refined Design System -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261228-overview-order">
 
   <!-- Structured Data JSON-LD for Search Engines -->
   <script type="application/ld+json">
@@ -87,77 +87,15 @@
   </script>
 </head>
 
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 
   <!-- ==========================================================================
        1. TOP UTILITY STRIP (Direct Contact & Accessibility)
        ========================================================================== -->
   
   <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 
-
-  <!-- ==========================================================================
-       4. SPOTLIGHT BREAKING UPDATES TICKER (Compact & Clean)
-       ========================================================================== -->
-  <div class="container spotlight-container">
-    <div class="spotlight-wrapper">
-      <div class="spotlight-badge">
-        <i class="fa-solid fa-bullhorn"></i> Spotlight
-      </div>
-      <div class="spotlight-ticker-viewport">
-        <div class="spotlight-marquee">
-
-          <div class="ticker-item">
-            <span class="ticker-tag">Symposium</span>
-            <a href="https://anantya.vercel.app" target="_blank" rel="noopener noreferrer">
-              <strong>Anantya 2026:</strong> Flagship National Level Technical Symposium & Project Competition &rarr;
-            </a>
-          </div>
-
-          <div class="ticker-item">
-            <span class="ticker-tag">Award</span>
-            <a href="sdw-chapters.php" target="_blank">
-              <strong>ACM Student Chapter:</strong> Best Outstanding Website and Community Service Award at IIT
-              Hyderabad &rarr;
-            </a>
-          </div>
-
-          <div class="ticker-item">
-            <span class="ticker-tag">Hackathon</span>
-            <a href="sdw-student-activities.php" target="_blank">
-              <strong>Alphabyte 3.0:</strong> PCCoE Google Developer Groups (GDG) on Campus 24-Hr Hackathon Winners
-              &rarr;
-            </a>
-          </div>
-
-          <div class="ticker-item">
-            <span class="ticker-tag">Admissions</span>
-            <a href="m-tech-about.php" target="_blank">
-              <strong>M.Tech Admissions 2025-26:</strong> Registrations Open for Advanced Computer Engineering
-              Specialization &rarr;
-            </a>
-          </div>
-
-          <!-- Continuous Marquee Duplicate for Smooth Infinite Scroll -->
-          <div class="ticker-item" aria-hidden="true">
-            <span class="ticker-tag">Symposium</span>
-            <a href="https://anantya.vercel.app" target="_blank" rel="noopener noreferrer">
-              <strong>Anantya 2026:</strong> Flagship National Level Technical Symposium & Project Competition &rarr;
-            </a>
-          </div>
-
-          <div class="ticker-item" aria-hidden="true">
-            <span class="ticker-tag">Award</span>
-            <a href="sdw-chapters.php" target="_blank">
-              <strong>ACM Student Chapter:</strong> Best Outstanding Website and Community Service Award at IIT
-              Hyderabad &rarr;
-            </a>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </div>
 
   <!-- ==========================================================================
        5. BROAD INSTITUTIONAL SHOWCASE SLIDER (Full Width, Unobstructed)
@@ -165,7 +103,7 @@
   <section class="broad-hero-section" aria-label="Department Photo Gallery & Banners">
     <div class="broad-slider-container">
       
-        <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+        <!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
         <div class="hero-slider">
 
         <!-- Slide 1: Faculty Team Photo Banner -->
@@ -288,25 +226,24 @@
           </div>
           <ul class="sidebar-nav-list">
             <li class="sidebar-nav-item active"><a href="./">Home <i class="fa-solid fa-angle-right"></i></a></li>
-            <li class="sidebar-nav-item"><a href="about.php">About Department <i
+            <li class="sidebar-nav-item"><a href="about">About Department <i
                   class="fa-solid fa-angle-right"></i></a></li>
-            <li class="sidebar-nav-item"><a href="faculty.php">Faculty Directory <i
+            <li class="sidebar-nav-item"><a href="faculty">Faculty Directory <i
                   class="fa-solid fa-angle-right"></i></a></li>
-            <li class="sidebar-nav-item"><a href="academic-coordinators-desk.php">Academics &
+            <li class="sidebar-nav-item"><a href="academic-coordinators-desk">Academics &
                 Curricula <i class="fa-solid fa-angle-right"></i></a></li>
-            <li class="sidebar-nav-item"><a href="research-area-sigs.php">Research & SIGs <i
+            <li class="sidebar-nav-item"><a href="research-area-sigs">Research & SIGs <i
                   class="fa-solid fa-angle-right"></i></a></li>
-            <li class="sidebar-nav-item"><a href="syllabus.php">Syllabus (Autonomous) <i
+            <li class="sidebar-nav-item"><a href="syllabus">Syllabus (Autonomous) <i
                   class="fa-solid fa-angle-right"></i></a></li>
-            <li class="sidebar-nav-item"><a href="placements.php">Training & Placements <i
+            <li class="sidebar-nav-item"><a href="placements">Training & Placements <i
                   class="fa-solid fa-angle-right"></i></a></li>
-            <li class="sidebar-nav-item"><a href="sdw-coordinators-desk.php">Student Welfare
+            <li class="sidebar-nav-item"><a href="sdw-coordinators-desk">Student Welfare
                 (SDW) <i class="fa-solid fa-angle-right"></i></a></li>
-            <li class="sidebar-nav-item"><a href="fdw-coordinators-desk.php">Faculty Welfare
+            <li class="sidebar-nav-item"><a href="fdw-coordinators-desk">Faculty Welfare
                 (FDW) <i class="fa-solid fa-angle-right"></i></a></li>
-            <li class="sidebar-nav-item"><a href="sdw-student-achievements.php">Student
-                Achievements <i class="fa-solid fa-angle-right"></i></a></li>
-            <li class="sidebar-nav-item"><a href="contact.php">Get in Touch <i
+            <li class="sidebar-nav-item"><a href="faculty-awards">Achievements <i class="fa-solid fa-angle-right"></i></a></li>
+            <li class="sidebar-nav-item"><a href="contact">Get in Touch <i
                   class="fa-solid fa-angle-right"></i></a></li>
           </ul>
         </div>
@@ -328,6 +265,7 @@
           </div>
         </div>
 
+        <?php if (false): ?>
         <!-- Quick Announcements / Notice Feed -->
         <div class="sidebar-card">
           <div class="sidebar-header">
@@ -342,34 +280,17 @@
             </div>
             <div class="notice-item">
               <div class="notice-date"><i class="fa-regular fa-clock"></i> Academic Notification</div>
-              <a href="timetable.php" class="notice-link">Even Semester 2025-26 Timetable &
+              <a href="timetable" class="notice-link">Even Semester 2025-26 Timetable &
                 Lab
                 Batches Published</a>
             </div>
             <div class="notice-item">
               <div class="notice-date"><i class="fa-regular fa-clock"></i> STTP Announcement</div>
-              <a href="index.php" class="notice-link">Online STTP on Emerging Trends in Blockchain
+              <a href="index" class="notice-link">Online STTP on Emerging Trends in Blockchain
                 Technology & Smart Contracts</a>
             </div>
           </div>
-        </div>
-
-        <!-- Direct Contact Helpline -->
-        <div class="sidebar-card" style="background: linear-gradient(135deg, var(--pccoe-navy-wash) 0%, #ffffff 100%);">
-          <div class="sidebar-header"
-            style="background: var(--pccoe-navy); border-bottom: 2px solid var(--pccoe-gold-primary);">
-            <i class="fa-solid fa-headset"></i> Department Helpdesk
-          </div>
-          <div style="padding: 16px; font-size: 0.825rem;">
-            <p style="margin-bottom: 8px;"><strong>Query Assistance:</strong></p>
-            <p style="color: var(--pccoe-navy); font-weight: 700; margin-bottom: 6px;"><i class="fa-solid fa-phone"
-                style="color: var(--pccoe-gold-dark);"></i> 020-27653168 - Ext. 2151</p>
-            <p style="color: var(--text-secondary); margin-bottom: 12px;"><i class="fa-solid fa-envelope"
-                style="color: var(--pccoe-gold-dark);"></i> computer_quries@pccoepune.org</p>
-            <a href="contact.php" class="glance-btn" style="width: 100%;">Contact Page
-              &rarr;</a>
-          </div>
-        </div>
+        </div><?php endif; ?>
 
       </aside>
 
@@ -388,19 +309,10 @@
           </div>
           <div class="block-body">
             <p class="about-dept-intro">
-              The Department of <strong>Computer Engineering</strong> at PCCOE is committed to value-added quality
-              technical education in Computer Engineering. The strong pillars of our department for undergraduate
-              (B.Tech), postgraduate (M.Tech), and doctoral (Ph.D.) programs are <strong>State-of-the-Art
-                Infrastructure</strong>, <strong>Competent & Research-Oriented Faculty</strong>, and <strong>Hardworking
-                Students</strong>.
+              The department of <strong>Computer Engineering</strong> at PCCOE is committed for value added quality technical education in Computer Engineering. The strong pillars of our department for UG and PG program are the State-of-the-Art Infrastructure, Competent Faculty and Hardworking Students.
             </p>
             <p class="about-dept-intro">
-              In addition to core academics, students are provided with extensive opportunities to develop and excel in
-              curricular, co-curricular, and extra-curricular areas such as <strong>collaborative research, skill
-                enhancement workshops, higher studies guidance, industrial internships, and high-tier
-                placements</strong>.
-              The program fosters holistic development to mold graduates into ethically sound and globally competent
-              technology leaders.
+              In addition to core academics, the students are provided with plenty of opportunities to develop and excel in curricular, co-curricular and extra-curricular areas such as research, skills development, higher studies, industrial training and placements. The program aims towards all round development of the students to make them competent individuals for industry, academia and research.
             </p>
 
             <!-- Pillars Row -->
@@ -438,38 +350,35 @@
               <!-- From HOD's Desk -->
               <div class="glance-card">
                 <div class="glance-media-box">
-                  <img src="assets/images/faculty/mrs-sonali-patil.JPG"
+                  <img src="assets/images/faculty/mrs-sonali-patil.webp"
                     alt="Head of Department - Dr. Sonali Patil" class="glance-img">
                   <span class="glance-badge-tag">Leadership</span>
                 </div>
                 <div class="glance-content">
                   <h4 class="glance-title">From HOD's Desk</h4>
-                  <p class="glance-text">"The goal of education is the advancement of knowledge and dissemination of
-                    truth. We strive to nurture technically competent and socially responsible computing professionals."
-                  </p>
-                  <a href="hod-desk.php" class="glance-btn">Read HOD Desk &rarr;</a>
+                  <p class="glance-text">The Goal of Education is advancement of knowledge. The vision of the department is to become a premier hub in Computer Engineering.</p>
+                  <a href="hod-desk" class="glance-btn">Read HOD Desk &rarr;</a>
                 </div>
               </div>
 
               <!-- Computer Department -->
               <div class="glance-card">
                 <div class="glance-media-box">
-                  <img src="assets/images/logo/latestlogopccoe.png" alt="PCCOE Logo"
+                  <img src="assets/images/logo/pccoe-compact-logo.webp" alt="PCCOE Logo"
                     class="glance-img contain-mode">
                   <span class="glance-badge-tag">Commitment</span>
                 </div>
                 <div class="glance-content">
-                  <h4 class="glance-title">Academic Excellence</h4>
-                  <p class="glance-text">Committed to transformative outcome-based technical education, NBA Tier-1
-                    accreditation, active student chapters, and cutting-edge project-based learning.</p>
-                  <a href="about.php" class="glance-btn">Know More &rarr;</a>
+                  <h4 class="glance-title">COMPUTER DEPARTMENT</h4>
+                  <p class="glance-text">Computer Engineering at PCCOE is committed for value added quality technical education.</p>
+                  <a href="about" class="glance-btn">Know More &rarr;</a>
                 </div>
               </div>
 
               <!-- Vision and Mission -->
               <div class="glance-card">
                 <div class="glance-media-box">
-                  <img src="assets/images/vision-mission-logo.PNG"
+                  <img src="assets/images/vision-mission-logo.webp"
                     alt="Vision and Mission" class="glance-img contain-mode">
                   <span class="glance-badge-tag">Future Ready</span>
                 </div>
@@ -478,7 +387,7 @@
                   <p class="glance-text">To be a premier Computer Engineering Department achieving excellence in
                     Academics
                     and Research for creating globally competent and ethical professionals.</p>
-                  <a href="about.php" class="glance-btn">Explore Vision &rarr;</a>
+                  <a href="about" class="glance-btn">Explore Vision &rarr;</a>
                 </div>
               </div>
 
@@ -537,7 +446,16 @@
                 </ul>
               </div>
 
-              <!-- Mission Statements (M1 - M4) -->
+              <!-- Department Vision Callout -->
+<section class="department-vision-callout" aria-labelledby="department-vision-title">
+  <div class="department-vision-icon" aria-hidden="true"><i class="fa-solid fa-eye"></i></div>
+  <div class="department-vision-copy">
+    <span class="department-vision-kicker">Our Vision</span>
+    <h4 id="department-vision-title">Department Vision</h4>
+    <p>To be a premier Computer Engineering Department by achieving excellence in Academics and Research for creating globally competent and ethical professionals.</p>
+  </div>
+</section>
+<!-- Mission Statements (M1 - M4) -->
               <div class="info-pane">
                 <h4 class="info-pane-title"><i class="fa-solid fa-bullseye"></i> The 4 Mission Pillars</h4>
                 <div class="mission-pillar-list">
@@ -545,107 +463,32 @@
                   <div class="mission-pillar-item">
                     <span class="mission-tag">M1</span>
                     <div class="mission-text">
-                      <strong>Contemporary Curriculum:</strong> Develop technologically competent and self-sustained
-                      professionals through dynamic, market-aligned academic curriculum.
+                      To develop technologically competent and self-sustained professionals through contemporary curriculum.
                     </div>
                   </div>
 
                   <div class="mission-pillar-item m2">
                     <span class="mission-tag">M2</span>
                     <div class="mission-text">
-                      <strong>Innovative Thinking:</strong> Nurture innovative thinking and collaborative
-                      interdisciplinary research making a direct positive impact on society.
+                      To nurture innovative thinking and collaborative research, making a positive impact on society.
                     </div>
                   </div>
 
                   <div class="mission-pillar-item m3">
                     <span class="mission-tag">M3</span>
                     <div class="mission-text">
-                      <strong>State-of-the-Art Labs:</strong> Provide modern computing environments and enriched
-                      learning
-                      opportunities through Centers of Excellence and industry partnerships.
+                      To provide state-of-the art computing environment and learning opportunities through Center of Excellence.
                     </div>
                   </div>
 
                   <div class="mission-pillar-item m4">
                     <span class="mission-tag">M4</span>
                     <div class="mission-text">
-                      <strong>Ethics & Leadership:</strong> Foster holistic development, moral values, professional
-                      ethics, and visionary leadership skills in every graduate.
+                      To foster leadership skills and ethics with holistic development.
                     </div>
                   </div>
 
                 </div>
-              </div>
-
-            </div>
-          </div>
-        </section>
-
-        <!-- 4. ACADEMIC PROGRAMS SHOWCASE -->
-        <section class="content-block-card">
-          <div class="block-header">
-            <h3 class="block-header-title">
-              <i class="fa-solid fa-graduation-cap"></i> Academic Programs Offered
-            </h3>
-            <span class="block-badge">Undergraduate, Postgraduate & PhD</span>
-          </div>
-          <div class="block-body">
-            <div class="programs-grid">
-
-              <!-- B.Tech Card -->
-              <div class="program-card">
-                <span class="program-badge">UG Program</span>
-                <h4 class="program-title">B.Tech Computer Engineering</h4>
-                <div class="program-meta">
-                  <span><i class="fa-regular fa-clock"></i> 4 Years</span>
-                  <span><i class="fa-solid fa-users"></i> Intake: 240</span>
-                </div>
-                <ul class="program-features">
-                  <li><i class="fa-solid fa-check"></i> NBA Tier-1 Accredited Curriculum</li>
-                  <li><i class="fa-solid fa-check"></i> AI, ML, Cloud & Cyber Specializations</li>
-                  <li><i class="fa-solid fa-check"></i> Mandatory 6-Month Industry Internship</li>
-                  <li><i class="fa-solid fa-check"></i> Project-Based Hands-on Learning</li>
-                </ul>
-                <a href="B-tech-comp.php" class="program-footer-link">Program Details &
-                  Syllabus &rarr;</a>
-              </div>
-
-              <!-- M.Tech Card -->
-              <div class="program-card">
-                <span class="program-badge">PG Program</span>
-                <h4 class="program-title">M.Tech Computer Engineering</h4>
-                <div class="program-meta">
-                  <span><i class="fa-regular fa-clock"></i> 2 Years</span>
-                  <span><i class="fa-solid fa-users"></i> Intake: 18</span>
-                </div>
-                <ul class="program-features">
-                  <li><i class="fa-solid fa-check"></i> Research Focus & Sponsored Projects</li>
-                  <li><i class="fa-solid fa-check"></i> Advanced Algorithmic Architectures</li>
-                  <li><i class="fa-solid fa-check"></i> High-Performance Computing Labs</li>
-                  <li><i class="fa-solid fa-check"></i> Direct Collaboration with Tech Giants</li>
-                </ul>
-                <a href="m-tech-about.php" class="program-footer-link">Program Details &
-                  Admissions &rarr;</a>
-              </div>
-
-              <!-- Ph.D. Card -->
-              <div class="program-card">
-                <span class="program-badge">Doctoral</span>
-                <h4 class="program-title">Ph.D. Research Center</h4>
-                <div class="program-meta">
-                  <span><i class="fa-solid fa-university"></i> SPPU Affiliated</span>
-                  <span><i class="fa-solid fa-flask"></i> Approved Center</span>
-                </div>
-                <ul class="program-features">
-                  <li><i class="fa-solid fa-check"></i> Recognized Guides in Core Domains</li>
-                  <li><i class="fa-solid fa-check"></i> State & National Funded Grants</li>
-                  <li><i class="fa-solid fa-check"></i> High-Index Scopus / SCI Publications</li>
-                  <li><i class="fa-solid fa-check"></i> Interdisciplinary Innovation Hub</li>
-                </ul>
-                <a href="phd-Coordinators-desk.php" class="program-footer-link">Research
-                  Center
-                  Details &rarr;</a>
               </div>
 
             </div>
@@ -670,7 +513,7 @@
 
                   <div class="testimonial-modern-card">
                     <div class="testi-avatar-frame">
-                      <img src="assets/images/Amrita-Nair.jpg" alt="Amrita Nair"
+                      <img src="assets/images/Amrita-Nair.webp" alt="Amrita Nair"
                         class="testi-avatar-img">
                     </div>
                     <h4 class="testi-name">Amrita Nair</h4>
@@ -687,7 +530,7 @@
 
                   <div class="testimonial-modern-card">
                     <div class="testi-avatar-frame">
-                      <img src="assets/images/abdul.jpg" alt="Abdul Wasay"
+                      <img src="assets/images/abdul.webp" alt="Abdul Wasay"
                         class="testi-avatar-img">
                     </div>
                     <h4 class="testi-name">Abdul Wasay</h4>
@@ -704,7 +547,7 @@
 
                   <div class="testimonial-modern-card">
                     <div class="testi-avatar-frame">
-                      <img src="assets/images/darshit.png" alt="Darshit Patel"
+                      <img src="assets/images/darshit.webp" alt="Darshit Patel"
                         class="testi-avatar-img">
                     </div>
                     <h4 class="testi-name">Darshit Patel</h4>
@@ -725,7 +568,7 @@
 
                   <div class="testimonial-modern-card">
                     <div class="testi-avatar-frame">
-                      <img src="assets/images/shruti.jpg" alt="Shruti Kaliya"
+                      <img src="assets/images/shruti.webp" alt="Shruti Kaliya"
                         class="testi-avatar-img">
                     </div>
                     <h4 class="testi-name">Shruti Kaliya</h4>
@@ -741,7 +584,7 @@
 
                   <div class="testimonial-modern-card">
                     <div class="testi-avatar-frame">
-                      <img src="assets/images/shrutibhat.jpeg" alt="Shruti Bhat"
+                      <img src="assets/images/shrutibhat.webp" alt="Shruti Bhat"
                         class="testi-avatar-img">
                     </div>
                     <h4 class="testi-name">Shruti Bhat</h4>
@@ -757,7 +600,7 @@
 
                   <div class="testimonial-modern-card">
                     <div class="testi-avatar-frame">
-                      <img src="assets/images/Yugali.png" alt="Yugali Bafna"
+                      <img src="assets/images/Yugali.webp" alt="Yugali Bafna"
                         class="testi-avatar-img">
                     </div>
                     <h4 class="testi-name">Yugali Bafna</h4>
@@ -807,7 +650,7 @@
 
   <!-- Scripts -->
   
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 
 </body>
 

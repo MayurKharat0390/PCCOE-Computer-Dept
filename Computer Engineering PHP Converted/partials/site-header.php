@@ -1,7 +1,7 @@
 <?php
 $currentPage = strtolower(basename($_SERVER['SCRIPT_NAME'] ?? 'index.php'));
 $aliases = ['m-tech-coordinators-desk.php'=>'m-tech-about.php','m-tech-faculty.php'=>'m-tech-about.php','m-tech-academic.php'=>'m-tech-about.php','m-tech-research-dev.php'=>'m-tech-about.php','m-tech-industry.php'=>'m-tech-about.php','m-tech-activitie.php'=>'m-tech-about.php','m-tech-alumini.php'=>'m-tech-about.php','computer-phd.php'=>'phd-Coordinators-desk.php','phd-scholar-detail.php'=>'phd-Coordinators-desk.php'];
-$activePage = strtolower($aliases[$currentPage] ?? $currentPage);
+$activePage = strtolower(pathinfo($aliases[$currentPage] ?? $currentPage, PATHINFO_FILENAME));
 ob_start();
 ?><header class="top-strip" role="region" aria-label="Top Contact and Admission Strip">
   <div class="container">
@@ -47,7 +47,7 @@ ob_start();
         <a class="top-nav-link" href="https://www.aicte-india.org/feedback/index.php" target="_blank"
           rel="noopener noreferrer">AICTE</a>
         <span class="strip-divider">|</span>
-        <a class="top-nav-link" href="nba-docs.php" target="_blank"
+        <a class="top-nav-link" href="nba-docs" target="_blank"
           rel="noopener noreferrer">NBA Portal</a>
 
         <!-- Accessibility Switchers -->
@@ -75,8 +75,8 @@ ob_start();
 
       <!-- PCCOE Main Emblem -->
       <div class="brand-logo-left">
-        <a href="./" class="logo-link" title="PCCOE Pune Computer Dept">
-          <img src="assets/images/PCCoE-LOGO/pccoe-logo.webp" alt="PCCoE Logo"
+        <a href="https://www.pccoepune.com/" class="logo-link" title="Pimpri Chinchwad College of Engineering" aria-label="Visit Pimpri Chinchwad College of Engineering website">
+          <img src="assets/images/PCCoE-LOGO/pccoe-logo.webp" alt="Pimpri Chinchwad College of Engineering logo"
             class="main-logo-img">
         </a>
       </div>
@@ -131,12 +131,12 @@ ob_start();
         <div class="accreditation-ribbon">
           <span class="accreditation-item">
             <i class="fa-solid fa-award"></i>
-            <strong>NBA</strong> Tier-1 Accredited
+            <strong>NBA</strong> Accredited
           </span>
           <span class="accreditation-sep">•</span>
           <span class="accreditation-item">
             <i class="fa-solid fa-star"></i>
-            <strong>NAAC 'A++'</strong> Grade (CGPA 3.55)
+            <strong>NAAC</strong> Accredited with <strong>'A'</strong> Grade
           </span>
           <span class="accreditation-sep">•</span>
           <span class="accreditation-item">
@@ -151,15 +151,15 @@ ob_start();
           <span class="accreditation-sep">•</span>
           <span class="accreditation-item">
             <i class="fa-solid fa-university"></i>
-            Affiliated to <strong>SPPU, Pune</strong>
+            Permanently Affiliated to <strong>SPPU</strong>, Pune
           </span>
         </div>
       </div>
 
       <!-- PCET Trust Logo -->
       <div class="brand-logo-right">
-        <a href="http://pcet.org.in/" class="logo-link" title="PCET Trust Portal" target="_blank"
-          rel="noopener noreferrer">
+        <a href="http://pcet.org.in/" class="logo-link" title="Pimpri Chinchwad College of Engineering" target="_blank"
+          rel="noopener noreferrer" aria-label="Visit Pimpri Chinchwad College of Engineering website">
           <img src="assets/images/PCCoE-LOGO/pcet-trust-logo.webp" alt="PCET Trust Logo"
             class="trust-logo-img">
         </a>
@@ -206,13 +206,13 @@ ob_start();
             About us <i class="fa-solid fa-chevron-down dropdown-chevron"></i>
           </a>
           <ul class="nav-dropdown">
-            <li><a class="dropdown-item-link" href="about.php"><i class="fa-solid fa-angle-right"></i> About
+            <li><a class="dropdown-item-link" href="about"><i class="fa-solid fa-angle-right"></i> About
                 Department</a></li>
-            <li><a class="dropdown-item-link" href="hod-desk.php"><i class="fa-solid fa-angle-right"></i> HOD Desk</a>
+            <li><a class="dropdown-item-link" href="hod-desk"><i class="fa-solid fa-angle-right"></i> HOD Desk</a>
             </li>
-            <li><a class="dropdown-item-link" href="bos.php"><i class="fa-solid fa-angle-right"></i> Board Of Studies
+            <li><a class="dropdown-item-link" href="bos"><i class="fa-solid fa-angle-right"></i> Board Of Studies
                 (BOS)</a></li>
-            <li><a class="dropdown-item-link" href="dab.php"><i class="fa-solid fa-angle-right"></i> Department
+            <li><a class="dropdown-item-link" href="dab"><i class="fa-solid fa-angle-right"></i> Department
                 Advisory Board (DAB)</a></li>
           </ul>
         </li>
@@ -223,13 +223,13 @@ ob_start();
             People <i class="fa-solid fa-chevron-down dropdown-chevron"></i>
           </a>
           <ul class="nav-dropdown">
-            <li><a class="dropdown-item-link" href="faculty.php"><i class="fa-solid fa-angle-right"></i> Faculty
+            <li><a class="dropdown-item-link" href="faculty"><i class="fa-solid fa-angle-right"></i> Faculty
                 Directory</a></li>
-            <li><a class="dropdown-item-link" href="professor-of-practice.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="professor-of-practice"><i class="fa-solid fa-angle-right"></i>
                 Professor of Practice</a></li>
-            <li><a class="dropdown-item-link" href="admin-staff-profile.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="admin-staff-profile"><i class="fa-solid fa-angle-right"></i>
                 Admin Staff Profile</a></li>
-            <li><a class="dropdown-item-link" href="staff-sat-index.php"><i class="fa-solid fa-angle-right"></i> Staff
+            <li><a class="dropdown-item-link" href="staff-sat-index"><i class="fa-solid fa-angle-right"></i> Staff
                 Satisfaction Index</a></li>
           </ul>
         </li>
@@ -240,17 +240,17 @@ ob_start();
             Academics <i class="fa-solid fa-chevron-down dropdown-chevron"></i>
           </a>
           <ul class="nav-dropdown">
-            <li><a class="dropdown-item-link" href="academic-coordinators-desk.php"><i
+            <li><a class="dropdown-item-link" href="academic-coordinators-desk"><i
                   class="fa-solid fa-angle-right"></i> Academic Coordinator Desk</a></li>
-            <li><a class="dropdown-item-link" href="B-tech-comp.php"><i class="fa-solid fa-angle-right"></i> B.Tech
+            <li><a class="dropdown-item-link" href="B-tech-comp"><i class="fa-solid fa-angle-right"></i> B.Tech
                 Computer Engineering</a></li>
-            <li><a class="dropdown-item-link" href="m-tech-about.php"><i class="fa-solid fa-angle-right"></i> M.Tech
+            <li><a class="dropdown-item-link" href="m-tech-about"><i class="fa-solid fa-angle-right"></i> M.Tech
                 Computer Engineering</a></li>
-            <li><a class="dropdown-item-link" href="phd-Coordinators-desk.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="phd-Coordinators-desk"><i class="fa-solid fa-angle-right"></i>
                 PhD</a></li>
-            <li><a class="dropdown-item-link" href="co-teaching.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="co-teaching"><i class="fa-solid fa-angle-right"></i>
                 Co-Teaching</a></li>
-            <li><a class="dropdown-item-link" href="infrastructure.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="infrastructure"><i class="fa-solid fa-angle-right"></i>
                 Infrastructure</a></li>
           </ul>
         </li>
@@ -261,15 +261,15 @@ ob_start();
             Research <i class="fa-solid fa-chevron-down dropdown-chevron"></i>
           </a>
           <ul class="nav-dropdown">
-            <li><a class="dropdown-item-link" href="research-area-sigs.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="research-area-sigs"><i class="fa-solid fa-angle-right"></i>
                 Research Coordinator Desk</a></li>
-            <li><a class="dropdown-item-link" href="publication.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="publication"><i class="fa-solid fa-angle-right"></i>
                 Publication</a></li>
-            <li><a class="dropdown-item-link" href="intellectual-property-rights.php"><i
+            <li><a class="dropdown-item-link" href="intellectual-property-rights"><i
                   class="fa-solid fa-angle-right"></i> Intellectual Property Rights</a></li>
-            <li><a class="dropdown-item-link" href="research-funding.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="research-funding"><i class="fa-solid fa-angle-right"></i>
                 Research Funding</a></li>
-            <li><a class="dropdown-item-link" href="consultancy-sponsored-projects.php"><i
+            <li><a class="dropdown-item-link" href="consultancy-sponsored-projects"><i
                   class="fa-solid fa-angle-right"></i> Consultancy/Sponsored Projects</a></li>
           </ul>
         </li>
@@ -280,15 +280,15 @@ ob_start();
             Student Corner <i class="fa-solid fa-chevron-down dropdown-chevron"></i>
           </a>
           <ul class="nav-dropdown">
-            <li><a class="dropdown-item-link" href="syllabus.php"><i class="fa-solid fa-angle-right"></i> Syllabus</a>
+            <li><a class="dropdown-item-link" href="syllabus"><i class="fa-solid fa-angle-right"></i> Syllabus</a>
             </li>
-            <li><a class="dropdown-item-link" href="timetable-examinations.php"><i
+            <li><a class="dropdown-item-link" href="timetable-examinations"><i
                   class="fa-solid fa-angle-right"></i> Examination</a></li>
-            <li><a class="dropdown-item-link" href="timetable.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="timetable"><i class="fa-solid fa-angle-right"></i>
                 Timetable</a></li>
-            <li><a class="dropdown-item-link" href="academic-calender.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="academic-calender"><i class="fa-solid fa-angle-right"></i>
                 Academic Calendar</a></li>
-            <li><a class="dropdown-item-link" href="stud-sat-index.php"><i class="fa-solid fa-angle-right"></i> Student
+            <li><a class="dropdown-item-link" href="stud-sat-index"><i class="fa-solid fa-angle-right"></i> Student
                 Satisfaction Index</a></li>
           </ul>
         </li>
@@ -299,19 +299,19 @@ ob_start();
             Industry Interaction <i class="fa-solid fa-chevron-down dropdown-chevron"></i>
           </a>
           <ul class="nav-dropdown">
-            <li><a class="dropdown-item-link" href="iii-coordinator.php"><i class="fa-solid fa-angle-right"></i> III
+            <li><a class="dropdown-item-link" href="iii-coordinator"><i class="fa-solid fa-angle-right"></i> III
                 Coordinator</a></li>
-            <li><a class="dropdown-item-link" href="placements.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="placements"><i class="fa-solid fa-angle-right"></i>
                 Placements</a></li>
-            <li><a class="dropdown-item-link" href="top-placement.php"><i class="fa-solid fa-angle-right"></i> Top
+            <li><a class="dropdown-item-link" href="top-placement"><i class="fa-solid fa-angle-right"></i> Top
                 Placements 2026</a></li>
-            <li><a class="dropdown-item-link" href="internships.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="internships"><i class="fa-solid fa-angle-right"></i>
                 Internships</a></li>
-            <li><a class="dropdown-item-link" href="mou.php"><i class="fa-solid fa-angle-right"></i> Industry
+            <li><a class="dropdown-item-link" href="mou"><i class="fa-solid fa-angle-right"></i> Industry
                 Association</a></li>
-            <li><a class="dropdown-item-link" href="industrial.php"><i class="fa-solid fa-angle-right"></i> Industrial
+            <li><a class="dropdown-item-link" href="industrial"><i class="fa-solid fa-angle-right"></i> Industrial
                 Visits</a></li>
-            <li><a class="dropdown-item-link" href="alumni.php"><i class="fa-solid fa-angle-right"></i> Alumni</a></li>
+            <li><a class="dropdown-item-link" href="alumni"><i class="fa-solid fa-angle-right"></i> Alumni</a></li>
           </ul>
         </li>
 
@@ -321,21 +321,21 @@ ob_start();
             SDW <i class="fa-solid fa-chevron-down dropdown-chevron"></i>
           </a>
           <ul class="nav-dropdown">
-            <li><a class="dropdown-item-link" href="sdw-coordinators-desk.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="sdw-coordinators-desk"><i class="fa-solid fa-angle-right"></i>
                 SDW Coordinator’s Desk</a></li>
-            <li><a class="dropdown-item-link" href="sdw-chapters.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="sdw-chapters"><i class="fa-solid fa-angle-right"></i>
                 Professional Student Chapters</a></li>
-            <li><a class="dropdown-item-link" href="sdw-higher-studies.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="sdw-higher-studies"><i class="fa-solid fa-angle-right"></i>
                 Higher Studies</a></li>
-            <li><a class="dropdown-item-link" href="sdw-student-activities.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="sdw-student-activities"><i class="fa-solid fa-angle-right"></i>
                 Co-Curricular Activities</a></li>
-            <li><a class="dropdown-item-link" href="sdw-extra-curricular-activities.php"><i
+            <li><a class="dropdown-item-link" href="sdw-extra-curricular-activities"><i
                   class="fa-solid fa-angle-right"></i> Extra Curricular Activities</a></li>
-            <li><a class="dropdown-item-link" href="sdw-isr-nss-cell.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="sdw-isr-nss-cell"><i class="fa-solid fa-angle-right"></i>
                 NSS-ISR Cell</a></li>
-            <li><a class="dropdown-item-link" href="sdw-student-welfare.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="sdw-student-welfare"><i class="fa-solid fa-angle-right"></i>
                 Student Welfare</a></li>
-            <li><a class="dropdown-item-link" href="sdw-magazines.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="sdw-magazines"><i class="fa-solid fa-angle-right"></i>
                 Magazines</a></li>
           </ul>
         </li>
@@ -346,11 +346,11 @@ ob_start();
             FDW <i class="fa-solid fa-chevron-down dropdown-chevron"></i>
           </a>
           <ul class="nav-dropdown">
-            <li><a class="dropdown-item-link" href="fdw-coordinators-desk.php"><i class="fa-solid fa-angle-right"></i>
+            <li><a class="dropdown-item-link" href="fdw-coordinators-desk"><i class="fa-solid fa-angle-right"></i>
                 Coordinator’s Desk</a></li>
-            <li><a class="dropdown-item-link" href="fdp-organized.php"><i class="fa-solid fa-angle-right"></i> FDP
+            <li><a class="dropdown-item-link" href="fdp-organized"><i class="fa-solid fa-angle-right"></i> FDP
                 Organized</a></li>
-            <li><a class="dropdown-item-link" href="fdp-attended.php"><i class="fa-solid fa-angle-right"></i> FDP
+            <li><a class="dropdown-item-link" href="fdp-attended"><i class="fa-solid fa-angle-right"></i> FDP
                 Attended</a></li>
           </ul>
         </li>
@@ -361,18 +361,18 @@ ob_start();
             Achievements <i class="fa-solid fa-chevron-down dropdown-chevron"></i>
           </a>
           <ul class="nav-dropdown">
-            <li><a class="dropdown-item-link" href="faculty-awards.php"><i class="fa-solid fa-angle-right"></i> Faculty
+            <li><a class="dropdown-item-link" href="faculty-awards"><i class="fa-solid fa-angle-right"></i> Faculty
                 Achievements</a></li>
-            <li><a class="dropdown-item-link" href="sdw-student-achievements.php"><i
+            <li><a class="dropdown-item-link" href="sdw-student-achievements"><i
                   class="fa-solid fa-angle-right"></i> Student Achievements</a></li>
-            <li><a class="dropdown-item-link" href="sdw-awards.php"><i class="fa-solid fa-angle-right"></i> SDW
+            <li><a class="dropdown-item-link" href="sdw-awards"><i class="fa-solid fa-angle-right"></i> SDW
                 Awards</a></li>
           </ul>
         </li>
 
         <!-- CONTACT -->
         <li class="nav-item">
-          <a href="contact.php" class="nav-link-btn">CONTACT</a>
+          <a href="contact" class="nav-link-btn">CONTACT</a>
         </li>
       </ul>
     </div>
@@ -401,6 +401,10 @@ $headerHtml = preg_replace_callback('~<a\b[^>]*>~i', function ($match) use ($act
   }
   if (!preg_match('~aria-current=~i', $tag)) $tag = preg_replace('~>$~', ' aria-current="page">', $tag, 1);
   return $tag;
+}, $headerHtml);
+$headerHtml = preg_replace_callback('~(<li class="nav-item">)(.*?)(^[ \t]{8}</li>)~ms', function ($match) {
+  if (!preg_match('~<a\b[^>]*\bactive\b~i', $match[2])) return $match[0];
+  return '<li class="nav-item active">' . $match[2] . $match[3];
 }, $headerHtml);
 echo $headerHtml;
 ?>

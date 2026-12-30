@@ -16,7 +16,7 @@
 <meta content="https://computer.pccoepune.com/m-tech-faculty" property="og:url"/>
 <meta content="assets/images/PCCoE-LOGO/pccoe-logo.webp" property="og:image"/>
 <!-- Favicon -->
-<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,14 +27,15 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
 
 </head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <!-- ==========================================================================
        1. TOP UTILITY STRIP (Contacts, Socials, Direct Admissions & Accessibility)
        ========================================================================== -->
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- ==========================================================================
        4. PAGE HEADER BANNER (Breadcrumb & Title)
        ========================================================================== -->
@@ -49,7 +50,6 @@
 <span class="current-page">Faculty &amp; Staff</span>
 </nav>
 <h1 class="page-title">M.Tech Faculty &amp; Staff</h1>
-<p class="page-subtitle">Meet the faculty and administrative staff supporting the M.Tech Computer Engineering program at PCCOE.</p>
 </div>
 </section>
 <!-- ==========================================================================
@@ -69,10 +69,10 @@
 <i class="fa-solid fa-compass"></i> <b>Academics</b>
 </h6>
 <div class="list-group list-group-flush">
-<a class="list-group-item list-group-item-action" href="academic-coordinators-desk.php">
+<a class="list-group-item list-group-item-action" href="academic-coordinators-desk">
 <i class="fa-solid fa-angle-right me-2 text-primary"></i> Academic Coordinator Desk
               </a>
-<a class="list-group-item list-group-item-action" href="B-tech-comp.php">
+<a class="list-group-item list-group-item-action" href="B-tech-comp">
 <i class="fa-solid fa-angle-right me-2 text-primary"></i> B.Tech Computer Engineering
               </a>
 </div>
@@ -104,7 +104,7 @@
 <div class="accordion-body">
 <div class="row">
 <div class="col-12 col-md-4">
-<article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Dr. Sonali D. Patil" class="profile-photo" loading="lazy" src="assets/images/faculty/dr-sonali-patil.jpg"/></div><h3 class="faculty-card-name">Dr. Sonali D. Patil</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sonalidpatil.com/" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
+<article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Dr. Sonali D. Patil" class="profile-photo" loading="lazy" src="assets/images/faculty/dr-sonali-patil.webp"/></div><h3 class="faculty-card-name">Dr. Sonali D. Patil</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sonalidpatil.com/" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
 </div>
 <div class="col-12 col-md-8 table-responsive">
 <table class="table">
@@ -198,7 +198,7 @@
 <div class="accordion-body">
 <div class="row">
 <div class="col-12 col-md-4">
-<article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Prof. Dr. Sudeep D. Thepade" class="profile-photo" loading="lazy" src="assets/images/faculty2/sudeeep thepade.jpg"/></div><h3 class="faculty-card-name">Prof. Dr. Sudeep D. Thepade</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sudeepthepade.weebly.com/" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
+<article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Prof. Dr. Sudeep D. Thepade" class="profile-photo" loading="lazy" src="assets/images/faculty2/sudeeep thepade.webp"/></div><h3 class="faculty-card-name">Prof. Dr. Sudeep D. Thepade</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sudeepthepade.weebly.com/" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
 </div>
 <div class="col-12 col-md-8 table-responsive">
 <table class="table">
@@ -249,7 +249,7 @@
 <div class="accordion-body">
 <div class="row">
 <div class="col-12 col-md-4">
-<article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Prof. Dr. Swati V. Shinde" class="profile-photo" loading="lazy" src="assets/images/faculty2/swati (3).jpeg"/></div><h3 class="faculty-card-name">Prof. Dr. Swati V. Shinde</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sites.google.com/view/swatishinde/" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
+<article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Prof. Dr. Swati V. Shinde" class="profile-photo" loading="lazy" src="assets/images/faculty2/swati (3).webp"/></div><h3 class="faculty-card-name">Prof. Dr. Swati V. Shinde</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sites.google.com/view/swatishinde/" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
 </div>
 <div class="col-12 col-md-8 table-responsive">
 <table class="table">
@@ -350,7 +350,7 @@
                                                 <center>
                                                     <div class="card">
                                                         <div class="card-body">
-                                                            <img src="assets/images/faculty/Dr. Ketan Desale.webp" class="img-fluid"
+                                                            <img src="assets/images/faculty/Dr. Ketan Desale.webp" alt="Dr. Ketan S. Desale" class="img-fluid"
                                                                 style="height:250px;width: 250px;border-radius: 20px;" align="center">
                                                             <h5 class="card-title" style="margin-top: 5px;"> 	 Dr. Ketan S. Desale
                                                             </h5>
@@ -414,7 +414,7 @@
                                                 <center>
                                                     <div class="card">
                                                         <div class="card-body">
-                                                            <img src="assets/images/faculty/Dr.Deepali Naik.webp" class="img-fluid"
+                                                            <img src="assets/images/faculty/Dr.Deepali Naik.webp" alt="Dr. Deepali Nilesh Naik" class="img-fluid"
                                                                 style="height:250px;width: 250px;border-radius: 20px;" align="center">
                                                             <h5 class="card-title" style="margin-top: 5px;"> 	 Dr. Deepali Nilesh Naik
                                                             </h5>
@@ -473,7 +473,7 @@
 <div class="accordion-body">
 <div class="row">
 <div class="col-12 col-md-4">
-<article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Dr. Reena S. Kharat" class="profile-photo" loading="lazy" src="assets/images/faculty/reena kharat.jpg"/></div><h3 class="faculty-card-name">Dr. Reena S. Kharat</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sites.google.com/view/reenakharat/" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
+<article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Dr. Reena S. Kharat" class="profile-photo" loading="lazy" src="assets/images/faculty/reena kharat.webp"/></div><h3 class="faculty-card-name">Dr. Reena S. Kharat</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sites.google.com/view/reenakharat/" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
 </div>
 <div class="col-12 col-md-8 table-responsive">
 <table class="table">
@@ -518,7 +518,7 @@
 <div class="accordion-body">
 <div class="row">
 <div class="col-12 col-md-4">
-<article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Dr. Aparna Joshi" class="profile-photo" loading="lazy" src="assets/images/faculty/aparna-joshi.jpeg"/></div><h3 class="faculty-card-name">Dr. Aparna Joshi</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sites.google.com/pccoepune.org/aparna-joshi" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
+<article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Dr. Aparna Joshi" class="profile-photo" loading="lazy" src="assets/images/faculty/aparna-joshi.webp"/></div><h3 class="faculty-card-name">Dr. Aparna Joshi</h3><div class="faculty-card-actions mt-2"><a class="faculty-btn-bio" href="https://sites.google.com/pccoepune.org/aparna-joshi" rel="noopener noreferrer" style="text-decoration:none;" target="_blank"><i class="fa-solid fa-globe"></i> Personal Website</a></div></article>
 </div>
 <div class="col-12 col-md-8 table-responsive">
 <table class="table">
@@ -572,7 +572,7 @@
 <div class="accordion-body">
 <div class="row">
 <div class="col-12 col-md-4">
-<article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Mrs. M.R. Nawale" class="profile-photo" loading="lazy" src="assets/images/faculty2/mangal navle (1).jpg"/></div><h3 class="faculty-card-name">Mrs. M.R. Nawale</h3></article>
+<article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Mrs. M.R. Nawale" class="profile-photo" loading="lazy" src="assets/images/faculty2/mangal navle (1).webp"/></div><h3 class="faculty-card-name">Mrs. M.R. Nawale</h3></article>
 </div>
 <div class="col-12 col-md-8 table-responsive">
 <table class="table">
@@ -614,7 +614,7 @@
 <div class="accordion-body">
 <div class="row">
 <div class="col-12 col-md-4">
-<article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Mrs. Mr. A. D. Landge" class="profile-photo" loading="lazy" src="assets/images/admin/a.d.landge.jpg"/></div><h3 class="faculty-card-name">Mrs. Mr. A. D. Landge</h3></article>
+<article class="faculty-card profile-card"><div class="profile-photo-wrap"><img alt="Mrs. Mr. A. D. Landge" class="profile-photo" loading="lazy" src="assets/images/admin/a.d.landge.webp"/></div><h3 class="faculty-card-name">Mrs. Mr. A. D. Landge</h3></article>
 </div>
 <div class="col-12 col-md-8 table-responsive">
 <table class="table">
@@ -661,6 +661,6 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 </body>
 </html>

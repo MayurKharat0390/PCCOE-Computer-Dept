@@ -20,10 +20,10 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://computer.pccoepune.com/sdw-awards.html">
   <meta property="og:image"
-    content="assets/images/CESA/awards/award-2024.jpg">
+    content="assets/images/CESA/awards/award-2024.webp">
 
   <!-- Favicon -->
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,13 +43,14 @@
   <!-- Core Design System Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261228-overview-order">
 </head>
 
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 
   
   <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 
 
   <!-- ==========================================================================
@@ -67,9 +68,6 @@
         <span class="current-page">SDW Awards</span>
       </nav>
       <h1 class="page-title">Student Awards &amp; Recognition</h1>
-      <p class="page-subtitle">
-        Discover student awards, academic achievements, competition victories, innovation recognitions, and excellence awards earned by PCCOE Computer Engineering students.
-      </p>
     </div>
   </section>
 
@@ -151,7 +149,7 @@
                   <div class="award-img-area">
                     <span class="year-badge">2024</span>
                     <span class="award-ribbon">ACM</span>
-                    <img src="assets/images/CESA/awards/award-2024.jpg"
+                    <img src="assets/images/CESA/awards/award-2024.webp"
                       alt="Outstanding Chapter Award 2024">
                   </div>
                   <div class="award-card-body">
@@ -166,7 +164,7 @@
                   <div class="award-img-area">
                     <span class="year-badge">2023</span>
                     <span class="award-ribbon">ACM</span>
-                    <img src="assets/images/CESA/awards/award-2023.jpg"
+                    <img src="assets/images/CESA/awards/award-2023.webp"
                       alt="Outstanding Chapter Activities Award 2023">
                   </div>
                   <div class="award-card-body">
@@ -181,7 +179,7 @@
                   <div class="award-img-area">
                     <span class="year-badge">2022</span>
                     <span class="award-ribbon">ACM</span>
-                    <img src="assets/images/CESA/awards/award-2022.jpg"
+                    <img src="assets/images/CESA/awards/award-2022.webp"
                       alt="Outstanding Community Services Award 2022">
                   </div>
                   <div class="award-card-body">
@@ -196,7 +194,7 @@
                   <div class="award-img-area">
                     <span class="year-badge">2021</span>
                     <span class="award-ribbon">ACM</span>
-                    <img src="assets/images/CESA/awards/award-2021.jpg"
+                    <img src="assets/images/CESA/awards/award-2021.webp"
                       alt="Best Student Chapter Award 2021">
                   </div>
                   <div class="award-card-body">
@@ -211,7 +209,7 @@
                   <div class="award-img-area">
                     <span class="year-badge">2020</span>
                     <span class="award-ribbon">ACM</span>
-                    <img src="assets/images/CESA/awards/award-2020.jpg"
+                    <img src="assets/images/CESA/awards/award-2020.webp"
                       alt="Runner-up for Best Student Chapter 2020">
                   </div>
                   <div class="award-card-body">
@@ -226,7 +224,7 @@
                   <div class="award-img-area">
                     <span class="year-badge">2018</span>
                     <span class="award-ribbon">ACM</span>
-                    <img src="assets/images/CESA/awards/award-2018.jpg"
+                    <img src="assets/images/CESA/awards/award-2018.webp"
                       alt="Runner-Up for Best Student Chapter 2018">
                   </div>
                   <div class="award-card-body">
@@ -254,7 +252,7 @@
 
   <!-- JavaScript -->
   
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 </body>
 
 </html>

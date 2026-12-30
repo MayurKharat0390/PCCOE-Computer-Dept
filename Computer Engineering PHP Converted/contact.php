@@ -23,7 +23,7 @@
     content="assets/images/PCCoE-LOGO/pccoe-logo.webp">
 
   <!-- Favicon -->
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,13 +43,14 @@
   <!-- Core Design System Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261228-overview-order">
 </head>
 
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 
   
   <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 
 
   <!-- ==========================================================================
@@ -65,9 +66,6 @@
         <span class="current-page">Contact</span>
       </nav>
       <h1 class="page-title">Contact Us</h1>
-      <p class="page-subtitle">
-        Find contact details for the Department of Computer Engineering at PCCOE, Pune, or send us a direct inquiry.
-      </p>
     </div>
   </section>
 
@@ -181,7 +179,7 @@
 
   <!-- JavaScript -->
   
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=20261217-sidebar-js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', function () {
       var form = document.getElementById('contact-form');

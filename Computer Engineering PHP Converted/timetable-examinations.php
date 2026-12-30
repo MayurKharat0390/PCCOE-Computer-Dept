@@ -16,7 +16,7 @@
 <meta content="https://www.pccoepune.com/timetable-examinations.php" property="og:url"/>
 <meta content="assets/images/PCCoE-LOGO/pccoe-logo.webp" property="og:image"/>
 <!-- Favicon -->
-<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,13 +27,14 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet">
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
 </link></head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <!-- ==========================================================================
        1. TOP UTILITY STRIP (Contacts, Socials, Direct Admissions & Accessibility)
        ========================================================================== -->
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- ==========================================================================
        4. PAGE HEADER BANNER (Breadcrumb & Title)
        ========================================================================== -->
@@ -48,7 +49,6 @@
 <span class="current-page">Examination Timetables</span>
 </nav>
 <h1 class="page-title">Examination Timetables</h1>
-<p class="page-subtitle">Browse current and archived exam schedules for undergraduate and postgraduate programs.</p>
 </div>
 </section>
 <!-- ==========================================================================
@@ -62,23 +62,7 @@
 <div>
 <!-- Student Corner Navigation Card -->
 <?php $sidebarSection = 'student'; require __DIR__ . '/partials/sidebar.php'; ?>
-<!-- Quick Academics Links -->
-<div class="card shadow-sm border-0 mb-4 overflow-hidden">
-<h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2">
-<i class="fa-solid fa-compass"></i> <b>Academics</b>
-</h6>
-<div class="list-group list-group-flush">
-<a class="list-group-item list-group-item-action" href="academic-coordinators-desk.php">
-<i class="fa-solid fa-angle-right me-2 text-primary"></i> Academic Coordinator Desk
-              </a>
-<a class="list-group-item list-group-item-action" href="B-tech-comp.php">
-<i class="fa-solid fa-angle-right me-2 text-primary"></i> B.Tech Computer Engineering
-              </a>
-<a class="list-group-item list-group-item-action" href="m-tech-about.php">
-<i class="fa-solid fa-angle-right me-2 text-primary"></i> M.Tech Computer Engineering
-              </a>
-</div>
-</div>
+
 </div>
 </aside>
 <!-- Right Main Content Area (col-lg-9 col-md-8) -->
@@ -100,7 +84,7 @@
 <div class="tab-pane fade active show" id="exam-section-1-tab-1">
 <div aria-multiselectable="true" class="panel-group exam-timetable-group" id="exam-accordion-1" role="tablist">
 <h3 style="margin-top:5px;"><strong>Summative Assessment</strong></h3>
-<!--<img src="images/new.gif">-->
+<!--<img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice">-->
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-1" role="tab">
 <h4 class="panel-title">
@@ -110,11 +94,11 @@
 <div aria-labelledby="exam-heading-1" class="collapse exam-timetable-collapse" id="exam-collapse-1" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table SA - FY B.Tech Sem-I Regulation- 2026 &amp; 2023</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table SA - FY B.Tech Sem-I Regulation- 2026 &amp; 2023</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table SA - FY B.Tech Sem-I Regulation- 2026 &amp; 2023" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table SA - FY B.Tech Sem-I Regulation- 2026 &amp; 2023.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table SA - FY B.Tech Sem-I Regulation- 2026 &amp; 2023"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table SA - FY B.Tech Sem-I Regulation-2020 &amp; 2021</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table SA - FY B.Tech Sem-I Regulation-2020 &amp; 2021</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table SA - FY B.Tech Sem-I Regulation-2020 &amp; 2021" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table SA - FY B.Tech Sem-I Regulation-2020 &amp; 2021.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table SA - FY B.Tech Sem-I Regulation-2020 &amp; 2021"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 </div>
@@ -222,7 +206,7 @@
 <div aria-labelledby="exam-heading-5" class="collapse exam-timetable-collapse" id="exam-collapse-5" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table SA - FY B.Tech Working Professionals Sem-I Regulation-2024</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table SA - FY B.Tech Working Professionals Sem-I Regulation-2024</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table SA - FY B.Tech Working Professionals Sem-I Regulation-2024" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table SA - FY B.Tech Working Professionals Sem-I Regulation-2024.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table SA - FY B.Tech Working Professionals Sem-I Regulation-2024"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 </div>
@@ -265,11 +249,11 @@
 <div aria-labelledby="exam-heading-8" class="collapse exam-timetable-collapse" id="exam-collapse-8" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - SY B.Tech Sem-III All Department</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - SY B.Tech Sem-III All Department</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - SY B.Tech Sem-III All Department" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - SY B.Tech Sem-III All Department.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - SY B.Tech Sem-III All Department"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - SY B.Tech Sem-III Working Professionals</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - SY B.Tech Sem-III Working Professionals</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - SY B.Tech Sem-III Working Professionals" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - SY B.Tech Sem-III Working Professionals.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - SY B.Tech Sem-III Working Professionals"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 </div>
@@ -284,32 +268,32 @@
 <div aria-labelledby="exam-heading-9" class="collapse exam-timetable-collapse" id="exam-collapse-9" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - TY B.Tech Sem-V Civil Engineering</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - TY B.Tech Sem-V Civil Engineering</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - TY B.Tech Sem-V Civil Engineering" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - TY B.Tech Sem-V Civil Engineering.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - TY B.Tech Sem-V Civil Engineering"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - TY B.Tech Sem-V Computer Engineering - Regional</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - TY B.Tech Sem-V Computer Engineering - Regional</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - TY B.Tech Sem-V Computer Engineering - Regional" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - TY B.Tech Sem-V Computer Engineering - Regional.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - TY B.Tech Sem-V Computer Engineering - Regional"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - TY B.Tech Sem-V Computer Engineering</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - TY B.Tech Sem-V Computer Engineering</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - TY B.Tech Sem-V Computer Engineering" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - TY B.Tech Sem-V Computer Engineering.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - TY B.Tech Sem-V Computer Engineering"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - TY B.Tech Sem-V Computer Science &amp; Engineering(AI&amp;ML)</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - TY B.Tech Sem-V Computer Science &amp; Engineering(AI&amp;ML)</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - TY B.Tech Sem-V Computer Science &amp; Engineering(AI&amp;ML)" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - TY B.Tech Sem-V Computer Science &amp; Engineering(AI&amp;ML).pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - TY B.Tech Sem-V Computer Science &amp; Engineering(AI&amp;ML)"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - TY B.Tech Sem-V Electronics &amp; Telecommunication Engineering</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - TY B.Tech Sem-V Electronics &amp; Telecommunication Engineering</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - TY B.Tech Sem-V Electronics &amp; Telecommunication Engineering" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - TY B.Tech Sem-V Electronics &amp; Telecommunication Engineering.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - TY B.Tech Sem-V Electronics &amp; Telecommunication Engineering"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - TY B.Tech Sem-V Information Technology</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - TY B.Tech Sem-V Information Technology</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - TY B.Tech Sem-V Information Technology" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - TY B.Tech Sem-V Information Technology.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - TY B.Tech Sem-V Information Technology"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="clearfix"></div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - TY B.Tech Sem-V Mechanical Engineering</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - TY B.Tech Sem-V Mechanical Engineering</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - TY B.Tech Sem-V Mechanical Engineering" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - TY B.Tech Sem-V Mechanical Engineering.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - TY B.Tech Sem-V Mechanical Engineering"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 </div>
@@ -324,32 +308,32 @@
 <div aria-labelledby="exam-heading-10" class="collapse exam-timetable-collapse" id="exam-collapse-10" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - Final Year B.Tech Sem-VII Civil Engineering</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - Final Year B.Tech Sem-VII Civil Engineering</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - Final Year B.Tech Sem-VII Civil Engineering" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - Final Year B.Tech Sem-VII Civil Engineering.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - Final Year B.Tech Sem-VII Civil Engineering"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - Final Year B.Tech Sem-VII Computer Engineering - Regional</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - Final Year B.Tech Sem-VII Computer Engineering - Regional</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - Final Year B.Tech Sem-VII Computer Engineering - Regional" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - Final Year B.Tech Sem-VII Computer Engineering - Regional.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - Final Year B.Tech Sem-VII Computer Engineering - Regional"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - Final Year B.Tech Sem-VII Computer Engineering</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - Final Year B.Tech Sem-VII Computer Engineering</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - Final Year B.Tech Sem-VII Computer Engineering" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - Final Year B.Tech Sem-VII Computer Engineering.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - Final Year B.Tech Sem-VII Computer Engineering"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - Final Year B.Tech Sem-VII Computer Science &amp; Engineering (AI&amp;ML)</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - Final Year B.Tech Sem-VII Computer Science &amp; Engineering (AI&amp;ML)</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - Final Year B.Tech Sem-VII Computer Science &amp; Engineering (AI&amp;ML)" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - Final Year B.Tech Sem-VII Computer Science &amp; Engineering (AI&amp;ML).pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - Final Year B.Tech Sem-VII Computer Science &amp; Engineering (AI&amp;ML)"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - Final Year B.Tech Sem-VII Electronics &amp; Telecommunication Engineering</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - Final Year B.Tech Sem-VII Electronics &amp; Telecommunication Engineering</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - Final Year B.Tech Sem-VII Electronics &amp; Telecommunication Engineering" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - Final Year B.Tech Sem-VII Electronics &amp; Telecommunication Engineering.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - Final Year B.Tech Sem-VII Electronics &amp; Telecommunication Engineering"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - Final Year B.Tech Sem-VII Information Technology</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - Final Year B.Tech Sem-VII Information Technology</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - Final Year B.Tech Sem-VII Information Technology" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - Final Year B.Tech Sem-VII Information Technology.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - Final Year B.Tech Sem-VII Information Technology"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="clearfix"></div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - Final Year B.Tech Sem-VII Mechanical Engineering</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - Final Year B.Tech Sem-VII Mechanical Engineering</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - Final Year B.Tech Sem-VII Mechanical Engineering" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - Final Year B.Tech Sem-VII Mechanical Engineering.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - Final Year B.Tech Sem-VII Mechanical Engineering"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 </div>
@@ -437,7 +421,7 @@
 <div class="tab-pane fade active show" id="UG-25-26">
 <div aria-multiselectable="true" class="panel-group exam-timetable-group" id="exam-accordion-2" role="tablist">
 <h3 style="margin-top:5px;"><strong>Summative Assessment</strong></h3>
-<!--<img src="images/new.gif">-->
+<!--<img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice">-->
 <div class="exam-timetable-item">
 <div class="panel-heading exam-timetable-heading" id="exam-heading-17" role="tab">
 <h4 class="panel-title">
@@ -2359,11 +2343,11 @@
 <div aria-labelledby="exam-heading-66" class="collapse exam-timetable-collapse" id="exam-collapse-66" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table SA - FY M.Tech Sem-I Regulation-2026 &amp; 2024</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table SA - FY M.Tech Sem-I Regulation-2026 &amp; 2024</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table SA - FY M.Tech Sem-I Regulation-2026 &amp; 2024" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table SA - FY M.Tech Sem-I Regulation-2026 &amp; 2024.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table SA - FY M.Tech Sem-I Regulation-2026 &amp; 2024"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table SA - FY M.Tech Sem-I Regulation-2020, 2022, 2023</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table SA - FY M.Tech Sem-I Regulation-2020, 2022, 2023</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table SA - FY M.Tech Sem-I Regulation-2020, 2022, 2023" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table SA - FY M.Tech Sem-I Regulation-2020, 2022, 2023.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table SA - FY M.Tech Sem-I Regulation-2020, 2022, 2023"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 </div>
@@ -2378,7 +2362,7 @@
 <div aria-labelledby="exam-heading-67" class="collapse exam-timetable-collapse" id="exam-collapse-67" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table SA - FY MCA Sem-I Regulation-2026 &amp; 2024</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table SA - FY MCA Sem-I Regulation-2026 &amp; 2024</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table SA - FY MCA Sem-I Regulation-2026 &amp; 2024" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table SA - FY MCA Sem-I Regulation-2026 &amp; 2024.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table SA - FY MCA Sem-I Regulation-2026 &amp; 2024"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 </div>
@@ -2432,7 +2416,7 @@
 <div aria-labelledby="exam-heading-71" class="collapse exam-timetable-collapse" id="exam-collapse-71" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-12 col-xs-12 col-sm-12 col-md-12 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - SY MCA Sem-III Regulation-2024 &amp; 2023 </p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - SY MCA Sem-III Regulation-2024 &amp; 2023 </p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - SY MCA Sem-III Regulation-2024 &amp; 2023" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - SY MCA Sem-III Regulation-2024 &amp; 2023.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - SY MCA Sem-III Regulation-2024 &amp; 2023"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 </div>
@@ -3174,7 +3158,7 @@
 <div aria-labelledby="exam-heading-102" class="collapse exam-timetable-collapse" id="exam-collapse-102" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-12 col-xs-12 col-sm-6 col-md-6 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table SA - FY B.Voc Sem-I All Branch Regulation-2023 &amp; 2021</p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table SA - FY B.Voc Sem-I All Branch Regulation-2023 &amp; 2021</p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table SA - FY B.Voc Sem-I All Branch Regulation-2023 &amp; 2021" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table SA - FY B.Voc Sem-I All Branch Regulation-2023 &amp; 2021.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table SA - FY B.Voc Sem-I All Branch Regulation-2023 &amp; 2021"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 </div>
@@ -3232,7 +3216,7 @@
 <div aria-labelledby="exam-heading-106" class="collapse exam-timetable-collapse" id="exam-collapse-106" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-12 col-xs-12 col-sm-12 col-md-12 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - SY B.Voc Sem-III All Branch Regulation-2023 &amp; 2021 </p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - SY B.Voc Sem-III All Branch Regulation-2023 &amp; 2021 </p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - SY B.Voc Sem-III All Branch Regulation-2023 &amp; 2021" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - SY B.Voc Sem-III All Branch Regulation-2023 &amp; 2021.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - SY B.Voc Sem-III All Branch Regulation-2023 &amp; 2021"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 </div>
@@ -3247,7 +3231,7 @@
 <div aria-labelledby="exam-heading-107" class="collapse exam-timetable-collapse" id="exam-collapse-107" role="tabpanel">
 <div class="panel-body exam-timetable-body">
 <div class="col-12 col-xs-12 col-sm-12 col-md-12 px-15 margintop15">
-<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new.gif"/> Time Table Re-SA - TY B.Voc Sem-V All Branch Regulation-2023 &amp; 2021 </p></div>
+<div class="col-12 col-sm-10 col-md-10 px-5"><p class="para1"><img src="assets/images/ui/new-timetable-notice.webp" alt="New timetable notice"/> Time Table Re-SA - TY B.Voc Sem-V All Branch Regulation-2023 &amp; 2021 </p></div>
 <div class="col-12 col-sm-2 col-md-2 px-5"><a aria-label="Open or download PDF: Time Table Re-SA - TY B.Voc Sem-V All Branch Regulation-2023 &amp; 2021" class="pdf-download-action" href="https://www.pccoepune.com/pdf/timetable/2026-27/Time Table Re-SA - TY B.Voc Sem-V All Branch Regulation-2023 &amp; 2021.pdf" rel="noopener noreferrer" target="_blank" title="Open or download PDF: Time Table Re-SA - TY B.Voc Sem-V All Branch Regulation-2023 &amp; 2021"><span aria-hidden="true" class="pdf-download-file-icon"><i class="fa-solid fa-file-pdf"></i></span><span aria-hidden="true" class="pdf-download-arrow"><i class="fa-solid fa-arrow-down"></i></span></a></div> <div class="clearfix"></div>
 </div>
 </div>
@@ -4047,6 +4031,6 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 </body>
 </html>

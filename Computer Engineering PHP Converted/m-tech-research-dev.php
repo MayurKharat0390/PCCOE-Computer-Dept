@@ -14,9 +14,9 @@
 <meta content="Explore research publications, patents, sponsored projects, and research facilities at PCCOE Pune." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/m-tech-research-dev" property="og:url"/>
-<meta content="assets/images/m-tech/placement-slider-mtech-01.jpg" property="og:image"/>
+<meta content="assets/images/m-tech/placement-slider-mtech-01.webp" property="og:image"/>
 <!-- Favicon -->
-<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,14 +27,15 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
 
 </head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <!-- ==========================================================================
        1. TOP UTILITY STRIP (Contacts, Socials, Direct Admissions & Accessibility)
        ========================================================================== -->
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- ==========================================================================
        4. PAGE HEADER BANNER (Breadcrumb & Title)
        ========================================================================== -->
@@ -49,7 +50,6 @@
 <span class="current-page">Research &amp; Development</span>
 </nav>
 <h1 class="page-title">M.Tech Research &amp; Development</h1>
-<p class="page-subtitle">Explore publications, patents, externally funded projects, and postgraduate research facilities.</p>
 </div>
 </section>
 <!-- ==========================================================================
@@ -69,10 +69,10 @@
 <i class="fa-solid fa-compass"></i> <b>Academics</b>
 </h6>
 <div class="list-group list-group-flush">
-<a class="list-group-item list-group-item-action" href="academic-coordinators-desk.php">
+<a class="list-group-item list-group-item-action" href="academic-coordinators-desk">
 <i class="fa-solid fa-angle-right me-2 text-primary"></i> Academic Coordinator Desk
               </a>
-<a class="list-group-item list-group-item-action" href="B-tech-comp.php">
+<a class="list-group-item list-group-item-action" href="B-tech-comp">
 <i class="fa-solid fa-angle-right me-2 text-primary"></i> B.Tech Computer Engineering
               </a>
 </div>
@@ -87,11 +87,11 @@
 <div class="row">
 <div class="col-12 col-md-6">
 <p class="para1"><strong>Quality Research Publication</strong></p>
-<img alt="Quality research publications by the department" class="img-fluid research-publication-image" src="assets/images/m-tech/Quality-Research-Publication.JPG"/>
+<img alt="Quality research publications by the department" class="img-fluid research-publication-image" src="assets/images/m-tech/Quality-Research-Publication.webp"/>
 </div>
 <div class="col-12 col-md-6">
 <p class="para1"><strong>Patents &amp; Copyrights</strong></p>
-<img alt="Department patents and copyrights" class="img-fluid research-publication-image" src="assets/images/m-tech/Patent-Copyright.JPG"/>
+<img alt="Department patents and copyrights" class="img-fluid research-publication-image" src="assets/images/m-tech/Patent-Copyright.webp"/>
 </div>
 </div>
 <br/>
@@ -372,13 +372,13 @@
 </h2>
 <div aria-labelledby="headingFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample" id="collapseFive">
 <div class="accordion-body">
-<!--img src="assets/images/m-tech/lab-students.jpg" /-->
+<!--img src="assets/images/m-tech/lab-students.webp" /-->
 <div class="container mt-4">
 <div class="row">
 <!-- First Image -->
 <div class="col-12 col-md-4 mb-4">
 <div class="card">
-<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/nvidia-jetson-TX2-developer-kit.png" style="width: 300px; height: 250px;"/>
+<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/nvidia-jetson-TX2-developer-kit.webp" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
 <h5 class="card-title">Nvidia Jetson TX2 Developer Kit</h5>
 </div>
@@ -386,7 +386,7 @@
 </div>
 <div class="col-12 col-md-4 mb-4">
 <div class="card">
-<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/arduino-mega-adk-board.png" style="width: 300px; height: 250px;"/>
+<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/arduino-mega-adk-board.webp" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
 <h5 class="card-title">Nvidia Jetson TX2 Developer Kit</h5>
 </div>
@@ -394,7 +394,7 @@
 </div>
 <div class="col-12 col-md-4 mb-4">
 <div class="card">
-<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/arducam-8mp-sony-imx219-camera-module.png" style="width: 300px; height: 250px;"/>
+<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/arducam-8mp-sony-imx219-camera-module.webp" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
 <h5 class="card-title"> Arduino mega adk board </h5>
 </div>
@@ -406,7 +406,7 @@
 <!-- First Image -->
 <div class="col-12 col-md-4 mb-4">
 <div class="card">
-<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/full-hd-wifi-sports-camera.png" style="width: 300px; height: 250px;"/>
+<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/full-hd-wifi-sports-camera.webp" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
 <h5 class="card-title">arducam 8mp sony imx219 camera module</h5>
 </div>
@@ -414,7 +414,7 @@
 </div>
 <div class="col-12 col-md-4 mb-4">
 <div class="card">
-<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/AI-Vision-Developer-Kit.png" style="width: 300px; height: 250px;"/>
+<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/AI-Vision-Developer-Kit.webp" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
 <h5 class="card-title">Full Hd Wifi Sports camerat</h5>
 </div>
@@ -422,7 +422,7 @@
 </div>
 <div class="col-12 col-md-4 mb-4">
 <div class="card">
-<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/mac-system.png" style="width: 300px; height: 250px;"/>
+<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/mac-system.webp" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
 <h5 class="card-title">AI Vision Developer Kit</h5>
 </div>
@@ -434,7 +434,7 @@
 <!-- First Image -->
 <div class="col-12 col-md-4 mb-4">
 <div class="card">
-<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/hp-proliant-sever.png" style="width: 300px; height: 250px;"/>
+<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/hp-proliant-sever.webp" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
 <h5 class="card-title">Mac System</h5>
 </div>
@@ -442,7 +442,7 @@
 </div>
 <div class="col-12 col-md-4 mb-4">
 <div class="card">
-<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/41ff-server.png" style="width: 300px; height: 250px;"/>
+<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/41ff-server.webp" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
 <h5 class="card-title">Hp Proliant Sever</h5>
 </div>
@@ -450,7 +450,7 @@
 </div>
 <div class="col-12 col-md-4 mb-4">
 <div class="card">
-<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/16g-41ff-Server.png" style="width: 300px; height: 250px;"/>
+<img alt="M.Tech research facility equipment" class="card-img-top" src="assets/images/m-tech/16g-41ff-Server.webp" style="width: 300px; height: 250px;"/>
 <div class="card-body text-center">
 <h5 class="card-title">HP E ML 110 Gen 4208ip 16g 41ff Server</h5>
 </div>
@@ -476,6 +476,6 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 </body>
 </html>

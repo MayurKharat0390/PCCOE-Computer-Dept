@@ -330,7 +330,7 @@ button {
 
 .college-name {
   font-family: var(--font-display);
-  font-size: 1.65rem;
+  font-size: 1.35rem;
   font-weight: 800;
   letter-spacing: -0.01em;
   color: var(--pccoe-navy);
@@ -344,7 +344,7 @@ button {
   justify-content: center;
   gap: 0.65rem;
   font-family: var(--font-display);
-  font-size: 1.32rem;
+  font-size: 1.55rem;
   font-weight: 800;
   color: #ffffff;
   background: linear-gradient(135deg, #042847 0%, #064579 55%, #0a63a8 100%);
@@ -369,7 +369,7 @@ button {
 
 @media (max-width: 575.98px) {
   .dept-title-text {
-    font-size: 0.96rem;
+    font-size: 1.04rem;
     padding: 0.38rem 1rem;
     letter-spacing: 0.04em;
     flex-wrap: wrap;
@@ -476,7 +476,7 @@ button {
   gap: 5px;
   color: rgba(255, 255, 255, 0.92);
   font-size: 0.8rem;
-  font-weight: 600;
+  font-weight: 900;
   text-transform: uppercase;
   letter-spacing: 0.03em;
   padding: 0 11px;
@@ -495,7 +495,7 @@ button {
 .nav-item.active .nav-link-btn {
   background: var(--pccoe-navy-darkest);
   color: var(--pccoe-gold-bright);
-  font-weight: 700;
+  font-weight: 900;
   box-shadow: inset 0 -3px 0 var(--pccoe-gold-primary);
 }
 
@@ -561,7 +561,7 @@ button {
   color: var(--pccoe-navy-darkest);
   border-left: 3px solid var(--pccoe-gold-primary);
   padding-left: 19px;
-  font-weight: 600;
+  font-weight: 800;
 }
 
 .dropdown-item-link:hover i {
@@ -963,7 +963,7 @@ button {
 .sidebar-card {
   background: #ffffff;
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-sm);
+  box-shadow: 0 12px 30px rgba(3, 90, 145, 0.20), 0 4px 10px rgba(3, 42, 71, 0.09);
   border: 1px solid var(--border-light);
   overflow: hidden;
 }
@@ -1199,7 +1199,7 @@ button {
 }
 
 .pillar-mini-card i {
-  font-size: 1.5rem;
+  font-size: 1.35rem;
   color: var(--pccoe-navy-mid);
   margin-bottom: 8px;
 }
@@ -2948,7 +2948,7 @@ button {
     color: #ffffff;
     font-family: var(--font-display);
     font-size: 0.95rem;
-    font-weight: 800;
+    font-weight: 900;
     letter-spacing: 0.03em;
     text-decoration: none;
   }
@@ -3429,8 +3429,8 @@ main.homepage-content-wrapper {
 
 .faculty-metric-content h3 {
   font-family: var(--font-display);
-  font-size: 1.45rem;
-  font-weight: 800;
+  font-size: 1.55rem;
+  font-weight: 900;
   color: var(--pccoe-navy-darkest);
   line-height: 1.1;
   margin-bottom: 2px;
@@ -3438,7 +3438,7 @@ main.homepage-content-wrapper {
 
 .faculty-metric-content p {
   font-size: 0.775rem;
-  font-weight: 600;
+  font-weight: 800;
   color: var(--text-muted);
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -5178,6 +5178,8 @@ a:hover {
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 16px;
 }
+.alumni-photo-group-heading { margin: 1.35rem 0 1rem; padding: 0 0 0.55rem; color: var(--pccoe-navy); border-bottom: 1px solid var(--pccoe-navy-mid); font-size: 0.78rem; font-weight: 800; letter-spacing: 0.08em; line-height: 1.4; text-transform: uppercase; }
+.alumni-photo-group-heading:first-child { margin-top: 0; }
 .industry-achievement-item,
 .industry-partner-logo {
   min-width: 0;
@@ -5248,6 +5250,31 @@ a:hover {
 .higher-study-copy p { color: var(--text-secondary); font-size: 0.9rem; line-height: 1.6; }
 .higher-study-copy .higher-study-institute { margin: 0; color: var(--text-muted); font-size: 0.84rem; }
 .chapter-logo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 14px; }
+.chapter-highlights-slider { position: relative; overflow: hidden; border: 1px solid var(--border-color, #d8e2ee); border-radius: 14px; background: #f6f9fc; }
+.chapter-highlights-slider .carousel-item { text-align: center; }
+.chapter-highlights-slider .carousel-item img { display: block; width: 100%; height: clamp(280px, 52vw, 520px); object-fit: contain; background: #f6f9fc; }
+.chapter-slide-caption { padding: 0.8rem 3.5rem; color: var(--pccoe-navy-darkest); background: #fff; font-size: 1.15rem; font-weight: 800; text-align: center; }
+.chapter-highlights-slider .carousel-control-prev,
+.chapter-highlights-slider .carousel-control-next { top: 50%; bottom: auto; width: 42px; height: 42px; margin: 0 0.75rem; transform: translateY(-50%); border: 1px solid rgba(255,255,255,.85); border-radius: 50%; background: rgba(4,40,71,.88); opacity: 1; }
+.chapter-highlights-slider .carousel-control-prev:hover,
+.chapter-highlights-slider .carousel-control-next:hover { background: var(--pccoe-blue); }
+.chapter-gallery-slider .chapter-gallery-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(0.5rem, 2.5vw, 2rem); padding: 1rem 2.75rem; align-items: stretch; }
+.chapter-gallery-slider .chapter-gallery-row figure { min-width: 0; margin: 0; overflow: hidden; border-radius: 14px; background: #fff; box-shadow: 0 5px 16px rgba(4, 40, 71, 0.12); }
+.chapter-gallery-slider .chapter-gallery-row img { width: 100%; height: clamp(170px, 36vw, 480px); object-fit: contain; background: #f5f8fc; }
+.chapter-gallery-slider .chapter-gallery-row figcaption { min-height: 2.75rem; padding: 0.55rem 0.35rem; color: var(--pccoe-navy-darkest); background: #fff; font-size: clamp(0.68rem, 1.1vw, 0.9rem); font-weight: 700; line-height: 1.35; text-align: center; }
+.chapter-gallery-slider .carousel-control-prev,
+.chapter-gallery-slider .carousel-control-next { border: 2px solid #20b9e8; background: #fff; }
+.chapter-gallery-slider .carousel-control-prev-icon,
+.chapter-gallery-slider .carousel-control-next-icon { filter: invert(38%) sepia(77%) saturate(1910%) hue-rotate(160deg) brightness(93%) contrast(96%); }
+@media (max-width: 575.98px) {
+  .chapter-highlights-slider .carousel-item img { height: clamp(220px, 68vw, 360px); }
+  .chapter-highlights-slider .carousel-control-prev,
+  .chapter-highlights-slider .carousel-control-next { width: 36px; height: 36px; margin: 0 0.4rem; }
+  .chapter-slide-caption { padding: 0.65rem 2.75rem; font-size: 1rem; }
+  .chapter-gallery-slider .chapter-gallery-row { gap: 0.4rem; padding: 0.65rem 2rem; }
+  .chapter-gallery-slider .chapter-gallery-row img { height: 190px; }
+  .chapter-gallery-slider .chapter-gallery-row figcaption { min-height: 2.5rem; padding: 0.4rem 0.2rem; font-size: 0.68rem; }
+}
 .sdw-data-table-wrap { max-width: 100%; }
 .sdw-event-table,
 .sdw-welfare-table { width: 100%; min-width: 0; table-layout: fixed; margin-bottom: 0; }
@@ -5284,6 +5311,17 @@ a:hover {
 .sdw-metric-grid strong { display: block; color: var(--pccoe-navy); font-size: 1.35rem; font-weight: 800; line-height: 1.2; }
 .sdw-stats-grid span,
 .sdw-metric-grid span { display: block; margin-top: 0.35rem; color: var(--text-secondary); font-size: 0.85rem; }
+.magazine-stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); overflow: hidden; background: #fff; border: 1px solid var(--border-light); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); }
+.magazine-overview-card > .card-body { padding: 0 1.25rem 0.75rem !important; }
+.magazine-stats-grid article { min-width: 0; padding: 0.65rem 0.75rem; text-align: center; }
+.magazine-stats-grid article + article { border-left: 1px solid var(--border-light); }
+.magazine-stats-grid strong { display: block; color: var(--pccoe-navy); font-size: clamp(1.35rem, 1.9vw, 1.75rem); font-weight: 800; line-height: 1.1; }
+.magazine-stats-grid span { display: block; margin-top: 0.25rem; color: var(--pccoe-navy-mid); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; }
+@media (max-width: 575.98px) {
+  .magazine-stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .magazine-stats-grid article:nth-child(3) { border-left: 0; border-top: 1px solid var(--border-light); }
+  .magazine-stats-grid article:nth-child(4) { border-top: 1px solid var(--border-light); }
+}
 .sdw-observation-list { margin: 0; padding-left: 1.25rem; color: var(--text-secondary); line-height: 1.7; }
 .sdw-initiative-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 14px; }
 .sdw-initiative-card { min-width: 0; overflow: hidden; background: #fff; border: 1px solid var(--border-light); border-radius: var(--radius-md); box-shadow: var(--shadow-xs); }
@@ -6321,7 +6359,7 @@ body.contrast-high .list-group-item.active span {
 
     .session-modal-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: 1fr;
       gap: 0.8rem;
       margin-bottom: 1rem;
     }
@@ -6471,7 +6509,7 @@ body.contrast-high .list-group-item.active span {
       background: none;
       border: none;
       padding: 4px 0;
-      font-size: 0.96rem;
+      font-size: 1.04rem;
       font-weight: 700;
       color: var(--pccoe-navy-darkest);
       cursor: pointer;
@@ -6561,7 +6599,7 @@ body.contrast-high .list-group-item.active span {
       display: block;
       color: var(--pccoe-navy-darkest);
       font-family: var(--font-display);
-      font-size: 1.5rem;
+      font-size: 1.35rem;
       font-weight: 800;
       line-height: 1.15;
     }
@@ -6687,7 +6725,7 @@ body.contrast-high .list-group-item.active span {
 
     .session-modal-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: 1fr;
       gap: 0.8rem;
       margin-bottom: 1rem;
     }
@@ -7818,6 +7856,15 @@ canvas {
   .sidebar-wrapper {
     order: 2;
   }
+
+  /* Keep page navigation and its video card after the page content on phones. */
+  #main-content > .row > aside {
+    order: 2;
+  }
+
+  #main-content > .row > aside ~ * {
+    order: 1;
+  }
 }
 
 @media (max-width: 640px) {
@@ -7865,7 +7912,7 @@ canvas {
   }
 
   .college-name {
-    font-size: clamp(1rem, 5vw, 1.25rem);
+    font-size: clamp(1rem, 4.6vw, 1.2rem);
     line-height: 1.18;
   }
 
@@ -8031,3 +8078,656 @@ canvas {
     font-size: 0.82rem;
   }
 }
+
+/* Strict monochrome accessibility contrast: black surfaces and white foregrounds. */
+body.contrast-high,
+body.contrast-high * {
+  color: #ffffff !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  border-color: #ffffff !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+body.contrast-high a,
+body.contrast-high button,
+body.contrast-high input,
+body.contrast-high select,
+body.contrast-high textarea,
+body.contrast-high label,
+body.contrast-high th,
+body.contrast-high td {
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+body.contrast-high img,
+body.contrast-high video,
+body.contrast-high iframe {
+  background-color: #000000 !important;
+}
+
+body.contrast-high svg,
+body.contrast-high svg * {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+body.contrast-high ::selection {
+  color: #000000 !important;
+  background: #ffffff !important;
+}
+
+body.contrast-high :focus,
+body.contrast-high :focus-visible {
+  outline-color: #ffffff !important;
+  accent-color: #ffffff !important;
+}
+
+body.contrast-high input,
+body.contrast-high select,
+body.contrast-high textarea,
+body.contrast-high progress,
+body.contrast-high meter {
+  accent-color: #ffffff !important;
+  color-scheme: dark !important;
+}
+
+/* Final monochrome override for every element in high-contrast mode. */
+body.contrast-high,
+body.contrast-high *:not(img):not(video):not(iframe) {
+  color: #fff !important;
+  background: #000 !important;
+  border-color: #fff !important;
+  outline-color: #fff !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  accent-color: #fff !important;
+}
+
+body.contrast-high img,
+body.contrast-high video,
+body.contrast-high iframe {
+  filter: grayscale(1) contrast(1.15) !important;
+}
+
+/* Monochrome component surfaces, while preserving original image colors. */
+body.contrast-high .content-card,
+body.contrast-high .content-card-header,
+body.contrast-high .content-card-body,
+body.contrast-high .content-block-card,
+body.contrast-high .block-header,
+body.contrast-high .sidebar-card,
+body.contrast-high .sidebar-header,
+body.contrast-high .profile-card,
+body.contrast-high .profile-card-header,
+body.contrast-high .faculty-card,
+body.contrast-high .faculty-card-header,
+body.contrast-high .award-card,
+body.contrast-high .award-card-header,
+body.contrast-high .card,
+body.contrast-high .card-header,
+body.contrast-high .card-body {
+  color: #ffffff !important;
+  background: #000000 !important;
+  border-color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+body.contrast-high img,
+body.contrast-high video,
+body.contrast-high iframe {
+  filter: none !important;
+}
+
+/* Ensure no colored component or decorative layer survives high-contrast mode. */
+body.contrast-high,
+body.contrast-high * {
+  color: #ffffff !important;
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  border-color: #ffffff !important;
+  outline-color: #ffffff !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  accent-color: #ffffff !important;
+}
+
+body.contrast-high *::before,
+body.contrast-high *::after {
+  color: #ffffff !important;
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  border-color: #ffffff !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+body.contrast-high img,
+body.contrast-high video,
+body.contrast-high iframe {
+  filter: none !important;
+}
+
+/* High-contrast header and utility-bar colors. */
+html body.contrast-high .top-strip,
+html body.contrast-high .top-strip *,
+html body.contrast-high .brand-header,
+html body.contrast-high .brand-header *,
+html body.contrast-high .nav-wrapper,
+html body.contrast-high .nav-wrapper *,
+html body.contrast-high .nav-container,
+html body.contrast-high .nav-container *,
+html body.contrast-high .spotlight-container,
+html body.contrast-high .spotlight-container *,
+html body.contrast-high .college-name,
+html body.contrast-high .trust-title,
+html body.contrast-high .dept-title-text,
+html body.contrast-high .dept-highlight-name,
+html body.contrast-high a,
+html body.contrast-high .access-btn,
+html body.contrast-high .access-btn * {
+  color: #ffffff !important;
+  background: #000000 !important;
+  background-image: none !important;
+  border-color: #ffffff !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+html body.contrast-high .access-btn.active {
+  color: #ffffff !important;
+  background: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+html body.contrast-high .main-logo-img,
+html body.contrast-high .trust-logo-img {
+  filter: none !important;
+}
+
+html body.contrast-high .nav-dropdown,
+html body.contrast-high .nav-dropdown *,
+html body.contrast-high .nav-dropdown a,
+html body.contrast-high .dropdown-menu,
+html body.contrast-high .dropdown-menu *,
+html body.contrast-high .dropdown-menu a,
+html body.contrast-high .dropdown-item-link,
+html body.contrast-high .dropdown-item-link:hover,
+html body.contrast-high .dropdown-item-link:focus,
+html body.contrast-high .dropdown-item-link:active {
+  color: #ffffff !important;
+  background: #000000 !important;
+  background-image: none !important;
+  border-color: #ffffff !important;
+  text-decoration-color: #ffffff !important;
+}
+
+html body.contrast-high ul.nav-dropdown > li > a.dropdown-item-link,
+html body.contrast-high ul.nav-dropdown > li > a.dropdown-item-link:link,
+html body.contrast-high ul.nav-dropdown > li > a.dropdown-item-link:visited,
+html body.contrast-high ul.nav-dropdown > li > a.dropdown-item-link:hover,
+html body.contrast-high ul.nav-dropdown > li > a.dropdown-item-link:focus,
+html body.contrast-high ul.nav-dropdown > li > a.dropdown-item-link:active,
+html body.contrast-high ul.nav-dropdown > li > a.dropdown-item-link > i {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  text-decoration-color: #ffffff !important;
+}
+
+html body.contrast-high footer a,
+html body.contrast-high footer a:link,
+html body.contrast-high footer a:visited,
+html body.contrast-high footer a:hover,
+html body.contrast-high footer a:focus,
+html body.contrast-high footer a:active,
+html body.contrast-high .site-footer a,
+html body.contrast-high .site-footer a:link,
+html body.contrast-high .site-footer a:visited,
+html body.contrast-high .site-footer a:hover,
+html body.contrast-high .site-footer a:focus,
+html body.contrast-high .site-footer a:active,
+html body.contrast-high .site-footer a * {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-decoration-color: #ffffff !important;
+  background-color: #000000 !important;
+}
+
+html body.contrast-high .breadcrumbs-nav,
+html body.contrast-high .breadcrumbs-nav *,
+html body.contrast-high .breadcrumbs-nav a,
+html body.contrast-high .breadcrumbs-nav a:link,
+html body.contrast-high .breadcrumbs-nav a:visited,
+html body.contrast-high .breadcrumbs-nav a:hover,
+html body.contrast-high .breadcrumbs-nav a:focus,
+html body.contrast-high .breadcrumbs-nav .current-page,
+html body.contrast-high .sidebar-card,
+html body.contrast-high .sidebar-card *,
+html body.contrast-high .sidebar-nav-item a,
+html body.contrast-high .sidebar-nav-item a:hover,
+html body.contrast-high .sidebar-nav-item a:focus,
+html body.contrast-high .sidebar-nav-item.active a,
+html body.contrast-high .sidebar-nav-item a.active,
+html body.contrast-high .list-group-item.active {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background: #000000 !important;
+  background-image: none !important;
+  border-color: #ffffff !important;
+  text-decoration-color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html body.contrast-high .sidebar-card a,
+html body.contrast-high .sidebar-card a:link,
+html body.contrast-high .sidebar-card a:visited,
+html body.contrast-high .sidebar-card a:hover,
+html body.contrast-high .sidebar-card a:focus,
+html body.contrast-high .sidebar-card a:active,
+html body.contrast-high .sidebar-card a * {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-decoration-color: #ffffff !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  border-color: #ffffff !important;
+}
+
+html body.contrast-high .faculty-card a,
+html body.contrast-high .faculty-card a:link,
+html body.contrast-high .faculty-card a:visited,
+html body.contrast-high .faculty-card a:hover,
+html body.contrast-high .faculty-card a:focus,
+html body.contrast-high .faculty-card a:active,
+html body.contrast-high .faculty-card h1,
+html body.contrast-high .faculty-card h2,
+html body.contrast-high .faculty-card h3,
+html body.contrast-high .faculty-card h4,
+html body.contrast-high .faculty-card .faculty-card-name,
+html body.contrast-high .faculty-card .faculty-name {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-decoration-color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html body.contrast-high .sidebar-card .list-group,
+html body.contrast-high .sidebar-card .list-group-item,
+html body.contrast-high .sidebar-card .list-group-item *
+html body.contrast-high .sidebar-nav-list,
+html body.contrast-high .sidebar-nav-item,
+html body.contrast-high .sidebar-nav-item a,
+html body.contrast-high .sidebar-nav-item a * {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  border-color: #ffffff !important;
+  box-shadow: none !important;
+  text-decoration-color: #ffffff !important;
+}
+
+html body.contrast-high .sidebar-card,
+html body.contrast-high .sidebar-card .card-header,
+html body.contrast-high .sidebar-card .list-group,
+html body.contrast-high .sidebar-card .list-group-item,
+html body.contrast-high .sidebar-card .list-group-item::before,
+html body.contrast-high .sidebar-card .list-group-item::after,
+html body.contrast-high .sidebar-card .list-group-item a,
+html body.contrast-high .sidebar-card .list-group-item a:link,
+html body.contrast-high .sidebar-card .list-group-item a:visited,
+html body.contrast-high .sidebar-card .list-group-item a:hover,
+html body.contrast-high .sidebar-card .list-group-item a:focus,
+html body.contrast-high .sidebar-card .list-group-item.active {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  border-color: #ffffff !important;
+  box-shadow: none !important;
+  text-decoration-color: #ffffff !important;
+}
+
+html body.contrast-high a.list-group-item,
+html body.contrast-high a.list-group-item:link,
+html body.contrast-high a.list-group-item:visited,
+html body.contrast-high a.list-group-item:hover,
+html body.contrast-high a.list-group-item:focus,
+html body.contrast-high a.list-group-item:active,
+html body.contrast-high a.list-group-item.active,
+html body.contrast-high a.list-group-item > i {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  border-color: #ffffff !important;
+  text-decoration-color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html body.contrast-high .content-card,
+html body.contrast-high .content-block-card,
+html body.contrast-high .content-card-header,
+html body.contrast-high .content-card-body,
+html body.contrast-high .highlight-item,
+html body.contrast-high .co-teaching-card,
+html body.contrast-high .co-teaching-section,
+html body.contrast-high .accordion-item,
+html body.contrast-high .accordion-button,
+html body.contrast-high .accordion-body,
+html body.contrast-high .result-card,
+html body.contrast-high .table,
+html body.contrast-high .card {
+  border-color: #ffffff !important;
+  outline-color: #ffffff !important;
+}
+
+html body.contrast-high table,
+html body.contrast-high table caption,
+html body.contrast-high table thead,
+html body.contrast-high table tbody,
+html body.contrast-high table tfoot,
+html body.contrast-high table tr,
+html body.contrast-high table th,
+html body.contrast-high table td,
+html body.contrast-high .table-responsive {
+  border-color: #ffffff !important;
+  outline-color: #ffffff !important;
+}
+
+html body.contrast-high table,
+html body.contrast-high table tr,
+html body.contrast-high table th,
+html body.contrast-high table td,
+html body.contrast-high .table,
+html body.contrast-high .table tr,
+html body.contrast-high .table th,
+html body.contrast-high .table td {
+  border: 1px solid #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+html body.contrast-high table,
+html body.contrast-high table.table,
+html body.contrast-high table.table-bordered,
+html body.contrast-high table.table-bordered > :not(caption) > * > *,
+html body.contrast-high table > :not(caption) > * > *,
+html body.contrast-high table th,
+html body.contrast-high table td {
+  --bs-table-border-color: #ffffff !important;
+  border-color: #ffffff !important;
+  border-inline-color: #ffffff !important;
+  border-block-color: #ffffff !important;
+  border-style: solid !important;
+}
+
+html body.contrast-high .top-strip a,
+html body.contrast-high .top-strip a:link,
+html body.contrast-high .top-strip a:visited,
+html body.contrast-high .top-strip a:hover,
+html body.contrast-high .top-strip a:focus,
+html body.contrast-high .top-strip a:active,
+html body.contrast-high .top-strip button,
+html body.contrast-high .top-strip button *,
+html body.contrast-high .top-strip i {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-decoration-color: #ffffff !important;
+  background-color: #000000 !important;
+  border-color: #ffffff !important;
+}
+
+html body.contrast-high .spotlight-container a,
+html body.contrast-high .spotlight-container a:link,
+html body.contrast-high .spotlight-container a:visited,
+html body.contrast-high .spotlight-container a:hover,
+html body.contrast-high .spotlight-container a:focus,
+html body.contrast-high .spotlight-container a:active,
+html body.contrast-high .spotlight-container a * {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-decoration: underline !important;
+  text-decoration-color: #ffffff !important;
+  text-decoration-thickness: 1px !important;
+}
+
+html body.contrast-high .pdf-card,
+html body.contrast-high .pdf-card a,
+html body.contrast-high .pdf-card a:link,
+html body.contrast-high .pdf-card a:visited,
+html body.contrast-high .pdf-card a:hover,
+html body.contrast-high .pdf-card a:focus,
+html body.contrast-high .pdf-card a:active,
+html body.contrast-high .pdf-card a * {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background-color: #000000 !important;
+  border-color: #ffffff !important;
+  text-decoration-color: #ffffff !important;
+}
+
+/* Final Computer Engineering high-contrast border normalization. */
+html body.contrast-high *,
+html body.contrast-high *::before,
+html body.contrast-high *::after {
+  border-color: #ffffff !important;
+  border-image: none !important;
+  outline-color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html body.contrast-high .metric-card,
+html body.contrast-high .metric-card *,
+html body.contrast-high .glance-card,
+html body.contrast-high .glance-card *,
+html body.contrast-high .metric-number,
+html body.contrast-high .metric-value,
+html body.contrast-high .stat-number,
+html body.contrast-high .metric-label,
+html body.contrast-high .stat-label {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  border-color: #ffffff !important;
+  outline-color: #ffffff !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+html body.contrast-high a.list-group-item-action,
+html body.contrast-high a.list-group-item-action:link,
+html body.contrast-high a.list-group-item-action:visited,
+html body.contrast-high a.list-group-item-action:hover,
+html body.contrast-high a.list-group-item-action:focus,
+html body.contrast-high a.list-group-item-action:active,
+html body.contrast-high a.list-group-item-action.active,
+html body.contrast-high a.list-group-item-action > * {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  border-color: #ffffff !important;
+  text-decoration-color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+html body.contrast-high aside.internal-sidebar .sidebar-menu,
+html body.contrast-high aside.internal-sidebar .sidebar-menu li,
+html body.contrast-high aside.internal-sidebar .sidebar-menu li a,
+html body.contrast-high aside.internal-sidebar .sidebar-menu li a:link,
+html body.contrast-high aside.internal-sidebar .sidebar-menu li a:visited,
+html body.contrast-high aside.internal-sidebar .sidebar-menu li a:hover,
+html body.contrast-high aside.internal-sidebar .sidebar-menu li a:focus,
+html body.contrast-high aside.internal-sidebar .sidebar-menu li.active a,
+html body.contrast-high aside.internal-sidebar .sidebar-menu li a * {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background: #000000 !important;
+  background-color: #000000 !important;
+  background-image: none !important;
+  border-color: #ffffff !important;
+  text-decoration-color: #ffffff !important;
+  box-shadow: none !important;
+}
+
+/* Keep every homepage slider indicator small and circular, including active. */
+.broad-slider-dots {
+  gap: 7px;
+  padding: 6px 10px;
+}
+
+.broad-slider-dots .indicator-dot,
+.broad-slider-dots .indicator-dot.active {
+  width: 9px;
+  min-width: 9px;
+  height: 9px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+html body.contrast-high table,
+html body.contrast-high table tr,
+html body.contrast-high table th,
+html body.contrast-high table td,
+html body.contrast-high table.table-bordered > :not(caption) > * > *,
+html body.contrast-high .table-bordered > :not(caption) > * > * {
+  --bs-table-border-color: #ffffff !important;
+  border: 1px solid #ffffff !important;
+  border-top-color: #ffffff !important;
+  border-right-color: #ffffff !important;
+  border-bottom-color: #ffffff !important;
+  border-left-color: #ffffff !important;
+}
+
+html body.contrast-high .placement-table-wrap,
+html body.contrast-high table.placement-table,
+html body.contrast-high table.placement-table tr,
+html body.contrast-high table.placement-table th,
+html body.contrast-high table.placement-table td {
+  --bs-table-border-color: #ffffff !important;
+  border: 1px solid #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+.department-vision-callout {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+  margin: 0 0 1rem;
+  padding: 1.15rem 1.25rem;
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--pccoe-gold-primary);
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #f2f9ff 0%, #ffffff 75%);
+  box-shadow: var(--shadow-sm);
+}
+.department-vision-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--pccoe-navy);
+  color: #ffffff;
+  font-size: 1.15rem;
+}
+.department-vision-kicker {
+  display: block;
+  margin-bottom: 0.15rem;
+  color: var(--pccoe-gold-dark);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.department-vision-copy h4 {
+  margin: 0 0 0.35rem;
+  color: var(--pccoe-navy);
+  font-size: 1rem;
+  font-weight: 800;
+}
+.department-vision-copy p {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+@media (max-width: 575.98px) {
+  .department-vision-callout {
+    grid-template-columns: 38px minmax(0, 1fr);
+    gap: 0.7rem;
+    padding: 0.9rem;
+  }
+  .department-vision-icon {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+/* Keep overview panes aligned to their own content height. */
+.overview-details-grid {
+  align-items: start;
+}
+.overview-details-grid > .info-pane {
+  align-self: start;
+  height: auto;
+  min-height: 0;
+}
+
+/* Use the open overview space for a balanced, full-width mission section. */
+.overview-details-grid > .info-pane:nth-child(3) {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+.overview-details-grid > .info-pane:nth-child(3) .mission-pillar-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+@media (max-width: 767.98px) {
+  .overview-details-grid > .info-pane:nth-child(3) .mission-pillar-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Stack the overview sections in the requested reading order. */
+.overview-details-grid {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+.overview-details-grid > .info-pane:nth-child(3) {
+  grid-column: auto;
+}
+
+/* Force the PHP homepage overview into the requested vertical reading order. */
+body .overview-details-grid {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  align-items: start !important;
+}
+body .overview-details-grid > .info-pane,
+body .overview-details-grid > .department-vision-callout {
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+  height: auto !important;
+  align-self: start !important;
+}
+.faculty-card-actions { display:flex; width:100%; margin-top:auto; }
+.faculty-card-actions .faculty-btn-bio { display:flex; width:100%; min-width:0; min-height:46px; align-items:center; justify-content:center; gap:.45rem; padding:.55rem .65rem; white-space:normal; overflow-wrap:anywhere; word-break:break-word; text-align:center; line-height:1.25; }
+.faculty-card-actions .faculty-btn-bio i { flex:0 0 auto; }
+.coordinator-email-text { min-width:0; max-width:100%; white-space:normal; overflow-wrap:anywhere; word-break:break-word; }
+.faculty-card-actions .faculty-btn-bio { max-width:100%; white-space:normal; overflow-wrap:anywhere; }

@@ -18,11 +18,12 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 </head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- Page Header Banner: Breadcrumbs, Page Title & Subtitle (styled in assets/css/style.css) -->
 <section aria-label="Page title and hierarchy" class="page-header-banner">
 <div class="container">
@@ -46,10 +47,6 @@
 <h1 class="page-title">
      Higher Studies
     </h1>
-<p class="page-subtitle">
-     Higher education destinations and guidance for PCCOE Computer Engineering
-                graduates.
-    </p>
 </div>
 </section>
 <!-- Main Page Content Container (Bootstrap 5 Grid) -->
@@ -112,7 +109,7 @@
 <div class="card-body p-3 p-lg-4">
 <div class="higher-studies-grid">
 <article class="higher-study-card">
-<img alt="Prathamesh Bachav" loading="lazy" src="assets/images/higher-studies/prathamesh.jpeg"/>
+<img alt="Prathamesh Bachav" loading="lazy" src="assets/images/higher-studies/prathamesh.webp"/>
 <div class="higher-study-copy">
 <span class="higher-study-program">
            MBA – NMIMS
@@ -139,7 +136,7 @@
 </div>
 </article>
 <article class="higher-study-card">
-<img alt="Sarthak Phulari" loading="lazy" src="assets/images/higher-studies/sarthak.jpeg"/>
+<img alt="Sarthak Phulari" loading="lazy" src="assets/images/higher-studies/sarthak.webp"/>
 <div class="higher-study-copy">
 <span class="higher-study-program">
            M.Tech – IISc
@@ -165,7 +162,7 @@
 </div>
 </article>
 <article class="higher-study-card">
-<img alt="Makardhwaj Kamble" loading="lazy" src="assets/images/higher-studies/makardhwaj.jpeg"/>
+<img alt="Makardhwaj Kamble" loading="lazy" src="assets/images/higher-studies/makardhwaj.webp"/>
 <div class="higher-study-copy">
 <span class="higher-study-program">
            M.Tech – NIT
@@ -192,7 +189,7 @@
 </div>
 </article>
 <article class="higher-study-card">
-<img alt="Ankita Anarase" loading="lazy" src="assets/images/higher-studies/ankita.jpeg"/>
+<img alt="Ankita Anarase" loading="lazy" src="assets/images/higher-studies/ankita.webp"/>
 <div class="higher-study-copy">
 <span class="higher-study-program">
            MS – University of
@@ -920,7 +917,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
 </script>
 
-<script src="assets/js/main.js">
+<script src="assets/js/main.js?v=20261217-sidebar-js">
 </script>
 </body>
 </html>

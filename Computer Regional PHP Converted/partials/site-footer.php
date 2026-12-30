@@ -45,8 +45,6 @@
             <li><a href="http://www.pccoepune.com/awards.php" target="_blank" rel="noopener noreferrer">Awards</a></li>
             <li><a href="http://www.pccoepune.com/nirf.php" target="_blank" rel="noopener noreferrer">NIRF</a></li>
             <li><a href="http://pcet.org.in/" target="_blank" rel="noopener noreferrer">PCET</a></li>
-            <li><a href="http://www.unipune.ac.in" target="_blank" rel="noopener noreferrer">SPPU</a></li>
-            <li><a href="http://www.aicte-india.org" target="_blank" rel="noopener noreferrer">AICTE</a></li>
           </ul>
         </div>
 
@@ -63,6 +61,25 @@
           </div>
         </div>
 
+      </div>
+
+      <div class="footer-useful-links text-center">
+        <p class="mb-0">
+          <strong>Useful Links :</strong>
+          <span><a href="http://www.unipune.ac.in" target="_blank" rel="noopener noreferrer">SPPU</a></span>
+          <span aria-hidden="true">|</span>
+          <span><a href="http://www.aicte-india.org" target="_blank" rel="noopener noreferrer">AICTE</a></span>
+          <span aria-hidden="true">|</span>
+          <span><a href="http://www.dtemaharashtra.gov.in" target="_blank" rel="noopener noreferrer">DTE</a></span>
+          <span aria-hidden="true">|</span>
+          <span><a href="http://www.ugc.ac.in" target="_blank" rel="noopener noreferrer">UGC</a></span>
+          <span aria-hidden="true">|</span>
+          <span><a href="https://mahaeschol.maharashtra.gov.in/MahaEschol/Scholarships" target="_blank" rel="noopener noreferrer">Samaj Kalyan Vibhag</a></span>
+          <span aria-hidden="true">|</span>
+          <span><a href="http://antiragging.in/site/affidavits_registration_form.aspx" target="_blank" rel="noopener noreferrer">Anti Ragging</a></span>
+          <span aria-hidden="true">|</span>
+          <span><a href="http://www.nbaind.org" target="_blank" rel="noopener noreferrer">NBA</a></span>
+        </p>
       </div>
     </div>
   </div>

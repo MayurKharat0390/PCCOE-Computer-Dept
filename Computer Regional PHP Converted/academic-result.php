@@ -33,14 +33,14 @@
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
   <!-- Shared Design System & Component Styles -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261217-pdf-mono">
 
   <!-- Chart.js Library -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="results/results-data.js"></script>
 </head>
 
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
   <!-- Shared Site Header & Navigation -->
   <?php require __DIR__ . '/partials/site-header.php'; ?>
 
@@ -102,9 +102,9 @@
               </h2>
             </div>
             <div class="p-4 text-center">
-              <div class="bg-light border rounded-3 p-2 d-inline-block">
+              <div class="bg-light border rounded-3 p-2 d-inline-block mw-100">
                 <img src="assets/images/academic-results/2024-25/topper-list-2024-25.webp"
-                  alt="Topper list 2024-25" class="img-fluid rounded" style="max-width: 800px; object-fit: contain;">
+                  alt="Topper list 2024-25" class="img-fluid rounded" style="width: 100%; max-width: min(100%, 800px); height: auto; object-fit: contain;">
               </div>
             </div>
           </section>

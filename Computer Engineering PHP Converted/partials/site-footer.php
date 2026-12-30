@@ -32,7 +32,7 @@
               <li><a href="./">Home</a></li>
               <li><a href="http://www.pccoepune.com/" target="_blank" rel="noopener noreferrer">About PCCOE</a></li>
               <li><a href="http://pcet.org.in/" target="_blank" rel="noopener noreferrer">About PCET</a></li>
-              <li><a href="contact.php">Contact us</a></li>
+              <li><a href="contact">Contact us</a></li>
             </ul>
           </div>
 
@@ -42,7 +42,7 @@
               <li><a href="#" class="footer-menu-heading">Important Links</a></li>
               <li><a href="http://www.unipune.ac.in/" target="_blank" rel="noopener noreferrer">Savitribai Phule Pune University</a></li>
               <li><a href="https://www.aicte-india.org/" target="_blank" rel="noopener noreferrer">All India Council for Technical Education</a></li>
-              <li><a href="nba-docs.php" target="_blank" rel="noopener noreferrer">NBA Documents</a></li>
+              <li><a href="nba-docs" target="_blank" rel="noopener noreferrer">NBA Documents</a></li>
             </ul>
           </div>
 
@@ -51,12 +51,12 @@
             <div class="footer-location-title">
               <i class="fa-solid fa-location-dot"></i> LOCATION
             </div>
-            <div class="footer-map-container">
+            
               <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7560.546565048871!2d73.75211259357907!3d18.651728800000008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b9e76c8fa205%3A0x1b210131915734fd!2sPCCOE%20-%20Pimpri%20Chinchwad%20College%20Of%20Engineering%20%7C%20Autonomous%20Engineering%20College%20in%20Pune!5e0!3m2!1sen!2sus!4v1673342758968!5m2!1sen!2sus"
-                title="PCCOE Akurdi Campus Map Location" loading="lazy"
+                title="PCCOE Akurdi Campus Map Location" width="100%" loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"></iframe>
-            </div>
+            
           </div>
 
         </div>

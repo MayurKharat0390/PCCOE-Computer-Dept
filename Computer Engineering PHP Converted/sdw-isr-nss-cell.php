@@ -18,11 +18,12 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 </head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- Page Header Banner: Breadcrumbs, Page Title & Subtitle (styled in assets/css/style.css) -->
 <section aria-label="Page title and hierarchy" class="page-header-banner">
 <div class="container">
@@ -46,9 +47,6 @@
 <h1 class="page-title">
      NSS-ISR Cell
     </h1>
-<p class="page-subtitle">
-     Student-led social responsibility, literacy, environmental, and community initiatives at PCCOE.
-    </p>
 </div>
 </section>
 <!-- Main Page Content Container (Bootstrap 5 Grid) -->
@@ -72,7 +70,7 @@
 <div class="col-12 col-md-4 text-center">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
-<img alt="Mr. Abhishek Raut" class="profile-photo" loading="lazy" src="assets/images/faculty/abhishek-raut.png"/>
+<img alt="Mr. Abhishek Raut" class="profile-photo" loading="lazy" src="assets/images/faculty/abhishek-raut.webp"/>
 </div>
 <h3 class="faculty-card-name">
            Mr. Abhishek Raut
@@ -100,7 +98,7 @@
 <div class="faculty-cards-grid sdw-initiative-grid">
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Shantanu Mali" class="faculty-avatar-img" loading="lazy" src="assets/images/nss-isr/Shantanu-mali.png"/>
+<img alt="Shantanu Mali" class="faculty-avatar-img" loading="lazy" src="assets/images/nss-isr/Shantanu-mali.webp"/>
 </div>
 <h3 class="faculty-card-name">
           Shantanu Mali
@@ -111,7 +109,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Manali Thorat" class="faculty-avatar-img" loading="lazy" src="assets/images/nss-isr/manali-thorat.png"/>
+<img alt="Manali Thorat" class="faculty-avatar-img" loading="lazy" src="assets/images/nss-isr/manali-thorat.webp"/>
 </div>
 <h3 class="faculty-card-name">
           Manali Thorat
@@ -122,7 +120,7 @@
 </article>
 <article class="faculty-card">
 <div class="faculty-avatar-box">
-<img alt="Aadesh Samudre" class="faculty-avatar-img" loading="lazy" src="assets/images/nss-isr/adesh-sumodre.png"/>
+<img alt="Aadesh Samudre" class="faculty-avatar-img" loading="lazy" src="assets/images/nss-isr/adesh-sumodre.webp"/>
 </div>
 <h3 class="faculty-card-name">
           Aadesh Samudre
@@ -142,7 +140,7 @@
 <div class="sdw-initiative-grid sdw-featured-initiative-grid">
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Light of Literacy (Book Donation)" loading="lazy" src="assets/images/nss-isr/light-of-literacy.jpg"/>
+<img alt="Light of Literacy (Book Donation)" loading="lazy" src="assets/images/nss-isr/light-of-literacy.webp"/>
 <span class="sdw-initiative-category">
            Education
           </span>
@@ -161,7 +159,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Eco-Friendly Festival Initiative" loading="lazy" src="assets/images/nss-isr/eco-friendly-festival-initiative.jpg"/>
+<img alt="Eco-Friendly Festival Initiative" loading="lazy" src="assets/images/nss-isr/eco-friendly-festival-initiative.webp"/>
 <span class="sdw-initiative-category">
            Environment
           </span>
@@ -180,7 +178,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Eco-Friendly Environment Drive" loading="lazy" src="assets/images/nss-isr/eco-friendly-environment-drive.jpg"/>
+<img alt="Eco-Friendly Environment Drive" loading="lazy" src="assets/images/nss-isr/eco-friendly-environment-drive.webp"/>
 <span class="sdw-initiative-category">
            Cleanliness
           </span>
@@ -199,7 +197,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="NSS Seva Setu – River Cleaning Drive" loading="lazy" src="assets/images/nss-isr/nss-seva-setu-river-cleaning-drive.jpg"/>
+<img alt="NSS Seva Setu – River Cleaning Drive" loading="lazy" src="assets/images/nss-isr/nss-seva-setu-river-cleaning-drive.webp"/>
 <span class="sdw-initiative-category">
            Sustainability
           </span>
@@ -218,7 +216,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Digital &amp; Finance Literacy Session" loading="lazy" src="assets/images/nss-isr/digital-finance-literacy-session.jpg"/>
+<img alt="Digital &amp; Finance Literacy Session" loading="lazy" src="assets/images/nss-isr/digital-finance-literacy-session.webp"/>
 <span class="sdw-initiative-category">
            Awareness
           </span>
@@ -246,7 +244,7 @@
 <div class="sdw-initiative-grid sdw-featured-initiative-grid">
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Solidarity Candles March" loading="lazy" src="assets/images/nss-isr/solidarity-candles-march.jpg"/>
+<img alt="Solidarity Candles March" loading="lazy" src="assets/images/nss-isr/solidarity-candles-march.webp"/>
 <span class="sdw-initiative-category">
            Social Awareness
           </span>
@@ -265,7 +263,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Har Ghar Tiranga" loading="lazy" src="assets/images/nss-isr/har-ghar-tiranga.jpg"/>
+<img alt="Har Ghar Tiranga" loading="lazy" src="assets/images/nss-isr/har-ghar-tiranga.webp"/>
 <span class="sdw-initiative-category">
            Patriotism
           </span>
@@ -284,7 +282,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Swami Vivekananda Session" loading="lazy" src="assets/images/nss-isr/swami-vivekananda-session.jpg"/>
+<img alt="Swami Vivekananda Session" loading="lazy" src="assets/images/nss-isr/swami-vivekananda-session.webp"/>
 <span class="sdw-initiative-category">
            Inspiration
           </span>
@@ -303,7 +301,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Cancer Awareness Session" loading="lazy" src="assets/images/nss-isr/cancer-awareness-session.jpg"/>
+<img alt="Cancer Awareness Session" loading="lazy" src="assets/images/nss-isr/cancer-awareness-session.webp"/>
 <span class="sdw-initiative-category">
            Health
           </span>
@@ -322,7 +320,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Voter Registration Drive" loading="lazy" src="assets/images/nss-isr/voter-registration-drive.jpg"/>
+<img alt="Voter Registration Drive" loading="lazy" src="assets/images/nss-isr/voter-registration-drive.webp"/>
 <span class="sdw-initiative-category">
            Civic Engagement
           </span>
@@ -341,7 +339,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Plastic Collection" loading="lazy" src="assets/images/nss-isr/plastic-collection.jpg"/>
+<img alt="Plastic Collection" loading="lazy" src="assets/images/nss-isr/plastic-collection.webp"/>
 <span class="sdw-initiative-category">
            Environment
           </span>
@@ -360,7 +358,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Anika (Sex Education)" loading="lazy" src="assets/images/nss-isr/anika-sex-education.jpg"/>
+<img alt="Anika (Sex Education)" loading="lazy" src="assets/images/nss-isr/anika-sex-education.webp"/>
 <span class="sdw-initiative-category">
            Well-being
           </span>
@@ -388,7 +386,7 @@
 <div class="sdw-initiative-grid sdw-featured-initiative-grid">
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Blood Donation" loading="lazy" src="assets/images/nss-isr/blood-donation.jpg"/>
+<img alt="Blood Donation" loading="lazy" src="assets/images/nss-isr/blood-donation.webp"/>
 <span class="sdw-initiative-category">
            Health
           </span>
@@ -407,7 +405,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Ganpati Visarjan" loading="lazy" src="assets/images/nss-isr/ganpati-visarjan.jpg"/>
+<img alt="Ganpati Visarjan" loading="lazy" src="assets/images/nss-isr/ganpati-visarjan.webp"/>
 <span class="sdw-initiative-category">
            Community
           </span>
@@ -426,7 +424,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Meri Matti Mera Desh (Pledge)" loading="lazy" src="assets/images/nss-isr/meri-matti-mera-desh.jpg"/>
+<img alt="Meri Matti Mera Desh (Pledge)" loading="lazy" src="assets/images/nss-isr/meri-matti-mera-desh.webp"/>
 <span class="sdw-initiative-category">
            Nation Building
           </span>
@@ -445,7 +443,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Anika (Navdurga)" loading="lazy" src="assets/images/nss-isr/anika-navdurga.jpg"/>
+<img alt="Anika (Navdurga)" loading="lazy" src="assets/images/nss-isr/anika-navdurga.webp"/>
 <span class="sdw-initiative-category">
            Women Empowerment
           </span>
@@ -464,7 +462,7 @@
 </article>
 <article class="sdw-initiative-card sdw-featured-initiative-card">
 <div class="sdw-initiative-media">
-<img alt="Selfie with Matti" loading="lazy" src="assets/images/nss-isr/selfie-with-matti.jpg"/>
+<img alt="Selfie with Matti" loading="lazy" src="assets/images/nss-isr/selfie-with-matti.webp"/>
 <span class="sdw-initiative-category">
            Cultural Connect
           </span>
@@ -491,7 +489,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
 </script>
 
-<script src="assets/js/main.js">
+<script src="assets/js/main.js?v=20261217-sidebar-js">
 </script>
 </body>
 </html>

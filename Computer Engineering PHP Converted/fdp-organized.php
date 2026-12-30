@@ -14,9 +14,9 @@
 <meta content="Explore AI, research, innovation, and emerging technology Faculty Development Programs organized by PCCOE Computer Engineering for academicians and industry professionals." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://computer.pccoepune.com/fdp-organized.html" property="og:url"/>
-<meta content="assets/images/fdp/activities/agentic-ai-ecosystem-01.jpg" property="og:image"/>
+<meta content="assets/images/fdp/activities/agentic-ai-ecosystem-01.webp" property="og:image"/>
 <!-- Favicon -->
-<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,10 +27,11 @@
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
 </link></head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- ==========================================================================
        4. PAGE HEADER BANNER (Breadcrumb & Title)
        ========================================================================== -->
@@ -45,10 +46,6 @@
 <span class="current-page">FDP Organized</span>
 </nav>
 <h1 class="page-title">Faculty Development Programs Organized</h1>
-<p class="page-subtitle">
-        Explore AI, research, innovation, and emerging technology Faculty Development Programs organized by PCCOE
-        Computer Engineering for academicians and industry professionals.
-      </p>
 </div>
 </section>
 <!-- ==========================================================================
@@ -85,32 +82,32 @@
 <strong>No of Participants:</strong> 105<br/>
 <strong>Duration:</strong> 9th Feb to 14th Feb 2026
             </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel slide fdp-carousel" data-bs-interval="4500" data-bs-ride="carousel" id="fdpCarousel6">
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-indicators">
 <button aria-current="true" aria-label="Slide 1" class="active" data-bs-slide-to="0" data-bs-target="#fdpCarousel6" type="button"></button>
 <button aria-label="Slide 2" data-bs-slide-to="1" data-bs-target="#fdpCarousel6" type="button"></button>
 <button aria-label="Slide 3" data-bs-slide-to="2" data-bs-target="#fdpCarousel6" type="button"></button>
 <button aria-label="Slide 4" data-bs-slide-to="3" data-bs-target="#fdpCarousel6" type="button"></button>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-inner">
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item active">
-<img alt="Agentic AI Ecosystem Slide 1" class="d-block" src="assets/images/fdp/activities/agentic-ai-ecosystem-01.jpg"/>
+<img alt="Agentic AI Ecosystem Slide 1" class="d-block" src="assets/images/fdp/activities/agentic-ai-ecosystem-01.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Agentic AI Ecosystem Slide 2" class="d-block" src="assets/images/fdp/activities/agentic-ai-ecosystem-02.jpeg"/>
+<img alt="Agentic AI Ecosystem Slide 2" class="d-block" src="assets/images/fdp/activities/agentic-ai-ecosystem-02.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Agentic AI Ecosystem Slide 3" class="d-block" src="assets/images/fdp/activities/agentic-ai-ecosystem-03.png"/>
+<img alt="Agentic AI Ecosystem Slide 3" class="d-block" src="assets/images/fdp/activities/agentic-ai-ecosystem-03.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Agentic AI Ecosystem Slide 4" class="d-block" src="assets/images/fdp/activities/agentic-ai-ecosystem-04.png"/>
+<img alt="Agentic AI Ecosystem Slide 4" class="d-block" src="assets/images/fdp/activities/agentic-ai-ecosystem-04.webp"/>
 </div>
 </div>
 <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#fdpCarousel6" type="button">
@@ -141,9 +138,9 @@
 <strong>No of Participants:</strong> 86<br/>
 <strong>Duration:</strong> 02nd Feb to 07th Feb 2026
             </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel slide fdp-carousel" data-bs-interval="4500" data-bs-ride="carousel" id="fdpCarousel5">
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-indicators">
 <button aria-current="true" aria-label="Slide 1" class="active" data-bs-slide-to="0" data-bs-target="#fdpCarousel5" type="button"></button>
 <button aria-label="Slide 2" data-bs-slide-to="1" data-bs-target="#fdpCarousel5" type="button"></button>
@@ -152,31 +149,31 @@
 <button aria-label="Slide 5" data-bs-slide-to="4" data-bs-target="#fdpCarousel5" type="button"></button>
 <button aria-label="Slide 6" data-bs-slide-to="5" data-bs-target="#fdpCarousel5" type="button"></button>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-inner">
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item active">
-<img alt="Decentralized AI Feb 2026 Slide 1" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-01.jpeg"/>
+<img alt="Decentralized AI Feb 2026 Slide 1" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-01.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Feb 2026 Slide 2" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-02.jpg"/>
+<img alt="Decentralized AI Feb 2026 Slide 2" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-02.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Feb 2026 Slide 3" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-03.jpg"/>
+<img alt="Decentralized AI Feb 2026 Slide 3" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-03.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Feb 2026 Slide 4" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-04.jpg"/>
+<img alt="Decentralized AI Feb 2026 Slide 4" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-04.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Feb 2026 Slide 5" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-05.jpg"/>
+<img alt="Decentralized AI Feb 2026 Slide 5" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-05.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Feb 2026 Slide 6" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-06.jpg"/>
+<img alt="Decentralized AI Feb 2026 Slide 6" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02-feb-07-feb-06.webp"/>
 </div>
 </div>
 <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#fdpCarousel5" type="button">
@@ -207,9 +204,9 @@
 <strong>No of Participants:</strong> 150<br/>
 <strong>Duration:</strong> 19 to 24 January 2026
             </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel slide fdp-carousel" data-bs-interval="4500" data-bs-ride="carousel" id="fdpCarousel4">
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-indicators">
 <button aria-current="true" aria-label="Slide 1" class="active" data-bs-slide-to="0" data-bs-target="#fdpCarousel4" type="button"></button>
 <button aria-label="Slide 2" data-bs-slide-to="1" data-bs-target="#fdpCarousel4" type="button"></button>
@@ -217,27 +214,27 @@
 <button aria-label="Slide 4" data-bs-slide-to="3" data-bs-target="#fdpCarousel4" type="button"></button>
 <button aria-label="Slide 5" data-bs-slide-to="4" data-bs-target="#fdpCarousel4" type="button"></button>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-inner">
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item active">
-<img alt="Medical Imaging AI Slide 1" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-01.jpg"/>
+<img alt="Medical Imaging AI Slide 1" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-01.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Medical Imaging AI Slide 2" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-02.jpeg"/>
+<img alt="Medical Imaging AI Slide 2" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-02.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Medical Imaging AI Slide 3" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-03.jpg"/>
+<img alt="Medical Imaging AI Slide 3" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-03.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Medical Imaging AI Slide 4" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-04.png"/>
+<img alt="Medical Imaging AI Slide 4" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-04.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Medical Imaging AI Slide 5" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-05.png"/>
+<img alt="Medical Imaging AI Slide 5" class="d-block" src="assets/images/fdp/activities/next-generation-ai-medical-imaging-05.webp"/>
 </div>
 </div>
 <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#fdpCarousel4" type="button">
@@ -268,32 +265,32 @@
 <strong>No of Participants:</strong> 27<br/>
 <strong>Duration:</strong> 25/11/2025
             </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel slide fdp-carousel" data-bs-interval="4500" data-bs-ride="carousel" id="fdpCarousel3">
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-indicators">
 <button aria-current="true" aria-label="Slide 1" class="active" data-bs-slide-to="0" data-bs-target="#fdpCarousel3" type="button"></button>
 <button aria-label="Slide 2" data-bs-slide-to="1" data-bs-target="#fdpCarousel3" type="button"></button>
 <button aria-label="Slide 3" data-bs-slide-to="2" data-bs-target="#fdpCarousel3" type="button"></button>
 <button aria-label="Slide 4" data-bs-slide-to="3" data-bs-target="#fdpCarousel3" type="button"></button>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-inner">
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item active">
-<img alt="Research Innovations Slide 1" class="d-block" src="assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-01.jpg"/>
+<img alt="Research Innovations Slide 1" class="d-block" src="assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-01.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Research Innovations Slide 2" class="d-block" src="assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-02.jpg"/>
+<img alt="Research Innovations Slide 2" class="d-block" src="assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-02.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Research Innovations Slide 3" class="d-block" src="assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-03.jpg"/>
+<img alt="Research Innovations Slide 3" class="d-block" src="assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-03.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Research Innovations Slide 4" class="d-block" src="assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-04.jpg"/>
+<img alt="Research Innovations Slide 4" class="d-block" src="assets/images/fdp/activities/transforming-classroom-ideas-into-research-innovations-04.webp"/>
 </div>
 </div>
 <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#fdpCarousel3" type="button">
@@ -323,32 +320,32 @@
 <strong>No of Participants:</strong> 90<br/>
 <strong>Duration:</strong> 18/8/2025 to 25/08/2025
             </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel slide fdp-carousel" data-bs-interval="4500" data-bs-ride="carousel" id="fdpCarousel2">
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-indicators">
 <button aria-current="true" aria-label="Slide 1" class="active" data-bs-slide-to="0" data-bs-target="#fdpCarousel2" type="button"></button>
 <button aria-label="Slide 2" data-bs-slide-to="1" data-bs-target="#fdpCarousel2" type="button"></button>
 <button aria-label="Slide 3" data-bs-slide-to="2" data-bs-target="#fdpCarousel2" type="button"></button>
 <button aria-label="Slide 4" data-bs-slide-to="3" data-bs-target="#fdpCarousel2" type="button"></button>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-inner">
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item active">
-<img alt="Decentralized AI Aug 2025 Slide 1" class="d-block" src="assets/images/fdp/activities/decentralized-ai-01.jpeg"/>
+<img alt="Decentralized AI Aug 2025 Slide 1" class="d-block" src="assets/images/fdp/activities/decentralized-ai-01.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Aug 2025 Slide 2" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02.jpeg"/>
+<img alt="Decentralized AI Aug 2025 Slide 2" class="d-block" src="assets/images/fdp/activities/decentralized-ai-02.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Aug 2025 Slide 3" class="d-block" src="assets/images/fdp/activities/decentralized-ai-03.jpeg"/>
+<img alt="Decentralized AI Aug 2025 Slide 3" class="d-block" src="assets/images/fdp/activities/decentralized-ai-03.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Decentralized AI Aug 2025 Slide 4" class="d-block" src="assets/images/fdp/activities/decentralized-ai-04.jpeg"/>
+<img alt="Decentralized AI Aug 2025 Slide 4" class="d-block" src="assets/images/fdp/activities/decentralized-ai-04.webp"/>
 </div>
 </div>
 <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#fdpCarousel2" type="button">
@@ -379,32 +376,32 @@
 <strong>No of Participants:</strong> 45<br/>
 <strong>Duration:</strong> 18th August – 23rd August 2025
             </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel slide fdp-carousel" data-bs-interval="4500" data-bs-ride="carousel" id="fdpCarousel1">
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-indicators">
 <button aria-current="true" aria-label="Slide 1" class="active" data-bs-slide-to="0" data-bs-target="#fdpCarousel1" type="button"></button>
 <button aria-label="Slide 2" data-bs-slide-to="1" data-bs-target="#fdpCarousel1" type="button"></button>
 <button aria-label="Slide 3" data-bs-slide-to="2" data-bs-target="#fdpCarousel1" type="button"></button>
 <button aria-label="Slide 4" data-bs-slide-to="3" data-bs-target="#fdpCarousel1" type="button"></button>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-inner">
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item active">
-<img alt="Pedagogical Methods Slide 1" class="d-block" src="assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-01.jpg"/>
+<img alt="Pedagogical Methods Slide 1" class="d-block" src="assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-01.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Pedagogical Methods Slide 2" class="d-block" src="assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-02.jpg"/>
+<img alt="Pedagogical Methods Slide 2" class="d-block" src="assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-02.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Pedagogical Methods Slide 3" class="d-block" src="assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-03.jpg"/>
+<img alt="Pedagogical Methods Slide 3" class="d-block" src="assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-03.webp"/>
 </div>
-<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js) -->
+<!-- Image Slider / Carousel Component (styled in assets/css/style.css, powered by Bootstrap 5 / assets/js/main.js?v=20261217-sidebar-js) -->
 <div class="carousel-item">
-<img alt="Pedagogical Methods Slide 4" class="d-block" src="assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-04.jpg"/>
+<img alt="Pedagogical Methods Slide 4" class="d-block" src="assets/images/fdp/activities/innovative-pedagogical-and-assessment-methods-04.webp"/>
 </div>
 </div>
 <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#fdpCarousel1" type="button">
@@ -426,6 +423,6 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 </body>
 </html>

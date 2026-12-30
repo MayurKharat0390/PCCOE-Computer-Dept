@@ -14,7 +14,7 @@
   <meta name="author" content="PCCOE Computer Engineering Dept">
 
   <!-- Favicon -->
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,16 +35,17 @@
   <!-- Core Design System Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261228-overview-order">
 </head>
 
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 
   <!-- ==========================================================================
        1. TOP UTILITY STRIP (Contacts, Socials, Direct Admissions & Accessibility)
        ========================================================================== -->
   
   <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 
 
   <!-- ==========================================================================
@@ -79,10 +80,10 @@
         <i class="fa-solid fa-compass"></i> About Us
       </div>
       <ul class="sidebar-menu">
-        <li><a href="about.php"><i class="fa-solid fa-chevron-right"></i> About Department</a></li>
-        <li><a href="hod-desk.php"><i class="fa-solid fa-chevron-right"></i> HOD Desk</a></li>
-        <li><a href="bos.php"><i class="fa-solid fa-chevron-right"></i> Board Of Studies</a></li>
-        <li class="active"><a href="dab.php"><i class="fa-solid fa-chevron-right"></i> Department of Advisory Board (DAB)</a></li>
+        <li><a href="about"><i class="fa-solid fa-chevron-right"></i> About Department</a></li>
+        <li><a href="hod-desk"><i class="fa-solid fa-chevron-right"></i> HOD Desk</a></li>
+        <li><a href="bos"><i class="fa-solid fa-chevron-right"></i> Board Of Studies</a></li>
+        <li class="active"><a href="dab"><i class="fa-solid fa-chevron-right"></i> Department of Advisory Board (DAB)</a></li>
       </ul>
 
       <!-- Video Section -->
@@ -271,7 +272,7 @@
 
   <!-- JavaScript -->
   
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 
   <!-- Live DAB Member Search Script with Dynamic Rowspan Adaptation -->
   <script>

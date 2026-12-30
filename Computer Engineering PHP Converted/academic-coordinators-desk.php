@@ -16,7 +16,7 @@
 <meta content="https://computer.pccoepune.com/academic-coordinators-desk.html" property="og:url"/>
 <meta content="assets/images/PCCoE-LOGO/pccoe-logo.webp" property="og:image"/>
 <!-- Favicon -->
-<link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -27,13 +27,14 @@
 <link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" rel="stylesheet"/>
 <!-- Core Design System Stylesheet -->
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
+<link href="assets/css/style.css?v=20261228-email-wrap" rel="stylesheet"/>
 </link></head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <!-- ==========================================================================
        1. TOP UTILITY STRIP (Contacts, Socials, Direct Admissions & Accessibility)
        ========================================================================== -->
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- ==========================================================================
        4. PAGE HEADER BANNER (Breadcrumb & Title)
        ========================================================================== -->
@@ -47,11 +48,7 @@
 <i class="fa-solid fa-chevron-right"></i>
 <span class="current-page">Academic Coordinator Desk</span>
 </nav>
-<h1 class="page-title">Academic Coordinator Desk</h1>
-<p class="page-subtitle">
-        The department academic activities are managed through dedicated coordinators for each class and overall
-        planning. Connect with the concerned coordinator for academic support and guidance.
-      </p>
+<h1 class="page-title">Academic Coordinator Desk</h1><p class="page-subtitle">The department academic activities are managed through dedicated coordinators for each class and overall planning. Connect with the concerned coordinator for academic support and guidance.</p>
 </div>
 </section>
 <!-- ==========================================================================
@@ -85,13 +82,13 @@
 <div class="col-12 col-sm-6 col-xl-3">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
-<img alt="Dr. Aparna Joshi" class="profile-photo" src="assets/images/faculty/aparna-joshi.jpeg"/>
+<img alt="Dr. Aparna Joshi" class="profile-photo" src="assets/images/faculty/aparna-joshi.webp"/>
 </div>
 <h5 class="faculty-card-name">Dr. Aparna Joshi</h5>
 <p class="faculty-card-desig mb-3">Overall Academic Coordinator</p>
 <div class="faculty-card-actions">
 <a class="faculty-btn-bio" href="mailto:aparna.joshi@pccoepune.org" style="text-decoration:none;" title="aparna.joshi@pccoepune.org">
-<i class="fa-solid fa-envelope"></i> Email
+<i class="fa-solid fa-envelope"></i><span class="coordinator-email-text">aparna.joshi@pccoepune.org</span>
                     </a>
 </div>
 </article>
@@ -100,13 +97,13 @@
 <div class="col-12 col-sm-6 col-xl-3">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
-<img alt="Mrs. Ashwini Matange" class="profile-photo" src="assets/images/faculty/ashwini-matange.jpeg"/>
+<img alt="Mrs. Ashwini Matange" class="profile-photo" src="assets/images/faculty/ashwini-matange.webp"/>
 </div>
 <h5 class="faculty-card-name">Mrs. Ashwini Matange</h5>
 <p class="faculty-card-desig mb-3">SY Academic Coordinator</p>
 <div class="faculty-card-actions">
 <a class="faculty-btn-bio" href="mailto:ashwini.matange@pccoepune.org" style="text-decoration:none;" title="ashwini.matange@pccoepune.org">
-<i class="fa-solid fa-envelope"></i> Email
+<i class="fa-solid fa-envelope"></i><span class="coordinator-email-text">ashwini.matange@pccoepune.org</span>
                     </a>
 </div>
 </article>
@@ -115,13 +112,13 @@
 <div class="col-12 col-sm-6 col-xl-3">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
-<img alt="Dr. Smita C. Khairnar" class="profile-photo" src="assets/images/faculty/dr-smita-khairnar.jpeg"/>
+<img alt="Dr. Smita C. Khairnar" class="profile-photo" src="assets/images/faculty/dr-smita-khairnar.webp"/>
 </div>
 <h5 class="faculty-card-name">Dr. Smita C. Khairnar</h5>
 <p class="faculty-card-desig mb-3">TY Academic Coordinator</p>
 <div class="faculty-card-actions">
 <a class="faculty-btn-bio" href="mailto:smita.khairnar@pccoepune.org" style="text-decoration:none;" title="smita.khairnar@pccoepune.org">
-<i class="fa-solid fa-envelope"></i> Email
+<i class="fa-solid fa-envelope"></i><span class="coordinator-email-text">smita.khairnar@pccoepune.org</span>
                     </a>
 </div>
 </article>
@@ -130,13 +127,13 @@
 <div class="col-12 col-sm-6 col-xl-3">
 <article class="faculty-card profile-card">
 <div class="profile-photo-wrap">
-<img alt="Dr. Sarika Deoakte" class="profile-photo" src="assets/images/faculty/dr-sarika-deokate.jpeg"/>
+<img alt="Dr. Sarika Deoakte" class="profile-photo" src="assets/images/faculty/dr-sarika-deokate.webp"/>
 </div>
 <h5 class="faculty-card-name">Dr. Sarika Deoakte</h5>
 <p class="faculty-card-desig mb-3">B. Tech Academic Coordinator</p>
 <div class="faculty-card-actions">
 <a class="faculty-btn-bio" href="mailto:sarika.deokate@pccoepune.org" style="text-decoration:none;" title="sarika.deokate@pccoepune.org">
-<i class="fa-solid fa-envelope"></i> Email
+<i class="fa-solid fa-envelope"></i><span class="coordinator-email-text">sarika.deokate@pccoepune.org</span>
                     </a>
 </div>
 </article>
@@ -154,6 +151,6 @@
 <script crossorigin="anonymous" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <!-- JavaScript -->
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 </body>
 </html>

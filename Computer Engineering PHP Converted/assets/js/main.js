@@ -370,6 +370,19 @@ function initAccessibility() {
 
   function applyContrast(enabled) {
     document.body.classList.toggle('contrast-high', enabled);
+    document.querySelectorAll('.sidebar-wrapper a, .sidebar-card a, a.list-group-item-action').forEach((link) => {
+      if (enabled) {
+        link.style.setProperty('color', '#ffffff', 'important');
+        link.style.setProperty('-webkit-text-fill-color', '#ffffff', 'important');
+        link.style.setProperty('background-color', '#000000', 'important');
+        link.style.setProperty('border-color', '#ffffff', 'important');
+      } else {
+        link.style.removeProperty('color');
+        link.style.removeProperty('-webkit-text-fill-color');
+        link.style.removeProperty('background-color');
+        link.style.removeProperty('border-color');
+      }
+    });
     if (contrastToggle) {
       contrastToggle.classList.toggle('active', enabled);
       contrastToggle.setAttribute('aria-pressed', enabled ? 'true' : 'false');

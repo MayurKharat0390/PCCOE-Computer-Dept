@@ -8,7 +8,7 @@ $groups = [
  'research'=>['Research',[['research-area-sigs.php','Research Areas &amp; SIGs'],['publication.php','Publication'],['intellectual-property-rights.php','Intellectual Property Rights'],['research-funding.php','Research Funding'],['consultancy-sponsored-projects.php','Consultancy/Sponsored Projects']]],
  'student'=>['Student Corner',[['syllabus.php','Syllabus'],['timetable-examinations.php','Examination Timetables'],['timetable.php','Timetable'],['academic-calender.php','Academic Calendar'],['stud-sat-index.php','Student Satisfaction Index']]],
  'industry'=>['Industry Interaction',[['iii-coordinator.php','III Coordinator'],['placements.php','Placements'],['top-placement.php','Top Placements'],['internships.php','Internships'],['mou.php','Industry Association'],['industrial.php','Industrial Visits'],['alumni.php','Alumni']]],
- 'fdw'=>['Faculty Development &amp; Welfare',[['fdw-coordinators-desk.php','Coordinator Desk'],['fdp-attended.php','FDPs Attended'],['fdp-organized.php','FDPs Organized'],['staff-sat-index.php','Staff Satisfaction Index']]],
+ 'fdw'=>['Faculty Development &amp; Welfare',[['fdw-coordinators-desk.php','Coordinator Desk'],['fdp-attended.php','FDPs Attended'],['fdp-organized.php','FDPs Organized']]],
  'achievements'=>['Achievements',[['faculty-awards.php','Faculty Achievements'],['sdw-awards.php','Student Awards'],['sdw-student-achievements.php','Student Achievements']]],
  'sdw'=>['Student Development &amp; Welfare',[['sdw-coordinators-desk.php','Coordinator Desk'],['sdw-chapters.php','Professional Student Chapters'],['sdw-higher-studies.php','Higher Studies'],['sdw-student-activities.php','Co-Curricular Activities'],['sdw-extra-curricular-activities.php','Extra-Curricular Activities'],['sdw-isr-nss-cell.php','NSS-ISR Cell'],['sdw-student-welfare.php','Student Welfare'],['sdw-magazines.php','Magazines']]],
  'about'=>['About Us',[['about.php','About Department'],['hod-desk.php','HOD Desk'],['bos.php','Board of Studies'],['dab.php','Department Advisory Board']]],
@@ -18,6 +18,6 @@ $section = strtolower(trim($sidebarSection ?? ''));
 if (isset($groups[$section])):
  [$heading,$items]=$groups[$section]; ?>
 <div class="card shadow-sm border-0 mb-4 overflow-hidden"><h6 class="card-header bg-info text-white text-uppercase py-3 px-3 m-0 d-flex align-items-center gap-2"><i class="fa-solid fa-compass"></i> <b><?= $heading ?></b></h6><div class="list-group list-group-flush">
-<?php foreach($items as [$href,$label]): $active=strtolower($href)===$activePage; ?><a href="<?= htmlspecialchars($href,ENT_QUOTES,'UTF-8') ?>" class="list-group-item list-group-item-action<?= $active?' active':'' ?>"<?= $active?' aria-current="page"':'' ?>><i class="fa-solid fa-angle-right me-2"></i><?= $label ?></a>
+<?php foreach($items as [$href,$label]): $active=strtolower($href)===$activePage; ?><a href="<?= htmlspecialchars(preg_replace('/\.php$/i','',$href),ENT_QUOTES,'UTF-8') ?>" class="list-group-item list-group-item-action<?= $active?' active':'' ?>"<?= $active?' aria-current="page"':'' ?>><i class="fa-solid fa-angle-right me-2"></i><?= $label ?></a>
 <?php endforeach; ?></div></div>
 <?php endif; ?>

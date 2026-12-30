@@ -66,7 +66,7 @@
 
       <!-- PCCOE Main Emblem -->
       <div class="brand-logo-left">
-        <a href="https://www.pccoepune.com/" class="logo-link" title="Pimpri Chinchwad College of Engineering main website" target="_blank" rel="noopener noreferrer">
+        <a href="./" class="logo-link" title="PCCOE Pune Computer Regional Dept">
           <img src="assets/images/branding/pccoe-logo.webp" alt="PCCoE Logo"
             class="main-logo-img">
         </a>

@@ -18,11 +18,12 @@
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
 <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-<link href="assets/css/style.css?v=20261216-rwd" rel="stylesheet"/>
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+<link href="assets/css/style.css?v=20261228-overview-order" rel="stylesheet"/>
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 </head>
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 <!-- Page Header Banner: Breadcrumbs, Page Title & Subtitle (styled in assets/css/style.css) -->
 <section aria-label="Page title and hierarchy" class="page-header-banner">
 <div class="container">
@@ -46,9 +47,6 @@
 <h1 class="page-title">
      Co-Curricular Activities
     </h1>
-<p class="page-subtitle">
-     Co-curricular activities, professional chapter events, and student activity galleries at PCCOE Computer Engineering.
-    </p>
 </div>
 </section>
 <!-- Main Page Content Container (Bootstrap 5 Grid) -->
@@ -71,37 +69,35 @@
 <p>
         Explore our department’s vibrant moments and achievements.
        </p>
-<div class="chapter-logo-grid">
-<div class="industry-partner-logo">
-<img alt="ACM" loading="lazy" src="assets/images/CESA/sdw-activities/ACM.png"/>
-<h3>
-          ACM
-         </h3>
+<div class="chapter-highlights-slider carousel slide" id="anantyaHighlightsCarousel" data-bs-ride="carousel" data-bs-interval="5000" data-bs-pause="hover" aria-label="Anantya 2026 chapter highlights">
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img alt="ACM student chapter event highlights" src="assets/images/CESA/sdw-activities/acm-events.webp"/>
+<div class="chapter-slide-caption">ACM</div>
 </div>
-<div class="industry-partner-logo">
-<img alt="ACM-W" loading="lazy" src="assets/images/CESA/sdw-activities/ACMW.png"/>
-<h3>
-          ACM-W
-         </h3>
+<div class="carousel-item">
+<img alt="ACM-W student chapter event highlights" loading="lazy" src="assets/images/CESA/sdw-activities/acm-w-events.webp"/>
+<div class="chapter-slide-caption">ACM-W</div>
 </div>
-<div class="industry-partner-logo">
-<img alt="GDGC" loading="lazy" src="assets/images/CESA/sdw-activities/GDGC.png"/>
-<h3>
-          GDGC
-         </h3>
+<div class="carousel-item">
+<img alt="GDG on Campus event highlights" loading="lazy" src="assets/images/CESA/sdw-activities/gdg-on-campus-events.webp"/>
+<div class="chapter-slide-caption">GDG on Campus</div>
 </div>
-<div class="industry-partner-logo">
-<img alt="LFDT" loading="lazy" src="assets/images/CESA/sdw-activities/LFDT.png"/>
-<h3>
-          LFDT
-         </h3>
+<div class="carousel-item">
+<img alt="Linux Foundation Developers Group event highlights" loading="lazy" src="assets/images/CESA/sdw-activities/lfdt-events.webp"/>
+<div class="chapter-slide-caption">LFDT</div>
 </div>
-<div class="industry-partner-logo">
-<img alt="OWASP" loading="lazy" src="assets/images/CESA/sdw-activities/OWASP.png"/>
-<h3>
-          OWASP
-         </h3>
+<div class="carousel-item">
+<img alt="OWASP student chapter event highlights" loading="lazy" src="assets/images/CESA/sdw-activities/owasp-events.webp"/>
+<div class="chapter-slide-caption">OWASP</div>
 </div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#anantyaHighlightsCarousel" data-bs-slide="prev" aria-label="Previous chapter highlight">
+<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#anantyaHighlightsCarousel" data-bs-slide="next" aria-label="Next chapter highlight">
+<span class="carousel-control-next-icon" aria-hidden="true"></span>
+</button>
 </div>
 </div>
 </section>
@@ -110,52 +106,36 @@
        Gallery Highlights
       </h2>
 <div class="card-body p-3 p-lg-4">
-<div class="chapter-event-grid">
-<figure class="chapter-event-card">
-<img alt="Event 1" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/11.png"/>
-</figure>
-<figure class="chapter-event-card">
-<img alt="Event 2" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/12.png"/>
-</figure>
-<figure class="chapter-event-card">
-<img alt="Event 3" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/13.png"/>
-</figure>
-<figure class="chapter-event-card">
-<img alt="Event 4" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/14.png"/>
-</figure>
-<figure class="chapter-event-card">
-<img alt="Event 5" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/15.png"/>
-</figure>
-<figure class="chapter-event-card">
-<img alt="ACM-W" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/ACMW%20(2).png"/>
-</figure>
-<figure class="chapter-event-card">
-<img alt="ACM-W" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/ACMW%20(3).png"/>
-</figure>
-<figure class="chapter-event-card">
-<img alt="ACM-W" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/ACMW%20(4).png"/>
-</figure>
-<figure class="chapter-event-card">
-<img alt="FDP" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/FDP.png"/>
-</figure>
-<figure class="chapter-event-card">
-<img alt="GDGC" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/GDGC.png"/>
-</figure>
-<figure class="chapter-event-card">
-<img alt="Hacktoberfest" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/hacktober%20(2).png"/>
-</figure>
-<figure class="chapter-event-card">
-<img alt="Hacktoberfest" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/hacktober.png"/>
-</figure>
-<figure class="chapter-event-card">
-<img alt="Hour of Code" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/hour.png"/>
-</figure>
-<figure class="chapter-event-card">
-<img alt="LFDT" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/LFDT%20(2).png"/>
-</figure>
-<figure class="chapter-event-card">
-<img alt="LFDT" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/LFDT.png"/>
-</figure>
+<div class="chapter-highlights-slider chapter-gallery-slider carousel slide" id="chapterGalleryCarousel" data-bs-ride="carousel" data-bs-interval="5000" data-bs-pause="hover" aria-label="Student chapter gallery highlights">
+<div class="carousel-inner">
+<div class="carousel-item active"><div class="chapter-gallery-row">
+<figure><img alt="Student chapter activity photo 1" src="assets/images/CESA/sdw-activities/small-events/student-chapter-activity-01.webp"/><figcaption>Student Chapter Activities</figcaption></figure>
+<figure><img alt="Student chapter activity photo 2" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/student-chapter-activity-02.webp"/><figcaption>Student Chapter Activities</figcaption></figure>
+<figure><img alt="Student chapter activity photo 3" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/student-chapter-activity-03.webp"/><figcaption>Student Chapter Activities</figcaption></figure>
+</div></div>
+<div class="carousel-item"><div class="chapter-gallery-row">
+<figure><img alt="Student chapter activity photo 4" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/student-chapter-activity-04.webp"/><figcaption>Student Chapter Activities</figcaption></figure>
+<figure><img alt="Student chapter activity photo 5" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/student-chapter-activity-05.webp"/><figcaption>Student Chapter Activities</figcaption></figure>
+<figure><img alt="ACM-W event" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/acm-w-event-02.webp"/><figcaption>ACM-W</figcaption></figure>
+</div></div>
+<div class="carousel-item"><div class="chapter-gallery-row">
+<figure><img alt="ACM-W event" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/acm-w-event-03.webp"/><figcaption>ACM-W</figcaption></figure>
+<figure><img alt="ACM-W event" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/acm-w-event-04.webp"/><figcaption>ACM-W</figcaption></figure>
+<figure><img alt="Faculty development programme" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/faculty-development-event.webp"/><figcaption>Faculty Development Programme</figcaption></figure>
+</div></div>
+<div class="carousel-item"><div class="chapter-gallery-row">
+<figure><img alt="GDG on Campus event" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/gdg-on-campus-event.webp"/><figcaption>GDG on Campus</figcaption></figure>
+<figure><img alt="Hacktoberfest event" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/hacktoberfest-event-02.webp"/><figcaption>Hacktoberfest</figcaption></figure>
+<figure><img alt="Hacktoberfest event" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/hacktoberfest-event-01.webp"/><figcaption>Hacktoberfest</figcaption></figure>
+</div></div>
+<div class="carousel-item"><div class="chapter-gallery-row">
+<figure><img alt="Hour of Code event" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/hour-of-code-event.webp"/><figcaption>Hour of Code</figcaption></figure>
+<figure><img alt="Linux Foundation Developers Group event" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/lfdt-event-02.webp"/><figcaption>LFDT</figcaption></figure>
+<figure><img alt="Linux Foundation Developers Group event" loading="lazy" src="assets/images/CESA/sdw-activities/small-events/lfdt-event-01.webp"/><figcaption>LFDT</figcaption></figure>
+</div></div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#chapterGalleryCarousel" data-bs-slide="prev" aria-label="Previous gallery image"><span class="carousel-control-prev-icon" aria-hidden="true"></span></button>
+<button class="carousel-control-next" type="button" data-bs-target="#chapterGalleryCarousel" data-bs-slide="next" aria-label="Next gallery image"><span class="carousel-control-next-icon" aria-hidden="true"></span></button>
 </div>
 </div>
 </section>
@@ -1676,7 +1656,7 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
 </script>
 
-<script src="assets/js/main.js">
+<script src="assets/js/main.js?v=20261217-sidebar-js">
 </script>
 </body>
 </html>

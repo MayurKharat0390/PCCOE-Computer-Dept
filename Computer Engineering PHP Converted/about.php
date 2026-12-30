@@ -12,7 +12,7 @@
     content="PCCOE computer engineering, computer engineering Pune, B.Tech computer science Pune, autonomous engineering college, NBA accredited engineering, PCCOE vision mission, NAAC A Grade college, Pimpri Chinchwad College of Engineering, top engineering colleges in Pune, computer engineering admissions 2025">
 
   <!-- Favicon -->
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,10 +33,10 @@
   <!-- Core Custom Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261228-overview-order">
 </head>
 
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 
   <!-- ==========================================================================
        1. TOP UTILITY STRIP
@@ -46,6 +46,7 @@
        ========================================================================== -->
   
   <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 
 
   <!-- ==========================================================================
@@ -63,9 +64,6 @@
         <span class="current-page">About Department</span>
       </nav>
       <h1 class="page-title">About Department of Computer Engineering</h1>
-      <p class="page-subtitle">
-        Value-added quality technical education, state-of-the-art infrastructure, competent faculty, and all-round student development.
-      </p>
     </div>
   </section>
 
@@ -84,14 +82,14 @@
       </div>
       <ul class="sidebar-menu">
         <li class="active"><a href="#about-dept"><i class="fa-solid fa-chevron-right"></i> About Department</a></li>
-        <li><a href="hod-desk.php"><i class="fa-solid fa-chevron-right"></i> HOD Desk</a></li>
+        <li><a href="hod-desk"><i class="fa-solid fa-chevron-right"></i> HOD Desk</a></li>
         <li><a href="#overview"><i class="fa-solid fa-chevron-right"></i> Overview of Dept</a></li>
         <li><a href="#vision-mission"><i class="fa-solid fa-chevron-right"></i> Vision &amp; Mission</a></li>
         <li><a href="#peos"><i class="fa-solid fa-chevron-right"></i> PEOs</a></li>
         <li><a href="#pos"><i class="fa-solid fa-chevron-right"></i> Program Outcomes (POs)</a></li>
         <li><a href="#psos"><i class="fa-solid fa-chevron-right"></i> PSO Outcomes</a></li>
-        <li><a href="bos.php"><i class="fa-solid fa-chevron-right"></i> Board of Studies (BOS)</a></li>
-        <li><a href="dab.php"><i class="fa-solid fa-chevron-right"></i> Department Advisory Board (DAB)</a></li>
+        <li><a href="bos"><i class="fa-solid fa-chevron-right"></i> Board of Studies (BOS)</a></li>
+        <li><a href="dab"><i class="fa-solid fa-chevron-right"></i> Department Advisory Board (DAB)</a></li>
       </ul>
 
       <!-- PCCOE Virtual Tour Video Section -->
@@ -118,11 +116,9 @@
           </div>
           <div style="font-size: 0.95rem; line-height: 1.8; color: var(--text-secondary); text-align: justify;">
             <p style="margin-bottom: 12px;">
-              The department of <strong>Computer Engineering</strong> at PCCOE is committed for value added quality technical education in Computer Engineering. The strong pillars of our department for UG and PG program are the State-of-the-Art Infrastructure, Competent Faculty and hardworking students.
-            </p>
+              The department of <strong>Computer Engineering</strong> at PCCOE is committed for value added quality technical education in Computer Engineering. The strong pillars of our department for UG and PG program are the State-of-the-Art Infrastructure, Competent Faculty and Hardworking Students.</p>
             <p style="margin-bottom: 0;">
-              In addition to core academics, the students are provided with plenty of opportunities to develop and excel in curricular, co-curricular and extra-curricular areas such as research, skills development, higher studies, industrial training and placements. The program aims towards all round development of the students to make them competent individuals for industry, academia and research.
-            </p>
+              In addition to core academics, the students are provided with plenty of opportunities to develop and excel in curricular, co-curricular and extra-curricular areas such as research, skills development, higher studies, industrial training and placements. The program aims towards all round development of the students to make them competent individuals for industry, academia and research.</p>
           </div>
         </div>
       </section>
@@ -453,7 +449,7 @@
 
   <!-- JavaScript -->
   
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=20261217-sidebar-js"></script>
 
   <!-- Interactive Accordion & BOS Search Script -->
   <script>

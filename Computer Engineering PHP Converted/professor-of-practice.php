@@ -23,7 +23,7 @@
     content="assets/images/PCCoE-LOGO/pccoe-logo.webp">
 
   <!-- Favicon -->
-  <link href="assets/images/fav/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png" />
+  <link href="assets/images/fav/pccoe-favicon.webp" rel="icon" sizes="32x32" type="image/webp" />
 
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,16 +44,17 @@
   <!-- Core Design System Stylesheet -->
   
   <!-- Shared Design System & Component Styles (assets/css/style.css) -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261216-rwd">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261228-overview-order">
 </head>
 
-<body>
+<body><script>(function(){try{if(localStorage.getItem("pccoeContrastHigh")==="1"){document.body.classList.add("contrast-high");}}catch(e){}})();</script>
 
   <!-- ==========================================================================
        1. TOP UTILITY STRIP (Contacts, Socials, Direct Admissions & Accessibility)
        ========================================================================== -->
   
   <?php require __DIR__ . '/partials/site-header.php'; ?>
+<?php require __DIR__ . '/partials/spotlight.php'; ?>
 
 
   <!-- ==========================================================================
@@ -71,9 +72,6 @@
         <span class="current-page">Professor of Practice</span>
       </nav>
       <h1 class="page-title">Professor of Practice</h1>
-      <p class="page-subtitle">
-        Learn from industry leaders and domain experts through the Professor of Practice initiative at PCCOE Computer Engineering, bridging academia and industry.
-      </p>
     </div>
   </section>
 
@@ -136,7 +134,7 @@
           <div class="faculty-accordion-item open">
             <button class="faculty-accordion-header" type="button" aria-expanded="true" aria-controls="collapse147">
               <div class="faculty-header-left">
-                <img src="assets/images/faculty2/r-venkateaswharan.jpg"
+                <img src="assets/images/faculty2/r-venkateaswharan.webp"
                   alt="Dr. R. Venkateaswharan" class="faculty-thumb-img">
                 <div class="faculty-header-title">
                   <span>Dr.R.Venkateaswharan</span>
@@ -149,7 +147,7 @@
               <div class="faculty-profile-split">
                 <article class="faculty-card profile-card">
                   <div class="profile-photo-wrap">
-                    <img src="assets/images/faculty2/r-venkateaswharan.jpg"
+                    <img src="assets/images/faculty2/r-venkateaswharan.webp"
                       alt="Dr. R. Venkateaswharan" class="profile-photo">
                   </div>
                   <h3 class="faculty-card-name">Dr.R.Venkateaswharan</h3>
@@ -185,7 +183,7 @@
           <div class="faculty-accordion-item open">
             <button class="faculty-accordion-header" type="button" aria-expanded="true" aria-controls="collapse1118">
               <div class="faculty-header-left">
-                <img src="assets/images/faculty2/rahul-kulkarni.jpg"
+                <img src="assets/images/faculty2/rahul-kulkarni.webp"
                   alt="Rahul Kulkarni" class="faculty-thumb-img">
                 <div class="faculty-header-title">
                   <span>Rahul Kulkarni</span>
@@ -198,7 +196,7 @@
               <div class="faculty-profile-split">
                 <article class="faculty-card profile-card">
                   <div class="profile-photo-wrap">
-                    <img src="assets/images/faculty2/rahul-kulkarni.jpg"
+                    <img src="assets/images/faculty2/rahul-kulkarni.webp"
                       alt="Rahul Kulkarni" class="profile-photo">
                   </div>
                   <h3 class="faculty-card-name">Rahul Kulkarni</h3>
@@ -234,7 +232,7 @@
           <div class="faculty-accordion-item open">
             <button class="faculty-accordion-header" type="button" aria-expanded="true" aria-controls="collapse1114">
               <div class="faculty-header-left">
-                <img src="assets/images/faculty2/hemant-selmokar.jpg"
+                <img src="assets/images/faculty2/hemant-selmokar.webp"
                   alt="Hemant Selmokar" class="faculty-thumb-img">
                 <div class="faculty-header-title">
                   <span>Hemant Selmokar</span>
@@ -247,7 +245,7 @@
               <div class="faculty-profile-split">
                 <article class="faculty-card profile-card">
                   <div class="profile-photo-wrap">
-                    <img src="assets/images/faculty2/hemant-selmokar.jpg"
+                    <img src="assets/images/faculty2/hemant-selmokar.webp"
                       alt="Hemant Selmokar" class="profile-photo">
                   </div>
                   <h3 class="faculty-card-name">Hemant Selmokar</h3>
@@ -298,7 +296,7 @@
 
   <!-- JavaScript -->
   
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=20261217-sidebar-js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       const items = document.querySelectorAll('#popAccordionContainer .faculty-accordion-item');
